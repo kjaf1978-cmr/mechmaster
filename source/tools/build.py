@@ -139,6 +139,14 @@ def build_lang(code, data, allless):
         q = causes.get(c["id"]); assert q, (code, "missing cause", c["id"])
         assert len(q["t"]) == len(c["t"]) and len(q["f"]) == len(c["f"]) and set(q["b"]) == set(c["b"]), (code, "cause mismatch", c["id"])
     assert set(causes) == {c["id"] for c in data["diag"]["causes"]}
+    import fixes as _fx
+    tfx = _fx.parse(f"{I}/{code}/fixes.txt")
+    for c in data["diag"]["causes"]:
+        if "x" not in c: continue
+        q = tfx.get(c["id"]); assert q, (code, "missing procedure", c["id"])
+        for k in c["x"]: assert len(q[k]) == len(c["x"][k]), (code, "procedure mismatch", c["id"], k, len(c["x"][k]), len(q[k]))
+        causes[c["id"]]["x"] = q
+    assert set(tfx) <= {c["id"] for c in data["diag"]["causes"] if "x" in c}, (code, "extra procedures", set(tfx))
     levels, lessons = {}, {}
     for ln in open(f"{I}/{code}/titles.txt", encoding="utf-8"):
         if not ln.strip(): continue
@@ -153,7 +161,7 @@ def build_lang(code, data, allless):
     sections = []
     # full lesson translations: any i18n/<code>/<FILE>.txt that uses the lesson format
     for fn in sorted(os.listdir(f"{I}/{code}")):
-        if fn in ("causes.txt", "syms.txt", "titles.txt", "synonyms.txt", "obd.txt") or not fn.endswith(".txt"): continue
+        if fn in ("causes.txt", "syms.txt", "titles.txt", "synonyms.txt", "obd.txt", "fixes.txt") or not fn.endswith(".txt"): continue
         lv = parse_lessons(f"{I}/{code}/{fn}")
         for l in lv["lessons"]:
             e = en_by_id[l["id"]]
@@ -195,6 +203,14 @@ def main():
         m = models[bid]
         brands.append({"id": bid, "name": m["name"], "note": m["note"], "models": m["models"], "level": lv})
     diag = parse_diag(f"{SRC}/content/diag.txt")
+    sys.path.insert(0, ROOT + "/tools")
+    import fixes as _fx
+    FX = _fx.parse(f"{SRC}/content/fixes.txt")
+    cids = {c["id"] for c in diag["causes"]}
+    assert set(FX) <= cids, ("fixes for unknown causes", set(FX) - cids)
+    for c in diag["causes"]:
+        if c["id"] in FX: c["x"] = FX[c["id"]]
+    print(f"procedures: {len(FX)}/{len(cids)} causes")
     obd = [dict(zip(["c", "d", "x"], l.split("|"))) for l in open(f"{SRC}/content/obd.txt", encoding="utf-8").read().splitlines() if l.strip()]
     photos = {}
     pj = ROOT + "/photos/photos.json"

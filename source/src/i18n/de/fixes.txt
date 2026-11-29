@@ -1,0 +1,183 @@
+# Reparaturanleitungen („So beheben“). Gleiche Struktur wie content/fixes.txt.
+
+# ---------- STARTEN ----------
+C battery
+ ! Batterien geben Wasserstoff ab, der bei einem Funken explodiert: kein Feuer, nicht rauchen; Ladegerät erst anschließen, dann einschalten.
+ ! Batteriesäure verätzt Haut und Augen: Schutzbrille und Handschuhe tragen; Spritzer mit viel Wasser abspülen.
+ k Multimeter (digitales Voltmeter), 10-mm-Schlüssel, Drahtbürste, Batterieladegerät (oder Belastungstester), Vaseline oder Polfett.
+ p Alles ausschalten und 1 Stunde (oder über Nacht) warten, damit kein kürzliches Laden die Messung verfälscht. Zwischen den beiden Polen messen: 12,6 V oder mehr = voll, 12,4 V = 75 %, 12,2 V = 50 %, unter 12,0 V = leer.
+ p Unter 12,4 V laden: mit etwa einem Zehntel der Kapazität als Strom (z. B. 7 A bei 70 Ah), bis das Ladegerät „voll“ anzeigt, meist 6–10 Stunden.
+ p 2 Stunden nach dem Laden erneut messen. Fällt sie wieder unter 12,4 V oder gast eine Zelle, während die anderen ruhig bleiben, ist die Batterie verschlissen: ersetzen.
+ p Belastungstest: während ein Helfer den Motor anlässt (höchstens 10 Sekunden), die Spannung ablesen. Sie muss bei etwa 20 °C über 9,6 V bleiben. Darunter = die Batterie liefert keinen Strom mehr: ersetzen.
+ p Beim Ersatz: Größe, Kapazität in Ah (Amperestunden) und CCA (Kaltstartstrom – der Strom, den sie an den Anlasser abgeben kann) vom alten Etikett ablesen und gleichwertig oder höher kaufen. Zuerst das Minuskabel (–), dann Plus (+) abklemmen; zuerst Plus, dann Minus anklemmen.
+ p Pole und Klemmen blank reinigen, Klemmen anziehen, bis sie sich von Hand nicht mehr drehen lassen, und dünn einfetten.
+ v Motor läuft mit etwa 2 000 1/min: Die Spannung an der Batterie muss 13,8–14,6 V betragen. Unter 13,5 V = die Lichtmaschine lädt nicht (siehe Ursache Lichtmaschine); die neue Batterie wird wieder leer.
+ v Am nächsten Morgen: Ruhespannung weiterhin 12,5 V oder mehr, und der Motor dreht kräftig durch.
+ x In heißem Klima halten Batterien 2–3 Jahre: alle 6 Monate und vor langen Fahrten prüfen. Steht das Fahrzeug wochenlang, Minuskabel abklemmen oder ein Erhaltungsladegerät verwenden.
+ x Wird eine gute Batterie innerhalb von Tagen wieder leer, den Ruhestromverbrauch messen (siehe diese Ursache).
+
+C terminals
+ ! Zuerst die Minusklemme (–) abnehmen, damit der Schlüssel den Pluspol nicht mit der Karosserie kurzschließen kann.
+ k 10/13-mm-Schlüssel, Drahtbürste oder Polreiniger, Natron und warmes Wasser, Multimeter, neue Klemmen oder Kabel bei Schäden, Polfett.
+ p Spannungsfalltest vor dem Zerlegen: Messspitzen an den Batteriepol und an das Ende seines eigenen Kabels (am Anlasser oder an der Karosserie) halten, während ein Helfer anlässt. Mehr als 0,5 V Verlust an einem Kabel = dieses Kabel oder seine Klemmen sind schlecht.
+ p Minus, dann Plus abklemmen. Weiß-grüne Kruste mit einem Löffel Natron in einer Tasse warmem Wasser neutralisieren (es schäumt), dann abspülen und trocknen.
+ p Pole und Klemmeninnenseiten blank bürsten. Ist eine Klemme gerissen, lässt sie sich nicht mehr festziehen oder ist das Kabel unter der Isolierung grün und steif, Klemme oder ganzes Kabel ersetzen (gleicher Querschnitt, z. B. 25–35 mm² beim Pkw).
+ p Massebänder prüfen: Batterie – Karosserie, Motor – Karosserie (oft nahe am Getriebe oder an einer Zylinderkopfschraube) und Karosserie – Rahmen bei Pick-ups. Jedes Ende abschrauben, Kontaktflächen metallisch blank reinigen, fest wieder anbauen.
+ p Zuerst Plus, dann Minus anklemmen; fest anziehen und dünn einfetten.
+ v Spannungsfalltest wiederholen: Jedes Kabel verliert beim Anlassen jetzt weniger als 0,3 V, und der Motor dreht mit normaler Drehzahl durch.
+ x Pole bei jedem Ölwechsel prüfen; etwas Fett verhindert neue Korrosion.
+
+C starter
+ ! Vor Arbeiten am Anlasser das Batterie-Minuskabel abklemmen: sein Hauptkabel steht immer unter Spannung und kann einen Schlüssel an die Karosserie schweißen.
+ ! Den Anlasser beim Lösen der letzten Schraube abstützen – ein Diesel-Anlasser wiegt 5–10 kg.
+ k Multimeter, Prüflampe, Schlüssel/Nüsse (oft 12–17 mm), Magnetschalter-Kontaktsatz oder Kohlebürstensatz für das Modell, oder ein Austauschanlasser.
+ p Zuerst Batterie (über 12,4 V) und Kabel (Spannungsfalltest) ausschließen – die meisten „Anlasserfehler“ sind in Wahrheit Batterie- oder Kabelfehler.
+ p Ansteuersignal prüfen: Multimeter zwischen der kleinen Klemme (Klemme 50 oder S) und Masse, während ein Helfer den Schlüssel auf START dreht. Weniger als etwa 10 V = Fehler vor dem Anlasser (Zündschloss, Anlasserrelais, Leerlauf-/Kupplungsschalter, Wegfahrsperre) – das reparieren, nicht den Anlasser.
+ p Liegen 10 V oder mehr an Klemme 50, aber der Anlasser tut nichts oder klickt nur: der Anlasser ist defekt. Ausbauen (Batterie abgeklemmt).
+ p Auf der Werkbank: Magnetschalterdeckel öffnen und die beiden großen Kupferkontakte sowie die Kupferscheibe des Ankers prüfen. Verbrannte, angefressene Kontakte sind der häufigste Fehler an Toyota-/Nissan-Diesel-Anlassern – Kontaktsatz einbauen. Kohlebürsten prüfen: ersetzen, wenn sie kürzer als die Verschleißmarke sind (oft etwa 8 mm).
+ p Ritzel prüfen: Die Zähne dürfen nicht ausgebrochen sein, und es muss sich nur in eine Richtung frei drehen (Freilauf). Gleichzeitig die Zähne des Schwungrad-Zahnkranzes durch die Anlasseröffnung ansehen.
+ p Mit sauberen Anlageflächen einbauen (der Anlasser hat Masse über seine Schrauben), Schrauben mit vorgeschriebenem Drehmoment anziehen, Kabel anschließen, dann die Batterie.
+ v Der Motor dreht sofort mit normaler Drehzahl durch, ohne Kratzen; der Anlasser stoppt, sobald der Schlüssel losgelassen wird.
+ x Nicht länger als 10 Sekunden am Stück anlassen; 30 Sekunden zwischen den Versuchen warten, damit er abkühlt.
+
+C ringgear
+ ! Vor dem Ausbau des Anlassers die Batterie abklemmen. Für den Getriebeausbau sicher abstützen: Unterstellböcke oder Grube, nie nur ein Wagenheber.
+ k Werkzeug für den Anlasserausbau, Lampe und Spiegel, neuer Zahnkranz (oder Schwungrad), neues Anlasserritzel bei Schaden; für einen neuen Zahnkranz: Ofen oder Brenner, Temperaturmessstift, Schutzhandschuhe.
+ p Anlasser ausbauen und den Zahnkranz durch die Öffnung prüfen; den Motor von Hand durchdrehen (Schlüssel an der Kurbelwellen-Riemenscheibenschraube, in normaler Drehrichtung), um alle Zähne zu sehen.
+ p Schäden sind meist an 2–4 Stellen konzentriert (wo ein Vierzylinder stehen bleibt). Ausgebrochene oder abgerundete Zähne = ersetzen; nicht nachfeilen.
+ p Getriebe (und Kupplung) ausbauen, um das Schwungrad abzunehmen. Bei aufgeschrumpftem separatem Zahnkranz: zwischen zwei Zähnen anbohren und den alten Kranz mit dem Meißel sprengen (Schwungrad nicht beschädigen).
+ p Den neuen Kranz gleichmäßig auf etwa 200–250 °C erwärmen (mit Temperaturmessstift prüfen – nie bis zur Rotglut, das zerstört die Härtung), mit den Zahnfasen zum Anlasser hin aufsetzen und an der Luft abkühlen lassen.
+ p Ist der Zahnkranz Teil des Schwungrads oder handelt es sich um ein Zweimassenschwungrad, das komplette Schwungrad ersetzen. Neue Schwungradschrauben verwenden und mit vorgeschriebenem Drehmoment anziehen.
+ p Anlasserritzel prüfen: ist es ausgebrochen, Ritzel/Einspurtrieb oder Anlasser ersetzen – ein beschädigtes Ritzel zerstört einen neuen Zahnkranz.
+ v Der Motor dreht in jeder Stellung ruhig durch, ohne Kratzen oder „Durchrutsch“-Geräusch.
+ x Den Anlasser nie bei laufendem Motor betätigen; Schlüssel loslassen, sobald der Motor anspringt.
+
+C immobiliser
+ ! Manche Reparaturen an der Wegfahrsperre brauchen eine Sicherheits-PIN und Händlersoftware; falsches Programmieren kann alle Schlüssel sperren. Motorsteuergeräte (ECU) nicht ohne korrektes Verfahren zwischen Fahrzeugen tauschen.
+ k Zweitschlüssel, Diagnosegerät mit Wegfahrsperrenfunktionen für die Marke, Multimeter; eventuell ein neuer Schlüssel/Transponder oder Antennenring (Spule um das Zündschloss).
+ p Zweitschlüssel probieren. Funktioniert er, ist der Transponder des ersten Schlüssels (der kleine Chip im Schlüsselkopf, der der Antenne antwortet) defekt oder durch einen Sturz zerbrochen: Schlüssel ersetzen oder einen neuen kopieren/anlernen.
+ p Funktioniert kein Schlüssel: Codes mit dem Diagnosegerät lesen. Codes „Schlüssel nicht erkannt“ oder „Antenne“ deuten auf den Antennenring; Codes „Kommunikation mit Steuergerät“ auf Verkabelung oder Steuergerät.
+ p Stecker des Antennenrings hinter dem Zündschloss und die Sicherung der Wegfahrsperre prüfen. Widerstand der Antennenspule messen (typisch einige Ohm; mit Handbuch vergleichen) – Unterbrechung = Ring ersetzen.
+ p Zuerst die Batteriespannung prüfen: unter etwa 11 V können viele Wegfahrsperren den Schlüssel nicht lesen. Batterie laden und erneut versuchen.
+ p Neue Schlüssel oder ein Ersatzsteuergerät mit dem Markenverfahren anlernen (z. B. Toyota Techstream, Nissan Consult, Mitsubishi MUT-III). Oft ist die Sicherheits-PIN vom Händler oder ein Verfahren „alle Schlüssel verloren“ nötig.
+ v Mit jedem Schlüssel: Die Sicherheitsleuchte hört nach dem Einschalten auf zu blinken (oder erlischt), und der Motor springt an und läuft weiter.
+ x Zweitschlüssel sicher zu Hause aufbewahren; keine schweren Schlüsselbunde an den Schlüssel hängen (verschleißt Schloss und Antennenkontakte).
+
+C nofuel
+ ! Kraftstoffdämpfe entzünden sich leicht: nicht rauchen, keine Funken, im Freien oder gut belüftet arbeiten, Feuerlöscher bereithalten. Bei Benzineinspritzung vor dem Öffnen von Leitungen den Druck abbauen (Pumpensicherung ziehen und Motor laufen lassen, bis er ausgeht).
+ k Kraftstoffdruckmesser mit Adaptern, Multimeter oder Prüflampe, neuer Kraftstofffilter, Pumpenrelais/-sicherung, eventuell neue Pumpe mit Tanksieb, sauberer Behälter.
+ p Zuerst das Offensichtliche prüfen: Tankanzeige (kann defekt sein – 10 Liter nachtanken), und beim Benziner am Tankstutzen horchen, ob die Pumpe beim Einschalten der Zündung etwa 2 Sekunden läuft.
+ p Benziner – Pumpe nicht hörbar: Pumpensicherung prüfen und das Pumpenrelais gegen ein baugleiches tauschen (z. B. das Hupenrelais). Spannung am Pumpenstecker bei eingeschalteter Zündung messen: etwa 12 V und Pumpe still = Pumpe defekt; keine Spannung = Sicherung, Relais, Trägheits-/Crashschalter oder Verkabelung.
+ p Benziner – Pumpe läuft: Druckmesser am Prüfanschluss der Rail anschließen. Typische Werte: etwa 3–4 bar bei Saugrohreinspritzung (Mehrpunkt). Zu niedriger Druck = verstopfter Filter, schwache Pumpe oder verstopftes Tanksieb; zuerst den Filter (billig), dann die Pumpe ersetzen.
+ p Diesel: Entlüftungsschraube am Filterkopf lösen und die Handpumpe betätigen: Kraftstoff muss blasenfrei austreten. Kein Kraftstoff = verstopfter Filter, leerer Tank, verstopfte Ansaugung oder Leitung. Filter ersetzen, dann die Leitung zum Tank vorsichtig mit Luft durchblasen (Tankdeckel offen).
+ p Finden sich Schmutz oder Rost im Filter oder Sieb, den Tank entleeren und reinigen – sonst verstopft eine neue Pumpe innerhalb weniger Wochen wieder.
+ p System entlüften (Diesel: Handpumpe bis sie hart ist, dann in 10-Sekunden-Intervallen anlassen) und jede geöffnete Verbindung auf Dichtheit prüfen.
+ v Der Motor springt innerhalb weniger Sekunden an und hält den Leerlauf; Benziner: der Druck bleibt im Sollbereich und hält nach dem Abstellen mehrere Minuten.
+ x Kraftstofffilter im vorgeschriebenen Intervall wechseln (bei zweifelhaftem Kraftstoff öfter); nicht mit fast leerem Tank fahren – die Pumpe saugt Ablagerungen an und überhitzt.
+
+C dieselair
+ ! Diesel auf heißen Auspuffteilen kann Feuer fangen: auslaufenden Kraftstoff mit Lappen auffangen und vor dem Start sauber machen.
+ k Durchsichtiger Kraftstoffschlauch (30–50 cm) mit zwei Verbindern, Schlauchschellen, neue Kraftstoffschläuche, O-Ringe für den Filterkopf, eventuell neue Handpumpe, Lappen, Behälter.
+ p Lufteintritt bestätigen: den durchsichtigen Schlauch direkt vor der Einspritzpumpe in die Leitung setzen, Motor laufen lassen und beobachten. Ständige Blasen = irgendwo zwischen Tank und diesem Punkt wird Luft angesaugt.
+ p Die Saugseite prüfen, die unter Unterdruck steht: Handpumpe (ein rissiger Gummiball oder verschlissene Ventile lassen Luft ein), Filterkopf und Filter-O-Ringe, Dichtung des Wasserabscheider-Glases, Schlauchenden und Schellen, alte rissige Schläuche.
+ p Alle verdächtigen Schläuche und Schellen ersetzen (echten Kraftstoffschlauch verwenden); mit dem neuen Filter neue O-Ringe einsetzen, leicht mit Diesel benetzt. Die Handpumpe ersetzen, wenn sie nicht hart bleibt.
+ p Leckölleitungen (Rücklauf) der Injektoren prüfen: spröde kleine Gummischläuche oder gebrochene Kunststoffstecker an den Injektoren lassen beim Abstellen Luft ein. Ersetzen.
+ p Entlüften: Entlüftungsschraube am Filterkopf öffnen, pumpen, bis Kraftstoff blasenfrei fließt, Schraube schließen, pumpen bis hart, dann in 10-Sekunden-Intervallen anlassen.
+ v Der durchsichtige Schlauch zeigt im Leerlauf und bei 2 000 1/min keine Blasen, und der Motor springt nach einer Nacht Standzeit sofort an.
+ x Dichtungen von Handpumpe und Filter bei jedem Filterwechsel erneuern; alte Kraftstoffschläuche nicht länger als 5–6 Jahre verbaut lassen.
+
+C dieselwater
+ ! Einen Motor, der Wasser im Diesel hatte, nicht weiter anlassen: Wasser zerstört Hochdruckpumpen und Injektoren innerhalb von Minuten.
+ k Durchsichtiges Glas, neue(r) Kraftstofffilter, Auffangbehälter, eventuell Tankreinigungssatz, ein Vorfilter mit Wasserabscheider für abgelegene Gebiete.
+ p Den Wasserabscheider (Absetzglas oder Ablasshahn unter dem Filter) in das Glas entleeren, bis nur noch klarer Diesel kommt. Wasser sinkt als klare oder trübe Tropfen zu Boden.
+ p Kraftstofffilter ersetzen. Den alten Filter aufschneiden: Rost, Schleim (Bakterien – dunkles Gel) oder viel Wasser bedeuten, dass auch der Tank verunreinigt ist.
+ p Ist der Tank verunreinigt: ihn über die Ablassschraube oder per Pumpe vollständig entleeren, reinigen (dazu den Tankgeber ausbauen) und mit Kraftstoff einer zuverlässigen Tankstelle füllen.
+ p System entlüften und starten. Bei Common-Rail-Motoren die Codes lesen: Raildruckfehler (z. B. P0087, Toyota P1229 für das SCV – Saugdrosselventil) nach einer Verunreinigung bedeuten, dass Pumpe oder Injektoren eventuell schon beschädigt sind; vor dem Ersatz von einem Dieselspezialisten prüfen lassen.
+ p Einen Vorfilter mit Wasserabscheider (wenn möglich mit Warnleuchte) einbauen, wenn oft Kraftstoff am Straßenrand oder aus Fässern gekauft wird.
+ v Nach 50 km den Abscheider erneut entleeren: kein Wasser. Der Motor läuft ruhig, ohne Raildruckcodes.
+ x An belebten Tankstellen tanken, den Tank über Nacht voll lassen (weniger Kondenswasser), den Abscheider wöchentlich entleeren.
+
+C wrongfuel
+ ! Zündung nicht einschalten und Motor nicht starten: bei vielen Fahrzeugen startet schon der Schlüssel die Tankpumpe und verteilt den falschen Kraftstoff.
+ ! Abgelassenes Benzin ist extrem leicht entzündlich: im Freien arbeiten, keine Funken, in geschlossenen Metall- oder zugelassenen Kanistern lagern.
+ k Zugelassene Kraftstoffkanister, Pumpe oder Werkzeug für die Ablassschraube, neue(r) Kraftstofffilter, frischer richtiger Kraftstoff; wenn der Motor lief: Prüfung von Pumpe und Injektoren durch einen Dieselspezialisten.
+ p Das Fahrzeug im Leerlauf an einen sicheren Ort schieben. Nicht starten.
+ p Den Tank vollständig entleeren (Ablassschraube oder Abpumpen über Einfüllstutzen/Geberöffnung). Die Leitungen am Motor lösen und mit dem richtigen Kraftstoff durchspülen.
+ p Kraftstofffilter ersetzen: sie sind mit dem falschen Kraftstoff getränkt.
+ p Mit frischem richtigem Kraftstoff füllen, System entlüften (Diesel: Handpumpe), erst dann starten.
+ p Lief der Motor bereits mit Benzin (Dieselfahrzeug): Benzin nimmt der Hochdruckpumpe die Schmierung. Pumpe und Injektoren vom Spezialisten prüfen lassen; bei Common-Rail-Systemen muss die Pumpe oft ersetzt werden. Diesel im Benziner: Zündkerzen und Katalysator können verschmutzt sein – Kerzen ersetzen, auf Zündaussetzer achten.
+ v Der Motor springt an und läuft ruhig im Leerlauf; kein Klopfen, kein weißer oder dichter schwarzer Rauch; keine Fehlercodes nach 20 km Fahrt.
+ x Kraftstoffart an der Tankklappe kennzeichnen und beim Tanken beim Fahrzeug bleiben.
+
+C glowplugs
+ ! Glühkerzen werden rotglühend: den Motor abkühlen lassen. Alte Kerzen sitzen oft fest und brechen ab – nie mit Gewalt lösen.
+ k Multimeter, Prüflampe, lange Nüsse (oft 10–12 mm), Drehmomentschlüssel, Montagepaste (kupferfrei, wenn vorgeschrieben), neue Glühkerzen exakt passenden Typs, Rostlöser.
+ p Versorgung prüfen: Schlüssel in Vorglühstellung (Glühleuchte an), Spannung an der Sammelschiene oder an der Klemme jeder Kerze messen – etwa 11–12 V. Keine Spannung = Glührelais/-steuergerät und dessen Sicherung prüfen.
+ p Jede Kerze prüfen: Kabel abziehen und den Widerstand von der Klemme zum Motor messen. Typische Werte: unter 1–2 Ohm bei den meisten 12-V-Kerzen (Handbuch prüfen). Unterbrechung (kein Messwert) = Kerze defekt. Eine Prüflampe von Batterie-Plus an die Kerzenklemme muss leuchten.
+ p Rostlöser auf die Gewinde sprühen, 15 Minuten warten, den Motor warmlaufen lassen (Aluminiumköpfe geben warm besser frei), dann langsam herausdrehen. Sitzt eine Kerze sehr fest, eine Vierteldrehung vor und zurück bewegen; nicht abreißen – eine abgebrochene Kerze muss ein Spezialist aus dem Kopf ausbohren.
+ p Gewinde im Kopf reinigen, etwas Montagepaste auf das Gewinde der neuen Kerze geben (nicht auf die Spitze), von Hand eindrehen, dann mit vorgeschriebenem Drehmoment anziehen – oft nur etwa 10–20 Nm (sehr wenig: zu festes Anziehen bricht oder verformt die Kerze).
+ p Sind alle Kerzen gut, aber die Glühleuchte verhält sich falsch oder die Kerzen bekommen keinen Strom: Glührelais oder -steuergerät ersetzen; bei neueren Toyota-/Nissan-/Mitsubishi-Motoren steuert es auch das Nachglühen – Codes lesen.
+ v Kaltstart: Der Motor springt 2–3 Sekunden nach dem Erlöschen der Glühleuchte an, mit nur leichtem weißem Rauch, der innerhalb einer Minute verschwindet.
+ x Alle Glühkerzen gemeinsam ersetzen, wenn mehr als eine defekt ist; ein Diesel mit einer toten Kerze zeigt unruhigen Kaltleerlauf und weißen Rauch.
+
+C starterstuck
+ ! Ein Anlasser, der weiterläuft, kann überhitzen und die Verkabelung in Brand setzen: sofort das Batterie-Minuskabel abklemmen.
+ k Schlüssel, Multimeter, Prüflampe, neues Anlasserrelais oder Zündschloss, Anlasser oder Magnetschalter-Reparatursatz.
+ p Batterie abklemmen, um den Anlasser zu stoppen. Beachten, ob er bei losgelassenem Schlüssel weiterlief – dann liegt der Fehler entweder am Magnetschalter (Kontakte verschweißt) oder an der Ansteuerung, die unter Spannung bleibt.
+ p Batterie wieder anklemmen, das kleine Kabel (Klemme 50/S) am Anlasser abziehen. Bleibt der Anlasser jetzt still, liegt das Problem in der Ansteuerung: Anlasserrelais prüfen (gegen ein baugleiches tauschen) und das Zündschloss (Ausgang Klemme 50 messen: in Stellung EIN muss er 0 V haben, nur in START etwa 12 V).
+ p Läuft der Anlasser auch mit abgezogenem kleinem Kabel: die Kontakte des Magnetschalters sind verschweißt. Anlasser ausbauen und einen Magnetschalter-Kontaktsatz einbauen oder den Anlasser ersetzen.
+ p Zahnkranz und Anlasserritzel prüfen: ein Anlasser, der bei laufendem Motor mitlief, ist oft beschädigt (siehe Ursache Zahnkranz).
+ p Anlasserkabel und kleines Kabel auf geschmolzene Isolierung prüfen; beschädigte Leitungen ersetzen.
+ v Der Anlasser dreht nur, solange der Schlüssel auf START gehalten wird, und stoppt sofort beim Loslassen; das Multimeter an Klemme 50 zeigt in Stellung EIN 0 V.
+ x Schlüssel nach dem Anspringen nicht auf START halten; verschlissene Zündschlösser ersetzen, wenn der Schlüssel Spiel hat oder hakt.
+
+C keybattery
+ k Passende Knopfzelle (auf der alten Zelle aufgedruckt, oft CR2032 oder CR2016), kleiner Schlitzschraubendreher oder Kunststoffhebel; für einen nicht angelernten Schlüssel: Diagnosegerät mit Schlüssel-Anlernfunktion der Marke.
+ p Das Funkschlüsselgehäuse an der Kerbe mit einem Kunststoffhebel öffnen (die Platine nicht zerkratzen). Merken, welche Seite der Zelle oben liegt (meist die Plusseite mit der Beschriftung).
+ p Neue Zelle gleichen Typs einsetzen, Gehäuse schließen und die Tasten nahe am Fahrzeug prüfen.
+ p Funktioniert die Fernbedienung immer noch nicht: manche Marken brauchen nach dem Zellenwechsel eine Neusynchronisation (z. B. Ver- und Entriegeln gleichzeitig drücken oder Zündung einschalten und eine Taste drücken – siehe Bedienungsanleitung).
+ p Keyless-Start mit leerem Funkschlüssel: den Schlüssel an den Startknopf halten oder in die markierte Ablage/Position legen (die Notspule kann ihn ohne Batterie lesen).
+ p Ein neuer oder gebrauchter Schlüssel muss mit dem Markenverfahren oder Diagnosegerät an das Fahrzeug angelernt werden; das Bart-Fräsen allein reicht nicht.
+ v Ver- und Entriegeln funktioniert aus mehreren Metern Entfernung, und der Motor startet mit dem Schlüssel in normaler Position.
+ x Die Zelle im Funkschlüssel alle 2–3 Jahre wechseln, bevor sie ganz leer ist.
+
+C fuelcut
+ ! Ein Diesel, der mit seinem eigenen Öl durchgeht, kann überdrehen und explodieren: von der Motorvorderseite fernbleiben. Nie die Hand auf die Ansaugöffnung legen.
+ k Flaches Brett oder CO2-Feuerlöscher (zum Absperren der Ansaugluft), Multimeter, neues Abstellmagnetventil oder Kabelteile; beim Durchgehen mit Öl: Prüfung von Turbo und Entlüftung.
+ p Um den Motor sofort zu stoppen – Schaltgetriebe: hohen Gang einlegen, kräftig bremsen, Kupplung kommen lassen, um ihn abzuwürgen. Sonst: Ansaugöffnung mit einem flachen Brett abdecken (Filter ausgebaut) oder einen CO2-Löscher in die Ansaugung entleeren.
+ p Fehler am Abstellmagnetventil (Motor läuft nach Zündung AUS mit normaler Drehzahl weiter): bei ausgeschalteter Zündung prüfen, ob das Kabel des Ventils 0 V hat. Hat es noch Spannung, den Fehler im Schalter oder in der Verkabelung suchen. Bei 0 V und weiterlaufendem Motor hängt das Ventil offen: ersetzen.
+ p Durchgehen (Motor dreht von selbst hoch und raucht): er verbrennt Motoröl. Ursachen: defekte Turbodichtungen fördern Öl in die Ansaugung, zu viel Öl eingefüllt oder übermäßige Blow-by-Gase (verschlissener Motor) über die Entlüftung. Ölstand prüfen und das Ansaugrohr auf angesammeltes Öl kontrollieren.
+ p Die Ursache beheben (Turbo, Ölstand, Entlüftung/Motorverschleiß) und alles Öl aus Ansaugtrakt und Ladeluftkühler entfernen, bevor der Motor wieder gestartet wird.
+ v Bei Zündung AUS stoppt der Motor innerhalb von 1–2 Sekunden. Die Ansaugrohre bleiben nach einer Probefahrt trocken.
+ x Nie zu viel Motoröl einfüllen; den Turbo beim ersten Anzeichen von Öl im Ansaugtrakt ersetzen.
+
+C fuelpumpnoise
+ ! Kraftstoffdämpfe: im Freien arbeiten, keine Funken; vor dem Pumpenausbau die Batterie abklemmen; zuerst den Kraftstoffdruck abbauen (Pumpensicherung ziehen, Motor laufen lassen bis er ausgeht).
+ k Kraftstoffdruckmesser, Multimeter, neue Pumpe und Tanksieb (Ansaugsieb), neuer Tankdichtring, neuer Kraftstofffilter, Werkzeug für den Wartungsdeckel oder den Tankausbau.
+ p Kraftstoffdruck im Leerlauf und unter Volllast messen (Helfer am Gaspedal, oder Probefahrt mit dem Druckmesser an der Windschutzscheibe). Fällt der Druck unter Last = schwache Pumpe oder verstopftes Sieb.
+ p Spannung am Pumpenstecker bei laufendem Motor messen: höchstens 1 V unter Batteriespannung. Zu niedrige Spannung = Relais-, Kabel- oder Massefehler – zuerst beheben, eine niedrige Spannung lässt jede Pumpe heulen und ausfallen.
+ p Pumpe ausbauen (bei vielen Pkw Wartungsdeckel unter der Rücksitzbank; bei vielen Pick-ups Tankausbau). Sieb prüfen: ist es mit Schmutz verstopft, auch den Tank reinigen.
+ p Neue Pumpe mit neuem Sieb und neuer Tankdichtung einbauen, Steckerpins auf Verbrennungen prüfen, zusammenbauen, Kraftstofffilter ersetzen.
+ v Druck im Leerlauf und unter Last korrekt; das Pumpensummen ist leise und gleichmäßig; kein Kraftstoffgeruch am Wartungsdeckel.
+ x Nicht regelmäßig mit weniger als einem Viertel Tank fahren – der Kraftstoff kühlt die Pumpe.
+
+C hybrid12v
+ ! Beim Hybrid führen die orangefarbenen Kabel gefährliche Hochspannung. Diese Arbeit betrifft nur die kleine 12-V-Batterie: orange Kabel und die Hochvoltbatterie nicht berühren.
+ k Multimeter, 10-mm-Schlüssel, AGM-taugliches Ladegerät, passende 12-V-Ersatzbatterie (meist Typ AGM – mit Glasfaservlies – mit Entgasungsschlauch, wenn sie im Innenraum oder Kofferraum sitzt).
+ p Die 12-V-Batterie in Ruhe messen (Fahrzeug 1 Stunde aus): unter 12,2 V = entladen. Viele Hybride schalten mit schwacher 12-V-Batterie nicht auf READY, auch wenn die Hochvoltbatterie voll ist.
+ p Mit AGM-tauglichem Ladegerät laden (geringer Strom, etwa 3–5 A) oder über den markierten Starthilfepunkt im Motorraum fremdstarten.
+ p Hält sie die Ladung nicht, durch den richtigen AGM-Typ ersetzen und den Entgasungsschlauch anschließen; normale Nassbatterien dürfen nicht im Innenraum verwendet werden (sie gasen aus).
+ p Nach dem Ersatz Codes lesen; manche Modelle brauchen nach dem Abklemmen ein Neuanlernen von Fenstern oder Lenkung.
+ v Das Fahrzeug schaltet sofort auf READY; in READY zeigt die 12-V-Batterie 13,5–14,5 V (der DC/DC-Wandler lädt sie).
+ x Steht das Auto länger als 2 Wochen, es jede Woche 30 Minuten auf READY schalten oder ein Erhaltungsladegerät verwenden.
+
+C machinenostart
+ ! Alle Arbeitsgeräte (Löffel, Schild, Ausleger) auf den Boden absenken und die Feststellbremse anziehen, bevor gearbeitet wird. Sicherheitsverriegelungen nicht dauerhaft überbrücken: sie verhindern, dass sich die Maschine beim Start bewegt.
+ k Multimeter, 24-V-Ladegerät oder zweiter Batteriesatz, Diagnosegerät (z. B. Cat ET), Kraftstofffilter, Hand- oder elektrische Förderpumpe zum Entlüften.
+ p Die meisten Maschinen arbeiten mit 24 V: zwei 12-V-Batterien in Reihe. Jede Batterie einzeln messen: jede muss in Ruhe 12,4 V oder mehr haben. Eine schwache Batterie legt die ganze Maschine still – beide paarweise laden oder ersetzen.
+ p Batterietrennschalter, Hauptsicherungen und die Kabel zum Anlasser prüfen (Spannungsfalltest beim Anlassen).
+ p Verriegelungen prüfen: Gang-/Fahrhebel in Neutral, Hydraulik-Sperrhebel in Sperrstellung, Sitzschalter, Feststellbremse. Warnmeldungen im Display beachten.
+ p Dreht der Motor, springt aber nicht an: Codes mit dem Diagnosegerät lesen (ECM-Codes – Motorsteuergerät – für Kraftstoffdruck, Drehzahlsensoren, Injektoren). Kraftstoffstand prüfen, Wasserabscheider entleeren, Filter ersetzen und das System entlüften (viele Cat-Maschinen haben eine elektrische Förderpumpe – laufen lassen, bis der Kraftstoff luftfrei ist).
+ p Luftansaugung prüfen: durch Staub verstopfter Filter oder zusammengedrücktes Ansaugrohr.
+ v Der Motor springt innerhalb weniger Sekunden an, keine aktiven Codes, und alle Verriegelungen funktionieren (er startet nicht mit eingelegtem Gang oder gelöster Hydrauliksperre).
+ x Beide Batterien sauber und geladen halten, Kraftstofffilter täglich entwässern, Codes notieren, bevor sie gelöscht werden.

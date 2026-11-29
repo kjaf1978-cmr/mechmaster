@@ -1,0 +1,183 @@
+# Procédures de réparation (« Comment réparer »). Même structure que content/fixes.txt.
+
+# ---------- DÉMARRAGE ----------
+C battery
+ ! Une batterie dégage de l'hydrogène qui explose à la moindre étincelle : pas de flamme ni de cigarette à proximité ; brancher le chargeur avant de l'allumer.
+ ! L'acide brûle la peau et les yeux : porter lunettes et gants ; rincer les projections à grande eau.
+ k Multimètre (voltmètre numérique), clé de 10 mm, brosse métallique, chargeur de batterie (ou testeur de charge), vaseline ou graisse pour bornes.
+ p Tout couper et attendre 1 heure (ou une nuit) pour que la mesure ne soit pas faussée par une charge récente. Mesurer entre les deux bornes : 12,6 V ou plus = pleine, 12,4 V = 75 %, 12,2 V = 50 %, moins de 12,0 V = vide.
+ p En dessous de 12,4 V, la recharger : courant d'environ un dixième de la capacité (p. ex. 7 A pour une batterie de 70 Ah) jusqu'à ce que le chargeur indique « plein », en général 6–10 heures.
+ p Attendre 2 heures après la charge et remesurer. Si elle retombe sous 12,4 V, ou si un élément bouillonne alors que les autres restent calmes, la batterie est usée : la remplacer.
+ p Test en charge : pendant qu'un aide lance le moteur (10 secondes maximum), lire la tension. Elle doit rester au-dessus de 9,6 V vers 20 °C. Plus bas = la batterie ne fournit plus le courant : la remplacer.
+ p En cas de remplacement : relever sur l'ancienne étiquette les dimensions, la capacité en Ah (ampères-heures) et le CCA (courant de démarrage à froid – le courant qu'elle peut fournir au démarreur) et acheter la même valeur ou plus. Débrancher d'abord le câble négatif (–), puis le positif (+) ; rebrancher d'abord le positif, puis le négatif.
+ p Nettoyer bornes et cosses jusqu'au métal brillant, serrer les cosses jusqu'à ce qu'on ne puisse plus les tourner à la main, et les enduire d'une fine couche de graisse.
+ v Moteur tournant à environ 2 000 tr/min : la tension aux bornes doit être de 13,8–14,6 V. En dessous de 13,5 V = l'alternateur ne charge pas (voir la cause alternateur) ; la batterie neuve se videra à nouveau.
+ v Le lendemain matin : tension au repos toujours de 12,5 V ou plus et le moteur se lance vivement.
+ x En climat chaud, une batterie dure 2–3 ans : la tester tous les 6 mois et avant les longs trajets. Si le véhicule reste plusieurs semaines immobile, débrancher le négatif ou utiliser un chargeur d'entretien.
+ x Si une batterie en bon état se vide de nouveau en quelques jours, mesurer la consommation de fuite (voir cette cause).
+
+C terminals
+ ! Débrancher d'abord la cosse négative (–) pour que la clé ne puisse pas mettre la borne positive en court-circuit avec la caisse.
+ k Clés de 10/13 mm, brosse métallique ou outil de nettoyage des bornes, bicarbonate de soude et eau tiède, multimètre, cosses ou câbles neufs si abîmés, graisse pour bornes.
+ p Test de chute de tension avant démontage : poser les pointes du multimètre sur la borne de la batterie et sur l'extrémité de son câble (au démarreur ou sur la caisse) pendant qu'un aide lance le moteur. Plus de 0,5 V perdus sur un câble = ce câble ou ses cosses sont mauvais.
+ p Débrancher le négatif, puis le positif. Neutraliser la croûte blanche/verte avec une cuillère de bicarbonate dans une tasse d'eau tiède (ça mousse), puis rincer et sécher.
+ p Brosser les bornes et l'intérieur des cosses jusqu'au métal brillant. Si une cosse est fendue, ne serre plus, ou si le câble est vert et raide sous l'isolant, remplacer la cosse ou le câble entier (même section, p. ex. 25–35 mm² pour une voiture).
+ p Contrôler les tresses de masse : batterie – caisse, moteur – caisse (souvent près de la boîte ou d'une vis de culasse) et caisse – châssis sur les pick-up. Dévisser chaque extrémité, nettoyer les surfaces de contact jusqu'au métal nu, remonter fermement.
+ p Rebrancher d'abord le positif, puis le négatif ; serrer fermement et enduire d'une fine couche de graisse.
+ v Refaire le test de chute de tension : chaque câble perd maintenant moins de 0,3 V au démarrage, et le moteur tourne à vitesse normale.
+ x Contrôler les bornes à chaque vidange ; un peu de graisse empêche la corrosion de revenir.
+
+C starter
+ ! Débrancher le négatif de la batterie avant de toucher au démarreur : son gros câble est toujours sous tension et peut souder une clé à la caisse.
+ ! Soutenir le démarreur en retirant la dernière vis – un démarreur diesel pèse 5–10 kg.
+ k Multimètre, lampe témoin, clés/douilles (souvent 12–17 mm), kit de contacts de solénoïde ou jeu de charbons pour le modèle, ou démarreur en échange standard.
+ p Éliminer d'abord la batterie (plus de 12,4 V) et les câbles (test de chute de tension) – la plupart des « pannes de démarreur » sont en réalité des pannes de batterie ou de câbles.
+ p Contrôler le signal de commande : multimètre entre la petite borne (marquée 50 ou S) et la masse pendant qu'un aide tourne la clé sur DÉMARRAGE. Moins d'environ 10 V = défaut en amont du démarreur (contacteur à clé, relais de démarreur, contacteur de point mort/d'embrayage, antidémarrage) – réparer cela, pas le démarreur.
+ p S'il y a 10 V ou plus à la borne 50 mais que le démarreur ne fait rien ou claque seulement : le démarreur est défectueux. Le déposer (batterie débranchée).
+ p À l'établi : ouvrir le couvercle du solénoïde et examiner les deux gros contacts en cuivre et le disque en cuivre du noyau. Des contacts brûlés et piqués sont la panne la plus fréquente sur les démarreurs diesel Toyota/Nissan – poser un kit de contacts. Contrôler les charbons : les remplacer s'ils sont plus courts que le repère d'usure (souvent environ 8 mm).
+ p Contrôler le pignon : les dents ne doivent pas être ébréchées et il doit tourner librement dans un seul sens (roue libre). Regarder en même temps les dents de la couronne du volant par l'ouverture du démarreur.
+ p Remonter avec des faces d'appui propres (le démarreur fait masse par ses vis), serrer les vis au couple prescrit, rebrancher les câbles, puis la batterie.
+ v Le moteur se lance tout de suite, à vitesse normale, sans grincement ; le démarreur s'arrête dès qu'on relâche la clé.
+ x Ne pas actionner le démarreur plus de 10 secondes d'affilée ; attendre 30 secondes entre deux essais pour qu'il refroidisse.
+
+C ringgear
+ ! Débrancher la batterie avant de déposer le démarreur. La dépose de la boîte exige un calage sûr : chandelles ou fosse, jamais seulement un cric.
+ k Outils de dépose du démarreur, lampe et miroir, couronne neuve (ou volant), pignon de démarreur neuf s'il est abîmé ; pour une couronne neuve : four ou chalumeau, crayon thermique, gants de protection.
+ p Déposer le démarreur et examiner la couronne par l'ouverture ; tourner le moteur à la main (clé sur la vis de poulie de vilebrequin, dans le sens normal de rotation) pour voir toutes les dents.
+ p Les dégâts sont en général concentrés à 2–4 endroits (là où un 4 cylindres s'arrête). Dents ébréchées ou arrondies = remplacer ; ne pas les limer.
+ p Déposer la boîte (et l'embrayage) pour retirer le volant. Sur les volants à couronne rapportée frettée : percer entre deux dents et fendre l'ancienne couronne au burin (sans abîmer le volant).
+ p Chauffer uniformément la couronne neuve à environ 200–250 °C (contrôler au crayon thermique – jamais au rouge, cela détruit la trempe), la poser avec les chanfreins des dents côté démarreur, et la laisser refroidir à l'air.
+ p Si la couronne fait corps avec le volant, ou s'il s'agit d'un volant bimasse, remplacer le volant complet. Poser des vis de volant neuves et les serrer au couple prescrit.
+ p Examiner le pignon du démarreur : s'il est ébréché, remplacer le pignon/lanceur ou le démarreur – un pignon abîmé détruit une couronne neuve.
+ v Le moteur se lance en douceur, sans grincement ni bruit de « patinage », quelle que soit sa position d'arrêt.
+ x Ne jamais actionner le démarreur moteur tournant ; relâcher la clé dès que le moteur démarre.
+
+C immobiliser
+ ! Certaines réparations d'antidémarrage exigent un code PIN de sécurité et le logiciel du concessionnaire ; une mauvaise programmation peut bloquer toutes les clés. Ne pas échanger les calculateurs moteur (ECU) entre véhicules sans la procédure correcte.
+ k Clé de secours, valise de diagnostic avec fonctions antidémarrage pour la marque, multimètre ; éventuellement une clé/un transpondeur neuf ou une bague d'antenne (bobine autour du contacteur à clé).
+ p Essayer la clé de secours. Si elle fonctionne, le transpondeur de la première clé (la petite puce dans la tête de clé qui répond à l'antenne) est défectueux ou s'est cassé en tombant : remplacer la clé ou en copier/programmer une neuve.
+ p Si aucune clé ne fonctionne : lire les codes à la valise. Des codes « clé non reconnue » ou « antenne » désignent la bague d'antenne ; des codes « communication avec le calculateur » désignent le câblage ou le calculateur.
+ p Contrôler le connecteur de la bague d'antenne derrière le contacteur et le fusible de l'antidémarrage. Mesurer la résistance de la bobine d'antenne (en général quelques ohms ; comparer avec le manuel) – circuit ouvert = remplacer la bague.
+ p Contrôler d'abord la tension de la batterie : en dessous d'environ 11 V, beaucoup d'antidémarrages n'arrivent pas à lire la clé. Recharger la batterie et réessayer.
+ p Programmer les clés neuves ou un calculateur de remplacement avec la procédure de la marque (p. ex. Toyota Techstream, Nissan Consult, Mitsubishi MUT-III). Il faut souvent le code PIN du concessionnaire ou une procédure « toutes clés perdues ».
+ v Avec chaque clé : le voyant de sécurité cesse de clignoter (ou s'éteint) après la mise du contact et le moteur démarre et continue de tourner.
+ x Garder la clé de secours à la maison ; ne pas accrocher de lourds trousseaux à la clé (cela use le contacteur et les contacts de l'antenne).
+
+C nofuel
+ ! Les vapeurs de carburant s'enflamment facilement : ne pas fumer, pas d'étincelles, travailler dehors ou avec une bonne ventilation, garder un extincteur à portée. Sur une injection essence, faire tomber la pression avant d'ouvrir les conduites (retirer le fusible de la pompe et laisser tourner le moteur jusqu'à ce qu'il cale).
+ k Manomètre de pression d'essence avec adaptateurs, multimètre ou lampe témoin, filtre à carburant neuf, relais/fusible de pompe, éventuellement une pompe neuve avec sa crépine de réservoir, récipient propre.
+ p Contrôler d'abord l'évidence : indication de la jauge (elle peut être fausse – ajouter 10 litres de carburant), et pour l'essence écouter à la goulotte du réservoir si la pompe tourne environ 2 secondes à la mise du contact.
+ p Essence – pompe non entendue : contrôler le fusible de la pompe et échanger le relais de pompe avec un relais identique (p. ex. celui du klaxon). Mesurer la tension au connecteur de la pompe contact mis : environ 12 V et pompe muette = pompe défectueuse ; pas de tension = fusible, relais, interrupteur à inertie/de choc ou câblage.
+ p Essence – la pompe tourne : brancher un manomètre sur la prise de test de la rampe. Valeurs typiques : environ 3–4 bar pour l'injection indirecte (multipoint). Pression basse = filtre colmaté, pompe faible ou crépine de réservoir bouchée ; remplacer d'abord le filtre (bon marché), puis la pompe.
+ p Diesel : desserrer la vis de purge sur la tête de filtre et actionner la pompe d'amorçage : le gasoil doit sortir sans bulles. Pas de gasoil = filtre colmaté, réservoir vide, crépine ou conduite bouchée. Remplacer le filtre, puis contrôler la conduite vers le réservoir en y soufflant doucement de l'air (bouchon ouvert).
+ p Si l'on trouve de la saleté ou de la rouille dans le filtre ou la crépine, vidanger et nettoyer le réservoir – sinon une pompe neuve se bouchera de nouveau en quelques semaines.
+ p Purger le circuit (diesel : pompe d'amorçage jusqu'à ce qu'elle soit dure, puis lancer par séquences de 10 secondes) et contrôler l'étanchéité de chaque raccord ouvert.
+ v Le moteur démarre en quelques secondes et tient le ralenti ; essence : la pression reste dans les valeurs prescrites et se maintient plusieurs minutes après l'arrêt.
+ x Remplacer les filtres à carburant à l'intervalle prescrit (plus souvent avec un carburant douteux) ; éviter de rouler réservoir presque vide – la pompe aspire les dépôts et chauffe.
+
+C dieselair
+ ! Du gasoil sur l'échappement chaud peut prendre feu : recueillir les coulures avec des chiffons et nettoyer avant de démarrer.
+ k Tuyau transparent (30–50 cm) avec deux raccords, colliers, durites de carburant neuves, joints toriques de tête de filtre, éventuellement une pompe d'amorçage neuve, chiffons, récipient.
+ p Confirmer l'entrée d'air : monter le tuyau transparent dans la conduite juste avant la pompe d'injection, faire tourner le moteur et observer. Des bulles continues = de l'air est aspiré quelque part entre le réservoir et ce point.
+ p Inspecter le côté aspiration, qui est en dépression : pompe d'amorçage (une poire en caoutchouc fendue ou des clapets usés laissent entrer l'air), tête et joints toriques du filtre, joint du bol décanteur, embouts et colliers des durites, vieilles durites craquelées.
+ p Remplacer toutes les durites et colliers suspects (vraie durite à carburant) ; monter des joints toriques neufs avec le filtre neuf, légèrement huilés au gasoil. Remplacer la pompe d'amorçage si elle ne reste pas dure.
+ p Contrôler les tuyaux de retour (fuite) des injecteurs : des petits tuyaux en caoutchouc durcis ou des raccords plastique cassés sur les injecteurs laissent entrer l'air à l'arrêt du moteur. Les remplacer.
+ p Purger : ouvrir la vis de purge de la tête de filtre, pomper jusqu'à ce que le gasoil sorte sans bulles, fermer la vis, pomper jusqu'à ce que la pompe soit dure, puis lancer par séquences de 10 secondes.
+ v Le tuyau transparent ne montre aucune bulle au ralenti ni à 2 000 tr/min, et le moteur démarre aussitôt après une nuit d'arrêt.
+ x Remplacer les joints de la pompe d'amorçage et du filtre à chaque changement de filtre ; ne pas garder de vieilles durites de carburant au-delà de 5–6 ans.
+
+C dieselwater
+ ! Ne pas continuer à lancer un moteur qui a eu de l'eau dans le gasoil : l'eau détruit en quelques minutes les pompes haute pression et les injecteurs.
+ k Bocal en verre transparent, filtre(s) à carburant neuf(s), récipient de vidange, éventuellement un kit de nettoyage de réservoir, un préfiltre séparateur d'eau pour les zones isolées.
+ p Vidanger le séparateur d'eau (bol décanteur, ou robinet sous le filtre) dans le bocal jusqu'à ce que seul du gasoil clair sorte. L'eau tombe au fond en gouttelettes claires ou troubles.
+ p Remplacer le(s) filtre(s) à carburant. Ouvrir l'ancien filtre : de la rouille, une boue (bactéries – gel foncé) ou beaucoup d'eau signifient que le réservoir est lui aussi contaminé.
+ p Si le réservoir est contaminé : le vidanger complètement par le bouchon de vidange ou par pompage, le nettoyer (retirer la jauge pour y accéder) et le remplir de gasoil d'une station fiable.
+ p Purger le circuit et démarrer. Sur les moteurs common rail, lire les codes : des défauts de pression rail (p. ex. P0087, Toyota P1229 pour la SCV – vanne de régulation d'aspiration) après une contamination signifient que la pompe ou les injecteurs sont peut-être déjà abîmés ; les faire tester par un spécialiste diesel avant de les remplacer.
+ p Monter un préfiltre avec séparateur d'eau (et un voyant si possible) si l'on achète souvent du carburant au bord de la route ou en fûts.
+ v Après 50 km, vidanger de nouveau le séparateur : pas d'eau. Le moteur tourne rond, sans code de pression rail.
+ x Acheter le carburant dans des stations fréquentées, garder le réservoir plein la nuit (moins de condensation), vidanger le séparateur chaque semaine.
+
+C wrongfuel
+ ! Ne pas mettre le contact et ne pas démarrer : sur beaucoup de véhicules, la clé seule fait tourner la pompe du réservoir et répand le mauvais carburant.
+ ! L'essence vidangée est extrêmement inflammable : travailler dehors, pas d'étincelles, la stocker dans des bidons métalliques fermés ou homologués.
+ k Bidons homologués, pompe ou outils pour le bouchon de vidange, filtre(s) à carburant neuf(s), carburant correct frais ; si le moteur a tourné : contrôle de la pompe et des injecteurs par un spécialiste diesel.
+ p Pousser le véhicule au point mort jusqu'à un endroit sûr. Ne pas le démarrer.
+ p Vidanger complètement le réservoir (bouchon de vidange, ou pompage par la goulotte/l'ouverture de la jauge). Débrancher les conduites au moteur et les rincer avec le bon carburant.
+ p Remplacer le(s) filtre(s) à carburant : ils sont imbibés du mauvais carburant.
+ p Remplir de carburant correct frais, purger le circuit (diesel : pompe d'amorçage), et seulement ensuite démarrer.
+ p Si le moteur a déjà tourné à l'essence (véhicule diesel) : l'essence supprime la lubrification de la pompe haute pression. Faire contrôler pompe et injecteurs par un spécialiste ; les systèmes common rail demandent souvent le remplacement de la pompe. Gasoil dans un moteur essence : les bougies et le catalyseur peuvent être encrassés – remplacer les bougies, surveiller les ratés.
+ v Le moteur démarre et tient un ralenti régulier ; pas de cognement, pas de fumée blanche ni noire épaisse ; aucun code défaut après 20 km de route.
+ x Marquer le type de carburant sur la trappe de réservoir et rester près du véhicule pendant le plein.
+
+C glowplugs
+ ! Les bougies de préchauffage chauffent au rouge : laisser refroidir le moteur. Les vieilles bougies grippent souvent et cassent – ne jamais forcer.
+ k Multimètre, lampe témoin, douilles longues (souvent 10–12 mm), clé dynamométrique, pâte anti-grippage (sans cuivre si prescrit), bougies neuves du type exact, dégrippant.
+ p Contrôler l'alimentation : clé en position de préchauffage (voyant allumé), mesurer la tension sur la barrette d'alimentation ou à la borne de chaque bougie – environ 11–12 V. Pas de tension = contrôler le relais/boîtier de préchauffage et son fusible.
+ p Tester chaque bougie : débrancher son fil et mesurer la résistance entre la borne et le moteur. Valeurs typiques : moins de 1–2 ohms pour la plupart des bougies 12 V (vérifier dans le manuel). Circuit ouvert (pas de valeur) = bougie hors service. Une lampe témoin branchée entre le + batterie et la borne de la bougie doit s'allumer.
+ p Pulvériser du dégrippant sur les filets, attendre 15 minutes, faire chauffer le moteur (les culasses en aluminium libèrent mieux à chaud), puis dévisser lentement. Si une bougie est très dure, faire des va-et-vient d'un quart de tour ; ne pas la casser – une bougie cassée demande un perçage de la culasse par un spécialiste.
+ p Nettoyer les filets dans la culasse, mettre un peu d'anti-grippage sur les filets de la bougie neuve (pas sur la pointe), visser à la main, puis serrer au couple prescrit – souvent seulement 10–20 Nm environ (très peu : un serrage excessif casse ou déforme la bougie).
+ p Si toutes les bougies sont bonnes mais que le voyant se comporte mal ou que les bougies ne sont pas alimentées : remplacer le relais ou le boîtier de préchauffage ; sur les moteurs Toyota/Nissan/Mitsubishi récents, il commande aussi la postchauffe – lire les codes.
+ v Démarrage à froid : le moteur démarre en 2–3 secondes après l'extinction du voyant, avec seulement une légère fumée blanche qui disparaît en une minute.
+ x Remplacer toutes les bougies ensemble quand plus d'une est hors service ; un diesel avec une bougie morte a un ralenti irrégulier à froid et de la fumée blanche.
+
+C starterstuck
+ ! Un démarreur qui continue de tourner peut surchauffer et mettre le feu au câblage : débrancher immédiatement le négatif de la batterie.
+ k Clés, multimètre, lampe témoin, relais de démarreur ou contacteur à clé neuf, démarreur ou kit de réparation de solénoïde.
+ p Débrancher la batterie pour arrêter le démarreur. Noter s'il continuait de tourner clé relâchée – le défaut est alors soit le solénoïde (contacts soudés), soit le circuit de commande qui reste sous tension.
+ p Rebrancher la batterie, débrancher le petit fil (borne 50/S) au démarreur. Si le démarreur reste alors immobile, le problème vient du circuit de commande : contrôler le relais de démarreur (l'échanger avec un relais identique) et le contacteur à clé (mesurer la sortie de la borne 50 : elle doit être à 0 V en position MARCHE, environ 12 V seulement en DÉMARRAGE).
+ p Si le démarreur tourne même petit fil débranché : les contacts du solénoïde sont soudés. Déposer le démarreur et poser un kit de contacts de solénoïde ou remplacer le démarreur.
+ p Examiner la couronne et le pignon du démarreur : un démarreur qui a tourné moteur en marche est souvent abîmé (voir la cause couronne).
+ p Contrôler le câble du démarreur et le petit fil à la recherche d'isolant fondu ; remplacer le câblage abîmé.
+ v Le démarreur ne tourne que tant que la clé est tenue sur DÉMARRAGE et s'arrête dès qu'on la relâche ; le multimètre à la borne 50 indique 0 V clé sur MARCHE.
+ x Ne pas maintenir la clé sur DÉMARRAGE une fois le moteur parti ; remplacer les contacteurs usés quand la clé a du jeu ou accroche.
+
+C keybattery
+ k Pile bouton correcte (inscrite sur l'ancienne pile, souvent CR2032 ou CR2016), petit tournevis plat ou levier en plastique ; pour une clé non programmée : valise avec fonction de programmation de clés de la marque.
+ p Ouvrir la télécommande à l'encoche avec un levier en plastique (ne pas rayer le circuit imprimé). Noter quelle face de la pile est vers le haut (en général le côté + avec l'inscription).
+ p Poser une pile neuve du même type, refermer le boîtier et tester les boutons près du véhicule.
+ p Si la télécommande ne fonctionne toujours pas : certaines marques exigent une resynchronisation après changement de pile (p. ex. appuyer en même temps sur verrouiller et déverrouiller, ou mettre le contact et appuyer sur un bouton – voir la notice).
+ p Démarrage sans clé avec une télécommande vide : tenir la télécommande contre le bouton de démarrage ou la poser dans le logement/à l'endroit marqué (la bobine de secours peut la lire sans pile).
+ p Une clé neuve ou d'occasion doit être programmée sur le véhicule avec la procédure ou la valise de la marque ; tailler la lame ne suffit pas.
+ v Verrouiller/déverrouiller fonctionne à plusieurs mètres et le moteur démarre avec la clé en position normale.
+ x Changer la pile de la télécommande tous les 2–3 ans, avant qu'elle soit complètement vide.
+
+C fuelcut
+ ! Un diesel qui s'emballe sur sa propre huile peut monter en surrégime et exploser : rester à l'écart de l'avant du moteur. Ne jamais mettre la main sur l'admission.
+ k Planche plate ou extincteur au CO2 (pour boucher l'admission d'air), multimètre, électrovanne d'arrêt neuve ou pièces de câblage ; en cas d'emballement à l'huile : contrôle du turbo et du reniflard.
+ p Pour arrêter le moteur tout de suite – boîte manuelle : engager un rapport élevé, freiner fort, relâcher l'embrayage pour le caler. Sinon : boucher l'admission d'air avec une planche plate sur l'entrée d'air (filtre déposé), ou vider un extincteur au CO2 dans l'admission.
+ p Défaut d'électrovanne d'arrêt (le moteur continue à régime normal après coupure du contact) : contact coupé, contrôler que le fil de l'électrovanne est à 0 V. S'il reste sous tension, chercher le défaut dans le contacteur ou le câblage. S'il est à 0 V mais que le moteur continue, l'électrovanne est bloquée ouverte : la remplacer.
+ p Emballement (le moteur monte seul en régime et fume) : il brûle l'huile moteur. Causes : joints de turbo défectueux qui envoient de l'huile dans l'admission, excès d'huile, ou blow-by excessif (moteur usé) par le reniflard. Contrôler le niveau d'huile et rechercher de l'huile accumulée dans le tuyau d'admission.
+ p Réparer la cause (turbo, niveau d'huile, reniflard/usure moteur) et nettoyer toute l'huile de l'admission et de l'échangeur avant de redémarrer.
+ v Contact coupé, le moteur s'arrête en 1–2 secondes. Les tuyaux d'admission restent secs après un essai routier.
+ x Ne jamais trop remplir d'huile ; remplacer le turbo dès le premier signe de fuite d'huile dans l'admission.
+
+C fuelpumpnoise
+ ! Vapeurs de carburant : travailler dehors, pas d'étincelles ; débrancher la batterie avant de déposer la pompe ; faire d'abord tomber la pression (fusible de pompe retiré, moteur tournant jusqu'à ce qu'il cale).
+ k Manomètre de pression d'essence, multimètre, pompe neuve et crépine de réservoir (filtre chaussette), joint de réservoir neuf, filtre à carburant neuf, outils pour la trappe d'accès ou la dépose du réservoir.
+ p Mesurer la pression d'essence au ralenti et à pleine charge (aide sur l'accélérateur, ou essai routier avec le manomètre fixé au pare-brise). Une pression qui chute en charge = pompe faible ou crépine bouchée.
+ p Mesurer la tension au connecteur de la pompe moteur tournant : elle doit être à moins de 1 V de la tension batterie. Tension basse = défaut de relais, de câblage ou de masse – le réparer d'abord, une tension basse fait siffler et lâcher n'importe quelle pompe.
+ p Déposer la pompe (trappe d'accès sous la banquette arrière sur beaucoup de voitures ; dépose du réservoir sur beaucoup de pick-up). Examiner la crépine : si elle est bouchée par la saleté, nettoyer aussi le réservoir.
+ p Poser la pompe neuve avec une crépine neuve et un joint de réservoir neuf, contrôler les broches du connecteur (brûlées ?), remonter, remplacer le filtre à carburant.
+ v Pression correcte au ralenti et en charge ; le bourdonnement de la pompe est faible et régulier ; pas d'odeur de carburant autour de la trappe d'accès.
+ x Ne pas rouler régulièrement avec moins d'un quart de réservoir – le carburant refroidit la pompe.
+
+C hybrid12v
+ ! Sur un hybride, les câbles orange transportent une haute tension dangereuse. Ce travail ne concerne que la petite batterie 12 V : ne pas toucher aux câbles orange ni à la batterie haute tension.
+ k Multimètre, clé de 10 mm, chargeur compatible batteries AGM, batterie 12 V de remplacement correcte (en général de type AGM – à séparateurs en fibre de verre absorbante – avec tuyau de dégazage si elle est placée dans l'habitacle ou le coffre).
+ p Mesurer la batterie 12 V au repos (véhicule arrêté depuis 1 heure) : moins de 12,2 V = déchargée. Beaucoup d'hybrides ne passent pas en READY avec une batterie 12 V faible, même si la batterie haute tension est pleine.
+ p La recharger avec un chargeur compatible AGM (faible courant, environ 3–5 A), ou démarrer avec des câbles sur la borne de démarrage marquée sous le capot.
+ p Si elle ne tient pas la charge, la remplacer par le bon type AGM et poser le tuyau de dégazage ; une batterie classique à liquide ne doit pas être utilisée dans l'habitacle (elle dégage des gaz).
+ p Lire les codes après le remplacement ; certains modèles demandent un réapprentissage des vitres ou de la direction après débranchement.
+ v Le véhicule passe tout de suite en READY ; en READY, la batterie 12 V indique 13,5–14,5 V (le convertisseur DC/DC la recharge).
+ x Si la voiture reste plus de 2 semaines à l'arrêt, la mettre en READY 30 minutes chaque semaine ou utiliser un chargeur d'entretien.
+
+C machinenostart
+ ! Poser tous les équipements (godet, lame, flèche) au sol et serrer le frein de stationnement avant de travailler. Ne pas shunter durablement les sécurités : elles empêchent l'engin de bouger au démarrage.
+ k Multimètre, chargeur 24 V ou second jeu de batteries, outil de diagnostic (p. ex. Cat ET), filtres à carburant, pompe d'amorçage manuelle ou électrique.
+ p La plupart des engins sont en 24 V : deux batteries 12 V en série. Mesurer chaque batterie séparément : chacune doit indiquer 12,4 V ou plus au repos. Une seule batterie faible bloque tout l'engin – recharger ou remplacer les deux par paire.
+ p Contrôler le coupe-batterie, les fusibles principaux et les câbles vers le démarreur (test de chute de tension au démarrage).
+ p Contrôler les sécurités : levier de vitesse/translation au neutre, levier de verrouillage hydraulique en position verrouillée, contacteur de siège, frein de stationnement. Lire les messages d'alerte à l'écran.
+ p Si le moteur tourne mais ne démarre pas : lire les codes avec l'outil de diagnostic (codes ECM – module de commande moteur – de pression de carburant, capteurs de régime, injecteurs). Contrôler le niveau de carburant, vidanger le séparateur d'eau, remplacer les filtres et amorcer le circuit (beaucoup d'engins Cat ont une pompe d'amorçage électrique – la faire tourner jusqu'à ce que le carburant soit sans air).
+ p Contrôler l'admission d'air : filtre bouché par la poussière ou tuyau d'admission écrasé.
+ v Le moteur démarre en quelques secondes, aucun code actif, et toutes les sécurités fonctionnent (il ne démarre pas en prise ni avec le verrouillage hydraulique libéré).
+ x Garder les deux batteries propres et chargées, purger l'eau des filtres à carburant chaque jour, noter les codes avant de les effacer.

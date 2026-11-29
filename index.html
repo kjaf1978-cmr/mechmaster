@@ -78,6 +78,7 @@ textarea{min-height:110px}
 .res{border-left:6px solid var(--line);background:var(--card);border-radius:10px;padding:14px;margin:12px 0}
 .res.u2{border-color:var(--red)}.res.u1{border-color:#e29a00}.res.u0{border-color:var(--green)}
 .res h3{margin-top:0}
+.warnbox{background:var(--redbg);border-left:4px solid var(--red);border-radius:8px;padding:8px 12px;margin:8px 0}.okbox{background:var(--greenbg);border-left:4px solid var(--green);border-radius:8px;padding:8px 12px;margin:8px 0}.warnbox ul,.okbox ul{margin:.3em 0 0;padding-left:1.2em}.fxh{font-weight:700;margin:.8em 0 .2em}
 details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}
 .cert{border:6px double var(--red);border-radius:12px;padding:26px;text-align:center;background:var(--bg)}
 .cert h2{font-size:34px}
@@ -122,7 +123,7 @@ const PACK = (LANG !== 'en' && window.APPLANG) ? window.APPLANG : null;
   if(!PACK) return;
   for(const s of D.diag.syms){ s.t_en=s.t; if(PACK.syms?.[s.id]) s.t=PACK.syms[s.id]; }
   for(const c of D.diag.cats){ if(PACK.cats?.[c.id]) c.name=PACK.cats[c.id]; }
-  for(const c of D.diag.causes){ const p=PACK.causes?.[c.id]; c.n_en=c.n; if(!p) continue; c.n=p.n||c.n; if(p.t?.length===c.t.length) c.t=p.t; if(p.f?.length===c.f.length) c.f=p.f; for(const [k,v] of Object.entries(p.b||{})) if(c.b[k]) c.b[k]=v; }
+  for(const c of D.diag.causes){ const p=PACK.causes?.[c.id]; c.n_en=c.n; if(!p) continue; c.n=p.n||c.n; if(p.t?.length===c.t.length) c.t=p.t; if(p.f?.length===c.f.length) c.f=p.f; if(c.x&&p.x) c.x=p.x; for(const [k,v] of Object.entries(p.b||{})) if(c.b[k]) c.b[k]=v; }
   const lv=[...D.levels, D.driver, ...D.brands.map(b=>b.level)];
   for(const L of lv){ const p=PACK.levels?.[L.id]; if(p){ L.name=p[0]; L.desc=p[1]; }
     for(const l of L.lessons){ const q=PACK.lessons?.[l.id]; l.translated=false; if(!q) continue; if(q.title) l.title=q.title; if(q.cat) l.cat=q.cat;
@@ -287,6 +288,16 @@ async function topicPhotos(tid, force){
     if(out.length>=6) break; }
   PM.t[tid]=out; psave(); return out.filter(p=>!PM.hide[p.u]);
 }
+function fixHTML(c,open){
+  if(!c.x) return `<details ${open?'open':''}><summary>How to fix</summary><ul>${c.f.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`;
+  const x=c.x, li=a=>a.map(t=>`<li>${esc(t)}</li>`).join('');
+  return `<details class="fix" ${open?'open':''}><summary>How to fix</summary>`+
+   (x.s.length?`<div class="warnbox"><b>Safety first</b><ul>${li(x.s)}</ul></div>`:'')+
+   (x.k.length?`<p class="fxh">You need</p><ul>${li(x.k)}</ul>`:'')+
+   `<p class="fxh">Steps</p><ol>${li(x.p)}</ol>`+
+   `<div class="okbox"><b>Check the repair</b><ul>${li(x.v)}</ul></div>`+
+   (x.x.length?`<p class="fxh">Prevent it coming back</p><ul>${li(x.x)}</ul>`:'')+`</details>`;
+}
 const extLinks = q => `<div class="linkrow"><a href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(q)}" target="_blank" rel="noopener">More real photos ↗</a><a href="https://www.google.com/search?q=${encodeURIComponent(q+' problem forum')}" target="_blank" rel="noopener">Forum threads ↗</a><a href="https://www.youtube.com/results?search_query=${encodeURIComponent(q+' repair')}" target="_blank" rel="noopener">Repair videos ↗</a></div>`;
 function galleryHTML(tid, items){
   if(!items) return `<p class="small muted">Photos load when the phone is online, then stay available offline.</p>`;
@@ -358,7 +369,7 @@ function searchView(){
     if(r.codes.length) h+=`<h2>Fault code</h2>`+r.codes.map(x=>`<div class="card"><b>${esc(x.c)}</b> – ${esc(x.d)}<br><span class="small">Typical causes: ${esc(x.x)}</span></div>`).join('');
     if(r.causes.length){ h+=`<h2>Most likely causes</h2>`;
       if(model) h+=`<div class="card flat small"><b>${esc(b.name)} ${esc(model.name)}</b> – known issues: ${esc(model.issues.join('; '))}.</div>`;
-      h+=r.causes.slice(0,5).map((x,i)=>{ const c=x.c, u=URG[c.u], note=c.b[S.brand]; return `<div class="res u${c.u}"><h3>${i+1}. ${esc(c.n)}</h3><div class="row"><div class="meter" style="flex:1;min-width:120px"><i style="width:${x.pct}%"></i></div><span class="small"><b>${x.pct} %</b> relative match</span></div><p class="row" style="margin:8px 0"><span class="badge ${u[0]}">${esc(u[1])}</span><span class="badge">${esc(c.who==='DIY'?'Driver can check':c.who==='Mechanic'?'Mechanic job':'Specialist / special tools')}</span></p>${note?`<p class="small"><b>${esc(b.name)}:</b> ${esc(note)}</p>`:''}<details ${i===0?'open':''}><summary>How to confirm</summary><ol>${c.t.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></details><details ${i===0?'open':''}><summary>How to fix</summary><ul>${c.f.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>${LESSON[c.l]?`<button class="btn sec small" data-act="lesson" data-v="${c.l}">Learn: ${esc(LESSON[c.l].title)}</button>`:''}${extLinks(c.n.replace(/\(.*?\)/g,'')+' '+b.name+(model?' '+model.name:''))}</div>`; }).join(''); }
+      h+=r.causes.slice(0,5).map((x,i)=>{ const c=x.c, u=URG[c.u], note=c.b[S.brand]; return `<div class="res u${c.u}"><h3>${i+1}. ${esc(c.n)}</h3><div class="row"><div class="meter" style="flex:1;min-width:120px"><i style="width:${x.pct}%"></i></div><span class="small"><b>${x.pct} %</b> relative match</span></div><p class="row" style="margin:8px 0"><span class="badge ${u[0]}">${esc(u[1])}</span><span class="badge">${esc(c.who==='DIY'?'Driver can check':c.who==='Mechanic'?'Mechanic job':'Specialist / special tools')}</span></p>${note?`<p class="small"><b>${esc(b.name)}:</b> ${esc(note)}</p>`:''}<details ${i===0?'open':''}><summary>How to confirm</summary><ol>${c.t.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></details>${fixHTML(c,i===0)}${LESSON[c.l]?`<button class="btn sec small" data-act="lesson" data-v="${c.l}">Learn: ${esc(LESSON[c.l].title)}</button>`:''}${extLinks(c.n.replace(/\(.*?\)/g,'')+' '+b.name+(model?' '+model.name:''))}</div>`; }).join(''); }
     if(r.sections.length) h+=`<h2>Lessons that explain it</h2>`+r.sections.slice(0,6).map(x=>{ const sec=D.sections.find(z=>z.id===x.d.ref); const L=LESSON[sec.l]; return `<button class="item" data-act="opensec" data-v="${esc(sec.id)}"><span class="grow"><span class="t">${esc(sec.h)}</span><br><span class="s">${esc(L.id)} · ${esc(L.title)}</span><br><span class="s">${esc(snippet(sec.t,r.q))}</span></span></button>`; }).join('');
     if(r.models.length) h+=`<h2>Vehicles where this is a known topic</h2>`+r.models.slice(0,5).map(x=>{ const [bid,i]=x.d.ref.split(':'); const bb=brandById(bid), m=bb.models[+i]; return `<div class="card"><b>${esc(bb.name)} ${esc(m.name)}</b> <span class="small muted">${esc(m.code)} · ${esc(m.years)}</span><p class="small" style="margin:.4em 0 0">Engines: ${esc(m.engines.join(', '))}<br>Known issues: ${esc(m.issues.join('; '))}</p></div>`; }).join('');
     if(!r.causes.length && !r.sections.length && !r.models.length) h+=`<div class="card flat"><p>No match yet. Try other words, e.g. what you hear (noise), see (smoke, leak, warning light), feel (vibration) and when it happens.</p></div>`;
@@ -435,7 +446,7 @@ function vDiag(){
        <p class="row" style="margin:8px 0"><span class="badge ${u[0]}">${esc(u[1])}</span><span class="badge">${esc(c.who==='DIY'?'Driver can check':c.who==='Mechanic'?'Mechanic job':'Specialist / special tools')}</span></p>
        ${note?`<p class="small"><b>${esc(b.name)} note:</b> ${esc(note)}</p>`:''}
        <details ${i===0?'open':''}><summary>How to confirm (tests)</summary><ol>${c.t.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></details>
-       <details ${i===0?'open':''}><summary>How to fix</summary><ul>${c.f.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>
+       ${fixHTML(c,i===0)}
        ${extLinks(c.n.replace(/\(.*?\)/g,'')+' '+b.name+(model?' '+model.name:''))}
        ${LESSON[c.l]?`<button class="btn sec small" data-act="lesson" data-v="${c.l}">Learn the principle: ${esc(c.l)} ${esc(LESSON[c.l].title)}</button>`:''}</div>`; }).join('');
     h+=`<p class="small muted">Ranking is a guide based on typical cause–symptom links. Always confirm with the listed tests before replacing parts. If a red "stop" item is possible, do not drive until it is ruled out.</p>`;

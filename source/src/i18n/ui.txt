@@ -335,3 +335,8 @@ code || code || Code
 ~^(.+) models$ || Modèles §1 || $1-Modelle
 Diagram: || Schéma : || Schaubild:
 swipe sideways to see all of it || faire glisser latéralement pour tout voir || seitlich wischen, um alles zu sehen
+Safety first || Sécurité d'abord || Sicherheit zuerst
+You need || Il vous faut || Sie brauchen
+Steps || Étapes || Arbeitsschritte
+Check the repair || Contrôler la réparation || Reparatur prüfen
+Prevent it coming back || Éviter que cela revienne || Wiederholung vermeiden

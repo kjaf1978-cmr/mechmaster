@@ -1,0 +1,185 @@
+# Repair procedures shown under "How to fix".
+# C <cause id>  then lines:  ! safety  |  k you need  |  p step (in order)  |  v check the repair  |  x prevent it
+# Every abbreviation is explained where it first appears in a procedure. Values are typical: the workshop manual for the exact model wins.
+
+# ---------- STARTING ----------
+C battery
+ ! Batteries give off hydrogen gas that explodes with a spark: no flame or smoking nearby, connect the charger before switching it on.
+ ! Battery acid burns skin and eyes: wear glasses and gloves; rinse splashes with plenty of water.
+ k Multimeter (digital volt-meter), 10 mm spanner, wire brush, battery charger (or a load tester), petroleum jelly or terminal grease.
+ p Switch everything off and wait 1 hour (or overnight) so the reading is not falsified by recent charging. Measure across the two posts: 12.6 V or more = full, 12.4 V = 75 %, 12.2 V = 50 %, below 12.0 V = flat.
+ p If below 12.4 V, charge it: use about one tenth of the capacity as current (e.g. 7 A for a 70 Ah battery) until the charger shows full, typically 6–10 hours.
+ p Wait 2 hours after charging, then measure again. If it falls back below 12.4 V, or one cell bubbles while the others stay calm, the battery is worn out: replace it.
+ p Load test: while a helper cranks the engine (maximum 10 seconds), read the voltage. It must stay above 9.6 V at about 20 °C. Lower = the battery cannot deliver current: replace it.
+ p When replacing: note the size, capacity in Ah (ampere-hours) and CCA (cold cranking amps – the current it can deliver to the starter) from the old label and buy the same or higher. Disconnect the negative (–) cable first, then positive (+); refit positive first, then negative.
+ p Clean posts and clamps to bright metal, tighten clamps until they cannot be turned by hand, and coat them thinly with grease.
+ v Engine running at about 2 000 rpm: the voltage across the battery must be 13.8–14.6 V. Below 13.5 V = the alternator is not charging (see the alternator cause); the new battery will go flat again.
+ v Next morning: rest voltage still 12.5 V or more and the engine cranks briskly.
+ x In hot climates batteries last 2–3 years: test every 6 months and before long trips. If the vehicle stands for weeks, disconnect the negative cable or use a maintenance charger.
+ x If a good battery goes flat again within days, measure the parasitic drain (see that cause).
+
+C terminals
+ ! Remove the negative (–) clamp first so the spanner cannot short the positive post to the body.
+ k 10/13 mm spanners, wire brush or terminal cleaning tool, baking soda and warm water, multimeter, new clamps or cables if damaged, terminal grease.
+ p Voltage-drop test before dismantling: put the meter probes on the battery post and the end of its own cable (on the starter or the body) while a helper cranks. More than 0.5 V lost on one cable = that cable or its clamps are bad.
+ p Disconnect negative, then positive. Neutralise white/green crust with a spoon of baking soda in a cup of warm water (it fizzes), then rinse and dry.
+ p Brush the posts and the inside of the clamps to bright metal. If a clamp is cracked, cannot be tightened, or the cable is green and stiff under the insulation, replace the clamp or the whole cable (same cross-section, e.g. 25–35 mm² for a car).
+ p Check the earth (ground) straps: battery – body, engine – body (often near the gearbox or a cylinder head bolt) and body – chassis on pickups. Unscrew each end, clean the contact faces to bare metal, refit tightly.
+ p Refit positive first, then negative; tighten firmly and coat with a thin layer of grease.
+ v Repeat the voltage-drop test: each cable now loses less than 0.3 V while cranking, and the engine turns over at normal speed.
+ x Check terminals at every oil change; a little grease stops the corrosion coming back.
+
+C starter
+ ! Disconnect the battery negative before touching the starter: its main cable is always live and can weld a spanner to the body.
+ ! Support the starter when removing the last bolt – a diesel starter weighs 5–10 kg.
+ k Multimeter, test lamp, spanners/sockets (often 12–17 mm), solenoid contact kit or brush set for the model, or an exchange starter.
+ p First rule out the battery (above 12.4 V) and the cables (voltage-drop test) – most "starter faults" are really battery or cable faults.
+ p Check the control signal: meter between the small terminal (marked 50 or S) and earth while a helper turns the key to START. Less than about 10 V = fault before the starter (ignition switch, starter relay, neutral/clutch switch, immobiliser) – repair that, not the starter.
+ p If 10 V or more is present at terminal 50 but the starter does nothing or only clicks: the starter is faulty. Remove it (battery disconnected).
+ p On the bench: open the solenoid cover and inspect the two big copper contacts and the copper plunger disc. Burnt, pitted contacts are the most common fault on Toyota/Nissan diesel starters – fit a contact kit. Check the brushes: replace if shorter than the wear mark (often about 8 mm).
+ p Check the pinion: teeth must not be chipped and it must turn freely one way only (freewheel). Look at the flywheel ring gear teeth through the starter opening at the same time.
+ p Refit with clean mounting faces (the starter earths through its bolts), tighten bolts to specification, reconnect cables, then the battery.
+ v The engine cranks at once, at normal speed, with no grinding; the starter stops the moment the key is released.
+ x Do not crank for more than 10 seconds at a time; wait 30 seconds between attempts to let it cool.
+
+C ringgear
+ ! Disconnect the battery before removing the starter. Gearbox removal needs safe support: axle stands or a pit, never only a jack.
+ k Starter removal tools, lamp and mirror, new ring gear (or flywheel), new starter pinion if damaged; for a new ring gear: oven or heating torch, temperature crayon, safety gloves.
+ p Remove the starter and inspect the ring gear through the opening; turn the engine by hand (spanner on the crankshaft pulley bolt, in the normal direction of rotation) to see all the teeth.
+ p Damage is usually concentrated in 2–4 spots (where a 4-cylinder engine stops). Chipped or rounded teeth = replace; do not file them.
+ p Remove the gearbox (and clutch) to take off the flywheel. On flywheels with a separate shrink-fitted ring: drill between two teeth and split the old ring with a chisel (do not damage the flywheel).
+ p Heat the new ring evenly to about 200–250 °C (check with a temperature crayon – never red hot, that destroys the hardening), drop it on with the tooth chamfers facing the starter, and let it cool in air.
+ p If the ring is integral with the flywheel, or it is a dual-mass flywheel, replace the complete flywheel. Fit new flywheel bolts and tighten to the specified torque.
+ p Inspect the starter pinion: if chipped, replace pinion/drive or starter – a damaged pinion destroys a new ring gear.
+ v The engine cranks smoothly with no grinding or "free spinning" noise at any engine position.
+ x Never operate the starter while the engine is running; release the key as soon as it starts.
+
+C immobiliser
+ ! Some immobiliser repairs need a security PIN and dealer software; programming wrongly can lock out all keys. Do not swap ECUs (engine control units) between vehicles without the correct procedure.
+ k Spare key, scan tool with immobiliser functions for the brand, multimeter; possibly a new key/transponder or antenna ring (coil around the ignition lock).
+ p Try the spare key. If the spare works, the first key's transponder (the small chip in the key head that answers the antenna) is faulty or was dropped and broken: replace or clone/program a new key.
+ p If no key works: read codes with a scan tool. Codes for "key not recognised" or "antenna" point to the antenna ring; codes for "communication with ECU" point to wiring or the ECU.
+ p Check the antenna ring connector behind the ignition lock and the immobiliser fuse. Measure the antenna coil resistance (typically a few ohms; compare with the manual) – open circuit = replace the ring.
+ p Check the battery voltage first: below about 11 V many immobilisers fail to read the key. Charge the battery and retry.
+ p Program new keys or a replacement ECU with the brand procedure (e.g. Toyota Techstream, Nissan Consult, Mitsubishi MUT-III). This often needs the security PIN from the dealer or an all-keys-lost procedure.
+ v With each key: the security light stops flashing (or goes out) after switch-on and the engine starts and keeps running.
+ x Keep the spare key safe at home; do not hang heavy key rings on the key (it wears the lock and the antenna contacts).
+
+C nofuel
+ ! Fuel vapour ignites easily: no smoking, no sparks, work outdoors or with good ventilation, have an extinguisher ready. On petrol injection, release the pressure before opening lines (remove the pump fuse and run the engine until it stalls).
+ k Fuel pressure gauge with adapters, multimeter or test lamp, new fuel filter, fuel pump relay/fuse, possibly a new pump with in-tank strainer, clean container.
+ p Check the obvious first: gauge reading (it may be faulty – add 10 litres of fuel), and for petrol listen at the tank filler for the pump running for about 2 seconds when the key is switched on.
+ p Petrol – pump not heard: check the pump fuse and swap the pump relay with an identical relay (e.g. the horn relay). Measure voltage at the pump connector with the key on: about 12 V and pump silent = pump faulty; no voltage = fuse, relay, inertia/crash switch or wiring.
+ p Petrol – pump runs: connect a pressure gauge to the rail test port. Typical values: about 3–4 bar for port injection (multi-point). Low pressure = clogged filter, weak pump or blocked in-tank strainer; replace the filter first (cheap), then the pump.
+ p Diesel: loosen the bleed screw on the filter head and operate the hand primer: fuel must come out without bubbles. No fuel = blocked filter, empty tank, blocked pick-up or line. Replace the filter, then check the line to the tank by blowing it through gently with air (cap open).
+ p If dirt or rust is found in the filter or strainer, drain and clean the tank – otherwise a new pump will clog again within weeks.
+ p Bleed the system (diesel: hand primer until firm, then crank in 10-second bursts) and check every opened joint for leaks.
+ v The engine starts within a few seconds and idles; petrol: pressure stays within specification and holds for several minutes after switch-off.
+ x Replace fuel filters at the specified interval (shorter with doubtful fuel); avoid running the tank nearly empty – it sucks up sediment and the pump overheats.
+
+C dieselair
+ ! Diesel on hot exhaust parts can catch fire: catch spilled fuel with rags and clean up before starting.
+ k Transparent fuel hose (30–50 cm) with two connectors, hose clamps, new fuel hoses, filter-head O-rings, possibly a new hand primer pump, rags, container.
+ p Confirm air entry: fit the transparent hose in the line just before the injection pump, run the engine and watch. Steady bubbles = air is being sucked in somewhere between the tank and that point.
+ p Inspect the suction side, where the system is under vacuum: hand primer pump (a cracked rubber bulb or worn valves let in air), filter head and filter O-rings, water separator bowl seal, hose ends and clamps, and old cracked hoses.
+ p Replace all suspect hoses and clamps (use proper fuel hose); fit new O-rings with the new filter, lightly oiled with diesel. Replace the hand primer if it does not stay firm.
+ p Check injector leak-off (return) pipes: brittle small rubber hoses or broken plastic connectors on the injectors let air in when the engine stops. Replace them.
+ p Bleed: open the bleed screw on the filter head, pump the primer until fuel flows without bubbles, close the screw, pump until firm, then crank in 10-second bursts.
+ v The transparent hose shows no bubbles at idle or at 2 000 rpm, and the engine starts at once after standing overnight.
+ x Replace primer and filter seals with every filter change; never leave old fuel hoses on after 5–6 years.
+
+C dieselwater
+ ! Do not keep cranking an engine that has had water in the fuel: water destroys high-pressure pumps and injectors within minutes.
+ k Clear glass jar, new fuel filter(s), container for draining, possibly a tank cleaning kit, a water-separating pre-filter for remote areas.
+ p Drain the water separator (sediment bowl, or drain tap under the filter) into the glass jar until only clear diesel comes out. Water sinks to the bottom as clear or cloudy droplets.
+ p Replace the fuel filter(s). Cut the old filter open: rust, slime (from bacteria – dark gel) or a lot of water means the tank is contaminated too.
+ p If the tank is contaminated: drain it completely through the drain plug or by pumping, clean it (remove the sender unit for access), and refill with fuel from a reliable station.
+ p Bleed the system and start. On common-rail engines, read the codes: rail pressure faults (e.g. P0087, Toyota P1229 for the SCV – suction control valve) after contamination mean the pump or injectors may already be damaged; have a diesel specialist test them before replacing.
+ p Fit a pre-filter with water separator (and a warning light if available) if you often buy fuel from roadside sellers or drums.
+ v After 50 km, drain the separator again: no water. The engine runs smoothly without rail pressure codes.
+ x Buy fuel at busy stations, keep the tank full overnight (less condensation), drain the separator weekly.
+
+C wrongfuel
+ ! Do not switch on the ignition and do not start the engine: on many vehicles the key alone starts the in-tank pump and spreads the wrong fuel.
+ ! Drained petrol is extremely flammable: work outdoors, no sparks, store it in closed metal or approved containers.
+ k Approved fuel containers, pump or drain plug tools, new fuel filter(s), fresh correct fuel; if the engine was run: a diesel specialist's test of pump and injectors.
+ p Push the vehicle to a safe place in neutral. Do not start it.
+ p Drain the tank completely (drain plug, or pump through the filler/sender opening). Disconnect the lines at the engine and flush them with the correct fuel.
+ p Replace the fuel filter(s): they are soaked with the wrong fuel.
+ p Refill with fresh correct fuel, bleed the system (diesel: hand primer), and only then start.
+ p If the engine was already run on petrol (diesel vehicle): petrol removes the lubrication of the high-pressure pump. Have the pump and injectors checked by a specialist; common-rail systems often need replacement of the pump. Diesel in a petrol engine: plugs and catalyst may be fouled – replace plugs, watch for misfires.
+ v Engine starts and idles smoothly; no knocking, no white or heavy black smoke; no fault codes after a 20 km drive.
+ x Label the filler flap with the fuel type and stay at the vehicle while it is being filled.
+
+C glowplugs
+ ! Glow plugs get red hot: let the engine cool. Old plugs often seize and snap – never force them.
+ k Multimeter, test lamp, deep sockets (often 10–12 mm), torque wrench, anti-seize paste (copper-free if specified), new glow plugs of the exact type, penetrating oil.
+ p Check the supply: with the key at the preheat position (glow light on), measure voltage at the glow plug bus bar or each plug's terminal – about 11–12 V. No voltage = check the glow relay/controller and its fuse.
+ p Test each plug: disconnect its wire and measure resistance from the terminal to the engine. Typical values: under 1–2 ohms for most 12 V plugs (check the manual). Open circuit (no reading) = failed plug. A test lamp from battery + to the plug terminal should light.
+ p Spray penetrating oil on the plug threads, wait 15 minutes, run the engine to warm up (aluminium heads release better warm), then unscrew slowly. If a plug feels very tight, rock it back and forth a quarter turn; do not break it – a broken plug needs head drilling by a specialist.
+ p Clean the threads in the head, put a little anti-seize on the new plug threads (not on the tip), screw in by hand, then tighten to the specified torque – often only about 10–20 Nm (very little: overtightening breaks or swells the plug).
+ p If all plugs are good but the glow light behaves wrongly or the plugs get no power: replace the glow relay or controller; on later Toyota/Nissan/Mitsubishi engines it also controls after-glow – read codes.
+ v Cold start: the engine starts within 2–3 seconds after the glow light goes out, with only light white smoke that clears within a minute.
+ x Replace all glow plugs together when more than one has failed; a running diesel with one dead plug shows rough cold idle and white smoke.
+
+C starterstuck
+ ! A starter that keeps running can overheat and set the wiring on fire: disconnect the battery negative immediately.
+ k Spanners, multimeter, test lamp, new starter relay or ignition switch, starter or solenoid repair kit.
+ p Disconnect the battery to stop the starter. Note whether it kept turning with the key released – then the fault is either the solenoid (contacts welded) or the control circuit staying live.
+ p Reconnect the battery, disconnect the small wire (terminal 50/S) at the starter. If the starter now stays still, the control circuit is the problem: check the starter relay (swap with an identical relay) and the ignition switch (measure terminal 50 output: it must be 0 V in the ON position, about 12 V only in START).
+ p If the starter runs even with the small wire disconnected: the solenoid contacts are welded. Remove the starter and fit a solenoid contact kit or replace the starter.
+ p Inspect the ring gear and the starter pinion: a starter that ran with the engine running is often damaged (see ring gear cause).
+ p Check the starter cable and small wire for melted insulation; replace damaged wiring.
+ v The starter turns only while the key is held at START and stops the moment it is released; the meter at terminal 50 reads 0 V with the key at ON.
+ x Do not hold the key in START after the engine fires; replace worn ignition switches when the key feels loose or sticks.
+
+C keybattery
+ k Correct coin cell (written on the old cell, often CR2032 or CR2016), small flat screwdriver or plastic pry tool; for an unprogrammed key: scan tool with brand key-programming function.
+ p Open the key fob at the notch with a plastic pry tool (do not scratch the circuit board). Note which side of the cell faces up (usually the + side with the writing).
+ p Fit a new cell of the same type, close the case and test the buttons near the vehicle.
+ p If the remote still does not work: some brands need resynchronisation after a battery change (e.g. press lock and unlock together, or switch ignition on and press a button – see the owner's manual).
+ p For keyless start with a flat fob: hold the fob against the start button or put it in the marked slot/position (the backup coil can read it without a battery).
+ p A new or second-hand key must be programmed to the vehicle with the brand procedure or scan tool; cutting the blade alone is not enough.
+ v Lock/unlock work from several metres away and the engine starts with the key in normal position.
+ x Change the fob cell every 2–3 years, before it fails completely.
+
+C fuelcut
+ ! A diesel running away on its own oil can over-rev and explode: stay clear of the front of the engine. Never put your hand over the intake.
+ k Flat board or a CO2 extinguisher (to block the air intake), multimeter, new fuel-cut (stop) solenoid or wiring parts; for runaway on oil: turbo and breather inspection.
+ p To stop the engine now – manual gearbox: select a high gear, hold the brakes hard, release the clutch to stall it. Otherwise: block the air intake with a flat board over the intake opening (filter removed), or discharge a CO2 extinguisher into the intake.
+ p Stop solenoid fault (engine keeps running after key off at normal speed): with key off, check that the solenoid wire has 0 V. If it still has voltage, find the fault in the switch or wiring. If 0 V but the engine runs on, the solenoid is stuck open: replace it.
+ p Runaway (engine races by itself and smokes): it is burning engine oil. Causes: failed turbo seals feeding oil into the intake, overfilled oil, or excessive blow-by (worn engine) through the breather. Check the oil level and the intake pipe for pooled oil.
+ p Repair the cause (turbo, oil level, breather/engine wear) and clean all oil out of the intake and intercooler before restarting.
+ v With key off, the engine stops within 1–2 seconds. Intake pipes stay dry after a test drive.
+ x Never overfill engine oil; replace turbo at the first sign of oil leakage into the intake.
+
+C fuelpumpnoise
+ ! Fuel vapour: work outdoors, no sparks; disconnect the battery before removing the pump; release fuel pressure first (pump fuse out, run engine until it stalls).
+ k Fuel pressure gauge, multimeter, new pump and in-tank strainer (sock filter), new tank seal ring, new fuel filter, tools for the access cover or tank removal.
+ p Measure fuel pressure at idle and at full load (helper on the accelerator, or on a test drive with the gauge taped to the windscreen). A pressure that falls at load = weak pump or blocked strainer.
+ p Measure the voltage at the pump connector while running: should be within 1 V of battery voltage. Low voltage = relay, wiring or earth fault – repair that first, a low voltage makes any pump whine and fail.
+ p Remove the pump (access cover under the rear seat on many cars; tank removal on many pickups). Inspect the strainer: if blocked with dirt, clean the tank too.
+ p Fit the new pump with a new strainer and a new tank seal, check the wiring connector for burnt pins, refit, replace the fuel filter.
+ v Pressure correct at idle and load; the pump hum is quiet and constant; no fuel smell around the access cover.
+ x Do not drive regularly with less than a quarter tank – fuel cools the pump.
+
+C hybrid12v
+ ! In a hybrid the orange cables carry dangerous high voltage. This job concerns only the small 12 V battery: do not touch orange cables or the high-voltage battery.
+ k Multimeter, 10 mm spanner, battery charger suitable for AGM batteries, correct replacement 12 V battery (usually AGM – absorbent glass mat – type, with vent hose if located in the cabin or boot).
+ p Measure the 12 V battery at rest (vehicle off for 1 hour): below 12.2 V = discharged. Many hybrids will not switch to READY with a weak 12 V battery even though the high-voltage battery is full.
+ p Charge it with an AGM-compatible charger (low current, about 3–5 A), or jump-start at the marked jump terminal under the bonnet.
+ p If it will not hold charge, replace it with the correct AGM type and fit the vent hose; normal flooded batteries must not be used inside the cabin (they release gas).
+ p Read codes after replacement; some models need window or steering relearn after disconnecting.
+ v The vehicle switches to READY at once; after READY the 12 V reading is 13.5–14.5 V (the DC/DC converter charges it).
+ x If the car is parked for more than 2 weeks, put it in READY for 30 minutes every week or use a maintenance charger.
+
+C machinenostart
+ ! Lower all implements (bucket, blade, boom) to the ground and engage the parking brake before working. Do not bypass safety interlocks permanently: they prevent the machine moving when started.
+ k Multimeter, 24 V battery charger or second set of batteries, diagnostic tool (e.g. Cat ET), fuel filters, hand primer or electric priming pump.
+ p Most machines use 24 V: two 12 V batteries in series. Measure each battery separately: each must be 12.4 V or more at rest. One weak battery stops the whole machine – charge or replace both as a pair.
+ p Check the battery isolator (disconnect) switch, main fuses and the cables to the starter (voltage-drop test while cranking).
+ p Check interlocks: gear/travel lever in neutral, hydraulic lock lever in the locked position, seat switch, parking brake. Watch the display for warning messages.
+ p If it cranks but does not start: read codes with the diagnostic tool (ECM – engine control module – codes for fuel pressure, speed sensors, injectors). Check fuel level, drain the water separator, replace filters and prime the system (many Cat machines have an electric priming pump – run it until the fuel is free of air).
+ p Check the air intake: dust-blocked filter or collapsed intake pipe.
+ v The engine starts within a few seconds, no active codes, and all interlocks work (it will not start in gear or with the hydraulic lock released).
+ x Keep both batteries clean and charged, drain water from fuel filters daily, and record codes before clearing them.
