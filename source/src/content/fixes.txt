@@ -183,3 +183,203 @@ C machinenostart
  p Check the air intake: dust-blocked filter or collapsed intake pipe.
  v The engine starts within a few seconds, no active codes, and all interlocks work (it will not start in gear or with the hydraulic lock released).
  x Keep both batteries clean and charged, drain water from fuel filters daily, and record codes before clearing them.
+
+# ---------- FUEL INJECTION, AIR, EMISSIONS, SENSORS ----------
+C injectorwear
+ ! Common-rail fuel is at up to 2 000 bar: a jet can cut through skin. Never loosen a high-pressure pipe with the engine running; wait at least 30 seconds after stopping.
+ k Scan tool with live data and injector-coding function, back-leak test kit (graduated tubes or bottles), new injector copper washers and leak-off seals, torque wrench; a diesel specialist with a test bench for repair.
+ p Read codes and live data. On common rail, look at "injector correction" or "balance" values at warm idle: values within about ±3 mm³ are normal; one injector far outside (often above ±4–5 mm³) is suspect.
+ p Back-leak test: disconnect the leak-off (return) pipes, fit a test tube to each injector, run 1–2 minutes at idle. A good set returns similar amounts; one injector returning about twice the others or more is leaking internally.
+ p Older mechanical injectors (pump-and-nozzle engines): have the nozzles pop-tested by a specialist – opening pressure (often about 150–220 bar, see manual), a clean spray pattern and no dribble.
+ p Remove the faulty injector(s): clean around them first so no dirt falls into the cylinder. Fit new sealing washers. Tighten clamp bolts to specification.
+ p Repair (recondition) at a diesel specialist or replace. On common-rail engines, enter the new injector's code (printed on its body, the "QR"/"IMA" code) into the ECU with the scan tool – without coding the engine runs rough and smokes.
+ p Find the cause: water or dirt in the fuel (check the water separator and filter) – otherwise new injectors fail again.
+ v Smooth idle, injector corrections back within limits, no black smoke under acceleration, no knocking; back-leak quantities even.
+ x Change fuel filters on time, drain the water separator weekly, buy fuel from reliable stations.
+
+C injwasher
+ ! Work on a cold engine; common-rail pipes only when the engine has been stopped for at least 30 seconds.
+ k New copper sealing washers (one per injector), new clamp bolt(s), injector puller or slide hammer for stuck injectors, bore cleaning brush and reamer, vacuum cleaner, torque wrench, high-temperature grease if specified.
+ p Signs: a "chuffing" or puffing noise at the injector, black carbon crust ("black death") around the injector, smell of exhaust under the bonnet. Clean the area to see which injector leaks.
+ p Remove the leak-off pipes, high-pressure pipe and clamp. Pull the injector straight out; if seized, use penetrating oil and the correct puller – do not lever on the injector body (it bends).
+ p Remove the old washer (it often stays in the bore – fish it out with a hooked tool). Vacuum loose carbon, clean the bore and the seat in the head with a brush/reamer until the seat is smooth.
+ p Fit a new washer (only one – two washers change the injector height and spray pattern), refit the injector, then the clamp with a new bolt; tighten to the specified torque, often in two stages.
+ p Fit new high-pressure pipe or check the old one's cone seat; tighten unions to specification, refit leak-off seals.
+ v No chuffing noise, no new carbon around the injector after 100 km; no misfire or smoke.
+ x Always fit new washers whenever an injector is removed; tighten clamp bolts to the exact torque.
+
+C scv
+ ! High-pressure fuel: never open the system with the engine running; protect your eyes from fuel spray.
+ k Scan tool with live data (rail pressure target and actual), new fuel filter, SCV (suction control valve) or pressure regulator for the engine; for pump repairs a diesel specialist.
+ p Read codes (e.g. P0087 pressure too low, P0088 too high, Toyota P1229/P0627 SCV). In live data, compare rail pressure "target" and "actual" at idle and during a quick rev: actual must follow target closely (within a few percent).
+ p Rule out the cheap causes first: new fuel filter, air in fuel (see that cause), low-pressure supply, blocked tank pickup.
+ p Remove the SCV (bolted on the high-pressure pump) and inspect its fine filter screen: dirt or rust particles = contamination. Clean or replace the SCV; on many Toyota KD engines a new SCV cures sticking.
+ p If the pressure still cannot reach target with a good supply and new SCV, the high-pressure pump is worn: have it tested by a diesel specialist; replace if output is low.
+ p After repair, clear codes and, where required, perform the pump/SCV learning procedure with the scan tool.
+ v Rail pressure "actual" follows "target" at idle and when revving; no limp mode on a full-throttle test drive.
+ x Clean fuel and timely filters protect the pump; one tank of dirty fuel can damage an SCV.
+
+C airfilter
+ k New air filter of the correct size, clean cloth, torch; for heavy dust a pre-cleaner or snorkel.
+ p Open the air box, remove the filter and hold a torch behind it: if you cannot see light through the paper, or it is grey-brown and clogged, replace it.
+ p Wipe the inside of the air box with a damp cloth from the dirty side only – never let dirt fall into the clean side (towards the engine).
+ p Check the clean side and the pipe after the filter: fine dust there means dust is getting past the filter (bad seal, split hose) – see the dusting cause.
+ p Fit the new filter, making sure its rubber edge seals all round, and close all clips.
+ p Do not blow paper filters out with compressed air or tap them hard – it creates tiny holes that let dust through.
+ v Engine pulls normally; less black smoke on diesels; if a restriction indicator is fitted it shows green.
+ x On dusty roads check the filter every 2 500–5 000 km and replace when dirty; fit a restriction indicator.
+
+C dusting
+ ! A dusted engine wears quickly: stop using the vehicle until the leak is found if dust is visible after the filter.
+ k Torch, new intake hoses and clamps, new air filter and seals, compression tester, oil analysis if available.
+ p Inspect everything between the filter and the engine (the "clean side"): split or perished rubber hoses, loose clamps, missing air-box clips, cracked air box, and on turbo engines the hose before the turbo.
+ p Wipe the inside of the intake pipe after the filter with a clean finger: fine dust = unfiltered air entering.
+ p Replace damaged hoses and clamps, fit a filter of correct quality that seals properly, check the air-box drain valve (rubber flap) is present.
+ p Check the turbo compressor wheel (if fitted): sand-blasted, dull blade edges confirm dust ingestion.
+ p Assess engine wear: compression test on all cylinders (compare with specification and between cylinders), oil consumption, blow-by. Severe dusting needs an engine overhaul.
+ v No dust on the clean side after 500 km; the filter seal shows a clean, even imprint.
+ x Inspect clean-side hoses at every filter change; use a pre-cleaner or snorkel in very dusty work.
+
+C boostleak
+ ! Hot turbo pipes: let the engine cool. Never run the engine with the intake hose disconnected.
+ k Boost leak tester (a cap with an air fitting, or home-made plug), compressed air at about 1–1.5 bar, soapy water, new hoses and clamps (T-bolt clamps are stronger), scan tool with boost reading.
+ p Find the leak: block the intake at the turbo inlet with the tester, apply about 1 bar of air and listen/spray soapy water on every hose, clamp, intercooler and the intake manifold – bubbles or hissing show the leak.
+ p Replace split hoses (oil-soaked silicone or rubber softens and splits) and fit new clamps; clean pipe ends of oil so hoses do not slide off.
+ p Check the intercooler for cracks, especially at the end tanks.
+ p Find out why the hoses were oily: a little oil mist is normal; puddles of oil mean worn turbo seals or excessive blow-by (crankcase gases) – check those.
+ v Pressure holds in the leak test; scan tool shows boost reaching specification under load; no whistle, black smoke or power loss.
+ x Check boost hoses and clamps at every service, especially after a hose has been off.
+
+C turbo
+ ! A turbo spins at more than 100 000 rpm: never run the engine with the intake pipe off, and never touch the compressor wheel with the engine running. The housing is very hot.
+ k Torch, dial gauge (optional), scan tool, new turbo or exchange unit, new gaskets, new oil feed pipe, new oil and filter, new air filter.
+ p With the engine off and cold, remove the intake pipe and check the compressor wheel: no damaged blades, no rubbing marks in the housing; a little side play is normal, but the wheel must never touch the housing.
+ p VGT (variable geometry turbo) sticking: check that the actuator rod moves through its full travel (scan tool test or vacuum pump); clean carbon from the vanes, or replace the actuator/turbo.
+ p Before fitting a new turbo, find the cause – otherwise the new one fails too: oil starvation (blocked or kinked feed pipe, low oil level), dirty oil, dust entry (see dusting), foreign object, or high exhaust temperature.
+ p Fit a new oil feed pipe and clean the drain pipe; prime the turbo by filling the oil inlet with clean engine oil before connecting.
+ p Change engine oil and filter, fit a new air filter, crank the engine for 10 seconds without starting (fuel cut) to build oil pressure, then start and idle for several minutes.
+ v Boost reaches specification, no whistle or siren noise, no blue smoke, no oil in the intake after a test drive.
+ x Let the engine idle for 1–2 minutes before switching off after hard driving; change oil on time with the correct grade.
+
+C egr
+ ! Let the engine cool; cleaning solvent is flammable.
+ k Scan tool (EGR actuator test), new gaskets, carbon cleaner, scraper and brushes, possibly new EGR valve.
+ p Read codes (P0400–P0409 family). Use the scan tool actuator test: command the EGR valve open and closed and watch the position value follow; a sticking valve lags or does not move.
+ p Remove the EGR valve and inspect: heavy black carbon on the valve and seat.
+ p Clean with carbon cleaner and scrapers; do not damage the valve seat or position sensor. Replace if the shaft is worn or the motor is faulty.
+ p Inspect the intake manifold: if the inlet is half-blocked with carbon, remove and clean it.
+ p Fix the causes of heavy carbon: worn injectors, blow-by, short trips at low load.
+ v Codes do not return; EGR position follows the command; smooth idle and normal power.
+ x Regular longer drives at motorway speed; good injectors keep carbon low.
+
+C dpf
+ ! The DPF (diesel particulate filter) and exhaust reach 600 °C during regeneration: park away from dry grass and do not touch the exhaust.
+ k Scan tool with DPF functions (soot load, differential pressure, forced regeneration), low-ash engine oil of the specified grade.
+ p Read codes and live data: soot load (in grams or percent), differential pressure across the DPF. Find why it blocked first: EGR faults, injector faults, wrong oil (high ash), many short trips.
+ p If soot load is moderate: drive 20–30 minutes at a steady 2 500–3 000 rpm (motorway) to let it regenerate (burn the soot).
+ p If still high: run a forced regeneration with the scan tool (engine at idle or specified speed, stay with the vehicle, 20–40 minutes).
+ p If the DPF is full of ash (ash cannot burn – it comes from oil additives), it must be cleaned by a specialist or replaced. After replacing, reset the DPF values with the scan tool.
+ p Check the pressure sensor and its hoses: cracked hoses cause false "DPF full" warnings.
+ v Soot load and differential pressure fall to normal values; the warning light goes off; normal power.
+ x Use low-SAPS oil of the specified grade (e.g. ACEA C3); avoid only short trips; fix engine faults early.
+
+C adblue
+ ! AdBlue is mildly corrosive: rinse off spills with water; it crystallises into white crust that blocks nozzles.
+ k AdBlue meeting ISO 22241 from a sealed container, scan tool with SCR (selective catalytic reduction) functions, refractometer for AdBlue quality, new doser if needed.
+ p Check the AdBlue quality with a refractometer: about 32.5 % urea. Contaminated or diluted fluid (water, diesel) must be drained; flush the tank.
+ p Read codes (NOx sensors, doser, pump pressure, heater). Run the dosing quantity test with the scan tool: dose into a measuring cup and compare with the specified quantity.
+ p Remove the doser (injector in the exhaust) and clean white crystal deposits with warm water; replace if it does not spray properly.
+ p Replace faulty NOx sensors or the pump/filter module as found; on trucks replace the AdBlue pump filter at the specified interval.
+ p Clear codes; some vehicles need a reset/adaptation after repairs.
+ v No SCR warnings, no derate (power limit), dosing test within specification.
+ x Use only fresh, sealed AdBlue; never add water or diesel; keep the filler cap clean.
+
+C vacuumleak
+ ! Use only small amounts of carburettor cleaner or propane near a running engine, away from hot exhaust and sparks.
+ k Scan tool with fuel trims, smoke machine (best) or spray bottle with soapy water, new hoses, gaskets and clamps.
+ p Read fuel trims at warm idle: STFT + LTFT (short-term and long-term fuel trim – how much the ECU adds or removes fuel) above about +10 % at idle that falls when revving to 2 500 rpm points to a vacuum leak.
+ p Find the leak: inject smoke into the intake with a smoke machine and look where it escapes. Without one: listen for hissing, spray soapy water on joints with the engine running.
+ p Common points: cracked vacuum hoses, PCV (crankcase ventilation) valve and hose, brake booster hose, intake manifold gasket, throttle body gasket, dipstick tube seal, oil filler cap seal.
+ p Replace the leaking part, clear codes and adaptations, and let the ECU relearn (drive 15–20 minutes).
+ v Fuel trims back to within about ±5 % at idle and at 2 500 rpm; smooth idle; codes P0171/P0174 do not return.
+ x Replace old vacuum hoses when they become hard and cracked.
+
+C maf
+ ! Never touch the sensing wire or film inside the MAF (mass air flow) sensor – it breaks or is contaminated by skin oil.
+ k MAF sensor cleaner spray (not carb cleaner), scan tool with live data, multimeter.
+ p Read the air flow in live data at warm idle and compare it with the manual value (typically about 2–7 grams/second at idle for 1.5–3.0 litre engines). Then rev the engine: the value must rise smoothly with no drop-outs.
+ p Remove the sensor and spray MAF cleaner on the sensing element from about 10 cm; let it dry completely (10 minutes). Do not wipe or blow it.
+ p Check the air filter and the hose after the sensor: unmetered air leaking in after the MAF gives false readings (see vacuum leak).
+ p If readings are still wrong, check the connector and wiring (supply voltage, ground); replace the sensor if needed.
+ v Air flow values within specification and rising smoothly; fuel trims within ±5 %; no hesitation.
+ x Use good air filters and never oil-soaked filters that leave oil on the MAF.
+
+C throttle
+ ! Switch off the ignition before putting fingers in an electronic throttle – it can snap shut. Disconnect the battery if the manual says so.
+ k Throttle body cleaner, lint-free cloth, soft brush, new gasket if removed, scan tool for idle relearn or throttle adaptation.
+ p Remove the intake hose from the throttle body. With the ignition off, open the throttle plate by hand (mechanical) or ask a helper to press the accelerator with ignition on (electronic, some models) and look at the black carbon ring around the plate.
+ p Spray cleaner on a cloth and wipe the bore and plate edges until clean; do not spray into the electronic motor or sensor.
+ p On cable throttles with an idle control valve (IACV), remove and clean the valve passages too.
+ p Refit, then perform the idle relearn / throttle adaptation (scan tool or the manual's key-on/engine-idle procedure); otherwise the idle may be too high or unstable.
+ v Stable idle at the specified speed (often 650–850 rpm warm) with and without A/C on; no stalling when stopping.
+ x Clean every 40 000–60 000 km, especially on vehicles with lots of idling.
+
+C coil
+ ! Ignition systems produce over 20 000 V: do not touch coils or leads with the engine running. Let the engine cool before removing spark plugs from aluminium heads.
+ k Spark plug socket, torque wrench, feeler gauge or gap tool, correct new plugs (type and heat range from the manual), new coil(s) if faulty, dielectric grease, spark tester.
+ p Find the misfiring cylinder: scan tool misfire counters or codes P0301–P0306 (the last digit is the cylinder number).
+ p Swap the coil of the misfiring cylinder with a neighbouring cylinder. If the misfire moves with the coil, the coil is faulty. If not, swap the spark plugs the same way.
+ p Inspect the plug: cracked white insulator, wet with fuel, or heavy deposits. Check the electrode gap with a feeler gauge (e.g. 0.8–1.1 mm, see manual) – do not re-gap iridium/platinum plugs; replace them.
+ p Fit new plugs: screw in by hand, then tighten to the specified torque (often 15–25 Nm for aluminium heads). Put a little dielectric grease inside the coil boot.
+ p If the misfire stays in one cylinder with good coil and plug: check the injector and compression (see those causes).
+ v No misfire counts or codes after a 20-minute drive including acceleration under load; smooth idle.
+ x Replace plugs at the specified interval (often 20 000–100 000 km depending on type); replace coil boots if cracked.
+
+C crank-sensor
+ k Scan tool (rpm signal while cranking), multimeter, new sensor and O-ring, contact cleaner.
+ p Read codes (e.g. P0335 crank, P0340 cam). Check whether the tachometer or scan tool shows rpm while cranking – no rpm signal = no crank sensor signal (engine will not start).
+ p Inspect the connector and wiring for oil, corrosion and chafing. Measure the sensor: inductive (2-wire) types typically 200–1 000 ohms; Hall (3-wire) types need a 5 V or 12 V supply and a ground – check both.
+ p Remove the sensor and check the tip for metal debris and damage; inspect the reluctor (toothed) ring through the hole for broken teeth.
+ p Fit the new sensor with a new O-ring, correct air gap if adjustable, and tighten the bolt to specification.
+ v Engine starts immediately; rpm signal steady while cranking; codes do not return when the engine is hot (these sensors often fail only when hot).
+ x Fix oil leaks that soak the sensor and wiring.
+
+C ect
+ ! Never open the radiator cap on a hot engine – boiling coolant sprays out.
+ k Multimeter, thermometer, scan tool, new sensor and seal, coolant of the correct type.
+ p Compare the ECT (engine coolant temperature) reading on the scan tool with the real temperature (infrared thermometer on the thermostat housing). Cold engine: it must match the outside air temperature within a few degrees.
+ p Measure resistance at two temperatures and compare with the manual's table – typically several kilohms cold and a few hundred ohms hot. Out of range = faulty sensor.
+ p With the engine cold, release pressure, unplug, unscrew and quickly fit the new sensor with its seal (have it ready to lose little coolant).
+ p Top up and bleed the cooling system (see air lock).
+ v Scan tool temperature rises smoothly to normal operating temperature (about 85–95 °C) and matches the gauge; cold starts and fan switch-on are normal.
+ x Use the correct coolant: corrosion attacks sensors.
+
+C o2
+ ! The exhaust is hot: work on a cold engine; oxygen sensors are tight – use a slotted sensor socket.
+ k Oxygen (lambda) sensor socket, anti-seize (often pre-applied on new sensors), scan tool, new sensor of the correct type, multimeter.
+ p Read codes (P0130–P0167). In live data the upstream (front) narrow-band sensor should switch quickly between about 0.1 and 0.9 V at warm idle and 2 500 rpm. A slow or flat signal = worn sensor.
+ p Check for exhaust leaks before the sensor (they let in air and cause false lean readings) – repair those first.
+ p Heater circuit codes: measure heater resistance (often 2–15 ohms) and fuse; replace the sensor if open.
+ p Fit the new sensor with anti-seize on the threads only (keep it off the tip), torque to specification, route the wire away from the exhaust.
+ v The signal switches quickly; fuel trims within ±5 %; codes do not return.
+ x Fix misfires and oil burning early – they poison the sensor.
+
+C catalyst
+ ! A blocked catalytic converter makes the exhaust glow red hot: do not park on dry grass.
+ k Exhaust back-pressure gauge (screwed into the oxygen sensor hole) or vacuum gauge, infrared thermometer, new catalytic converter and gaskets.
+ p Confirm a blockage: back pressure at 2 500 rpm should be below about 0.2 bar (3 psi). Or measure manifold vacuum: it falls slowly at constant 2 500 rpm when the exhaust is blocked.
+ p Efficiency code (P0420): compare front and rear oxygen sensor signals; the rear should be nearly steady. A rear signal that switches like the front = catalyst no longer works.
+ p Find the cause before replacing: misfires (unburnt fuel overheats it), oil burning, coolant leaking into the cylinders, wrong fuel.
+ p Replace the converter with an approved part and new gaskets; do not simply remove it (illegal in many countries, and the engine may run badly).
+ v Normal power, no rattle, back pressure within limits, code P0420 not returned after a full drive cycle.
+ x Repair misfires immediately; never tow-start a petrol car with a catalytic converter.
+
+C knockfuel
+ k Correct fuel (octane number from the fuel flap or manual), scan tool (knock retard and timing data), timing light on older engines, carbon cleaner.
+ p Use fuel with the octane number specified (RON – research octane number – e.g. 91 or 95). Drain bad fuel if the knocking started after one particular fill.
+ p Read the knock sensor code and live data: lots of "knock retard" means the ECU is fighting knock. Check the knock sensor wiring and tightening torque (it must be tight to "hear" knock).
+ p Older engines: check ignition timing with a timing light against the manual (e.g. 10° BTDC – before top dead centre – at idle) and adjust.
+ p Remove carbon deposits (raise the compression and cause hot spots): induction cleaning, or a specialist's walnut blasting on direct-injection engines.
+ p Check that the engine is not running too hot or lean (cooling system, vacuum leaks).
+ v No pinging when accelerating hard uphill in a high gear; no knock codes.
+ x Buy fuel from reliable stations and use the specified octane.

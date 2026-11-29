@@ -181,3 +181,203 @@ C machinenostart
  p Contrôler l'admission d'air : filtre bouché par la poussière ou tuyau d'admission écrasé.
  v Le moteur démarre en quelques secondes, aucun code actif, et toutes les sécurités fonctionnent (il ne démarre pas en prise ni avec le verrouillage hydraulique libéré).
  x Garder les deux batteries propres et chargées, purger l'eau des filtres à carburant chaque jour, noter les codes avant de les effacer.
+
+# ---------- INJECTION, AIR, ÉMISSIONS, CAPTEURS ----------
+C injectorwear
+ ! Le carburant common rail est jusqu'à 2 000 bar : un jet peut traverser la peau. Ne jamais desserrer un tuyau haute pression moteur tournant ; attendre au moins 30 secondes après l'arrêt.
+ k Valise avec données en direct et fonction de codage des injecteurs, kit de test de retour (éprouvettes ou flacons gradués), rondelles cuivre et joints de retour neufs, clé dynamométrique ; pour la réparation, un spécialiste diesel avec banc d'essai.
+ p Lire les codes et les données en direct. En common rail, regarder les valeurs de « correction » ou d'« équilibrage » des injecteurs au ralenti moteur chaud : environ ±3 mm³ est normal ; un injecteur très en dehors (souvent au-delà de ±4–5 mm³) est suspect.
+ p Test de retour : débrancher les tuyaux de retour (fuite), poser une éprouvette sur chaque injecteur, laisser tourner 1–2 minutes au ralenti. Un jeu en bon état renvoie des quantités voisines ; un injecteur qui renvoie environ deux fois plus que les autres ou davantage fuit intérieurement.
+ p Anciens injecteurs mécaniques (moteurs à pompe et porte-injecteurs) : faire tester les nez au tarage par un spécialiste – pression d'ouverture (souvent environ 150–220 bar, voir le manuel), jet propre et sans goutte.
+ p Déposer le(s) injecteur(s) défectueux : nettoyer d'abord autour pour qu'aucune saleté ne tombe dans le cylindre. Poser des rondelles d'étanchéité neuves. Serrer les vis de bride au couple prescrit.
+ p Faire réviser chez un spécialiste diesel ou remplacer. En common rail, saisir le code du nouvel injecteur (imprimé sur son corps, code « QR »/« IMA ») dans le calculateur avec la valise – sans codage, le moteur tourne mal et fume.
+ p Trouver la cause : eau ou saletés dans le carburant (contrôler séparateur d'eau et filtre) – sinon les injecteurs neufs lâchent à nouveau.
+ v Ralenti régulier, corrections d'injecteurs revenues dans les limites, pas de fumée noire à l'accélération, pas de cognement ; quantités de retour homogènes.
+ x Changer les filtres à carburant à temps, purger le séparateur d'eau chaque semaine, acheter le carburant dans des stations fiables.
+
+C injwasher
+ ! Travailler moteur froid ; ne toucher aux tuyaux common rail qu'au moins 30 secondes après l'arrêt du moteur.
+ k Rondelles d'étanchéité cuivre neuves (une par injecteur), vis de bride neuve(s), extracteur d'injecteur ou marteau à inertie pour les injecteurs grippés, brosse et alésoir de puits, aspirateur, clé dynamométrique, graisse haute température si prescrit.
+ p Signes : bruit de « souffle » ou de « chuintement » à l'injecteur, croûte noire de calamine (« black death ») autour de l'injecteur, odeur d'échappement sous le capot. Nettoyer la zone pour voir quel injecteur fuit.
+ p Déposer les tuyaux de retour, le tuyau haute pression et la bride. Extraire l'injecteur bien droit ; s'il est grippé, utiliser du dégrippant et l'extracteur adapté – ne pas faire levier sur le corps de l'injecteur (il se tord).
+ p Retirer l'ancienne rondelle (elle reste souvent dans le puits – la récupérer avec un crochet). Aspirer la calamine détachée, nettoyer le puits et le siège dans la culasse à la brosse/à l'alésoir jusqu'à ce que le siège soit lisse.
+ p Poser une rondelle neuve (une seule – deux rondelles changent la hauteur de l'injecteur et la forme du jet), remonter l'injecteur, puis la bride avec une vis neuve ; serrer au couple prescrit, souvent en deux étapes.
+ p Poser un tuyau haute pression neuf ou contrôler le cône de l'ancien ; serrer les raccords au couple prescrit, remonter les joints de retour.
+ v Plus de bruit de souffle, pas de nouvelle calamine autour de l'injecteur après 100 km ; pas de raté ni de fumée.
+ x Toujours poser des rondelles neuves chaque fois qu'un injecteur est déposé ; serrer les vis de bride au couple exact.
+
+C scv
+ ! Carburant haute pression : ne jamais ouvrir le circuit moteur tournant ; protéger les yeux des projections.
+ k Valise avec données en direct (pression rail consigne et réelle), filtre à carburant neuf, SCV (vanne de régulation d'aspiration) ou régulateur de pression pour le moteur ; pour réparer la pompe, un spécialiste diesel.
+ p Lire les codes (p. ex. P0087 pression trop basse, P0088 trop haute, Toyota P1229/P0627 SCV). En données en direct, comparer pression rail « consigne » et « réelle » au ralenti et lors d'un coup d'accélérateur : la réelle doit suivre la consigne de près (à quelques pour cent).
+ p Éliminer d'abord les causes bon marché : filtre neuf, air dans le gasoil (voir cette cause), alimentation basse pression, crépine de réservoir bouchée.
+ p Déposer la SCV (fixée sur la pompe haute pression) et examiner son tamis fin : des particules de saleté ou de rouille = contamination. Nettoyer ou remplacer la SCV ; sur beaucoup de moteurs Toyota KD, une SCV neuve supprime le grippage.
+ p Si la pression n'atteint toujours pas la consigne avec une bonne alimentation et une SCV neuve, la pompe haute pression est usée : la faire tester par un spécialiste diesel ; la remplacer si le débit est faible.
+ p Après réparation, effacer les codes et, si nécessaire, faire la procédure d'apprentissage pompe/SCV à la valise.
+ v La pression rail « réelle » suit la « consigne » au ralenti et en accélération ; pas de mode dégradé lors d'un essai pied au plancher.
+ x Un carburant propre et des filtres changés à temps protègent la pompe ; un seul plein de carburant sale peut abîmer une SCV.
+
+C airfilter
+ k Filtre à air neuf de la bonne taille, chiffon propre, lampe ; en cas de forte poussière, un préfiltre ou un snorkel.
+ p Ouvrir le boîtier, sortir le filtre et placer une lampe derrière : si l'on ne voit pas la lumière à travers le papier, ou s'il est gris-brun et colmaté, le remplacer.
+ p Essuyer l'intérieur du boîtier avec un chiffon humide, côté sale uniquement – ne jamais laisser tomber de saleté côté propre (vers le moteur).
+ p Contrôler le côté propre et le tuyau après le filtre : de la poussière fine à cet endroit signifie qu'elle contourne le filtre (mauvais joint, durite fendue) – voir la cause poussière non filtrée.
+ p Poser le filtre neuf en vérifiant que son bord caoutchouc fait joint sur tout le tour, et fermer toutes les agrafes.
+ p Ne pas souffler les filtres papier à l'air comprimé ni les taper fort – cela crée de petits trous qui laissent passer la poussière.
+ v Le moteur tire normalement ; moins de fumée noire sur les diesels ; si un indicateur de colmatage est monté, il est vert.
+ x Sur pistes poussiéreuses, contrôler le filtre tous les 2 500–5 000 km et le remplacer quand il est sale ; monter un indicateur de colmatage.
+
+C dusting
+ ! Un moteur qui avale de la poussière s'use vite : ne plus utiliser le véhicule tant que la fuite n'est pas trouvée si de la poussière est visible après le filtre.
+ k Lampe, durites d'admission et colliers neufs, filtre à air et joints neufs, compressiomètre, analyse d'huile si possible.
+ p Inspecter tout ce qui se trouve entre le filtre et le moteur (le « côté propre ») : durites caoutchouc fendues ou durcies, colliers desserrés, agrafes de boîtier manquantes, boîtier fissuré, et sur les moteurs turbo la durite avant le turbo.
+ p Passer un doigt propre à l'intérieur du tuyau d'admission après le filtre : de la poussière fine = de l'air non filtré entre.
+ p Remplacer les durites et colliers abîmés, poser un filtre de bonne qualité qui fait bien joint, vérifier que le clapet de vidange (languette caoutchouc) du boîtier est présent.
+ p Contrôler la roue de compresseur du turbo (s'il y en a un) : des bords d'ailettes ternes, comme sablés, confirment l'aspiration de poussière.
+ p Évaluer l'usure du moteur : test de compression sur tous les cylindres (comparer avec la valeur prescrite et entre cylindres), consommation d'huile, blow-by. Un empoussièrement sévère demande une révision moteur.
+ v Pas de poussière côté propre après 500 km ; le joint du filtre laisse une empreinte propre et régulière.
+ x Contrôler les durites côté propre à chaque changement de filtre ; utiliser un préfiltre ou un snorkel dans les travaux très poussiéreux.
+
+C boostleak
+ ! Tuyaux de turbo chauds : laisser refroidir le moteur. Ne jamais faire tourner le moteur avec la durite d'admission débranchée.
+ k Testeur de fuite de suralimentation (bouchon avec raccord d'air, ou bouchon fait maison), air comprimé à environ 1–1,5 bar, eau savonneuse, durites et colliers neufs (les colliers à boulon en T tiennent mieux), valise avec lecture de la pression de suralimentation.
+ p Trouver la fuite : boucher l'admission à l'entrée du turbo avec le testeur, envoyer environ 1 bar d'air et écouter/pulvériser de l'eau savonneuse sur chaque durite, collier, l'échangeur et le collecteur d'admission – des bulles ou un sifflement montrent la fuite.
+ p Remplacer les durites fendues (le silicone ou le caoutchouc imbibé d'huile ramollit et se fend) et poser des colliers neufs ; dégraisser les embouts pour que les durites ne glissent pas.
+ p Contrôler l'échangeur (intercooler) à la recherche de fissures, surtout aux boîtes d'extrémité.
+ p Chercher pourquoi les durites étaient grasses : un peu de brouillard d'huile est normal ; des flaques d'huile signifient des joints de turbo usés ou un blow-by (gaz de carter) excessif – les contrôler.
+ v La pression tient au test d'étanchéité ; la valise montre que la suralimentation atteint la valeur prescrite en charge ; pas de sifflement, de fumée noire ni de perte de puissance.
+ x Contrôler durites et colliers de suralimentation à chaque entretien, surtout après qu'une durite a été démontée.
+
+C turbo
+ ! Un turbo tourne à plus de 100 000 tr/min : ne jamais faire tourner le moteur sans le tuyau d'admission, ni toucher la roue de compresseur moteur tournant. Le carter est très chaud.
+ k Lampe, comparateur (facultatif), valise, turbo neuf ou en échange standard, joints neufs, tuyau d'alimentation d'huile neuf, huile et filtre neufs, filtre à air neuf.
+ p Moteur arrêté et froid, déposer le tuyau d'admission et examiner la roue de compresseur : pas d'ailettes abîmées, pas de traces de frottement dans le carter ; un léger jeu latéral est normal, mais la roue ne doit jamais toucher le carter.
+ p Grippage du VGT (turbo à géométrie variable) : vérifier que la tige de l'actionneur fait toute sa course (test à la valise ou pompe à vide) ; nettoyer la calamine des ailettes, ou remplacer l'actionneur/le turbo.
+ p Avant de poser un turbo neuf, trouver la cause – sinon le neuf lâche aussi : manque d'huile (tuyau d'alimentation bouché ou plié, niveau bas), huile sale, entrée de poussière (voir cette cause), corps étranger ou température d'échappement trop élevée.
+ p Poser un tuyau d'alimentation d'huile neuf et nettoyer le tuyau de retour ; amorcer le turbo en remplissant l'entrée d'huile avec de l'huile moteur propre avant de brancher.
+ p Changer huile et filtre moteur, poser un filtre à air neuf, lancer le moteur 10 secondes sans le démarrer (injection coupée) pour faire monter la pression d'huile, puis démarrer et laisser tourner au ralenti plusieurs minutes.
+ v La suralimentation atteint la valeur prescrite, pas de sifflement ni de bruit de sirène, pas de fumée bleue, pas d'huile dans l'admission après un essai routier.
+ x Laisser tourner le moteur au ralenti 1–2 minutes avant de couper après une conduite soutenue ; vidanger à temps avec la bonne huile.
+
+C egr
+ ! Laisser refroidir le moteur ; le solvant de nettoyage est inflammable.
+ k Valise (test de l'actionneur EGR), joints neufs, nettoyant calamine, grattoir et brosses, éventuellement une vanne EGR neuve.
+ p Lire les codes (famille P0400–P0409). Utiliser le test d'actionneur de la valise : commander l'ouverture et la fermeture de la vanne EGR et vérifier que la valeur de position suit ; une vanne qui grippe est en retard ou ne bouge pas.
+ p Déposer la vanne EGR et l'examiner : forte calamine noire sur le clapet et le siège.
+ p Nettoyer au nettoyant calamine et au grattoir sans abîmer le siège ni le capteur de position. Remplacer si l'axe est usé ou si le moteur électrique est défectueux.
+ p Examiner le collecteur d'admission : si l'entrée est à moitié bouchée par la calamine, le déposer et le nettoyer.
+ p Supprimer les causes de la calamine : injecteurs usés, blow-by, trajets courts à faible charge.
+ v Les codes ne reviennent pas ; la position EGR suit la commande ; ralenti régulier et puissance normale.
+ x Faire régulièrement de longs trajets à vitesse d'autoroute ; de bons injecteurs limitent la calamine.
+
+C dpf
+ ! Le FAP (filtre à particules diesel) et l'échappement atteignent 600 °C pendant la régénération : se garer loin de l'herbe sèche et ne pas toucher l'échappement.
+ k Valise avec fonctions FAP (charge en suie, pression différentielle, régénération forcée), huile moteur pauvre en cendres de la norme prescrite.
+ p Lire les codes et les données en direct : charge en suie (en grammes ou en pourcentage), pression différentielle aux bornes du FAP. Chercher d'abord pourquoi il s'est colmaté : défauts EGR, injecteurs, mauvaise huile (riche en cendres), nombreux trajets courts.
+ p Si la charge en suie est moyenne : rouler 20–30 minutes à 2 500–3 000 tr/min stables (autoroute) pour qu'il se régénère (brûle la suie).
+ p Si elle reste élevée : lancer une régénération forcée à la valise (moteur au ralenti ou au régime prescrit, rester près du véhicule, 20–40 minutes).
+ p Si le FAP est plein de cendres (elles ne brûlent pas – elles viennent des additifs de l'huile), il doit être nettoyé par un spécialiste ou remplacé. Après remplacement, réinitialiser les valeurs du FAP à la valise.
+ p Contrôler le capteur de pression et ses tuyaux : un tuyau fendu provoque de fausses alertes « FAP plein ».
+ v La charge en suie et la pression différentielle redescendent à des valeurs normales ; le voyant s'éteint ; puissance normale.
+ x Utiliser une huile low-SAPS de la norme prescrite (p. ex. ACEA C3) ; éviter les seuls trajets courts ; réparer tôt les défauts moteur.
+
+C adblue
+ ! L'AdBlue est légèrement corrosif : rincer les éclaboussures à l'eau ; il cristallise en croûte blanche qui bouche les injecteurs.
+ k AdBlue conforme ISO 22241 en bidon scellé, valise avec fonctions SCR (réduction catalytique sélective), réfractomètre pour la qualité de l'AdBlue, doseur neuf si nécessaire.
+ p Contrôler la qualité de l'AdBlue au réfractomètre : environ 32,5 % d'urée. Un liquide contaminé ou dilué (eau, gasoil) doit être vidangé ; rincer le réservoir.
+ p Lire les codes (capteurs NOx, doseur, pression de pompe, réchauffeur). Faire le test de quantité de dosage à la valise : doser dans un verre gradué et comparer avec la quantité prescrite.
+ p Déposer le doseur (injecteur dans l'échappement) et nettoyer les dépôts de cristaux blancs à l'eau tiède ; le remplacer s'il ne pulvérise pas correctement.
+ p Remplacer les capteurs NOx défectueux ou le module pompe/filtre selon le défaut trouvé ; sur les camions, remplacer le filtre de pompe AdBlue à l'intervalle prescrit.
+ p Effacer les codes ; certains véhicules demandent une réinitialisation/adaptation après réparation.
+ v Pas d'alerte SCR, pas de réduction de puissance, test de dosage dans les valeurs prescrites.
+ x N'utiliser que de l'AdBlue frais en bidon scellé ; ne jamais ajouter d'eau ni de gasoil ; garder le bouchon de remplissage propre.
+
+C vacuumleak
+ ! N'utiliser que de petites quantités de nettoyant carburateur ou de propane près d'un moteur en marche, loin de l'échappement chaud et des étincelles.
+ k Valise avec corrections de richesse, machine à fumée (le mieux) ou pulvérisateur d'eau savonneuse, durites, joints et colliers neufs.
+ p Lire les corrections de richesse au ralenti moteur chaud : STFT + LTFT (corrections court terme et long terme – ce que le calculateur ajoute ou retire comme carburant) au-dessus d'environ +10 % au ralenti, qui baissent à 2 500 tr/min, indiquent une prise d'air.
+ p Trouver la fuite : injecter de la fumée dans l'admission avec la machine et regarder où elle sort. Sans machine : écouter un sifflement, pulvériser de l'eau savonneuse sur les jonctions moteur tournant.
+ p Points fréquents : durites de dépression fendues, clapet et tuyau PCV (réaspiration des gaz de carter), tuyau du servofrein, joint de collecteur d'admission, joint de boîtier papillon, joint du tube de jauge, joint du bouchon de remplissage d'huile.
+ p Remplacer la pièce qui fuit, effacer codes et adaptations, et laisser le calculateur réapprendre (rouler 15–20 minutes).
+ v Corrections de richesse revenues à environ ±5 % au ralenti et à 2 500 tr/min ; ralenti régulier ; les codes P0171/P0174 ne reviennent pas.
+ x Remplacer les vieilles durites de dépression quand elles deviennent dures et craquelées.
+
+C maf
+ ! Ne jamais toucher le fil ou le film de mesure à l'intérieur du débitmètre d'air (MAF) – il se casse ou est contaminé par le gras de la peau.
+ k Nettoyant spécial débitmètre (pas de nettoyant carburateur), valise avec données en direct, multimètre.
+ p Lire le débit d'air en données en direct au ralenti moteur chaud et le comparer avec la valeur du manuel (en général environ 2–7 grammes/seconde au ralenti pour les moteurs de 1,5–3,0 litres). Puis accélérer : la valeur doit monter régulièrement, sans décrochage.
+ p Déposer le capteur et pulvériser le nettoyant sur l'élément de mesure à environ 10 cm ; le laisser sécher complètement (10 minutes). Ne pas l'essuyer ni souffler dessus.
+ p Contrôler le filtre à air et la durite après le capteur : de l'air non mesuré qui entre après le débitmètre fausse les valeurs (voir prise d'air).
+ p Si les valeurs restent fausses, contrôler connecteur et câblage (tension d'alimentation, masse) ; remplacer le capteur si nécessaire.
+ v Débit d'air dans les valeurs prescrites et montant régulièrement ; corrections de richesse à ±5 % ; pas d'hésitation.
+ x Utiliser de bons filtres à air, jamais de filtres trop huilés qui déposent de l'huile sur le débitmètre.
+
+C throttle
+ ! Couper le contact avant de mettre les doigts dans un papillon électronique – il peut se refermer brusquement. Débrancher la batterie si le manuel le demande.
+ k Nettoyant boîtier papillon, chiffon non pelucheux, pinceau souple, joint neuf en cas de dépose, valise pour le réapprentissage du ralenti ou l'adaptation du papillon.
+ p Déposer la durite d'admission du boîtier papillon. Contact coupé, ouvrir le volet à la main (papillon mécanique) ou demander à un aide d'appuyer sur l'accélérateur contact mis (papillon électronique, certains modèles) et regarder l'anneau de calamine noire autour du volet.
+ p Pulvériser le nettoyant sur un chiffon et essuyer le corps et les bords du volet jusqu'à ce qu'ils soient propres ; ne pas pulvériser dans le moteur électrique ni le capteur.
+ p Sur les papillons à câble avec vanne de ralenti (IACV), déposer et nettoyer aussi les passages de la vanne.
+ p Remonter, puis faire le réapprentissage du ralenti / l'adaptation du papillon (valise ou procédure contact/ralenti du manuel) ; sinon le ralenti peut être trop haut ou instable.
+ v Ralenti stable au régime prescrit (souvent 650–850 tr/min moteur chaud) avec et sans climatisation ; ne cale pas à l'arrêt.
+ x Nettoyer tous les 40 000–60 000 km, surtout sur les véhicules qui tournent beaucoup au ralenti.
+
+C coil
+ ! L'allumage produit plus de 20 000 V : ne pas toucher bobines ni fils moteur tournant. Laisser refroidir le moteur avant de déposer les bougies d'une culasse en aluminium.
+ k Douille à bougies, clé dynamométrique, jeu de cales ou outil d'écartement, bougies neuves correctes (type et indice thermique du manuel), bobine(s) neuve(s) si défectueuse(s), graisse diélectrique, testeur d'étincelle.
+ p Trouver le cylindre qui a des ratés : compteurs de ratés à la valise ou codes P0301–P0306 (le dernier chiffre est le numéro du cylindre).
+ p Échanger la bobine du cylindre fautif avec celle d'un cylindre voisin. Si le raté suit la bobine, elle est défectueuse. Sinon, échanger les bougies de la même façon.
+ p Examiner la bougie : isolant blanc fissuré, mouillée de carburant, ou forts dépôts. Contrôler l'écartement des électrodes au jeu de cales (p. ex. 0,8–1,1 mm, voir le manuel) – ne pas régler les bougies iridium/platine ; les remplacer.
+ p Poser les bougies neuves : visser à la main, puis serrer au couple prescrit (souvent 15–25 Nm pour les culasses aluminium). Mettre un peu de graisse diélectrique dans le capuchon de la bobine.
+ p Si le raté reste sur un cylindre avec bobine et bougie bonnes : contrôler l'injecteur et la compression (voir ces causes).
+ v Aucun raté ni code après 20 minutes de route avec accélérations en charge ; ralenti régulier.
+ x Remplacer les bougies à l'intervalle prescrit (souvent 20 000–100 000 km selon le type) ; remplacer les capuchons de bobine fissurés.
+
+C crank-sensor
+ k Valise (signal de régime au démarreur), multimètre, capteur et joint torique neufs, nettoyant contacts.
+ p Lire les codes (p. ex. P0335 vilebrequin, P0340 arbre à cames). Vérifier si le compte-tours ou la valise affiche un régime au démarreur – pas de régime = pas de signal du capteur vilebrequin (le moteur ne démarre pas).
+ p Examiner le connecteur et le câblage (huile, corrosion, frottement). Mesurer le capteur : les types inductifs (2 fils) font en général 200–1 000 ohms ; les types à effet Hall (3 fils) ont besoin d'une alimentation 5 V ou 12 V et d'une masse – contrôler les deux.
+ p Déposer le capteur et examiner l'extrémité (limaille, dégâts) ; contrôler par l'orifice que la cible (couronne dentée) n'a pas de dents cassées.
+ p Poser le capteur neuf avec un joint torique neuf, le bon entrefer s'il est réglable, et serrer la vis au couple prescrit.
+ v Le moteur démarre aussitôt ; signal de régime stable au démarreur ; les codes ne reviennent pas moteur chaud (ces capteurs lâchent souvent seulement à chaud).
+ x Réparer les fuites d'huile qui imbibent le capteur et le câblage.
+
+C ect
+ ! Ne jamais ouvrir le bouchon du radiateur moteur chaud – le liquide bouillant jaillit.
+ k Multimètre, thermomètre, valise, sonde et joint neufs, liquide de refroidissement du bon type.
+ p Comparer la température ECT (température du liquide moteur) lue à la valise avec la température réelle (thermomètre infrarouge sur le boîtier de thermostat). Moteur froid : elle doit correspondre à la température extérieure à quelques degrés près.
+ p Mesurer la résistance à deux températures et comparer avec le tableau du manuel – en général plusieurs kilo-ohms à froid et quelques centaines d'ohms à chaud. Hors valeurs = sonde défectueuse.
+ p Moteur froid, faire tomber la pression, débrancher, dévisser et poser rapidement la sonde neuve avec son joint (la tenir prête pour perdre peu de liquide).
+ p Faire l'appoint et purger le circuit de refroidissement (voir poche d'air).
+ v La température à la valise monte régulièrement jusqu'à la température de fonctionnement (environ 85–95 °C) et correspond à l'indicateur ; démarrages à froid et enclenchement du ventilateur normaux.
+ x Utiliser le bon liquide : la corrosion attaque les sondes.
+
+C o2
+ ! L'échappement est chaud : travailler moteur froid ; les sondes lambda sont serrées – utiliser une douille fendue spéciale.
+ k Douille de sonde lambda, pâte anti-grippage (souvent déjà appliquée sur les sondes neuves), valise, sonde neuve du bon type, multimètre.
+ p Lire les codes (P0130–P0167). En données en direct, la sonde amont (avant) à bande étroite doit basculer rapidement entre environ 0,1 et 0,9 V au ralenti chaud et à 2 500 tr/min. Un signal lent ou plat = sonde usée.
+ p Rechercher les fuites d'échappement avant la sonde (elles laissent entrer de l'air et faussent la lecture vers « pauvre ») – les réparer d'abord.
+ p Codes de circuit de chauffage : mesurer la résistance du chauffage (souvent 2–15 ohms) et le fusible ; remplacer la sonde si circuit ouvert.
+ p Poser la sonde neuve avec de l'anti-grippage sur le filetage uniquement (pas sur l'extrémité), serrer au couple prescrit, éloigner le fil de l'échappement.
+ v Le signal bascule rapidement ; corrections de richesse à ±5 % ; les codes ne reviennent pas.
+ x Réparer tôt ratés et consommation d'huile – ils empoisonnent la sonde.
+
+C catalyst
+ ! Un catalyseur bouché fait rougir l'échappement : ne pas se garer sur de l'herbe sèche.
+ k Manomètre de contre-pression d'échappement (vissé dans le trou de la sonde lambda) ou dépressiomètre, thermomètre infrarouge, catalyseur neuf et joints.
+ p Confirmer le bouchage : la contre-pression à 2 500 tr/min doit rester sous environ 0,2 bar (3 psi). Ou mesurer la dépression du collecteur : elle baisse lentement à 2 500 tr/min constants quand l'échappement est bouché.
+ p Code d'efficacité (P0420) : comparer les signaux des sondes amont et aval ; la sonde aval doit être presque stable. Un signal aval qui bascule comme l'amont = le catalyseur ne fonctionne plus.
+ p Trouver la cause avant de remplacer : ratés (le carburant imbrûlé le surchauffe), consommation d'huile, fuite de liquide de refroidissement dans les cylindres, mauvais carburant.
+ p Remplacer le catalyseur par une pièce homologuée avec des joints neufs ; ne pas simplement le supprimer (interdit dans beaucoup de pays, et le moteur peut mal tourner).
+ v Puissance normale, pas de cliquetis, contre-pression dans les limites, le code P0420 ne revient pas après un cycle de conduite complet.
+ x Réparer immédiatement les ratés ; ne jamais démarrer en poussant une voiture essence à catalyseur.
+
+C knockfuel
+ k Carburant correct (indice d'octane sur la trappe ou dans le manuel), valise (correction de cliquetis et données d'avance), lampe stroboscopique sur les anciens moteurs, nettoyant calamine.
+ p Utiliser le carburant de l'indice d'octane prescrit (RON – indice d'octane recherche – p. ex. 91 ou 95). Vidanger le mauvais carburant si le cliquetis a commencé après un plein particulier.
+ p Lire le code du capteur de cliquetis et les données en direct : beaucoup de « retrait d'avance » signifie que le calculateur lutte contre le cliquetis. Contrôler le câblage du capteur et son couple de serrage (il doit être bien serré pour « entendre » le cliquetis).
+ p Anciens moteurs : contrôler l'avance à l'allumage à la lampe stroboscopique selon le manuel (p. ex. 10° avant PMH – point mort haut – au ralenti) et la régler.
+ p Éliminer la calamine (elle augmente la compression et crée des points chauds) : nettoyage de l'admission, ou microbillage à la coque de noix par un spécialiste sur les moteurs à injection directe.
+ p Vérifier que le moteur ne tourne pas trop chaud ou trop pauvre (refroidissement, prises d'air).
+ v Pas de cliquetis en accélérant fort en côte sur un rapport élevé ; pas de code de cliquetis.
+ x Acheter le carburant dans des stations fiables et utiliser l'indice d'octane prescrit.

@@ -181,3 +181,203 @@ C machinenostart
  p Luftansaugung prüfen: durch Staub verstopfter Filter oder zusammengedrücktes Ansaugrohr.
  v Der Motor springt innerhalb weniger Sekunden an, keine aktiven Codes, und alle Verriegelungen funktionieren (er startet nicht mit eingelegtem Gang oder gelöster Hydrauliksperre).
  x Beide Batterien sauber und geladen halten, Kraftstofffilter täglich entwässern, Codes notieren, bevor sie gelöscht werden.
+
+# ---------- EINSPRITZUNG, LUFT, ABGAS, SENSOREN ----------
+C injectorwear
+ ! Common-Rail-Kraftstoff steht unter bis zu 2 000 bar: ein Strahl kann durch die Haut dringen. Nie eine Hochdruckleitung bei laufendem Motor lösen; nach dem Abstellen mindestens 30 Sekunden warten.
+ k Diagnosegerät mit Live-Daten und Injektor-Codierfunktion, Rücklaufmengen-Messsatz (Messröhrchen oder Messflaschen), neue Kupferdichtscheiben und Leckölleitungsdichtungen, Drehmomentschlüssel; für die Reparatur ein Dieselspezialist mit Prüfstand.
+ p Codes und Live-Daten lesen. Bei Common Rail die „Mengenkorrektur“- oder „Laufruhe“-Werte der Injektoren im warmen Leerlauf ansehen: etwa ±3 mm³ ist normal; ein Injektor weit außerhalb (oft über ±4–5 mm³) ist verdächtig.
+ p Rücklaufmengentest: Leckölleitungen abziehen, an jeden Injektor ein Messröhrchen anschließen, 1–2 Minuten im Leerlauf laufen lassen. Ein guter Satz liefert ähnliche Mengen; ein Injektor mit etwa doppelt so viel Rücklauf wie die anderen oder mehr ist innen undicht.
+ p Ältere mechanische Einspritzdüsen (Motoren mit Pumpe und Düsenhalter): vom Spezialisten abdrücken lassen – Öffnungsdruck (oft etwa 150–220 bar, siehe Handbuch), sauberes Strahlbild, kein Nachtropfen.
+ p Defekte Injektoren ausbauen: zuerst die Umgebung reinigen, damit kein Schmutz in den Zylinder fällt. Neue Dichtscheiben einsetzen. Spannpratzenschrauben mit vorgeschriebenem Drehmoment anziehen.
+ p Bei einem Dieselspezialisten instand setzen lassen oder ersetzen. Bei Common Rail den Code des neuen Injektors (auf dem Gehäuse aufgedruckt, „QR“-/„IMA“-Code) mit dem Diagnosegerät ins Steuergerät eingeben – ohne Codierung läuft der Motor unrund und raucht.
+ p Ursache finden: Wasser oder Schmutz im Kraftstoff (Wasserabscheider und Filter prüfen) – sonst fallen auch neue Injektoren wieder aus.
+ v Ruhiger Leerlauf, Injektorkorrekturen wieder in den Grenzen, kein schwarzer Rauch beim Beschleunigen, kein Nageln; gleichmäßige Rücklaufmengen.
+ x Kraftstofffilter rechtzeitig wechseln, Wasserabscheider wöchentlich entleeren, an zuverlässigen Tankstellen tanken.
+
+C injwasher
+ ! Bei kaltem Motor arbeiten; Common-Rail-Leitungen erst mindestens 30 Sekunden nach dem Abstellen öffnen.
+ k Neue Kupferdichtscheiben (eine pro Injektor), neue Spannpratzenschraube(n), Injektorauszieher oder Gleithammer für festsitzende Injektoren, Schachtbürste und Reibahle, Staubsauger, Drehmomentschlüssel, Hochtemperaturfett wenn vorgeschrieben.
+ p Anzeichen: „Puffen“ oder Blasgeräusch am Injektor, schwarze Rußkruste („Black Death“) um den Injektor, Abgasgeruch im Motorraum. Die Umgebung reinigen, um zu sehen, welcher Injektor undicht ist.
+ p Leckölleitungen, Hochdruckleitung und Spannpratze abbauen. Den Injektor gerade herausziehen; sitzt er fest, Rostlöser und den passenden Auszieher verwenden – nicht am Injektorkörper hebeln (er verbiegt sich).
+ p Alte Dichtscheibe entfernen (sie bleibt oft im Schacht – mit einem Haken herausholen). Losen Ruß absaugen, Schacht und Sitz im Zylinderkopf mit Bürste/Reibahle reinigen, bis der Sitz glatt ist.
+ p Eine neue Scheibe einsetzen (nur eine – zwei Scheiben ändern die Einbauhöhe und das Strahlbild), Injektor einbauen, dann die Pratze mit neuer Schraube; mit vorgeschriebenem Drehmoment anziehen, oft in zwei Stufen.
+ p Neue Hochdruckleitung einbauen oder den Kegelsitz der alten prüfen; Überwurfmuttern mit vorgeschriebenem Drehmoment anziehen, Leckölleitungsdichtungen erneuern.
+ v Kein Puffen mehr, kein neuer Ruß am Injektor nach 100 km; keine Aussetzer, kein Rauch.
+ x Bei jedem Injektorausbau neue Dichtscheiben verwenden; Pratzenschrauben mit genau dem vorgeschriebenen Drehmoment anziehen.
+
+C scv
+ ! Hochdruckkraftstoff: System nie bei laufendem Motor öffnen; Augen vor Kraftstoffspritzern schützen.
+ k Diagnosegerät mit Live-Daten (Raildruck Soll und Ist), neuer Kraftstofffilter, SCV (Saugdrosselventil) oder Druckregelventil für den Motor; für Pumpenreparaturen ein Dieselspezialist.
+ p Codes lesen (z. B. P0087 Druck zu niedrig, P0088 zu hoch, Toyota P1229/P0627 SCV). In den Live-Daten Raildruck „Soll“ und „Ist“ im Leerlauf und bei kurzem Gasstoß vergleichen: Ist muss Soll eng folgen (auf wenige Prozent).
+ p Zuerst die billigen Ursachen ausschließen: neuer Filter, Luft im Kraftstoff (siehe diese Ursache), Niederdruckversorgung, verstopfte Tankansaugung.
+ p SCV ausbauen (an der Hochdruckpumpe angeschraubt) und sein Feinsieb prüfen: Schmutz- oder Rostpartikel = Verunreinigung. SCV reinigen oder ersetzen; bei vielen Toyota-KD-Motoren behebt ein neues SCV das Hängen.
+ p Erreicht der Druck mit guter Versorgung und neuem SCV den Sollwert immer noch nicht, ist die Hochdruckpumpe verschlissen: vom Dieselspezialisten prüfen lassen; bei zu geringer Förderleistung ersetzen.
+ p Nach der Reparatur Codes löschen und, wenn vorgeschrieben, das Anlernverfahren für Pumpe/SCV mit dem Diagnosegerät durchführen.
+ v Raildruck „Ist“ folgt „Soll“ im Leerlauf und beim Hochdrehen; kein Notlauf bei einer Probefahrt mit Vollgas.
+ x Sauberer Kraftstoff und rechtzeitig gewechselte Filter schützen die Pumpe; eine Tankfüllung schmutziger Kraftstoff kann ein SCV beschädigen.
+
+C airfilter
+ k Neuer Luftfilter in der richtigen Größe, sauberes Tuch, Taschenlampe; bei viel Staub ein Vorabscheider oder Schnorchel.
+ p Luftfilterkasten öffnen, Filter herausnehmen und eine Lampe dahinter halten: ist kein Licht durch das Papier zu sehen oder ist er grau-braun und zugesetzt, ersetzen.
+ p Das Innere des Kastens nur von der Schmutzseite mit einem feuchten Tuch auswischen – nie Schmutz auf die Reinseite (zum Motor hin) fallen lassen.
+ p Reinseite und Rohr nach dem Filter prüfen: feiner Staub dort bedeutet, dass Staub am Filter vorbeikommt (schlechte Dichtung, rissiger Schlauch) – siehe Ursache ungefilterter Staub.
+ p Neuen Filter einsetzen, dabei prüfen, dass der Gummirand rundum dichtet, und alle Klammern schließen.
+ p Papierfilter nicht mit Druckluft ausblasen oder kräftig ausklopfen – das erzeugt winzige Löcher, durch die Staub kommt.
+ v Der Motor zieht normal; beim Diesel weniger schwarzer Rauch; ist eine Wartungsanzeige verbaut, zeigt sie grün.
+ x Auf staubigen Straßen den Filter alle 2 500–5 000 km prüfen und bei Verschmutzung ersetzen; eine Wartungsanzeige einbauen.
+
+C dusting
+ ! Ein Motor, der Staub ansaugt, verschleißt schnell: das Fahrzeug nicht mehr benutzen, bis das Leck gefunden ist, wenn nach dem Filter Staub sichtbar ist.
+ k Taschenlampe, neue Ansaugschläuche und Schellen, neuer Luftfilter und Dichtungen, Kompressionsprüfer, Ölanalyse wenn möglich.
+ p Alles zwischen Filter und Motor (die „Reinseite“) prüfen: rissige oder spröde Gummischläuche, lockere Schellen, fehlende Kastenklammern, gerissener Filterkasten, und bei Turbomotoren der Schlauch vor dem Turbo.
+ p Mit einem sauberen Finger innen über das Ansaugrohr nach dem Filter wischen: feiner Staub = ungefilterte Luft tritt ein.
+ p Beschädigte Schläuche und Schellen ersetzen, einen gut dichtenden Filter guter Qualität einsetzen, prüfen, dass das Staubaustragsventil (Gummilippe) am Kasten vorhanden ist.
+ p Das Verdichterrad des Turbos (falls vorhanden) prüfen: matte, wie sandgestrahlte Schaufelkanten bestätigen Staubansaugung.
+ p Motorverschleiß beurteilen: Kompressionsprüfung an allen Zylindern (mit Sollwert und untereinander vergleichen), Ölverbrauch, Blow-by. Starke Verstaubung erfordert eine Motorüberholung.
+ v Nach 500 km kein Staub auf der Reinseite; die Filterdichtung zeigt einen sauberen, gleichmäßigen Abdruck.
+ x Schläuche der Reinseite bei jedem Filterwechsel prüfen; bei sehr staubigen Einsätzen Vorabscheider oder Schnorchel verwenden.
+
+C boostleak
+ ! Heiße Turboleitungen: den Motor abkühlen lassen. Den Motor nie mit abgezogenem Ansaugschlauch laufen lassen.
+ k Ladedruck-Lecktester (Kappe mit Luftanschluss oder selbstgebauter Stopfen), Druckluft mit etwa 1–1,5 bar, Seifenwasser, neue Schläuche und Schellen (T-Bolzen-Schellen halten besser), Diagnosegerät mit Ladedruckanzeige.
+ p Leck finden: Ansaugung am Turboeingang mit dem Tester verschließen, etwa 1 bar Luft einleiten und an jedem Schlauch, jeder Schelle, am Ladeluftkühler und am Ansaugkrümmer horchen/Seifenwasser aufsprühen – Blasen oder Zischen zeigen das Leck.
+ p Rissige Schläuche ersetzen (ölgetränktes Silikon oder Gummi wird weich und reißt) und neue Schellen montieren; Rohrenden entölen, damit die Schläuche nicht abrutschen.
+ p Den Ladeluftkühler auf Risse prüfen, besonders an den Wasserkästen.
+ p Herausfinden, warum die Schläuche ölig waren: etwas Ölnebel ist normal; Ölpfützen bedeuten verschlissene Turbodichtungen oder übermäßige Blow-by-Gase (Kurbelgehäusegase) – diese prüfen.
+ v Der Druck hält beim Lecktest; das Diagnosegerät zeigt unter Last den Soll-Ladedruck; kein Pfeifen, kein schwarzer Rauch, kein Leistungsverlust.
+ x Ladeluftschläuche und Schellen bei jeder Wartung prüfen, besonders nachdem ein Schlauch abgenommen war.
+
+C turbo
+ ! Ein Turbo dreht mit mehr als 100 000 1/min: den Motor nie ohne Ansaugrohr laufen lassen und das Verdichterrad bei laufendem Motor nie berühren. Das Gehäuse ist sehr heiß.
+ k Taschenlampe, Messuhr (optional), Diagnosegerät, neuer Turbo oder Austauschteil, neue Dichtungen, neue Ölzulaufleitung, neues Öl und Filter, neuer Luftfilter.
+ p Bei abgestelltem, kaltem Motor das Ansaugrohr abnehmen und das Verdichterrad prüfen: keine beschädigten Schaufeln, keine Schleifspuren im Gehäuse; etwas Radialspiel ist normal, aber das Rad darf das Gehäuse nie berühren.
+ p Klemmender VTG (Turbo mit variabler Geometrie): prüfen, ob die Stellerstange den vollen Weg macht (Stellgliedtest am Diagnosegerät oder Vakuumpumpe); Ruß von den Leitschaufeln entfernen oder Steller/Turbo ersetzen.
+ p Vor dem Einbau eines neuen Turbos die Ursache finden – sonst fällt auch der neue aus: Ölmangel (verstopfte oder geknickte Zulaufleitung, niedriger Ölstand), verschmutztes Öl, Staubeintritt (siehe diese Ursache), Fremdkörper oder zu hohe Abgastemperatur.
+ p Neue Ölzulaufleitung einbauen und die Rücklaufleitung reinigen; den Turbo vor dem Anschließen über den Öleinlass mit sauberem Motoröl füllen.
+ p Motoröl und Filter wechseln, neuen Luftfilter einsetzen, den Motor 10 Sekunden ohne Starten durchdrehen (Einspritzung unterbrochen), um Öldruck aufzubauen, dann starten und mehrere Minuten im Leerlauf laufen lassen.
+ v Ladedruck erreicht den Sollwert, kein Pfeifen oder Sirenengeräusch, kein blauer Rauch, kein Öl im Ansaugtrakt nach einer Probefahrt.
+ x Nach scharfer Fahrt den Motor 1–2 Minuten im Leerlauf laufen lassen, bevor er abgestellt wird; Öl rechtzeitig mit der richtigen Sorte wechseln.
+
+C egr
+ ! Motor abkühlen lassen; Reinigungsmittel ist brennbar.
+ k Diagnosegerät (AGR-Stellgliedtest), neue Dichtungen, Rußlöser, Schaber und Bürsten, eventuell neues AGR-Ventil.
+ p Codes lesen (Gruppe P0400–P0409). Den Stellgliedtest am Diagnosegerät nutzen: AGR-Ventil öffnen und schließen lassen und beobachten, ob der Positionswert folgt; ein klemmendes Ventil hinkt nach oder bewegt sich nicht.
+ p AGR-Ventil ausbauen und prüfen: dicker schwarzer Ruß an Ventilteller und Sitz.
+ p Mit Rußlöser und Schabern reinigen, ohne Ventilsitz oder Positionssensor zu beschädigen. Ersetzen, wenn die Welle verschlissen oder der Motor defekt ist.
+ p Ansaugkrümmer prüfen: ist der Einlass halb mit Ruß zugesetzt, ausbauen und reinigen.
+ p Ursachen des starken Rußes beheben: verschlissene Injektoren, Blow-by, Kurzstrecken mit geringer Last.
+ v Codes kommen nicht wieder; die AGR-Position folgt dem Befehl; ruhiger Leerlauf und normale Leistung.
+ x Regelmäßig längere Fahrten mit Autobahngeschwindigkeit; gute Injektoren halten den Ruß gering.
+
+C dpf
+ ! DPF (Dieselpartikelfilter) und Auspuff erreichen bei der Regeneration 600 °C: nicht über trockenem Gras parken und den Auspuff nicht berühren.
+ k Diagnosegerät mit DPF-Funktionen (Rußbeladung, Differenzdruck, Zwangsregeneration), aschearmes Motoröl der vorgeschriebenen Spezifikation.
+ p Codes und Live-Daten lesen: Rußbeladung (in Gramm oder Prozent), Differenzdruck über dem DPF. Zuerst herausfinden, warum er verstopft ist: AGR-Fehler, Injektorfehler, falsches Öl (aschereich), viele Kurzstrecken.
+ p Bei mittlerer Rußbeladung: 20–30 Minuten mit konstant 2 500–3 000 1/min fahren (Autobahn), damit er regeneriert (den Ruß verbrennt).
+ p Bleibt sie hoch: eine Zwangsregeneration mit dem Diagnosegerät durchführen (Motor im Leerlauf oder vorgegebener Drehzahl, beim Fahrzeug bleiben, 20–40 Minuten).
+ p Ist der DPF voller Asche (Asche verbrennt nicht – sie stammt aus Öladditiven), muss er von einem Spezialisten gereinigt oder ersetzt werden. Nach dem Ersatz die DPF-Werte mit dem Diagnosegerät zurücksetzen.
+ p Drucksensor und seine Schläuche prüfen: rissige Schläuche verursachen falsche „DPF voll“-Meldungen.
+ v Rußbeladung und Differenzdruck fallen auf Normalwerte; die Warnleuchte erlischt; normale Leistung.
+ x Low-SAPS-Öl der vorgeschriebenen Spezifikation verwenden (z. B. ACEA C3); nicht nur Kurzstrecken fahren; Motorfehler früh beheben.
+
+C adblue
+ ! AdBlue ist leicht ätzend: Verschüttetes mit Wasser abspülen; es kristallisiert zu weißer Kruste, die Düsen verstopft.
+ k AdBlue nach ISO 22241 aus versiegeltem Behälter, Diagnosegerät mit SCR-Funktionen (selektive katalytische Reduktion), Refraktometer zur AdBlue-Qualitätsprüfung, neues Dosierventil falls nötig.
+ p AdBlue-Qualität mit dem Refraktometer prüfen: etwa 32,5 % Harnstoff. Verunreinigte oder verdünnte Flüssigkeit (Wasser, Diesel) muss abgelassen und der Tank gespült werden.
+ p Codes lesen (NOx-Sensoren, Dosierventil, Pumpendruck, Heizung). Den Dosiermengentest mit dem Diagnosegerät durchführen: in einen Messbecher dosieren und mit der Sollmenge vergleichen.
+ p Das Dosierventil (Einspritzdüse im Auspuff) ausbauen und weiße Kristallablagerungen mit warmem Wasser entfernen; ersetzen, wenn es nicht richtig sprüht.
+ p Defekte NOx-Sensoren oder das Pumpen-/Filtermodul je nach Befund ersetzen; bei Lkw den AdBlue-Pumpenfilter im vorgeschriebenen Intervall wechseln.
+ p Codes löschen; manche Fahrzeuge brauchen nach Reparaturen ein Zurücksetzen/Anlernen.
+ v Keine SCR-Warnungen, keine Leistungsreduzierung, Dosiertest im Sollbereich.
+ x Nur frisches, versiegeltes AdBlue verwenden; nie Wasser oder Diesel zugeben; Tankdeckel sauber halten.
+
+C vacuumleak
+ ! Vergaserreiniger oder Propan nur in kleinen Mengen nahe am laufenden Motor verwenden, fern von heißem Auspuff und Funken.
+ k Diagnosegerät mit Gemischadaptionswerten, Rauchgenerator (am besten) oder Sprühflasche mit Seifenwasser, neue Schläuche, Dichtungen und Schellen.
+ p Gemischadaption im warmen Leerlauf lesen: STFT + LTFT (Kurz- und Langzeit-Kraftstoffkorrektur – wie viel Kraftstoff das Steuergerät zugibt oder wegnimmt) über etwa +10 % im Leerlauf, die bei 2 500 1/min sinken, deuten auf Falschluft.
+ p Leck finden: mit dem Rauchgenerator Rauch in die Ansaugung leiten und sehen, wo er austritt. Ohne Gerät: auf Zischen horchen, bei laufendem Motor Seifenwasser auf die Verbindungen sprühen.
+ p Häufige Stellen: rissige Unterdruckschläuche, Kurbelgehäuseentlüftungsventil (PCV) und -schlauch, Bremskraftverstärkerschlauch, Ansaugkrümmerdichtung, Drosselklappendichtung, Dichtung des Peilstabrohrs, Dichtung des Öleinfülldeckels.
+ p Das undichte Teil ersetzen, Codes und Adaptionswerte löschen und das Steuergerät neu lernen lassen (15–20 Minuten fahren).
+ v Gemischadaption wieder innerhalb von etwa ±5 % im Leerlauf und bei 2 500 1/min; ruhiger Leerlauf; P0171/P0174 kommen nicht wieder.
+ x Alte Unterdruckschläuche ersetzen, wenn sie hart und rissig werden.
+
+C maf
+ ! Den Messdraht oder -film im Luftmassenmesser (LMM) nie berühren – er bricht oder wird durch Hautfett verunreinigt.
+ k Spezieller LMM-Reiniger (kein Vergaserreiniger), Diagnosegerät mit Live-Daten, Multimeter.
+ p Den Luftmassenwert in den Live-Daten im warmen Leerlauf ablesen und mit dem Handbuchwert vergleichen (typisch etwa 2–7 Gramm/Sekunde im Leerlauf bei 1,5–3,0-Liter-Motoren). Dann hochdrehen: der Wert muss gleichmäßig ohne Einbrüche steigen.
+ p Den Sensor ausbauen und den Reiniger aus etwa 10 cm auf das Messelement sprühen; vollständig trocknen lassen (10 Minuten). Nicht abwischen oder anblasen.
+ p Luftfilter und Schlauch nach dem Sensor prüfen: nach dem LMM eintretende ungemessene Luft verfälscht die Werte (siehe Falschluft).
+ p Stimmen die Werte immer noch nicht, Stecker und Verkabelung prüfen (Versorgungsspannung, Masse); Sensor bei Bedarf ersetzen.
+ v Luftmasse im Sollbereich und gleichmäßig steigend; Gemischadaption bei ±5 %; kein Ruckeln.
+ x Gute Luftfilter verwenden, nie zu stark geölte Filter, die Öl auf dem LMM ablagern.
+
+C throttle
+ ! Vor dem Hineingreifen in eine elektronische Drosselklappe die Zündung ausschalten – sie kann zuschnappen. Batterie abklemmen, wenn das Handbuch es verlangt.
+ k Drosselklappenreiniger, fusselfreies Tuch, weicher Pinsel, neue Dichtung bei Ausbau, Diagnosegerät für Leerlauf-Neuanlernen oder Drosselklappenadaption.
+ p Ansaugschlauch von der Drosselklappe abnehmen. Bei ausgeschalteter Zündung die Klappe von Hand öffnen (mechanisch) oder einen Helfer bei eingeschalteter Zündung Gas geben lassen (elektronisch, manche Modelle) und den schwarzen Rußring um die Klappe ansehen.
+ p Reiniger auf ein Tuch sprühen und Gehäuse und Klappenränder sauber wischen; nicht in den Elektromotor oder Sensor sprühen.
+ p Bei Seilzug-Drosselklappen mit Leerlaufsteller (IACV) auch dessen Kanäle ausbauen und reinigen.
+ p Zusammenbauen, dann Leerlauf-Neuanlernen / Drosselklappenadaption durchführen (Diagnosegerät oder Zündung-/Leerlaufverfahren laut Handbuch); sonst kann der Leerlauf zu hoch oder unruhig sein.
+ v Stabiler Leerlauf mit Solldrehzahl (oft 650–850 1/min warm) mit und ohne Klimaanlage; kein Ausgehen beim Anhalten.
+ x Alle 40 000–60 000 km reinigen, besonders bei Fahrzeugen mit viel Leerlauf.
+
+C coil
+ ! Zündanlagen erzeugen über 20 000 V: Spulen und Kabel bei laufendem Motor nicht berühren. Motor abkühlen lassen, bevor Zündkerzen aus Aluminiumköpfen ausgebaut werden.
+ k Zündkerzennuss, Drehmomentschlüssel, Fühlerlehre oder Abstandslehre, richtige neue Kerzen (Typ und Wärmewert laut Handbuch), neue Zündspule(n) bei Defekt, Silikonfett, Funkenprüfer.
+ p Den Zylinder mit Aussetzern finden: Aussetzerzähler im Diagnosegerät oder Codes P0301–P0306 (die letzte Ziffer ist die Zylindernummer).
+ p Die Spule des betroffenen Zylinders mit der eines Nachbarzylinders tauschen. Wandert der Aussetzer mit der Spule, ist sie defekt. Wenn nicht, die Zündkerzen auf die gleiche Weise tauschen.
+ p Kerze prüfen: gerissener weißer Isolator, kraftstoffnass oder starke Ablagerungen. Elektrodenabstand mit der Fühlerlehre prüfen (z. B. 0,8–1,1 mm, siehe Handbuch) – Iridium-/Platinkerzen nicht nachbiegen, sondern ersetzen.
+ p Neue Kerzen einsetzen: von Hand eindrehen, dann mit vorgeschriebenem Drehmoment anziehen (bei Aluminiumköpfen oft 15–25 Nm). Etwas Silikonfett in den Spulenstecker geben.
+ p Bleibt der Aussetzer mit guter Spule und Kerze an einem Zylinder: Injektor und Kompression prüfen (siehe diese Ursachen).
+ v Keine Aussetzerzählungen oder Codes nach 20 Minuten Fahrt mit Beschleunigung unter Last; ruhiger Leerlauf.
+ x Kerzen im vorgeschriebenen Intervall wechseln (je nach Typ oft 20 000–100 000 km); rissige Spulenstecker ersetzen.
+
+C crank-sensor
+ k Diagnosegerät (Drehzahlsignal beim Anlassen), Multimeter, neuer Sensor und O-Ring, Kontaktreiniger.
+ p Codes lesen (z. B. P0335 Kurbelwelle, P0340 Nockenwelle). Prüfen, ob Drehzahlmesser oder Diagnosegerät beim Anlassen eine Drehzahl zeigen – kein Drehzahlsignal = kein Kurbelwellensensorsignal (der Motor springt nicht an).
+ p Stecker und Verkabelung auf Öl, Korrosion und Scheuerstellen prüfen. Sensor messen: induktive Sensoren (2 Adern) haben typisch 200–1 000 Ohm; Hall-Sensoren (3 Adern) brauchen 5-V- oder 12-V-Versorgung und Masse – beides prüfen.
+ p Sensor ausbauen und die Spitze auf Metallspäne und Schäden prüfen; durch die Öffnung das Geberrad (Zahnrad) auf abgebrochene Zähne prüfen.
+ p Neuen Sensor mit neuem O-Ring einbauen, richtigen Luftspalt einstellen falls einstellbar, Schraube mit vorgeschriebenem Drehmoment anziehen.
+ v Der Motor springt sofort an; stabiles Drehzahlsignal beim Anlassen; die Codes kommen bei heißem Motor nicht wieder (diese Sensoren fallen oft nur warm aus).
+ x Öllecks beheben, die Sensor und Verkabelung durchtränken.
+
+C ect
+ ! Den Kühlerdeckel nie bei heißem Motor öffnen – kochendes Kühlmittel spritzt heraus.
+ k Multimeter, Thermometer, Diagnosegerät, neuer Sensor und Dichtung, Kühlmittel des richtigen Typs.
+ p Die ECT-Temperatur (Motorkühlmitteltemperatur) im Diagnosegerät mit der tatsächlichen Temperatur vergleichen (Infrarotthermometer am Thermostatgehäuse). Kalter Motor: sie muss bis auf wenige Grad der Außentemperatur entsprechen.
+ p Widerstand bei zwei Temperaturen messen und mit der Tabelle im Handbuch vergleichen – typisch mehrere Kiloohm kalt und einige hundert Ohm warm. Außerhalb = Sensor defekt.
+ p Bei kaltem Motor den Druck ablassen, Stecker abziehen, Sensor herausdrehen und den neuen mit Dichtung schnell einsetzen (bereithalten, damit wenig Kühlmittel verloren geht).
+ p Kühlmittel nachfüllen und das Kühlsystem entlüften (siehe Luftblase).
+ v Die Temperatur im Diagnosegerät steigt gleichmäßig auf Betriebstemperatur (etwa 85–95 °C) und stimmt mit der Anzeige überein; Kaltstarts und Lüfterzuschaltung normal.
+ x Das richtige Kühlmittel verwenden: Korrosion greift Sensoren an.
+
+C o2
+ ! Der Auspuff ist heiß: bei kaltem Motor arbeiten; Lambdasonden sitzen fest – eine geschlitzte Sondennuss verwenden.
+ k Lambdasonden-Nuss, Montagepaste (bei neuen Sonden oft schon aufgetragen), Diagnosegerät, neue Sonde des richtigen Typs, Multimeter.
+ p Codes lesen (P0130–P0167). In den Live-Daten muss die vordere Sprungsonde im warmen Leerlauf und bei 2 500 1/min schnell zwischen etwa 0,1 und 0,9 V wechseln. Ein langsames oder flaches Signal = verschlissene Sonde.
+ p Auf Abgaslecks vor der Sonde prüfen (sie lassen Luft ein und täuschen ein mageres Gemisch vor) – diese zuerst reparieren.
+ p Codes für den Heizkreis: Heizwiderstand (oft 2–15 Ohm) und Sicherung messen; bei Unterbrechung Sonde ersetzen.
+ p Neue Sonde mit Montagepaste nur auf dem Gewinde (nicht auf der Spitze) einbauen, mit vorgeschriebenem Drehmoment anziehen, Kabel vom Auspuff fernhalten.
+ v Das Signal wechselt schnell; Gemischadaption bei ±5 %; die Codes kommen nicht wieder.
+ x Aussetzer und Ölverbrennung früh beheben – sie vergiften die Sonde.
+
+C catalyst
+ ! Ein verstopfter Katalysator bringt den Auspuff zum Glühen: nicht über trockenem Gras parken.
+ k Abgasgegendruckmesser (in die Lambdasondenbohrung geschraubt) oder Unterdruckmesser, Infrarotthermometer, neuer Katalysator und Dichtungen.
+ p Verstopfung bestätigen: der Gegendruck bei 2 500 1/min muss unter etwa 0,2 bar (3 psi) bleiben. Oder Saugrohrunterdruck messen: er fällt bei konstant 2 500 1/min langsam, wenn der Auspuff verstopft ist.
+ p Wirkungsgradcode (P0420): Signale der vorderen und hinteren Lambdasonde vergleichen; die hintere sollte fast konstant sein. Wechselt die hintere wie die vordere = der Katalysator wirkt nicht mehr.
+ p Vor dem Ersatz die Ursache finden: Aussetzer (unverbrannter Kraftstoff überhitzt ihn), Ölverbrennung, Kühlmittel in den Zylindern, falscher Kraftstoff.
+ p Den Katalysator durch ein zugelassenes Teil mit neuen Dichtungen ersetzen; nicht einfach entfernen (in vielen Ländern verboten, und der Motor läuft eventuell schlecht).
+ v Normale Leistung, kein Klappern, Gegendruck in den Grenzen, P0420 kommt nach einem vollständigen Fahrzyklus nicht wieder.
+ x Aussetzer sofort beheben; einen Benziner mit Katalysator nie anschleppen.
+
+C knockfuel
+ k Richtiger Kraftstoff (Oktanzahl auf der Tankklappe oder im Handbuch), Diagnosegerät (Klopfregelung und Zündzeitpunktdaten), Stroboskoplampe bei älteren Motoren, Rußlöser.
+ p Kraftstoff mit der vorgeschriebenen Oktanzahl verwenden (ROZ – Research-Oktanzahl – z. B. 91 oder 95). Schlechten Kraftstoff ablassen, wenn das Klingeln nach einer bestimmten Tankfüllung begann.
+ p Code des Klopfsensors und Live-Daten lesen: viel „Zündwinkelrücknahme“ bedeutet, dass das Steuergerät gegen Klopfen ankämpft. Verkabelung und Anzugsdrehmoment des Klopfsensors prüfen (er muss fest sitzen, um Klopfen zu „hören“).
+ p Ältere Motoren: Zündzeitpunkt mit der Stroboskoplampe laut Handbuch prüfen (z. B. 10° vor OT – oberer Totpunkt – im Leerlauf) und einstellen.
+ p Ölkohleablagerungen entfernen (sie erhöhen die Verdichtung und bilden Glühstellen): Ansaugreinigung oder bei Direkteinspritzern Walnussstrahlen durch einen Spezialisten.
+ p Prüfen, dass der Motor nicht zu heiß oder zu mager läuft (Kühlsystem, Falschluft).
+ v Kein Klingeln beim kräftigen Beschleunigen bergauf im hohen Gang; keine Klopfcodes.
+ x An zuverlässigen Tankstellen tanken und die vorgeschriebene Oktanzahl verwenden.
