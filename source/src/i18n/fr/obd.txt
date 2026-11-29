@@ -1,0 +1,63 @@
+P0011|Calage de l'arbre à cames d'admission trop en avance (rangée 1)|Huile basse/sale, électrovanne VVT, déphaseur VVT, chaîne de distribution allongée
+P0012|Calage de l'arbre à cames d'admission trop en retard (rangée 1)|État de l'huile, filtre d'électrovanne bouché, déphaseur VVT
+P0014|Calage de l'arbre à cames d'échappement trop en avance (rangée 1)|État de l'huile, électrovanne échappement, chaîne
+P0016|Corrélation vilebrequin/arbre à cames (rangée 1)|Chaîne/courroie de distribution sautée ou allongée, capteur, cible
+P0087|Pression rail/carburant trop basse|Filtre colmaté, air dans le gasoil, pompe de gavage/HP faible, SCV, fuite de retour d'injecteur
+P0088|Pression rail/carburant trop haute|Régulateur de pression/SCV bloqué, capteur
+P0093|Grosse fuite détectée dans le circuit de carburant|Fuite haute pression extérieure, fuite de retour d'injecteur, limiteur de pression
+P0100|Circuit du débitmètre d'air|Débitmètre, câblage, connecteur
+P0101|Débitmètre d'air hors plage/performance|Débitmètre sale, prise d'air après le débitmètre, filtre colmaté, fuite de suralimentation
+P0105|Circuit du capteur de pression d'admission/barométrique|Capteur MAP, durite, câblage
+P0110|Circuit de température d'air d'admission|Sonde IAT, câblage
+P0115|Circuit de température du liquide de refroidissement|Sonde ECT, câblage
+P0116|Température du liquide hors plage/performance|Thermostat, sonde ECT
+P0120|Circuit du capteur de position papillon/pédale A|Capteur TPS/APP, câblage, alimentation 5 V
+P0128|Liquide sous la température de régulation du thermostat|Thermostat bloqué ouvert, sonde ECT
+P0130|Circuit de sonde lambda (rangée 1 sonde 1)|Sonde lambda, câblage, fuite d'échappement
+P0135|Circuit de chauffage de sonde lambda (rangée 1 sonde 1)|Chauffage de sonde, fusible, câblage
+P0171|Mélange trop pauvre (rangée 1)|Prise d'air, pompe/filtre à carburant faible, débitmètre sale, fuite d'échappement avant la sonde
+P0172|Mélange trop riche (rangée 1)|Injecteur qui fuit, pression de carburant élevée, débitmètre/sonde ECT défectueux, purge EVAP bloquée
+P0190|Circuit du capteur de pression rail|Capteur, câblage, alimentation 5 V
+P0200|Circuit d'injecteur|Bobine d'injecteur, câblage, boîtier de commande/EDU
+P0201|Circuit d'injecteur cylindre 1|Injecteur 1, câblage
+P0234|Surpression de turbo|Wastegate/VGT bloqué, actionneur, capteur de suralimentation
+P0299|Suralimentation insuffisante|Fuite de suralimentation, VGT bloqué, turbo défaillant, EGR ouverte
+P0300|Ratés aléatoires/multiples|Allumage, pression de carburant, prise d'air, compression, qualité du carburant
+P0301|Ratés cylindre 1|Bobine/bougie, injecteur, compression du cylindre 1
+P0302|Ratés cylindre 2|Bobine/bougie, injecteur, compression du cylindre 2
+P0303|Ratés cylindre 3|Bobine/bougie, injecteur, compression du cylindre 3
+P0304|Ratés cylindre 4|Bobine/bougie, injecteur, compression du cylindre 4
+P0325|Circuit du capteur de cliquetis|Capteur de cliquetis, câblage
+P0335|Circuit du capteur de position vilebrequin A|Capteur CKP, câblage, cible
+P0340|Circuit du capteur de position d'arbre à cames|Capteur CMP, câblage, calage
+P0380|Circuit des bougies de préchauffage|Bougies, relais, boîtier de commande
+P0400|Défaut de débit EGR|Vanne/conduits EGR encrassés, actionneur
+P0401|Débit EGR insuffisant|Conduits/vanne EGR bouchés par la calamine
+P0402|Débit EGR excessif|Vanne EGR bloquée ouverte
+P0420|Efficacité du catalyseur sous le seuil (rangée 1)|Catalyseur usé, fuite d'échappement, sonde lambda, ratés passés
+P0440|Défaut du système EVAP|Bouchon de réservoir, électrovanne de purge, canister, durites
+P0455|Grosse fuite EVAP|Bouchon de réservoir desserré, durite, canister
+P0500|Capteur de vitesse du véhicule|Capteur VSS, signal ABS, câblage
+P0505|Système de régulation du ralenti|Papillon sale, vanne de ralenti, prise d'air
+P0562|Tension système basse|Charge, batterie, masses
+P0563|Tension système haute|Régulateur, alternateur
+P0601|Erreur de somme de contrôle mémoire du calculateur|Défaut interne du calculateur, reprogrammation
+P0606|Défaut du processeur du calculateur|Calculateur, alimentation/masse
+P0700|Défaut du système de commande de boîte|Lire les codes du calculateur de boîte
+P0705|Circuit du contacteur de position de boîte|Contacteur multifonction, réglage, câblage
+P0715|Capteur de vitesse d'entrée/turbine|Capteur, câblage
+P0741|Embrayage de pontage du convertisseur : performance/bloqué ouvert|État de l'ATF, électrovanne de pontage, convertisseur
+P0750|Électrovanne de passage A|Électrovanne, câblage, ATF
+P0770|Électrovanne de passage E|Électrovanne, câblage
+P2002|Efficacité du FAP sous le seuil|FAP abîmé/retiré, capteur
+P2463|Accumulation de suie dans le FAP|Trajets courts, régénérations ratées, injecteurs, capteurs
+P242F|Restriction du FAP – accumulation de cendres|FAP chargé de cendres, huile riche en cendres
+P2BAD|Dépassement NOx – cause inconnue|Système SCR/AdBlue, capteur NOx
+P20EE|Efficacité du catalyseur SCR sous le seuil|Qualité de l'AdBlue, doseur, catalyseur
+P1229|Toyota : système de pompe à carburant (common rail)|SCV, pompe HP, carburant contaminé, alimentation faible
+P1251|Toyota : moteur pas à pas turbo/VGT ou régulation de suralimentation|Actionneur VGT, ailettes grippées
+U0100|Perte de communication avec le calculateur moteur (ECM/PCM)|Alimentation/masse du calculateur, câblage CAN
+U0101|Perte de communication avec le calculateur de boîte (TCM)|Alimentation du TCM, câblage CAN
+U0121|Perte de communication avec le module ABS|Alimentation du module ABS, CAN
+U0155|Perte de communication avec le combiné d'instruments|Combiné, CAN
+C1241|Toyota : tension batterie basse (ABS/VSC)|Batterie, charge, connexions

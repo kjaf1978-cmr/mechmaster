@@ -37,6 +37,18 @@ All 30 diagrams are now detailed, labelled figures with numbered callouts, legen
 ## Search accuracy (v1.5.0)
 Tested on 89 realistic descriptions (English and French). The expected root cause is among the top 3 results in 89 of 89 cases and ranked first in 79 cases. Test sets and runner: `tests/` (`node tests/searchtest.js` after building).
 
+## Repair procedures (since v1.8.0)
+Every one of the 149 causes in the diagnosis database has a full "How to fix" procedure in English, French and German:
+- **Safety first** – what can hurt you or the vehicle, and what to do before starting.
+- **You need** – tools and parts.
+- **Steps** – numbered, with typical values and how to measure them (the workshop manual for the exact model wins).
+- **Check the repair** – how to confirm the fault is really gone.
+- **Prevent it coming back.**
+
+The OBD-II fault code lookup links each of its 63 codes to the matching causes and shows their tests and repair procedures directly. Code descriptions are translated into French and German.
+
+Procedures live in `source/src/content/fixes.txt` (English) and `source/src/i18n/{fr,de}/fixes.txt`. The build stops if any cause has no procedure, or if a translation has a different number of lines in any section.
+
 ## Languages (since v1.6.0, complete course since v1.7.0)
 English, French and German. The phone's language is picked automatically on first start; change it with the EN / FR / DE selector in the header (the app reloads in the new language and keeps your progress).
 

@@ -78,7 +78,7 @@ textarea{min-height:110px}
 .res{border-left:6px solid var(--line);background:var(--card);border-radius:10px;padding:14px;margin:12px 0}
 .res.u2{border-color:var(--red)}.res.u1{border-color:#e29a00}.res.u0{border-color:var(--green)}
 .res h3{margin-top:0}
-.warnbox{background:var(--redbg);border-left:4px solid var(--red);border-radius:8px;padding:8px 12px;margin:8px 0}.okbox{background:var(--greenbg);border-left:4px solid var(--green);border-radius:8px;padding:8px 12px;margin:8px 0}.warnbox ul,.okbox ul{margin:.3em 0 0;padding-left:1.2em}.fxh{font-weight:700;margin:.8em 0 .2em}
+.warnbox{background:var(--redbg);border-left:4px solid var(--red);border-radius:8px;padding:8px 12px;margin:8px 0}.okbox{background:var(--greenbg);border-left:4px solid var(--green);border-radius:8px;padding:8px 12px;margin:8px 0}.warnbox ul,.okbox ul{margin:.3em 0 0;padding-left:1.2em}.fxh{font-weight:700;margin:.8em 0 .2em}details.obdc{border-top:1px solid var(--line);margin-top:8px;padding-top:6px}details.obdc>details{margin-left:8px}
 details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}
 .cert{border:6px double var(--red);border-radius:12px;padding:26px;text-align:center;background:var(--bg)}
 .cert h2{font-size:34px}
@@ -288,6 +288,7 @@ async function topicPhotos(tid, force){
     if(out.length>=6) break; }
   PM.t[tid]=out; psave(); return out.filter(p=>!PM.hide[p.u]);
 }
+let _CM; const causeById=id=>(_CM||(_CM=Object.fromEntries(D.diag.causes.map(c=>[c.id,c]))))[id];
 function fixHTML(c,open){
   if(!c.x) return `<details ${open?'open':''}><summary>How to fix</summary><ul>${c.f.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`;
   const x=c.x, li=a=>a.map(t=>`<li>${esc(t)}</li>`).join('');
@@ -455,7 +456,7 @@ function vDiag(){
   after=()=>{ const t=$('#dtext'); t.addEventListener('input',()=>{ DX.text=t.value; clearTimeout(t._d); t._d=setTimeout(()=>{ const pos=t.selectionStart; render(); const n=$('#dtext'); n.focus(); try{n.setSelectionRange(pos,pos);}catch(e){} },450); });
     bindPicker();
     const o=$('#obd'); o.addEventListener('input',()=>{ const v=o.value.trim().toUpperCase(); const m=v.length<2?[]:D.obd.filter(x=>x.c.startsWith(v)||x.d.toUpperCase().includes(v)).slice(0,12);
-      $('#obdres').innerHTML=m.map(x=>`<div class="card flat" style="margin:8px 0"><b>${esc(x.c)}</b> – ${esc(x.d)}<br><span class="small muted">Typical causes: ${esc(x.x)}</span></div>`).join('') || (v.length>=2?'<p class="small muted">No match in the offline list. The first letter shows the system (P powertrain, C chassis, B body, U network); a second digit 1 means manufacturer-specific.</p>':''); }); };
+      $('#obdres').innerHTML=m.map(x=>`<div class="card flat" style="margin:8px 0"><b>${esc(x.c)}</b> – ${esc(x.d)}<br><span class="small muted"><span>Typical causes:</span> ${esc(x.x)}</span>${(x.k||[]).map(causeById).filter(Boolean).map(c=>`<details class="obdc"><summary><b>${esc(c.n)}</b></summary><details><summary>How to confirm (tests)</summary><ol>${c.t.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></details>${fixHTML(c,false)}</details>`).join('')}</div>`).join('') || (v.length>=2?'<p class="small muted">No match in the offline list. The first letter shows the system (P powertrain, C chassis, B body, U network); a second digit 1 means manufacturer-specific.</p>':''); }); };
   return h;
 }
 

@@ -1347,3 +1347,152 @@ C glassdamage
  p Recalibrer la caméra de pare-brise (s'il y en a une) après le remplacement.
  v Pas de fuite d'eau après arrosage ; pas de déformation dans le champ de vision ; les systèmes à caméra fonctionnent.
  x Garder ses distances derrière les camions sur les pistes en gravier ; réparer les impacts tout de suite.
+
+# ---------- CAMIONS ET FREINAGE PNEUMATIQUE ----------
+C aircompressor
+ ! Les réservoirs d'air contiennent 8–12 bar : faire tomber la pression avant d'ouvrir une conduite ou un raccord. Caler les roues – relâcher l'air peut serrer ou desserrer les freins à ressort.
+ k Manomètre de pression d'air, cartouche de dessiccateur neuve, régulateur/valve de décharge, kit de réparation de compresseur ou compresseur en échange standard, eau savonneuse.
+ p Chronométrer la montée en pression : d'environ 6 à 8 bar moteur en ralenti accéléré, cela doit prendre moins d'environ 2–3 minutes sur la plupart des camions (voir le manuel). Plus lent = compresseur faible, fuites, ou défaut du régulateur/de la valve de décharge.
+ p Contrôler la pression de coupure (régulateur ou unité électronique de traitement d'air) : le circuit doit cesser de se charger à la valeur prescrite (souvent 8–10 bar) et reprendre environ 1 bar plus bas.
+ p Purger les réservoirs : de l'huile dans l'eau = segments/clapets de compresseur usés (passage d'huile) ; beaucoup d'eau = cartouche de dessiccateur saturée.
+ p Remplacer la cartouche du dessiccateur ; remplacer le régulateur/la valve de décharge si l'enclenchement/la coupure sont faux ; réviser ou remplacer le compresseur si la montée est lente sans fuite ou si le passage d'huile est important.
+ v Temps de montée dans les valeurs, pression de coupure correcte, réservoirs secs après une semaine.
+ x Remplacer la cartouche du dessiccateur chaque année ; purger les réservoirs chaque jour s'il n'y a pas de purge automatique.
+
+C airleak
+ ! Faire tomber la pression d'air avant de débrancher des raccords ; caler les roues. Ne jamais approcher les doigts d'un raccord haute pression qui fuit.
+ k Pulvérisateur d'eau savonneuse, manomètre de pression d'air, raccords neufs, raccords instantanés, conduites nylon, pièces de valve de frein ou de vase.
+ p Monter à pleine pression, arrêter le moteur, desserrer le frein de parc (roues calées). La chute de pression doit être inférieure à environ 0,2 bar par minute (voir le manuel). Puis appuyer et maintenir la pédale de frein : chute inférieure à environ 0,3 bar par minute.
+ p Écouter les sifflements et pulvériser de l'eau savonneuse sur raccords, conduites, vases de frein, valves, têtes d'accouplement (remorque) et suspension pneumatique.
+ p Remplacer raccords et conduites qui fuient ; couper les conduites nylon d'équerre et les enfoncer à fond dans les raccords ; remplacer membranes ou valves qui fuient.
+ v Chute de pression dans les limites aux deux tests.
+ x Inspecter les conduites (frottements) à chaque entretien ; les fixer avec des agrafes.
+
+C springchamber
+ ! Ne jamais démonter un vase de frein à ressort : le ressort est extrêmement puissant et peut tuer. Remplacer l'ensemble complet. Comprimer (cager) le ressort avec la vis de desserrage avant de déposer un vase.
+ k Vis de desserrage (de cage) du vase, vase à ressort ou valve de frein de parc neuf, manomètre de pression d'air.
+ p Contrôler d'abord la pression d'air : les freins à ressort restent serrés en dessous d'environ 5–6 bar. Monter à pleine pression et réessayer.
+ p Contrôler la valve de frein de parc en cabine et la valve relais : mesurer la pression à l'orifice du vase à ressort frein de parc desserré (elle doit être égale à la pleine pression du circuit).
+ p L'air arrive au vase mais il ne se desserre pas = membrane du vase déchirée (l'air fuit par l'évent) : cager le ressort avec la vis de desserrage, remplacer le vase complet, régler la longueur de la tige de poussée, décager.
+ p Déplacement d'urgence seulement : visser les vis de desserrage pour libérer mécaniquement les freins – le véhicule n'a alors plus de frein de parc ; le caler.
+ v Les freins à ressort se serrent et se desserrent complètement avec la valve de cabine ; pas de fuite d'air aux vases.
+ x Garder les bouchons anti-poussière sur les ouvertures de cage des vases ; remplacer les vases corrodés.
+
+C slackadjust
+ ! Caler les roues ; travailler avec la pleine pression d'air et les freins à ressort desserrés (ou cagés) comme l'indique le manuel.
+ k Règle ou jauge de course de tige, clé pour le levier de réglage, leviers de réglage automatique neufs, garnitures, tambours, jauge de tambour.
+ p Mesurer la course de la tige de poussée : marquer la tige au vase freins desserrés, un aide freine à fond (environ 6 bar), mesurer le déplacement. Comparer avec la limite pour la taille du vase (p. ex. vase type 30 : souvent environ 50 mm maximum).
+ p Course trop grande : contrôler d'abord garnitures et tambours (remplacer les garnitures usées, mesurer le diamètre des tambours). Puis contrôler le levier de réglage automatique : il doit rattraper le jeu. Un levier grippé ou usé doit être remplacé – un réglage manuel ne fait que masquer le problème.
+ p Poser les leviers neufs avec le bon gabarit/angle, régler le jeu initial selon le manuel.
+ v Courses de tige dans les limites et égales sur toutes les roues ; le camion freine droit.
+ x Graisser leviers de réglage et arbres à came à chaque entretien ; contrôler les courses chaque semaine en usage intensif.
+
+C exhbrake
+ k Multimètre, manomètre de pression d'air, électrovanne neuve, vérin d'actionnement ou pièces du volet d'échappement, valise pour les ralentisseurs.
+ p Contrôler l'interrupteur et les conditions d'activation (souvent embrayage relâché, pied levé de l'accélérateur, régime moteur au-dessus d'un seuil).
+ p Frein sur échappement : activé, vérifier que l'air arrive au vérin et que le volet dans l'échappement se ferme. Un volet grippé (suie) doit être libéré et lubrifié avec de l'anti-grippage haute température, ou remplacé.
+ p Électricité : contrôler la tension à l'électrovanne à l'activation ; remplacer la vanne si la tension est présente mais que l'air ne passe pas.
+ p Ralentisseurs hydrauliques : lire les codes, contrôler le niveau d'huile du ralentisseur et son refroidisseur.
+ v Le frein sur échappement ou le ralentisseur ralentit nettement le véhicule en descente et se relâche quand on accélère.
+ x Utiliser régulièrement le frein sur échappement pour que le volet ne grippe pas.
+
+C truckcooling
+ ! Liquide chaud sous pression : ne jamais ouvrir le bouchon à chaud. Les pales de ventilateur des camions sont grandes – arrêter le moteur avant de travailler à proximité.
+ k Eau basse pression ou air comprimé, peigne à ailettes, liquide de refroidissement du bon type, visco-coupleur ou pièces d'embrayage de ventilateur, testeur de pression.
+ p Nettoyer le bloc de refroidissement : échangeur, condenseur de climatisation et radiateur sont empilés – souffler ou laver depuis le côté moteur vers l'extérieur jusqu'à ce que la lumière passe à travers chaque faisceau. Retirer insectes, herbe et poussière grasse.
+ p Contrôler l'entraînement du ventilateur : l'embrayage visqueux ou électromagnétique doit se bloquer à chaud (le ventilateur souffle fort). Tester moteur chaud et arrêté – nette résistance en tournant le ventilateur ; le remplacer s'il tourne librement ou fuit.
+ p Contrôler la buse du ventilateur et les joints entre radiateur et buse (l'air qui contourne le faisceau réduit beaucoup le refroidissement).
+ p Tester sous pression le circuit et le bouchon ; contrôler la concentration du liquide et le(s) thermostat(s).
+ p Conduite : dans les longues montées, utiliser un rapport plus bas pour que le moteur tourne plus vite (plus de débit de liquide et de vitesse du ventilateur), respecter la limite de charge.
+ v La température reste dans la zone normale dans la même montée avec la même charge.
+ x Nettoyer le bloc de refroidissement chaque semaine sur routes poussiéreuses ; contrôler le niveau de liquide chaque jour.
+
+# ---------- HYDRAULIQUE DES ENGINS ----------
+C hydpump
+ ! Poser tous les équipements au sol, arrêter le moteur et faire tomber la pression (bouger les manipulateurs contact mis) avant d'ouvrir le circuit hydraulique. Ne jamais chercher une fuite à la main – de l'huile injectée sous la peau est une urgence médicale.
+ k Manomètres et adaptateurs, débitmètre (spécialiste), filtres neufs, huile hydraulique de la bonne norme, durite d'aspiration et colliers, kit de réparation de pompe ou pompe en échange standard.
+ p Contrôler le niveau d'huile hydraulique, équipements dans la position indiquée par le manuel ; rechercher bulles d'air ou mousse dans le voyant.
+ p Inspecter la conduite d'aspiration du réservoir à la pompe : des colliers desserrés ou des durites fissurées laissent entrer l'air (bruit de cavitation) ; une durite écrasée ou une crépine d'aspiration bouchée affame la pompe.
+ p Remplacer les filtres et examiner les anciens : des particules métalliques indiquent l'usure de la pompe ou d'un moteur.
+ p Mesurer la pression principale et le débit de la pompe (test de spécialiste) et les comparer à la valeur prescrite ; débit faible avec bon réglage du limiteur = pompe usée : la réviser ou la remplacer, puis rincer le circuit.
+ v Temps de cycle dans les valeurs, pompe silencieuse, pas de mousse dans l'huile.
+ x Changer filtres et huile hydrauliques aux intervalles (souvent filtres à 500 h, huile à 2 000 h) ; garder propre le filtre reniflard du réservoir.
+
+C hydcontam
+ ! Faire tomber la pression et poser les équipements avant d'ouvrir ; l'huile chaude brûle.
+ k Huile hydraulique correcte (norme du manuel), groupe de filtration (filtration en dérivation), filtres neufs, flacon de prélèvement pour l'analyse d'huile, reniflard neuf.
+ p Prélever un échantillon d'huile et l'observer : laiteuse = eau ; mousse = air ; foncée avec particules = saleté ; comparer avec l'analyse d'huile si possible.
+ p Trouver la source : eau par le reniflard du réservoir ou le lavage, air par des fuites à l'aspiration, saleté par des bidons ouverts ou de mauvais filtres.
+ p Vidanger l'huile, nettoyer réservoir et crépine, remplacer tous les filtres, remplir d'huile propre et correcte à travers un filtre. Faire tourner le groupe de filtration jusqu'à ce que l'huile soit propre.
+ p Supprimer la source : filtre reniflard neuf, colliers d'aspiration, matériel de remplissage propre.
+ v Huile claire, pas de mousse, échantillon propre après 50 h.
+ x Stocker l'huile fermée et remplir à travers un filtre ; ne jamais faire l'appoint avec un autre type d'huile.
+
+C hydseal
+ ! Soutenir mécaniquement toute flèche ou tout godet levé avant de travailler dessous ; les vérins peuvent descendre.
+ k Kit de joints pour le vérin, outillage d'atelier pour vérins, tige neuve si rayée, manomètre ; outils de réglage du limiteur de pression.
+ p Test de descente : lever l'équipement avec une charge, arrêter le moteur, mesurer de combien il descend en 5 minutes et comparer avec le manuel.
+ p Vérin ou distributeur ? Débrancher la conduite inférieure du vérin (équipement soutenu, pression tombée) et mettre l'autre côté sous pression : de l'huile qui sort = les joints de piston fuient. Sinon, c'est l'élément du distributeur ou la valve de maintien de charge qui fuit.
+ p Refaire l'étanchéité du vérin (contrôler la tige – rayures – et l'alésage – éraflures) ou réparer/remplacer l'élément de distributeur.
+ p Contrôler et régler au manomètre la pression du limiteur à la valeur prescrite.
+ v Descente dans la limite ; la fonction a toute sa puissance.
+ x Garder les tiges propres ; remplacer tôt les racleurs ; éviter les efforts latéraux sur les vérins.
+
+C hydcooler
+ ! Le ventilateur du refroidisseur peut être entraîné hydrauliquement ou électriquement et démarrer quand le moteur tourne : arrêter le moteur avant de nettoyer.
+ k Air comprimé ou eau basse pression, peigne à ailettes, thermomètre infrarouge, pièces d'entraînement du ventilateur ou refroidisseur neuf.
+ p Mesurer la température de l'huile : en fonctionnement normal, en général sous environ 80–90 °C (voir le manuel). Comparer la température d'entrée et de sortie du refroidisseur : peu d'écart = faisceau bouché ou mauvais passage d'air.
+ p Nettoyer le refroidisseur depuis le côté ventilateur vers l'extérieur ; sur les engins à refroidisseurs empilés, nettoyer chaque faisceau.
+ p Contrôler l'entraînement du ventilateur (vitesse, courroie, moteur hydraulique de ventilateur) et le clapet de dérivation du refroidisseur.
+ p Vérifier que la bonne viscosité d'huile est utilisée et que le limiteur de pression ne s'ouvre pas en permanence (cela chauffe l'huile).
+ v La température d'huile reste dans les valeurs pendant tout un poste de travail.
+ x Nettoyer les refroidisseurs chaque jour dans les travaux poussiéreux ; poser des grilles si possible.
+
+C tracktension
+ ! Le vérin à graisse du tendeur de chenille est sous très haute pression : ne jamais dévisser la valve de graisse de plus de 1–2 tours, ne jamais se tenir devant, et ne jamais déposer le raccord du tendeur. Si la chenille ne se détend pas, appeler un spécialiste.
+ k Pompe à graisse avec la graisse prescrite, règle de mesure, clé pour la valve de décharge, jauges d'usure du train de roulement.
+ p Avancer l'engin de quelques mètres et s'arrêter (cela tend le haut de la chenille). Mesurer la flèche entre le galet supérieur et la roue folle (ou au point prescrit) : comparer avec le manuel (souvent 20–40 mm sur les pelles ; davantage pour les sols boueux).
+ p Trop lâche : pomper de la graisse dans le vérin du tendeur jusqu'à obtenir la bonne flèche. Trop tendue : ouvrir prudemment la valve de décharge de 1–2 tours jusqu'à ce que la graisse sorte, puis refermer.
+ p Si le tendeur est en fin de course, les axes et bagues de chenille sont usés : retirer un maillon ou prévoir le remplacement du train de roulement.
+ p Examiner dents de barbotin, galets, roues folles et maillons ; mesurer l'usure selon les tableaux du constructeur.
+ v Flèche dans les valeurs ; la chenille ne déjante plus en virage.
+ x Contrôler la tension chaque jour dans les sols collants (la boue tassée tend les chenilles) ; nettoyer le train de roulement en fin de poste.
+
+# ---------- AUTRES (MOTEUR) ----------
+C fueleconomy
+ k Manomètre de pneus, valise (corrections de richesse, données d'injecteurs, température de liquide), filtre à air neuf, contrôle de la température des roues (thermomètre infrarouge).
+ p Mesurer la vraie consommation : faire le plein, rouler au moins 300 km normalement, refaire le plein ; litres ÷ km × 100 = L/100 km. Comparer avec ce qui est normal pour le véhicule et la charge.
+ p Contrôler les causes simples : pression des pneus, filtre à air, freins qui frottent (une roue chaude après le trajet), charges sur le toit, vitres ouvertes à vitesse élevée.
+ p Lire codes et données en direct : température de liquide trop basse (thermostat bloqué ouvert), corrections de richesse loin de 0 %, corrections d'injecteurs, valeurs du débitmètre, sondes lambda (essence), suralimentation (diesel).
+ p Diesel : contrôler l'état des injecteurs, l'EGR, le FAP et le turbo (voir ces causes). Essence : bougies, bobines, sondes lambda.
+ p Style de conduite : vitesse régulière, passage des rapports tôt, éviter les longs ralentis.
+ v Consommation mesurée revenue dans la plage normale pour le véhicule.
+ x Garder les pneus gonflés et les filtres propres ; noter la consommation à chaque plein pour repérer tôt les changements.
+
+C dieseling
+ k Nettoyant calamine, bougies neuves (bon indice thermique), pièces de régulation du ralenti, contrôles du refroidissement, carburant correct.
+ p Moteur qui continue de tourner après la coupure (essence, anciens moteurs à carburateur) : vérifier que le ralenti n'est pas trop haut et que l'électrovanne de coupure de ralenti du carburateur se ferme contact coupé.
+ p Éliminer la calamine (la calamine incandescente allume le mélange) : nettoyage de l'admission ou décalaminage.
+ p Contrôler l'indice thermique des bougies et la température du moteur (la surchauffe favorise l'auto-allumage) ; utiliser le carburant de l'indice d'octane prescrit.
+ v Le moteur s'arrête immédiatement à la coupure du contact, à chaud comme à froid.
+ x Éviter les longs ralentis et les trajets courts qui forment de la calamine.
+
+C governor
+ ! Ne jamais toucher aux vis de débit maximal ou de régime maximal d'une pompe d'injection sans la valeur prescrite : trop de gasoil détruit le moteur et un surrégime peut le faire éclater.
+ k Tuyau de carburant transparent (pour voir l'air), filtres à carburant neufs, réparation de la pompe d'injection par un spécialiste diesel, valise pour les pompes électroniques.
+ p Éliminer d'abord l'air dans le carburant (tuyau transparent avant la pompe, voir la cause entrée d'air) et un filtre colmaté – ce sont les causes de la plupart des pompages.
+ p Contrôler le réglage du ralenti et la tringlerie/le câble d'accélérateur (point dur).
+ p Pompes électroniques : lire les codes et contrôler les données de l'actionneur et du capteur de position de la pompe.
+ p Si alimentation et tringlerie sont bonnes, le régulateur (mécanique) ou l'actionneur (électronique) est usé : faire réparer et calibrer la pompe par un spécialiste diesel.
+ v Ralenti stable et pas de pompage à aucun régime.
+ x Un carburant propre et des filtres changés à temps protègent le régulateur.
+
+C pumpseal
+ ! Du gasoil sur des pièces chaudes peut s'enflammer : nettoyer les fuites avant de faire tourner le moteur.
+ k Kit de joints de pompe d'injection (spécialiste), conduites de carburant neuves, outils de calage si la pompe doit être déposée.
+ p Nettoyer la pompe et faire tourner le moteur : trouver le point de fuite exact (joint d'arbre à l'avant, tête hydraulique, couvercle supérieur, axe de levier d'accélérateur, raccords).
+ p Serrer au couple prescrit les raccords desserrés ; remplacer les rondelles cuivre des vis banjo.
+ p Les fuites de joints internes à la pompe demandent sa dépose : marquer le calage de la pompe (ou utiliser les outils de calage), la déposer, et faire remplacer les joints et tester la pompe au banc par un spécialiste diesel.
+ p Reposer avec le bon calage, purger le circuit.
+ v La pompe reste sèche après fonctionnement ; le moteur démarre et tourne rond.
+ x Utiliser un carburant propre ; l'eau et la saleté durcissent les joints et usent les arbres.

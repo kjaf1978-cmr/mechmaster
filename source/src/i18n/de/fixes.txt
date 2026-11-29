@@ -1347,3 +1347,152 @@ C glassdamage
  p Die Frontkamera (falls vorhanden) nach dem Ersatz neu kalibrieren.
  v Keine Wasserlecks nach Schlauchtest; keine Verzerrung im Sichtfeld des Fahrers; Kamerasysteme funktionieren.
  x Auf Schotterpisten Abstand zu Lkw halten; Steinschläge sofort reparieren.
+
+# ---------- LKW UND DRUCKLUFTBREMSEN ----------
+C aircompressor
+ ! Luftbehälter stehen unter 8–12 bar: vor dem Öffnen einer Luftleitung oder Verschraubung den Druck ablassen. Räder mit Keilen sichern – ablassende Luft kann Federspeicherbremsen anziehen oder lösen.
+ k Luftdruckmesser, neue Lufttrocknerpatrone, Druckregler/Entlastungsventil, Kompressor-Reparatursatz oder Austauschkompressor, Seifenwasser.
+ p Druckaufbau stoppen: von etwa 6 auf 8 bar bei erhöhtem Leerlauf sollte bei den meisten Lkw weniger als etwa 2–3 Minuten dauern (siehe Handbuch). Langsamer = schwacher Kompressor, Lecks oder Fehler an Entlastungsventil/Druckregler.
+ p Abschaltdruck prüfen (Druckregler oder elektronische Luftaufbereitung): das System sollte beim Sollwert (oft 8–10 bar) aufhören zu laden und etwa 1 bar tiefer wieder einschalten.
+ p Behälter entwässern: Öl im Wasser = verschlissene Kolbenringe/Ventile des Kompressors (Ölauswurf); viel Wasser = gesättigte Trocknerpatrone.
+ p Trocknerpatrone ersetzen; Druckregler/Entlastungsventil ersetzen, wenn Ein-/Abschaltdruck nicht stimmen; Kompressor überholen oder ersetzen, wenn der Aufbau ohne Lecks langsam ist oder viel Öl ausgeworfen wird.
+ v Aufbauzeit im Sollbereich, richtiger Abschaltdruck, Behälter nach einer Woche trocken.
+ x Trocknerpatrone jährlich ersetzen; Behälter täglich entwässern, wenn keine automatische Entwässerung vorhanden ist.
+
+C airleak
+ ! Vor dem Lösen von Verschraubungen den Luftdruck ablassen; Räder mit Keilen sichern. Finger nie an eine undichte Hochdruckverbindung halten.
+ k Sprühflasche mit Seifenwasser, Luftdruckmesser, neue Verschraubungen, Steckverbinder, Kunststoffleitungen, Teile von Bremsventilen oder Bremszylindern.
+ p Vollen Druck aufbauen, Motor abstellen, Feststellbremse lösen (Räder gesichert). Der Druckabfall sollte weniger als etwa 0,2 bar pro Minute betragen (Handbuch prüfen). Dann das Bremspedal treten und halten: Abfall weniger als etwa 0,3 bar pro Minute.
+ p Auf Zischen horchen und Seifenwasser auf Verschraubungen, Leitungen, Bremszylinder, Ventile, Kupplungsköpfe (Anhänger) und die Luftfederung sprühen.
+ p Undichte Verschraubungen und Leitungen ersetzen; Kunststoffleitungen rechtwinklig abschneiden und ganz in die Verbinder stecken; undichte Membranen oder Ventile ersetzen.
+ v Druckabfall bei beiden Tests innerhalb der Grenzen.
+ x Leitungen bei jeder Wartung auf Scheuerstellen prüfen; mit Clips sichern.
+
+C springchamber
+ ! Einen Federspeicherzylinder nie zerlegen: die Feder ist extrem stark und kann töten. Die komplette Einheit ersetzen. Vor dem Ausbau eines Zylinders die Feder mit der Löseschraube spannen (mechanisch lösen).
+ k Löseschraube für den Zylinder, neuer Federspeicherzylinder oder neues Feststellbremsventil, Luftdruckmesser.
+ p Zuerst den Luftdruck prüfen: Federspeicherbremsen bleiben unter etwa 5–6 bar angezogen. Vollen Druck aufbauen und erneut versuchen.
+ p Feststellbremsventil im Fahrerhaus und Relaisventil prüfen: bei gelöster Feststellbremse den Druck am Anschluss des Federspeicherzylinders messen (muss vollem Systemdruck entsprechen).
+ p Luft erreicht den Zylinder, aber er löst nicht = Membran gerissen (Luft entweicht an der Entlüftung): Feder mit der Löseschraube spannen, kompletten Zylinder ersetzen, Länge der Kolbenstange einstellen, Löseschraube zurückdrehen.
+ p Nur zum Notbewegen: die Löseschrauben herausdrehen, um die Bremsen mechanisch zu lösen – das Fahrzeug hat dann keine Feststellbremse; mit Keilen sichern.
+ v Die Federspeicherbremsen ziehen mit dem Ventil im Fahrerhaus vollständig an und lösen; keine Luftlecks an den Zylindern.
+ x Staubstopfen in den Öffnungen für die Löseschraube lassen; korrodierte Zylinder ersetzen.
+
+C slackadjust
+ ! Räder mit Keilen sichern; mit vollem Luftdruck und gelösten (oder mechanisch gelösten) Federspeicherbremsen arbeiten, wie im Handbuch angegeben.
+ k Lineal oder Hubmesslehre, Schlüssel für das Gestängestellerhebel, neue automatische Gestängesteller, Beläge, Trommeln, Trommelmesslehre.
+ p Kolbenstangenhub messen: Stange am Zylinder bei gelöster Bremse markieren, Helfer bremst voll (etwa 6 bar), Bewegung messen. Mit der Grenze für die Zylindergröße vergleichen (z. B. Typ-30-Zylinder: oft etwa 50 mm maximal).
+ p Zu viel Hub: zuerst Beläge und Trommeln prüfen (verschlissene Beläge ersetzen, Trommeldurchmesser messen). Dann den automatischen Gestängesteller prüfen: er muss das Spiel nachstellen. Ein festsitzender oder verschlissener Steller muss ersetzt werden – Nachstellen von Hand verdeckt nur das Problem.
+ p Neue Steller mit der richtigen Schablone/dem richtigen Winkel einbauen, das Anfangsspiel laut Handbuch einstellen.
+ v Kolbenstangenhübe in den Grenzen und an allen Rädern gleich; der Lkw bremst gerade.
+ x Gestängesteller und Bremsnockenwellen bei jeder Wartung abschmieren; Hübe bei schwerem Einsatz wöchentlich prüfen.
+
+C exhbrake
+ k Multimeter, Luftdruckmesser, neues Magnetventil, Stellzylinder oder Teile der Auspuffklappe, Diagnosegerät für Retarder.
+ p Schalter und Einschaltbedingungen prüfen (oft Kupplung eingekuppelt, Gaspedal losgelassen, Motordrehzahl über einem Schwellwert).
+ p Motorbremse (Auspuffklappe): eingeschaltet prüfen, ob Luft den Stellzylinder erreicht und die Klappe im Auspuff schließt. Eine festsitzende Klappe (Ruß) gängig machen und mit Hochtemperatur-Montagepaste schmieren oder ersetzen.
+ p Elektrik: Spannung am Magnetventil bei Aktivierung prüfen; das Ventil ersetzen, wenn Spannung anliegt, aber keine Luft durchgeht.
+ p Hydraulische Retarder: Codes lesen, Retarderölstand und -kühler prüfen.
+ v Motorbremse oder Retarder verzögert das Fahrzeug bergab deutlich und löst beim Gasgeben.
+ x Die Motorbremse regelmäßig nutzen, damit die Klappe nicht festsitzt.
+
+C truckcooling
+ ! Heißes Kühlmittel unter Druck: den Deckel nie heiß öffnen. Lüfterflügel an Lkw sind groß – vor Arbeiten in der Nähe den Motor abstellen.
+ k Niederdruckwasser oder Druckluft, Lamellenkamm, Kühlmittel des richtigen Typs, Visco-Lüfterkupplung oder Teile der Lüfterkupplung, Abdrückgerät.
+ p Kühlpaket reinigen: Ladeluftkühler, Klimakondensator und Kühler liegen hintereinander – von der Motorseite nach außen ausblasen oder spülen, bis durch jedes Netz Licht dringt. Insekten, Gras und öligen Staub entfernen.
+ p Lüfterantrieb prüfen: Visco- oder elektromagnetische Kupplung muss bei Hitze einrücken (der Lüfter rauscht laut). Bei heißem, abgestelltem Motor prüfen – deutlicher Widerstand beim Drehen des Lüfters; ersetzen, wenn er frei dreht oder leckt.
+ p Lüfterzarge und Abdichtungen zwischen Kühler und Zarge prüfen (Luft, die am Netz vorbeiströmt, verringert die Kühlung stark).
+ p System und Deckel abdrücken; Kühlmittelkonzentration und Thermostat(e) prüfen.
+ p Fahrweise: an langen Steigungen einen niedrigeren Gang wählen, damit der Motor höher dreht (mehr Kühlmitteldurchfluss und Lüfterdrehzahl), Lastgrenze einhalten.
+ v Die Temperatur bleibt an derselben Steigung mit derselben Last im Normalbereich.
+ x Kühlpaket auf staubigen Straßen wöchentlich reinigen; Kühlmittelstand täglich prüfen.
+
+# ---------- MASCHINENHYDRAULIK ----------
+C hydpump
+ ! Alle Arbeitsgeräte auf den Boden absenken, Motor abstellen und Druck abbauen (Joysticks bei eingeschalteter Zündung bewegen), bevor das Hydrauliksystem geöffnet wird. Lecks nie mit der Hand suchen – unter die Haut eingespritztes Öl ist ein medizinischer Notfall.
+ k Manometer und Adapter, Durchflussmesser (Spezialist), neue Filter, Hydrauliköl der richtigen Sorte, Saugschlauch und Schellen, Pumpen-Reparatursatz oder Austauschpumpe.
+ p Hydraulikölstand mit den Arbeitsgeräten in der im Handbuch angegebenen Stellung prüfen; im Schauglas auf Luftblasen oder Schaum achten.
+ p Saugleitung vom Tank zur Pumpe prüfen: lockere Schellen oder rissige Schläuche lassen Luft ein (Kavitationsgeräusch); ein zusammengefallener Schlauch oder verstopftes Saugsieb lässt die Pumpe hungern.
+ p Filter ersetzen und die alten ansehen: Metallpartikel deuten auf Verschleiß von Pumpe oder Motor.
+ p Hauptdruck und Pumpenförderleistung messen (Spezialistentest) und mit dem Sollwert vergleichen; geringe Förderleistung bei richtiger Druckbegrenzung = verschlissene Pumpe: überholen oder ersetzen, dann das System spülen.
+ v Taktzeiten im Sollbereich, leise Pumpe, kein Schaum im Öl.
+ x Hydraulikfilter und -öl in den Intervallen wechseln (oft Filter bei 500 h, Öl bei 2 000 h); den Belüftungsfilter des Tanks sauber halten.
+
+C hydcontam
+ ! Vor dem Öffnen Druck abbauen und Arbeitsgeräte absenken; heißes Öl verbrennt.
+ k Richtiges Hydrauliköl (Sorte laut Handbuch), Filterwagen (Nebenstromfiltration), neue Filter, Probenflasche für die Ölanalyse, neuer Belüftungsfilter.
+ p Eine Ölprobe nehmen und ansehen: milchig = Wasser; Schaum = Luft; dunkel mit Partikeln = Schmutz; wenn möglich mit der Ölanalyse vergleichen.
+ p Die Quelle finden: Wasser über den Tankbelüfter oder das Waschen, Luft über undichte Saugseite, Schmutz aus offenen Behältern oder falschen Filtern.
+ p Öl ablassen, Tank und Sieb reinigen, alle Filter ersetzen, mit sauberem richtigem Öl über einen Filter befüllen. Den Filterwagen laufen lassen, bis das Öl sauber ist.
+ p Die Quelle beheben: neuer Belüftungsfilter, Schellen an der Saugseite, saubere Befüllausrüstung.
+ v Klares Öl, kein Schaum, saubere Probe nach 50 h.
+ x Öl verschlossen lagern und über einen Filter einfüllen; nie mit einer anderen Ölsorte nachfüllen.
+
+C hydseal
+ ! Jeden angehobenen Ausleger oder Löffel mechanisch abstützen, bevor darunter gearbeitet wird; Zylinder können absinken.
+ k Dichtungssatz für den Zylinder, Werkstattwerkzeug für Zylinder, neue Kolbenstange bei Riefen, Manometer; Werkzeug zum Einstellen des Druckbegrenzungsventils.
+ p Absinktest: das Arbeitsgerät mit Last anheben, Motor abstellen, messen, wie weit es in 5 Minuten absinkt, und mit dem Handbuch vergleichen.
+ p Zylinder oder Ventil? Die untere Leitung des Zylinders abschrauben (Gerät abgestützt, Druck abgebaut) und die andere Seite mit Druck beaufschlagen: tritt Öl aus = die Kolbendichtungen lassen durch. Wenn nicht, ist das Steuerventilsegment oder das Lasthalteventil undicht.
+ p Den Zylinder neu abdichten (Kolbenstange auf Riefen und Bohrung auf Kratzer prüfen) oder das Ventilsegment instand setzen/ersetzen.
+ p Den Druck des Druckbegrenzungsventils mit einem Manometer prüfen und auf Sollwert einstellen.
+ v Absinken innerhalb der Grenze; die Funktion hat volle Kraft.
+ x Kolbenstangen sauber halten; Abstreifer früh ersetzen; Seitenkräfte auf Zylinder vermeiden.
+
+C hydcooler
+ ! Der Kühlerlüfter kann hydraulisch oder elektrisch angetrieben sein und bei laufendem Motor anlaufen: vor dem Reinigen den Motor abstellen.
+ k Druckluft oder Niederdruckwasser, Lamellenkamm, Infrarotthermometer, neue Teile für den Lüfterantrieb oder neuer Kühler.
+ p Öltemperatur messen: im Normalbetrieb meist unter etwa 80–90 °C (siehe Handbuch). Ein- und Austrittstemperatur des Kühlers vergleichen: geringer Unterschied = verstopftes Netz oder schlechter Luftstrom.
+ p Den Kühler von der Lüfterseite nach außen reinigen; bei Maschinen mit hintereinanderliegenden Kühlern jedes Netz reinigen.
+ p Lüfterantrieb (Drehzahl, Riemen, hydraulischer Lüftermotor) und das Bypassventil des Kühlers prüfen.
+ p Prüfen, ob die richtige Ölviskosität verwendet wird und das Druckbegrenzungsventil nicht dauernd anspricht (das erhitzt das Öl).
+ v Die Öltemperatur bleibt während einer ganzen Schicht im Sollbereich.
+ x Kühler bei staubigen Arbeiten täglich reinigen; wo möglich Schutzgitter anbringen.
+
+C tracktension
+ ! Der Fettzylinder des Kettenspanners steht unter sehr hohem Druck: das Fettventil nie mehr als 1–2 Umdrehungen öffnen, nie davor stehen und nie den Anschluss des Spanners ausbauen. Lässt sich die Kette nicht entspannen, einen Spezialisten rufen.
+ k Fettpresse mit dem vorgeschriebenen Fett, Messlineal, Schlüssel für das Entlastungsventil, Verschleißlehren für das Laufwerk.
+ p Die Maschine einige Meter vorwärts fahren und anhalten (spannt den oberen Kettenteil). Durchhang zwischen Tragrolle und Leitrad (oder an der vorgeschriebenen Stelle) messen: mit dem Handbuch vergleichen (bei Baggern oft 20–40 mm; mehr bei schlammigem Boden).
+ p Zu locker: Fett in den Spannzylinder pumpen, bis der Durchhang stimmt. Zu straff: das Entlastungsventil vorsichtig 1–2 Umdrehungen öffnen, bis Fett austritt, dann schließen.
+ p Ist der Spanner am Ende seines Wegs, sind Kettenbolzen und Buchsen verschlissen: ein Glied entfernen oder den Ersatz des Laufwerks planen.
+ p Turaszähne, Rollen, Leiträder und Glieder prüfen; Verschleiß mit den Tabellen des Herstellers messen.
+ v Durchhang im Sollbereich; die Kette springt in Kurven nicht mehr ab.
+ x Die Spannung bei klebrigen Böden täglich prüfen (festgesetzter Schlamm spannt die Ketten); das Laufwerk am Schichtende reinigen.
+
+# ---------- SONSTIGES (MOTOR) ----------
+C fueleconomy
+ k Reifendruckprüfer, Diagnosegerät (Gemischadaption, Injektordaten, Kühlmitteltemperatur), neuer Luftfilter, Temperaturprüfung der Räder (Infrarotthermometer).
+ p Den tatsächlichen Verbrauch messen: volltanken, mindestens 300 km normal fahren, wieder volltanken; Liter ÷ km × 100 = L/100 km. Mit dem für Fahrzeug und Beladung Normalen vergleichen.
+ p Die einfachen Ursachen prüfen: Reifendruck, Luftfilter, schleifende Bremsen (ein Rad nach der Fahrt heiß), Dachlasten, offene Fenster bei höherer Geschwindigkeit.
+ p Codes und Live-Daten lesen: Kühlmitteltemperatur zu niedrig (Thermostat hängt offen), Gemischadaption weit von 0 %, Injektorkorrekturen, Luftmassenwerte, Lambdasonden (Benziner), Ladedruck (Diesel).
+ p Diesel: Zustand von Injektoren, AGR, DPF und Turbo prüfen (siehe diese Ursachen). Benziner: Zündkerzen, Zündspulen, Lambdasonden.
+ p Fahrweise: gleichmäßige Geschwindigkeit, früh hochschalten, langen Leerlauf vermeiden.
+ v Gemessener Verbrauch wieder im normalen Bereich für das Fahrzeug.
+ x Reifendruck halten und Filter sauber halten; bei jedem Tanken den Verbrauch notieren, um Veränderungen früh zu erkennen.
+
+C dieseling
+ k Rußlöser, neue Zündkerzen (richtiger Wärmewert), Teile der Leerlaufregelung, Prüfungen des Kühlsystems, richtiger Kraftstoff.
+ p Nachlaufen nach dem Abschalten (Benziner, ältere Vergasermotoren): prüfen, ob die Leerlaufdrehzahl nicht zu hoch ist und das Leerlaufabschaltventil am Vergaser bei ausgeschalteter Zündung schließt.
+ p Ölkohleablagerungen entfernen (glühende Ölkohle entzündet das Gemisch): Ansaugreinigung oder Entkokung.
+ p Wärmewert der Zündkerzen und Motortemperatur prüfen (Überhitzung begünstigt das Nachlaufen); Kraftstoff mit der vorgeschriebenen Oktanzahl verwenden.
+ v Der Motor geht beim Abschalten sofort aus, warm wie kalt.
+ x Langen Leerlauf und Kurzstrecken vermeiden, die Ölkohle bilden.
+
+C governor
+ ! Die Vollmengen- oder Höchstdrehzahlschrauben einer Einspritzpumpe nie ohne Sollwert verstellen: zu viel Kraftstoff zerstört Motoren und Überdrehzahl kann sie bersten lassen.
+ k Durchsichtiger Kraftstoffschlauch (um Luft zu sehen), neue Kraftstofffilter, Reparatur der Einspritzpumpe durch einen Dieselspezialisten, Diagnosegerät für elektronische Pumpen.
+ p Zuerst Luft im Kraftstoff (durchsichtiger Schlauch vor der Pumpe, siehe Ursache Luft im Kraftstoffsystem) und einen verstopften Filter ausschließen – das sind die Ursachen für das meiste Pendeln.
+ p Leerlaufeinstellung und Gasgestänge/-seilzug auf Schwergängigkeit prüfen.
+ p Elektronische Pumpen: Codes lesen und die Daten von Pumpensteller und Positionssensor prüfen.
+ p Sind Versorgung und Gestänge in Ordnung, ist der Regler (mechanisch) oder der Steller (elektronisch) verschlissen: die Pumpe von einem Dieselspezialisten instand setzen und einstellen lassen.
+ v Stabiler Leerlauf und kein Pendeln bei keiner Drehzahl.
+ x Sauberer Kraftstoff und rechtzeitig gewechselte Filter schützen den Regler.
+
+C pumpseal
+ ! Diesel auf heißen Teilen kann sich entzünden: Lecks vor dem Motorlauf säubern.
+ k Dichtungssatz für die Einspritzpumpe (Spezialist), neue Kraftstoffleitungen, Einstellwerkzeug, falls die Pumpe ausgebaut werden muss.
+ p Pumpe reinigen und Motor laufen lassen: die genaue Leckstelle finden (Wellendichtring vorne, Verteilerkopf, oberer Deckel, Verstellhebelwelle, Verschraubungen).
+ p Lockere Verschraubungen mit vorgeschriebenem Drehmoment anziehen; Kupferdichtringe an Hohlschrauben ersetzen.
+ p Innere Dichtungslecks erfordern den Pumpenausbau: Förderbeginn der Pumpe markieren (oder Einstellwerkzeug verwenden), ausbauen und von einem Dieselspezialisten die Dichtungen ersetzen und die Pumpe auf dem Prüfstand testen lassen.
+ p Mit richtigem Förderbeginn einbauen, System entlüften.
+ v Die Pumpe bleibt nach dem Betrieb trocken; der Motor springt an und läuft ruhig.
+ x Sauberen Kraftstoff verwenden; Wasser und Schmutz verhärten Dichtungen und verschleißen Wellen.

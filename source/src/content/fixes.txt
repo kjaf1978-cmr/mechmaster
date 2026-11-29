@@ -1349,3 +1349,152 @@ C glassdamage
  p Recalibrate the windscreen camera (if fitted) after replacement.
  v No water leaks after a hose test; no distortion in the driver's view; camera systems work.
  x Keep distance behind trucks on gravel roads; repair chips at once.
+
+# ---------- TRUCKS & AIR BRAKES ----------
+C aircompressor
+ ! Air tanks hold 8–12 bar: release pressure before opening any air line or fitting. Chock the wheels – releasing air can apply or release spring brakes.
+ k Air pressure gauge, new air dryer cartridge, governor/unloader valve, compressor repair kit or exchange compressor, soapy water.
+ p Time the pressure build-up: from about 6 to 8 bar with the engine at fast idle should take less than about 2–3 minutes on most trucks (see manual). Slower = weak compressor, leaks, or the unloader/governor fault.
+ p Check the cut-out pressure (governor or electronic air processing unit): the system should stop charging at the specified value (often 8–10 bar) and restart about 1 bar lower.
+ p Drain the tanks: oil in the water = worn compressor rings/valves (oil carry-over); lots of water = saturated dryer cartridge.
+ p Replace the dryer cartridge; replace the governor/unloader if cut-in/out is wrong; recondition or replace the compressor if build-up is slow with no leaks or if oil carry-over is heavy.
+ v Build-up time within specification, correct cut-out pressure, dry tanks after a week.
+ x Replace the dryer cartridge yearly; drain tanks daily if there are no automatic drains.
+
+C airleak
+ ! Release air pressure before disconnecting fittings; chock the wheels. Never put fingers near a leaking high-pressure fitting.
+ k Soapy water spray, air pressure gauge, new fittings, push-in connectors, nylon lines, brake valve or chamber parts.
+ p Build full pressure, stop the engine, release the parking brake (wheels chocked). Pressure drop should be less than about 0.2 bar per minute (check the manual). Then press and hold the brake pedal: drop should be less than about 0.3 bar per minute.
+ p Listen for hissing and spray soapy water on fittings, lines, brake chambers, valves, couplings (trailer "glad hands") and the air suspension.
+ p Replace leaking fittings and lines; cut nylon lines square and push fully into connectors; replace leaking diaphragms or valves.
+ v Pressure drop within the limits in both tests.
+ x Inspect lines for chafing at every service; secure them with clips.
+
+C springchamber
+ ! Never dismantle a spring brake chamber: the spring is extremely powerful and can kill. Replace the complete unit. Cage the spring with the release bolt before removing a chamber.
+ k Release (caging) bolt for the chamber, new spring brake chamber or parking brake valve, air pressure gauge.
+ p Check air pressure first: spring brakes stay applied below about 5–6 bar. Build full pressure and try again.
+ p Check the parking brake valve in the cab and the relay valve: measure pressure at the spring chamber port when the parking brake is released (should be full system pressure).
+ p Air reaches the chamber but it will not release = chamber diaphragm torn (air leaks from the vent): cage the spring with the release bolt, replace the complete chamber, adjust the push rod length, uncage.
+ p Emergency movement only: wind out the caging bolts to release the brakes mechanically – the vehicle then has no parking brake; chock it.
+ v Spring brakes apply and release fully with the cab valve; no air leaks from the chambers.
+ x Keep the dust plugs in the chamber caging openings; replace chambers showing corrosion.
+
+C slackadjust
+ ! Chock the wheels; work with full air pressure and the spring brakes released (or caged) as the manual says.
+ k Ruler or push rod stroke gauge, spanner for the slack adjuster, new automatic slack adjusters, linings, drums, brake drum gauge.
+ p Measure the push rod stroke: mark the rod at the chamber with brakes released, have a helper apply full brake (about 6 bar), measure the movement. Compare with the limit for the chamber size (e.g. type 30 chamber: often about 50 mm maximum).
+ p Too much stroke: check linings and drums first (replace worn linings, measure the drum diameter). Then check the automatic slack adjuster: it should take up the clearance. A seized or worn adjuster must be replaced – manual readjustment only hides the problem.
+ p Fit new adjusters with the correct template/angle, set the initial clearance per manual.
+ v Push rod strokes within limits and equal on all wheels; the truck stops straight.
+ x Grease slack adjusters and cam shafts at every service; check strokes weekly in heavy use.
+
+C exhbrake
+ k Multimeter, air pressure gauge, new solenoid valve, actuator cylinder or exhaust flap parts, scan tool for retarders.
+ p Check the switch and the conditions for activation (often clutch released, accelerator off, engine speed above a threshold).
+ p Exhaust brake: with it switched on, check that air reaches the actuator cylinder and that the flap in the exhaust closes. A seized flap (soot) must be freed and lubricated with high-temperature anti-seize, or replaced.
+ p Electrical: check voltage at the solenoid valve when activated; replace the valve if voltage is present but no air passes.
+ p Hydraulic retarders: read codes, check the retarder oil level and cooler.
+ v The exhaust brake or retarder slows the vehicle noticeably on a descent and releases when the accelerator is pressed.
+ x Use the exhaust brake regularly so the flap does not seize.
+
+C truckcooling
+ ! Hot pressurised coolant: never open the cap hot. Fan blades on trucks are large – stop the engine before working near them.
+ k Low-pressure water or compressed air, fin comb, coolant of the correct type, viscous fan coupling or fan clutch parts, pressure tester.
+ p Clean the cooling package: intercooler, A/C condenser and radiator are stacked – blow or wash from the engine side outwards until light passes through every core. Remove insects, grass and oily dust.
+ p Check the fan drive: viscous or electromagnetic clutch must lock up when hot (fan roars). Test with the engine hot and stopped – firm resistance when turning the fan; replace if it spins freely or leaks.
+ p Check fan shroud and seals between radiator and shroud (air bypassing the core reduces cooling a lot).
+ p Pressure test the system and cap; check the coolant concentration and the thermostat(s).
+ p Driving: on long climbs use a lower gear so the engine runs at higher rpm (more coolant flow and fan speed), respect the load limit.
+ v Temperature stays in the normal range on the same climb with the same load.
+ x Clean the cooling package every week on dusty roads; check coolant level daily.
+
+# ---------- MACHINE HYDRAULICS ----------
+C hydpump
+ ! Lower all implements to the ground, stop the engine and relieve pressure (move the joysticks with the key on) before opening the hydraulic system. Never search for leaks with your hand – oil injected under the skin is a medical emergency.
+ k Pressure gauges and adapters, flow meter (specialist), new filters, hydraulic oil of the correct grade, suction hose and clamps, pump repair kit or exchange pump.
+ p Check the hydraulic oil level with implements in the position given in the manual; check for air bubbles or foam in the sight glass.
+ p Inspect the suction line from the tank to the pump: loose clamps or cracked hoses let air in (cavitation noise); a collapsed hose or blocked suction strainer starves the pump.
+ p Replace the filters and look at the old ones: metal particles indicate pump or motor wear.
+ p Measure main pressure and pump flow (specialist test) against the specification; low flow with good relief setting = worn pump: recondition or replace, then flush the system.
+ v Cycle times within specification, quiet pump, no foam in the oil.
+ x Change hydraulic filters and oil at the intervals (often 500 h filters, 2 000 h oil); keep the tank breather filter clean.
+
+C hydcontam
+ ! Relieve pressure and lower implements before opening; hot oil burns.
+ k Correct hydraulic oil (grade from the manual), filter cart (kidney loop filtration), new filters, sample bottle for oil analysis, new breather.
+ p Take an oil sample and look at it: milky = water; foam = air; dark with particles = dirt; compare with oil analysis if available.
+ p Find the source: water through the tank breather or washing, air through suction leaks, dirt from open containers or wrong filters.
+ p Drain the oil, clean the tank and strainer, replace all filters, refill with clean correct oil through a filter. Run the filter cart until the oil is clean.
+ p Fix the source: new breather filter, suction clamps, clean filling equipment.
+ v Clear oil, no foam, clean sample after 50 h.
+ x Store oil sealed and fill through a filter; never top up with a different oil type.
+
+C hydseal
+ ! Support any raised boom or bucket mechanically before working under it; cylinders can drift down.
+ k Seal kit for the cylinder, cylinder workshop tools, new rod if scored, pressure gauge; relief valve adjustment tools.
+ p Drift test: raise the implement with a load, stop the engine, measure how far it moves down in 5 minutes and compare with the manual.
+ p Cylinder or valve? Disconnect the cylinder's lower line (implement supported, pressure relieved) and apply pressure to the other side: oil coming out = piston seals leaking past. If not, the control valve section or the load holding valve leaks.
+ p Reseal the cylinder (inspect the rod for scoring and the bore for scratches) or repair/replace the valve section.
+ p Check and set the relief valve pressure to specification with a gauge.
+ v Drift within the limit; the function has full power.
+ x Keep rods clean; replace wiper seals early; avoid side loads on cylinders.
+
+C hydcooler
+ ! The cooler fan may be hydraulically or electrically driven and can start when the engine runs: stop the engine before cleaning.
+ k Compressed air or low-pressure water, fin comb, infrared thermometer, new fan drive parts or cooler.
+ p Measure oil temperature: normal operation usually below about 80–90 °C (see manual). Compare inlet and outlet temperature of the cooler: little difference = blocked core or poor airflow.
+ p Clean the cooler from the fan side outwards; on machines with stacked coolers clean every core.
+ p Check the fan drive (speed, belt, hydraulic fan motor) and the cooler bypass valve.
+ p Check that the correct oil viscosity is used and that the relief valve is not blowing off continuously (heats the oil).
+ v Oil temperature stays in range during a full shift.
+ x Clean coolers daily in dusty work; fit screens where available.
+
+C tracktension
+ ! The track adjuster grease cylinder holds very high pressure: never unscrew the grease valve more than 1–2 turns, never stand in front of it, and never remove the adjuster fitting. If the track does not loosen, call a specialist.
+ k Grease gun with the specified grease, measuring rule, spanner for the relief valve, undercarriage wear gauges.
+ p Drive the machine forward a few metres and stop (tensions the top of the track). Measure the sag between the carrier roller and the idler (or the specified point): compare with the manual (often 20–40 mm on excavators; more for muddy conditions).
+ p Too loose: pump grease into the adjuster cylinder until the sag is correct. Too tight: open the relief valve 1–2 turns carefully until grease escapes, then close.
+ p If the adjuster is at the end of its travel, the track pins and bushes are worn: remove a link or plan undercarriage replacement.
+ p Inspect sprocket teeth, rollers, idlers and links; measure wear against the manufacturer's charts.
+ v Sag within specification; the track no longer comes off in turns.
+ x Check tension daily in sticky soils (packed mud tightens tracks); clean the undercarriage at the end of each shift.
+
+# ---------- OTHER ENGINE ----------
+C fueleconomy
+ k Tyre gauge, scan tool (fuel trims, injector data, coolant temperature), new air filter, wheel temperature check (infrared thermometer).
+ p Measure the real consumption: fill to full, drive at least 300 km normally, refill to full; litres ÷ km × 100 = L/100 km. Compare with what is normal for the vehicle and load.
+ p Check the simple causes: tyre pressures, air filter, dragging brakes (one wheel hot after driving), roof loads, open windows at speed.
+ p Read codes and live data: coolant temperature too low (thermostat stuck open), fuel trims far from 0 %, injector corrections, MAF readings, oxygen sensors (petrol), boost (diesel).
+ p Diesel: check injector condition, EGR, DPF and turbo (see those causes). Petrol: plugs, coils, oxygen sensors.
+ p Driving style: steady speed, early upshifts, avoid long idling.
+ v Measured consumption back to the normal range for the vehicle.
+ x Keep tyres inflated and filters clean; record consumption at every fill to spot changes early.
+
+C dieseling
+ k Carbon cleaner, new spark plugs (correct heat range), idle control parts, cooling system checks, correct fuel.
+ p Run-on after switch-off (petrol, older carburettor engines): check the idle speed is not too high and the idle cut-off solenoid on the carburettor closes when the ignition is off.
+ p Remove carbon deposits (glowing carbon ignites the mixture): induction cleaning or decarbonising.
+ p Check spark plug heat range and engine temperature (overheating promotes run-on); use fuel of the specified octane.
+ v The engine stops immediately when switched off, hot or cold.
+ x Avoid long idling and short trips that build carbon.
+
+C governor
+ ! Never adjust the maximum fuel or maximum speed screws on an injection pump without the specification: over-fuelling destroys engines and over-speed can burst them.
+ k Transparent fuel hose (to check for air), new fuel filters, injection pump repair by a diesel specialist, scan tool for electronic pumps.
+ p First rule out air in the fuel (transparent hose before the pump, see the air-in-fuel cause) and a blocked filter – these cause most hunting.
+ p Check the idle speed setting and the accelerator linkage/cable for sticking.
+ p Electronic pumps: read codes and check the pump actuator and position sensor data.
+ p If supply and linkage are good, the governor (mechanical) or the actuator (electronic) is worn: have the pump repaired and calibrated by a diesel specialist.
+ v Steady idle and no surging at any engine speed.
+ x Clean fuel and timely filters protect the governor.
+
+C pumpseal
+ ! Diesel on hot parts can ignite: clean up leaks before running.
+ k Injection pump seal kit (specialist), new fuel lines, timing tools if the pump must be removed.
+ p Clean the pump and run the engine: find the exact leak point (shaft seal at the front, distributor head, top cover, throttle shaft, fittings).
+ p Tighten loose fittings to specification; replace copper washers on banjo bolts.
+ p Seal leaks inside the pump need removal: mark the pump timing (or use timing tools), remove it, and have a diesel specialist replace the seals and test the pump on a bench.
+ p Refit with correct timing, bleed the system.
+ v The pump stays dry after running; the engine starts and runs smoothly.
+ x Use clean fuel; water and dirt harden seals and wear shafts.

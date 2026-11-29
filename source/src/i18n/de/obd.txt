@@ -1,0 +1,63 @@
+P0011|Einlassnockenwelle zu früh (Bank 1)|Zu wenig/verschmutztes Öl, VVT-Steuerventil, VVT-Versteller, gelängte Steuerkette
+P0012|Einlassnockenwelle zu spät (Bank 1)|Ölzustand, Sieb des Steuerventils verstopft, VVT-Versteller
+P0014|Auslassnockenwelle zu früh (Bank 1)|Ölzustand, Auslass-Steuerventil, Kette
+P0016|Zuordnung Kurbelwelle/Nockenwelle (Bank 1)|Steuerkette/-riemen übergesprungen oder gelängt, Sensor, Geberrad
+P0087|Raildruck/Kraftstoffdruck zu niedrig|Verstopfter Filter, Luft im Kraftstoff, schwache Vorförder-/Hochdruckpumpe, SCV, Injektor-Rücklaufleck
+P0088|Raildruck/Kraftstoffdruck zu hoch|Druckregler/SCV hängt, Sensor
+P0093|Großes Leck im Kraftstoffsystem erkannt|Äußeres Hochdruckleck, Injektor-Rücklaufleck, Druckbegrenzungsventil
+P0100|Stromkreis Luftmassenmesser|Luftmassenmesser, Verkabelung, Stecker
+P0101|Luftmassenmesser Bereich/Funktion|Verschmutzter Luftmassenmesser, Falschluft nach dem LMM, verstopfter Filter, Ladeluftleck
+P0105|Stromkreis Saugrohr-/Luftdrucksensor|MAP-Sensor, Schlauch, Verkabelung
+P0110|Stromkreis Ansauglufttemperatur|IAT-Sensor, Verkabelung
+P0115|Stromkreis Kühlmitteltemperatur|ECT-Sensor, Verkabelung
+P0116|Kühlmitteltemperatur Bereich/Funktion|Thermostat, ECT-Sensor
+P0120|Stromkreis Drosselklappen-/Pedalwertgeber A|TPS/APP-Sensor, Verkabelung, 5-V-Versorgung
+P0128|Kühlmittel unter Regeltemperatur des Thermostats|Thermostat hängt offen, ECT-Sensor
+P0130|Stromkreis Lambdasonde (Bank 1 Sonde 1)|Lambdasonde, Verkabelung, Abgasleck
+P0135|Heizkreis Lambdasonde (Bank 1 Sonde 1)|Sondenheizung, Sicherung, Verkabelung
+P0171|Gemisch zu mager (Bank 1)|Falschluft, schwache Kraftstoffpumpe/verstopfter Filter, verschmutzter LMM, Abgasleck vor der Sonde
+P0172|Gemisch zu fett (Bank 1)|Undichter Injektor, zu hoher Kraftstoffdruck, defekter LMM/ECT-Sensor, hängendes AKF-Ventil
+P0190|Stromkreis Raildrucksensor|Sensor, Verkabelung, 5-V-Versorgung
+P0200|Stromkreis Einspritzventil|Injektorspule, Verkabelung, Endstufe/EDU
+P0201|Stromkreis Einspritzventil Zylinder 1|Injektor 1, Verkabelung
+P0234|Turbolader-Überladedruck|Wastegate/VTG hängt, Steller, Ladedrucksensor
+P0299|Ladedruck zu niedrig|Ladeluftleck, VTG hängt, Turboschaden, AGR offen
+P0300|Zufällige/mehrere Zündaussetzer|Zündung, Kraftstoffdruck, Falschluft, Kompression, Kraftstoffqualität
+P0301|Zündaussetzer Zylinder 1|Spule/Kerze, Injektor, Kompression Zylinder 1
+P0302|Zündaussetzer Zylinder 2|Spule/Kerze, Injektor, Kompression Zylinder 2
+P0303|Zündaussetzer Zylinder 3|Spule/Kerze, Injektor, Kompression Zylinder 3
+P0304|Zündaussetzer Zylinder 4|Spule/Kerze, Injektor, Kompression Zylinder 4
+P0325|Stromkreis Klopfsensor|Klopfsensor, Verkabelung
+P0335|Stromkreis Kurbelwellensensor A|CKP-Sensor, Verkabelung, Geberrad
+P0340|Stromkreis Nockenwellensensor|CMP-Sensor, Verkabelung, Steuerzeiten
+P0380|Stromkreis Glühkerzen|Glühkerzen, Relais, Steuergerät
+P0400|AGR-Durchfluss fehlerhaft|Verstopftes AGR-Ventil/Kanäle, Steller
+P0401|AGR-Durchfluss zu gering|Durch Ruß verstopfte AGR-Kanäle/Ventil
+P0402|AGR-Durchfluss zu hoch|AGR-Ventil hängt offen
+P0420|Katalysator-Wirkungsgrad unter Schwelle (Bank 1)|Verschlissener Katalysator, Abgasleck, Lambdasonde, frühere Zündaussetzer
+P0440|Fehler Tankentlüftungssystem (EVAP)|Tankdeckel, Spülventil, Aktivkohlefilter, Schläuche
+P0455|Großes Leck Tankentlüftung|Lockerer Tankdeckel, Schlauch, Aktivkohlefilter
+P0500|Fahrzeuggeschwindigkeitssensor|VSS, ABS-Signal, Verkabelung
+P0505|Leerlaufregelung|Verschmutzte Drosselklappe, Leerlaufsteller, Falschluft
+P0562|Systemspannung zu niedrig|Ladesystem, Batterie, Masseverbindungen
+P0563|Systemspannung zu hoch|Regler, Lichtmaschine
+P0601|Prüfsummenfehler im Steuergerätespeicher|Interner Steuergerätefehler, Neuprogrammierung
+P0606|Prozessorfehler im Steuergerät|Steuergerät, Versorgung/Masse
+P0700|Fehler im Getriebesteuersystem|Codes des Getriebesteuergeräts lesen
+P0705|Stromkreis Wählhebelschalter|Wählhebel-/Anlasssperrschalter, Einstellung, Verkabelung
+P0715|Eingangs-/Turbinendrehzahlsensor|Sensor, Verkabelung
+P0741|Wandlerüberbrückungskupplung Funktion/hängt offen|ATF-Zustand, Überbrückungsmagnetventil, Wandler
+P0750|Schaltmagnetventil A|Magnetventil, Verkabelung, ATF
+P0770|Schaltmagnetventil E|Magnetventil, Verkabelung
+P2002|DPF-Wirkungsgrad unter Schwelle|Beschädigter/entfernter DPF, Sensor
+P2463|Rußansammlung im DPF|Kurzstrecken, fehlgeschlagene Regenerationen, Injektoren, Sensoren
+P242F|DPF-Verstopfung – Aschebeladung|Mit Asche beladener DPF, aschereiches Öl
+P2BAD|NOx-Überschreitung – Ursache unbekannt|SCR-/AdBlue-System, NOx-Sensor
+P20EE|SCR-Katalysator-Wirkungsgrad unter Schwelle|AdBlue-Qualität, Dosierventil, Katalysator
+P1229|Toyota: Kraftstoffpumpensystem (Common Rail)|SCV, Hochdruckpumpe, verunreinigter Kraftstoff, geringe Versorgung
+P1251|Toyota: Turbo/VTG-Schrittmotor oder Ladedruckregelung|VTG-Steller, klemmende Leitschaufeln
+U0100|Kommunikation mit Motorsteuergerät (ECM/PCM) verloren|Versorgung/Masse des Steuergeräts, CAN-Verkabelung
+U0101|Kommunikation mit Getriebesteuergerät (TCM) verloren|TCM-Versorgung, CAN-Verkabelung
+U0121|Kommunikation mit ABS-Modul verloren|Versorgung des ABS-Moduls, CAN
+U0155|Kommunikation mit Kombiinstrument verloren|Kombiinstrument, CAN
+C1241|Toyota: niedrige Batteriespannung (ABS/VSC)|Batterie, Ladung, Verbindungen

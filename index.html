@@ -78,7 +78,7 @@ textarea{min-height:110px}
 .res{border-left:6px solid var(--line);background:var(--card);border-radius:10px;padding:14px;margin:12px 0}
 .res.u2{border-color:var(--red)}.res.u1{border-color:#e29a00}.res.u0{border-color:var(--green)}
 .res h3{margin-top:0}
-.warnbox{background:var(--redbg);border-left:4px solid var(--red);border-radius:8px;padding:8px 12px;margin:8px 0}.okbox{background:var(--greenbg);border-left:4px solid var(--green);border-radius:8px;padding:8px 12px;margin:8px 0}.warnbox ul,.okbox ul{margin:.3em 0 0;padding-left:1.2em}.fxh{font-weight:700;margin:.8em 0 .2em}
+.warnbox{background:var(--redbg);border-left:4px solid var(--red);border-radius:8px;padding:8px 12px;margin:8px 0}.okbox{background:var(--greenbg);border-left:4px solid var(--green);border-radius:8px;padding:8px 12px;margin:8px 0}.warnbox ul,.okbox ul{margin:.3em 0 0;padding-left:1.2em}.fxh{font-weight:700;margin:.8em 0 .2em}details.obdc{border-top:1px solid var(--line);margin-top:8px;padding-top:6px}details.obdc>details{margin-left:8px}
 details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}
 .cert{border:6px double var(--red);border-radius:12px;padding:26px;text-align:center;background:var(--bg)}
 .cert h2{font-size:34px}
@@ -99,7 +99,7 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.7.0</span><button class="hsearch" id="hsearch" aria-label="Search: describe the situation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button><select id="langsel" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="de">DE</option></select><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
+<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.8.0</span><button class="hsearch" id="hsearch" aria-label="Search: describe the situation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button><select id="langsel" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="de">DE</option></select><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
 <main id="app"><p>Loading…</p></main>
 <nav class="tabs" id="tabs">
 <button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l9-4 9 4-9 4z"/><path d="M7 8v5c0 2 10 2 10 0V8"/></svg>Learn</button>
@@ -108,12 +108,12 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <button data-tab="driver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M3.5 10h17M12 14v7"/></svg>Driver</button>
 <button data-tab="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Progress</button>
 </nav>
-<script src="diagrams.js?v=1.7.0"></script>
-<script src="diagrams2.js?v=1.7.0"></script>
-<script src="diagrams3.js?v=1.7.0"></script>
-<script src="data.js?v=1.7.0"></script>
-<script src="search.js?v=1.7.0"></script>
-<script>(function(){var L;try{L=(JSON.parse(localStorage.getItem('mechmaster.v1'))||{}).lang;}catch(e){}if(!L){var n=(navigator.language||'en').slice(0,2).toLowerCase();L=(n==='fr'||n==='de')?n:'en';}window.APPLANGCODE=L;document.documentElement.lang=L;if(L!=='en')document.write('<script src="lang.'+L+'.js?v=1.7.0"><\/script>');})();</script>
+<script src="diagrams.js?v=1.8.0"></script>
+<script src="diagrams2.js?v=1.8.0"></script>
+<script src="diagrams3.js?v=1.8.0"></script>
+<script src="data.js?v=1.8.0"></script>
+<script src="search.js?v=1.8.0"></script>
+<script>(function(){var L;try{L=(JSON.parse(localStorage.getItem('mechmaster.v1'))||{}).lang;}catch(e){}if(!L){var n=(navigator.language||'en').slice(0,2).toLowerCase();L=(n==='fr'||n==='de')?n:'en';}window.APPLANGCODE=L;document.documentElement.lang=L;if(L!=='en')document.write('<script src="lang.'+L+'.js?v=1.8.0"><\/script>');})();</script>
 <script>
 {
 const D = window.APPDATA;
@@ -288,6 +288,7 @@ async function topicPhotos(tid, force){
     if(out.length>=6) break; }
   PM.t[tid]=out; psave(); return out.filter(p=>!PM.hide[p.u]);
 }
+let _CM; const causeById=id=>(_CM||(_CM=Object.fromEntries(D.diag.causes.map(c=>[c.id,c]))))[id];
 function fixHTML(c,open){
   if(!c.x) return `<details ${open?'open':''}><summary>How to fix</summary><ul>${c.f.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`;
   const x=c.x, li=a=>a.map(t=>`<li>${esc(t)}</li>`).join('');
@@ -455,7 +456,7 @@ function vDiag(){
   after=()=>{ const t=$('#dtext'); t.addEventListener('input',()=>{ DX.text=t.value; clearTimeout(t._d); t._d=setTimeout(()=>{ const pos=t.selectionStart; render(); const n=$('#dtext'); n.focus(); try{n.setSelectionRange(pos,pos);}catch(e){} },450); });
     bindPicker();
     const o=$('#obd'); o.addEventListener('input',()=>{ const v=o.value.trim().toUpperCase(); const m=v.length<2?[]:D.obd.filter(x=>x.c.startsWith(v)||x.d.toUpperCase().includes(v)).slice(0,12);
-      $('#obdres').innerHTML=m.map(x=>`<div class="card flat" style="margin:8px 0"><b>${esc(x.c)}</b> – ${esc(x.d)}<br><span class="small muted">Typical causes: ${esc(x.x)}</span></div>`).join('') || (v.length>=2?'<p class="small muted">No match in the offline list. The first letter shows the system (P powertrain, C chassis, B body, U network); a second digit 1 means manufacturer-specific.</p>':''); }); };
+      $('#obdres').innerHTML=m.map(x=>`<div class="card flat" style="margin:8px 0"><b>${esc(x.c)}</b> – ${esc(x.d)}<br><span class="small muted"><span>Typical causes:</span> ${esc(x.x)}</span>${(x.k||[]).map(causeById).filter(Boolean).map(c=>`<details class="obdc"><summary><b>${esc(c.n)}</b></summary><details><summary>How to confirm (tests)</summary><ol>${c.t.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></details>${fixHTML(c,false)}</details>`).join('')}</div>`).join('') || (v.length>=2?'<p class="small muted">No match in the offline list. The first letter shows the system (P powertrain, C chassis, B body, U network); a second digit 1 means manufacturer-specific.</p>':''); }); };
   return h;
 }
 

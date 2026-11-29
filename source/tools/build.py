@@ -2,7 +2,7 @@ import json, re, os, sys, shutil, html
 ROOT = "/home/claude"
 SRC = ROOT + "/src"
 DIST = ROOT + "/dist"
-VERSION = "1.7.0"
+VERSION = "1.8.0"
 
 def inline(s):
     s = html.escape(s, quote=False)
@@ -186,6 +186,7 @@ def build_lang(code, data, allless):
         for ln in open(op, encoding="utf-8"):
             if ln.strip():
                 c, d, x = ln.rstrip("\n").split("|"); obd[c] = [d, x]
+        assert set(obd) == {o["c"] for o in data["obd"]}, (code, "obd codes differ", set(obd) ^ {o["c"] for o in data["obd"]})
     pack = {"code": code, "ui": {"exact": exact, "rx": rx}, "cats": cats, "syms": syms, "causes": causes, "levels": levels, "lessons": lessons, "obd": obd, "syn": syn, "sections": sections}
     with open(f"{DIST}/lang.{code}.js", "w", encoding="utf-8") as f:
         f.write("window.APPLANG=" + json.dumps(pack, ensure_ascii=False, separators=(",", ":")) + ";")
@@ -210,8 +211,12 @@ def main():
     assert set(FX) <= cids, ("fixes for unknown causes", set(FX) - cids)
     for c in diag["causes"]:
         if c["id"] in FX: c["x"] = FX[c["id"]]
+    assert set(FX) == cids, ("causes without a repair procedure", sorted(cids - set(FX)))
     print(f"procedures: {len(FX)}/{len(cids)} causes")
-    obd = [dict(zip(["c", "d", "x"], l.split("|"))) for l in open(f"{SRC}/content/obd.txt", encoding="utf-8").read().splitlines() if l.strip()]
+    obd = [dict(zip(["c", "d", "x", "k"], l.split("|"))) for l in open(f"{SRC}/content/obd.txt", encoding="utf-8").read().splitlines() if l.strip()]
+    for o in obd:
+        o["k"] = o.get("k", "").split()
+        for k in o["k"]: assert k in {c["id"] for c in diag["causes"]}, ("obd links unknown cause", o["c"], k)
     photos = {}
     pj = ROOT + "/photos/photos.json"
     if os.path.exists(pj):
