@@ -3,7 +3,7 @@
 Offline app (installable on Android) for vehicle diagnosis and auto-mechanic training, from zero to Meister level.
 Covers vehicles sold in Cameroon from 1995 to 2025.
 
-**Version:** 1.2.0
+**Version:** 1.3.0
 
 ## What it contains
 - **Mechanic course:** Level 0 (Discovery) to Level 5 (Master Technician / Meister), 47 lessons. Each lesson has a practical task and a multiple-choice quiz. Spaced-repetition review (questions return after 1, 3, 7, 16 and 35 days). Level exams (pass mark 80 %) and a Meister final exam (pass mark 85 %), plus a practical portfolio.
@@ -29,3 +29,6 @@ Each topic also links to image searches, forum threads and repair videos on the 
 
 ## Detailed diagrams (since v1.2.0)
 Seven core figures are redrawn as detailed, labelled cutaways with numbered callouts and legends: four-stroke cycle, engine construction, disc/drum brakes with hydraulic circuit, clutch, differential, common-rail injection and truck air brakes.
+
+## All diagrams detailed (since v1.3.0)
+All 30 diagrams are now detailed, labelled figures with numbered callouts, legends and colour keys, including lubrication, cooling, turbocharger, rotary diesel pump, petrol engine management, automatic transmission, suspension, alignment, starting circuit, relay, air conditioning, machine hydraulics, exhaust smoke, Ohm's law, OBD connector, CAN bus, EGR/DPF/SCR, vehicle systems, fluid checks, safe lifting, warning-light symbols, noise map and the recommendation flowchart.

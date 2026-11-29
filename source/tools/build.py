@@ -2,7 +2,7 @@ import json, re, os, sys, shutil, html
 ROOT = "/home/claude"
 SRC = ROOT + "/src"
 DIST = ROOT + "/dist"
-VERSION = "1.2.0"
+VERSION = "1.3.0"
 
 def inline(s):
     s = html.escape(s, quote=False)
@@ -134,14 +134,14 @@ def main():
         shutil.copy(ROOT + "/photos/" + v["file"], DIST + "/img/" + v["file"])
     with open(DIST + "/data.js", "w", encoding="utf-8") as f:
         f.write("window.APPDATA=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";")
-    shutil.copy(SRC + "/diagrams.js", DIST + "/diagrams.js"); shutil.copy(SRC + "/diagrams2.js", DIST + "/diagrams2.js")
+    shutil.copy(SRC + "/diagrams.js", DIST + "/diagrams.js"); shutil.copy(SRC + "/diagrams2.js", DIST + "/diagrams2.js"); shutil.copy(SRC + "/diagrams3.js", DIST + "/diagrams3.js")
     app = open(SRC + "/app.html", encoding="utf-8").read().replace("{{VERSION}}", VERSION)
     open(DIST + "/index.html", "w", encoding="utf-8").write(app)
     for extra in ["sw.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"]:
         if os.path.exists(SRC + "/" + extra): shutil.copy(SRC + "/" + extra, DIST + "/" + extra)
     sw = DIST + "/sw.js"
     if os.path.exists(sw):
-        files = ["./", "index.html", "data.js", "diagrams.js", "diagrams2.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"] + ["img/" + v["file"] for v in photos.values()]
+        files = ["./", "index.html", "data.js", "diagrams.js", "diagrams2.js", "diagrams3.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"] + ["img/" + v["file"] for v in photos.values()]
         s = open(sw).read().replace("__FILES__", json.dumps(files)).replace("__VER__", VERSION)
         open(sw, "w").write(s)
     print(f"levels={len(levels)} brands={len(brands)} lessons={lessons_n} questions={q_n} symptoms={len(diag['syms'])} causes={len(diag['causes'])} obd={len(obd)} photos={len(photos)}")

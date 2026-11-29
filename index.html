@@ -96,7 +96,7 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.2.0</span><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
+<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.3.0</span><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
 <main id="app"><p>Loading…</p></main>
 <nav class="tabs" id="tabs">
 <button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l9-4 9 4-9 4z"/><path d="M7 8v5c0 2 10 2 10 0V8"/></svg>Learn</button>
@@ -107,6 +107,7 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 </nav>
 <script src="diagrams.js"></script>
 <script src="diagrams2.js"></script>
+<script src="diagrams3.js"></script>
 <script src="data.js"></script>
 <script>
 {

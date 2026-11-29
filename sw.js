@@ -1,6 +1,6 @@
-const CACHE='mechmaster-1.2.0';
+const CACHE='mechmaster-1.3.0';
 const PHOTOS='mechmaster-photos';
-const FILES=["./", "index.html", "data.js", "diagrams.js", "diagrams2.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
+const FILES=["./", "index.html", "data.js", "diagrams.js", "diagrams2.js", "diagrams3.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==CACHE&&x!==PHOTOS).map(x=>caches.delete(x)))).then(()=>self.clients.claim()))});
 self.addEventListener('fetch',e=>{
