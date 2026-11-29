@@ -2,7 +2,7 @@
 
 # L1-01 | Motor | Der Viertaktprozess: Benziner und Diesel
 @practical Einen Motor langsam von Hand durchdrehen (Zünd- oder Glühkerzen ausgebaut, mit einer Nuss auf der Schraube der Kurbelwellen-Riemenscheibe, im Uhrzeigersinn) und die Verdichtungstakte fühlen und beobachten. Den OT (oberen Totpunkt) anhand der Steuermarken finden.
-Fast jeder Motor in Pkw, Lkw und Maschinen ist ein **Viertakt-Verbrennungsmotor**. Kraftstoff verbrennt in einem geschlossenen Raum (dem Zylinder); das heiße Gas dehnt sich aus und drückt einen **Kolben**, der über ein **Pleuel** eine **Kurbelwelle** dreht. „Viertakt“ bedeutet, dass der Kolben vier Bewegungen (Takte) macht – ab, auf, ab, auf – um einen Arbeitsspiel zu vollenden. Die Kurbelwelle dreht sich dabei zweimal (720°).
+Fast jeder Motor in Pkw, Lkw und Maschinen ist ein **Viertakt-Verbrennungsmotor**. Kraftstoff verbrennt in einem geschlossenen Raum (dem Zylinder); das heiße Gas dehnt sich aus und drückt einen **Kolben**, der über ein **Pleuel** eine **Kurbelwelle** dreht. „Viertakt“ bedeutet, dass der Kolben vier Bewegungen (Takte) macht – ab, auf, ab, auf – um ein Arbeitsspiel zu vollenden. Die Kurbelwelle dreht sich dabei zweimal (720°).
 
 ## Die vier Takte
 1. **Ansaugen**: der Kolben bewegt sich nach unten, das Einlassventil ist offen, Luft (Diesel) oder Luft-Kraftstoff-Gemisch (ältere Benziner) wird angesaugt.

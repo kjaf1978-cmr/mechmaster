@@ -1,0 +1,606 @@
+%LEVEL L2 | Niveau 2 – Apprenti II | Bases du châssis et de l'électricité : freins, suspension, direction, pneus, électricité, batterie, démarrage et charge.
+
+# L2-01 | Freins | Fonctionnement des freins hydrauliques : disques et tambours
+@practical Déposer un étrier de frein avant, mesurer l'épaisseur des plaquettes et du disque au pied à coulisse, mesurer le voile du disque au comparateur, et remonter au bon couple.
+## Principe
+Le pied du conducteur appuie sur la **pédale de frein** ; un **servofrein** multiplie l'effort grâce à la dépression du moteur (essence) ou à une pompe à vide (diesel ; p. ex. sur le Hilux, la pompe à vide est sur l'alternateur). Le servofrein pousse le piston du **maître-cylindre**, qui met le **liquide de frein** sous pression. Comme le liquide est incompressible, la pression arrive instantanément à chaque roue par les conduites et flexibles (principe de Pascal). Les systèmes modernes sont **à double circuit** : si un circuit fuit, l'autre arrête encore la voiture (avec une course de pédale plus longue).
+
+## Freins à disque
+Un **disque** en fonte tourne avec la roue. Un **étrier** porte les **plaquettes** (garniture de friction sur une plaque d'acier). La pression hydraulique pousse le ou les pistons de l'étrier, qui serrent les plaquettes sur le disque. Le frottement transforme le mouvement en chaleur (les disques peuvent dépasser 500 °C lors d'un freinage intense en descente).
+- **Étrier flottant** : piston d'un seul côté ; l'étrier coulisse sur des **colonnettes de guidage** – elles doivent être propres et graissées avec une graisse spéciale haute température, sinon le frein frotte ou s'use de façon inégale.
+- **Étrier fixe** : pistons des deux côtés (Land Cruiser 200, camions).
+- **Épaisseur minimale** : en général 2–3 mm de garniture minimum pour les plaquettes ; l'épaisseur minimale du disque est gravée dessus (« MIN TH 26 mm », par exemple). En dessous, le disque doit être remplacé.
+
+## Freins à tambour
+Un **tambour** tourne avec la roue ; deux **mâchoires** courbes garnies sont poussées vers l'extérieur par un **cylindre de roue**. Utilisés sur les essieux arrière des Hilux, Hiace, Corolla (certaines) et de la plupart des camions (avec de l'air au lieu de l'hydraulique). Les mâchoires doivent être réglées (rattrapage manuel ou automatique). Un cylindre de roue qui fuit imbibe les garnitures de liquide → freinage faible et voiture qui tire.
+
+## Frein de stationnement (frein à main)
+Câbles mécaniques vers les freins arrière, ou petit tambour séparé dans le disque arrière (Land Cruiser, Prado), ou électrique (voitures modernes). Les camions utilisent des freins à ressort.
+
+## Liquide de frein et purge
+De l'air dans les conduites se comprime → pédale molle et spongieuse. La **purge** élimine l'air : commencer par la roue la plus éloignée du maître-cylindre (en général l'arrière droite sur les voitures à conduite à gauche – mais suivre le manuel ; les blocs ABS peuvent demander une procédure à la valise), ouvrir la vis de purge pendant qu'un aide appuie sur la pédale, refermer avant qu'il relâche, répéter jusqu'à obtenir un liquide clair sans bulles. Ne jamais laisser le réservoir se vider.
+
+?? Pourquoi la pression de freinage arrive-t-elle instantanément à toutes les roues ?
++ Le liquide de frein est un liquide incompressible
+- Les conduites de frein sont électriques
+- L'air dans les conduites pousse les plaquettes
+- Les roues aspirent le liquide
+= Principe de Pascal : la pression dans un liquide enfermé agit de la même façon dans toutes les directions.
+?? Des colonnettes d'étrier flottant sèches ou grippées provoquent :
++ Une usure inégale des plaquettes et un frottement du frein
+- Un meilleur freinage
+- Une surchauffe du moteur
+- Une direction plus légère
+= L'étrier ne peut plus coulisser ni se centrer.
+?? Où trouve-t-on en général l'épaisseur minimale du disque ?
++ Coulée ou frappée sur le disque lui-même (p. ex. MIN TH 26)
+- Sur le pneu
+- Sur le pare-brise
+- Dans la radio
+= Toujours mesurer au micromètre ou au pied à coulisse en plusieurs points.
+?? Une pédale de frein spongieuse signifie en général :
++ De l'air dans le circuit hydraulique ou un liquide chargé d'eau qui bout
+- Des plaquettes neuves
+- Trop de liquide
+- Une pression de pneus basse
+= L'air se comprime, donc la pédale descend plus loin.
+?? Qu'est-ce qui alimente le servofrein sur beaucoup de moteurs diesel ?
++ Une pompe à vide (les diesels ont peu de dépression à l'admission)
+- Le réservoir de carburant
+- Le radiateur
+- Un réchauffeur sur batterie
+= Les moteurs essence utilisent la dépression du collecteur ; les diesels ont besoin d'une pompe.
+?? Un système de freinage à double circuit signifie :
++ Deux circuits hydrauliques indépendants, pour qu'une fuite ne provoque pas une panne totale
+- Deux pédales de frein
+- Des freins sur deux roues seulement
+- Deux types de liquide
+= Circuits séparés avant/arrière ou en diagonale.
+?? Des mâchoires imbibées par un cylindre de roue qui fuit provoquent :
++ Un freinage faible et une voiture qui tire d'un côté
+- Un freinage plus fort
+- Aucun effet
+- Des ratés moteur
+= Des garnitures imbibées perdent leur adhérence et doivent être remplacées, pas nettoyées.
+?? Pour purger des freins sans procédure ABS spéciale, on commence en général :
++ Par la roue la plus éloignée du maître-cylindre
+- Par la roue la plus proche
+- Par le maître-cylindre seulement
+- Par la direction
+= Suivre le manuel spécifique ; beaucoup de véhicules imposent un ordre.
+
+# L2-02 | Freins | Entretien des freins, pannes et bases de l'ABS
+@practical Remplacer les plaquettes avant et entretenir les coulisseaux d'étrier ; faire un essai de freinage sur route ; lire les codes défaut ABS à la valise et tester un capteur de vitesse de roue.
+## Remplacement des plaquettes – étapes clés
+1. Lever et caler le véhicule ; déposer la roue.
+2. Ouvrir légèrement le bouchon du réservoir ; repousser le piston avec un outil à repousser (surveiller le débordement du réservoir – le liquide de frein détruit la peinture). Sur les étriers arrière à frein à main intégré, le piston doit être **revissé**.
+3. Retirer les vis de guidage, l'étrier, les anciennes plaquettes, les cales et les ressorts.
+4. Nettoyer le support, poser des ressorts neufs, graisser les colonnettes (graisse silicone ou graisse spéciale freins), pâte anti-bruit au dos des plaquettes (jamais sur la garniture).
+5. Inspecter le disque : épaisseur, rayures, marques bleues de chauffe, voile (battement latéral, typiquement 0,05–0,10 mm maximum).
+6. Remonter au bon couple ; pomper la pédale jusqu'à ce qu'elle soit ferme **avant de rouler** (sinon le premier appui va au plancher).
+7. **Rodage** : plusieurs freinages modérés depuis 60 km/h sans s'arrêter complètement, pour que les plaquettes déposent leur matière de façon régulière.
+
+## Plaintes courantes sur les freins
+- **Sifflement** : vibration des plaquettes – cales usées, plaquettes glacées, ou témoin d'usure (une languette métallique qui siffle quand les plaquettes sont usées – un avertissement !).
+- **Grincement** : métal contre métal – plaquettes complètement usées. Urgent.
+- **Pédale qui pulse / volant qui tremble au freinage** : variation d'épaisseur du disque (« disque voilé »), souvent due à un serrage irrégulier des écrous de roue ou à des dépôts de plaquette. Rectifier ou remplacer les disques, serrer les écrous de roue correctement en étoile.
+- **Voiture qui tire d'un côté** : piston ou coulisseau d'étrier grippé, garnitures souillées, flexible écrasé à l'intérieur, pressions de pneus inégales, défauts de suspension.
+- **Pédale dure** : servofrein défaillant, prise d'air, pompe à vide en panne.
+- **Pédale qui s'enfonce** : fuite interne du maître-cylindre, fuite externe.
+- **Freins qui frottent / roue chaude** : piston grippé, câble de frein à main grippé, flexible gonflé, tambours trop serrés.
+
+## ABS – système antiblocage des roues
+Si une roue se bloque, le pneu glisse et on perd le contrôle de la direction. L'ABS utilise des **capteurs de vitesse de roue** (inductifs ou à effet Hall, qui lisent une couronne dentée – « cible ») sur chaque roue. Quand le calculateur voit une roue ralentir trop vite (sur le point de bloquer), le **modulateur hydraulique** relâche et réapplique la pression jusqu'à 15 fois par seconde. Fonctions supplémentaires bâties sur l'ABS : **EBD** (répartition électronique du freinage), **TRC/TCS** (antipatinage), **VSC/ESP** (contrôle de stabilité), **aide au démarrage en côte**, **aide à la descente (DAC)** sur les 4×4 Toyota.
+Pannes ABS courantes : fils de capteur abîmés (boue, tout-terrain), têtes de capteur ou cibles sales (poussière métallique), cibles fissurées sur les cardans, connecteurs corrodés, tension de batterie faible. Voyant ABS allumé = ABS désactivé, mais les freins normaux restent en général.
+
+?? Un grincement des freins signifie en général :
++ Les plaquettes sont usées jusqu'à la plaque métallique – remplacement urgent et probablement disques neufs
+- Un fonctionnement normal
+- Huile moteur basse
+- Le frein à main est desserré
+= Le métal contre métal détruit vite le disque et réduit le freinage.
+?? Pourquoi pomper la pédale de frein après avoir monté des plaquettes neuves et avant de rouler ?
++ Les pistons ont été repoussés ; pomper ramène les plaquettes au contact des disques
+- Pour purger le circuit
+- Pour charger la batterie
+- Pour chauffer les freins
+= Sinon le premier appui peut aller au plancher.
+?? Un volant qui tremble au freinage à vitesse élevée est typiquement dû à :
++ Une variation d'épaisseur du disque (souvent appelée disque voilé)
+- Un manque de liquide de refroidissement
+- Des bougies usées
+- Un filtre à air bouché
+= Des disques irréguliers font pulser les plaquettes à chaque tour.
+?? Que lisent les capteurs de vitesse de roue ABS ?
++ Une couronne dentée (cible) qui tourne avec la roue
+- Le niveau de liquide de frein
+- La pression des pneus
+- Le régime moteur
+= Le capteur produit un signal dont la fréquence est proportionnelle à la vitesse de la roue.
+?? Si seul le voyant ABS est allumé, en général :
++ L'ABS est désactivé mais le freinage normal fonctionne – réparer bientôt
+- La voiture n'a plus du tout de freins
+- Le moteur va s'arrêter
+- Les airbags vont se déclencher
+= Si le voyant rouge BRAKE est aussi allumé, il peut y avoir un problème hydraulique ou d'EBD : ne pas rouler.
+?? Où ne faut-il jamais mettre de pâte anti-bruit ?
++ Sur la surface de friction des plaquettes ou des disques
+- Au dos des plaquettes
+- Sur les zones de contact des cales
+- Sur les doigts d'étrier derrière la plaquette
+= Une surface de friction souillée perd son adhérence.
+?? Roder des plaquettes neuves signifie :
++ Une série de freinages modérés pour que la matière des plaquettes se dépose régulièrement sur le disque
+- Laisser la voiture la nuit
+- Rouler frein à main serré
+- Laver à l'eau
+= Un bon rodage évite les vibrations et améliore le frottement.
+?? Un serrage irrégulier des écrous de roue (p. ex. seulement à la clé à chocs) peut provoquer :
++ Des disques déformés et des pulsations
+- Un meilleur freinage
+- Une pression de pneus plus élevée
+- Une accélération plus rapide
+= Toujours terminer à la clé dynamométrique en étoile.
+
+# L2-03 | Suspension | Systèmes de suspension
+@practical Inspecter une suspension : test de rebond, rechercher les fuites d'amortisseurs, contrôler silentblocs et rotules au levier, inspecter les ressorts à lames (lames fissurées, serrage des brides).
+La suspension relie les roues à la caisse, maintient les pneus au contact de la route et absorbe les chocs pour le confort et le contrôle.
+
+## Ressorts
+- **Ressorts hélicoïdaux** : Corolla, RAV4, Land Cruiser 80/100/200 (arrière), Prado.
+- **Ressorts à lames** : empilement de lames d'acier courbées ; très solides et simples ; arrière du Hilux, Land Cruiser 70 (avant sur les anciens, arrière), Hiace, tous les camions, Coaster. Pannes : lames cassées, silentblocs de jumelle usés, brides desserrées (le pont peut se déplacer → direction dangereuse).
+- **Barres de torsion** : barres d'acier qui se tordent (avant du Hilux 4×4 de 5e génération, suspension avant indépendante du Land Cruiser 100 et du Prado 90, anciennes générations de Mitsubishi Pajero/L200). La hauteur se règle en tournant la vis d'ancrage.
+- **Ressorts pneumatiques** : coussins en caoutchouc remplis d'air comprimé – camions (arrière des MAN TGS/TGX, Mercedes Actros), autocars, Land Cruiser 100/200 avec AHC/réglage de hauteur, voitures Mercedes avec Airmatic.
+
+## Amortisseurs
+Ils freinent les oscillations du ressort en forçant de l'huile à travers de petits clapets. Une voiture aux amortisseurs usés continue de rebondir, les pneus perdent le contact sur les bosses (distance de freinage plus longue, mauvaise tenue en virage), et les pneus s'usent en « facettes ». Rechercher les fuites d'huile, les fixations cassées, et faire le test de rebond (appuyer fort sur un coin ; il doit remonter et se stabiliser en environ une oscillation).
+
+## Types de suspension
+- **Essieu rigide** : une poutre relie les deux roues ; très solide en tout-terrain. Land Cruiser 70 (avant et arrière), arrière du Hilux, camions.
+- **Suspension indépendante** : chaque roue bouge séparément – double triangle (avant du Hilux, du Land Cruiser 100/200, du Prado) ou **jambe de force MacPherson** (avant des Corolla, RAV4, Yaris, Camry, Hyundai Tucson).
+- **Multibras** : arrière de nombreuses voitures modernes.
+
+## Articulations et silentblocs
+- **Rotules** : permettent à la roue de braquer et de monter/descendre. Leur usure provoque claquements et flottements ; leur rupture peut faire se replier une roue sous le véhicule. Contrôler le jeu roue décollée du sol.
+- **Silentblocs en caoutchouc** : dans les triangles, les biellettes et paliers de barre stabilisatrice. Des silentblocs fissurés ou usés provoquent claquements et changements de géométrie.
+- **Barre stabilisatrice (antiroulis)** : réduit le roulis en virage. Des biellettes usées cliquettent sur route dégradée – très fréquent.
+
+?? Que font les amortisseurs ?
++ Ils freinent (amortissent) les oscillations des ressorts pour que les pneus restent au contact de la route
+- Ils portent le poids du véhicule
+- Ils font braquer les roues
+- Ils freinent le véhicule
+= Les ressorts portent le poids ; les amortisseurs contrôlent le mouvement.
+?? Quel véhicule a typiquement des ressorts à lames à l'arrière ?
++ Le Toyota Hilux
+- La Toyota Yaris
+- La Honda Civic
+- La Toyota Corolla berline
+= Les ressorts à lames équipent en série l'essieu arrière des pick-up et camions.
+?? Des brides de ressort à lames desserrées sont dangereuses parce que :
++ Le pont peut se déplacer, ce qui perturbe la direction et casse les ressorts
+- Elles rendent la radio bruyante
+- Elles gaspillent seulement du carburant
+- Elles ne sont pas dangereuses
+= Toujours serrer les brides au couple et les revérifier après les premières centaines de km.
+?? Un cliquetis de la suspension avant sur route dégradée vient souvent :
++ De biellettes ou de silentblocs de barre stabilisatrice usés
+- Des coussinets moteur
+- Des injecteurs
+- Des gaz d'échappement
+= Les biellettes de stabilisateur sont une pièce d'usure très courante.
+?? La suspension à jambe de force MacPherson est typique :
++ De l'avant des Toyota Corolla et RAV4
+- De l'avant du Land Cruiser 70
+- De l'arrière des camions MAN
+- Des chenilles Caterpillar
+= Elle réunit ressort et amortisseur en un élément qui sert de pivot supérieur de direction.
+?? Une usure de pneu en facettes indique en général :
++ Des amortisseurs usés
+- Une géométrie correcte
+- Seulement des pneus surgonflés
+- Des plaquettes neuves
+= Des roues qui rebondissent touchent la route de façon irrégulière.
+?? Comment contrôler l'usure d'une rotule ?
++ Soulever la roue et faire levier haut/bas et intérieur/extérieur en cherchant du jeu
+- Mesurer la pression des pneus
+- Écouter la radio
+- Contrôler le niveau d'huile
+= Suivre le manuel pour le jeu admissible (souvent nul pour les rotules modernes).
+?? On trouve couramment des ressorts pneumatiques :
++ Sur les essieux arrière de camions et d'autocars (p. ex. MAN TGS, Mercedes Actros)
+- Sur les cadres de vélo
+- Sur la Toyota Yaris
+- Sur les tondeuses
+= Ils permettent de garder la hauteur constante quelle que soit la charge.
+
+# L2-04 | Direction | Systèmes de direction et géométrie des trains
+@practical Contrôler le jeu de direction ; inspecter les soufflets de crémaillère, les rotules de direction et le bras de renvoi ; mesurer le parallélisme avec une ficelle ou une jauge et le régler ; essai routier.
+## Types de direction
+- **Crémaillère** : la colonne de direction fait tourner un petit pignon qui déplace latéralement une barre dentée (crémaillère), laquelle pousse les **biellettes de direction** vers les roues. Utilisée sur la plupart des voitures et des 4×4 à suspension avant indépendante (Hilux 4×2 et 4×4 à suspension indépendante, Prado, RAV4).
+- **Boîtier à recirculation de billes** : un boîtier robuste fixé au châssis, avec bielle pendante, barre de commande, barre d'accouplement et parfois un bras de renvoi. Utilisé sur Land Cruiser 70, anciens Hilux 4×4 à essieu rigide, camions. L'usure se manifeste par du jeu.
+- **Assistance** : pompe hydraulique entraînée par courroie (liquide), électro-hydraulique, ou **EPS** (direction assistée électrique – un moteur électrique sur la colonne ou la crémaillère, Corolla E140 et suivantes, Yaris, RAV4 XA30 et suivants). Les défauts EPS allument un voyant et rendent la direction dure.
+- **Camions** : les pivots de fusée (axes verticaux sur l'essieu avant) doivent être graissés régulièrement ; des pivots usés provoquent flottement et usure des pneus.
+
+## Géométrie des trains
+Les angles qui font rouler les pneus droit :
+- **Parallélisme (pincement)** : si l'avant des pneus pointe vers l'intérieur (pincement) ou vers l'extérieur (ouverture). Un mauvais parallélisme est la cause la plus courante d'usure des bords de pneu (usure « en dents de scie »).
+- **Carrossage** : l'inclinaison de la roue vers l'intérieur/l'extérieur vue de face. Trop → usure d'une épaule.
+- **Chasse** : l'inclinaison vers l'arrière de l'axe de pivot vue de côté ; donne le rappel du volant et la stabilité. Chasse inégale → la voiture tire d'un côté.
+La géométrie change après un choc dans un nid-de-poule, après le remplacement de biellettes ou de pièces de suspension, et après avoir rehaussé ou abaissé un véhicule. Toujours refaire la géométrie après ces travaux.
+
+## Plaintes courantes sur la direction
+- **Voiture qui tire** : pressions de pneus inégales, géométrie, frein qui frotte, défaut de fabrication de pneu (inverser les pneus avant gauche-droite pour tester).
+- **Flottement / jeu** : rotules de direction, rotules de suspension, boîtier de direction, bras de renvoi ou pivots usés.
+- **Shimmy (oscillation) à une certaine vitesse** : roue déséquilibrée, jante voilée, pneu défectueux ; sur les 4×4 à essieu rigide, le « **death wobble** » : oscillation violente après une bosse, causée par des rotules de barre d'accouplement, un amortisseur de direction ou des silentblocs de barre Panhard usés, ou des pièces desserrées.
+- **Direction dure** : pression de pneus basse, manque de liquide de direction, courroie qui patine, pompe en panne, articulations grippées, défaut EPS.
+- **Bruit en braquant** : sifflement de pompe de direction (manque de liquide/air), clics de cardan (voir Transmission).
+
+?? Un mauvais réglage du parallélisme provoque typiquement :
++ Une usure en dents de scie sur les bords des pneus et une usure rapide
+- Une surchauffe du moteur
+- Une décharge de la batterie
+- Une perte de liquide de frein
+= Une erreur de parallélisme fait frotter le pneu latéralement en permanence.
+?? La chasse procure :
++ Le rappel du volant et la stabilité en ligne droite
+- Plus de puissance moteur
+- Seulement un meilleur freinage
+- Du refroidissement
+= Comme la roue d'un chariot de supermarché qui suit derrière son pivot.
+?? Quel type de direction équipe l'essieu avant rigide du Land Cruiser 70 ?
++ Un boîtier à recirculation de billes avec barre de commande et barre d'accouplement
+- Uniquement une crémaillère
+- Une crémaillère électrique
+- Des roues arrière directrices
+= Les boîtiers de direction sont robustes et conviennent aux essieux rigides.
+?? Que faut-il faire après avoir remplacé des rotules de direction ?
++ Faire une géométrie
+- Rien
+- Vidanger l'huile moteur
+- Remplacer la batterie
+= Le remplacement modifie le parallélisme.
+?? Un test pour savoir si une voiture qui tire vient d'un pneu :
++ Inverser les pneus avant gauche-droite et voir si la voiture tire de l'autre côté
+- Gonfler à 5 bar
+- Retirer une roue
+- Rouler en marche arrière
+= Les défauts de construction interne du pneu (« conicité ») font tirer.
+?? Les pivots de fusée des essieux avant de camion ont besoin :
++ D'un graissage régulier et d'un contrôle du jeu
+- D'être peints
+- De liquide de refroidissement
+- De rien
+= Des pivots secs s'usent vite et provoquent du flottement.
+?? Un sifflement de la pompe de direction assistée en braquant indique en général :
++ Un manque de liquide ou de l'air dans le circuit
+- Un bruit radio normal
+- Un cognement moteur
+- Des pneus neufs
+= Vérifier le niveau et chercher des fuites aux flexibles et aux joints de crémaillère.
+?? Qu'est-ce que le « death wobble » sur les 4×4 à essieu rigide ?
++ Une oscillation violente de la direction après une bosse, due à des pièces de direction/suspension usées ou desserrées
+- Une danse
+- Des ratés moteur au ralenti
+- Un bruit de frein
+= Inspecter rotules de barre d'accouplement, amortisseur de direction, barre Panhard, roulements de roue et géométrie.
+
+# L2-05 | Pneus | Pneus et roues
+@practical Lire chaque inscription sur le flanc d'un pneu, mesurer la profondeur des sculptures, régler les pressions selon l'étiquette de portière, permuter les pneus et serrer les écrous de roue au couple dans le bon ordre en étoile.
+## Lire un pneu : 265/65 R17 112S
+- **265** : largeur du pneu en mm.
+- **65** : rapport hauteur/largeur – la hauteur du flanc fait 65 % de la largeur.
+- **R** : construction radiale.
+- **17** : diamètre de jante en pouces.
+- **112** : indice de charge (112 = 1 120 kg par pneu).
+- **S** : indice de vitesse (S = 180 km/h).
+- **Code DOT** : les 4 derniers chiffres donnent la semaine et l'année de fabrication (p. ex. 2423 = semaine 24 de 2023). Un pneu de plus d'environ 6 ans doit être examiné d'un œil critique même avec de bonnes sculptures ; le caoutchouc durcit et se craquelle, surtout au soleil et à la chaleur.
+- Préfixe **LT** ou suffixe **C** : construction camionnette / utilitaire (plus robuste, pression plus haute) – p. ex. Hiace 195R15C.
+- **A/T, M/T, H/T** : sculptures tout-terrain, boue, route.
+
+## Pression
+Utiliser la pression de l'**étiquette du montant de portière** ou du manuel, mesurée à froid, adaptée à la charge (les pick-up ont des valeurs avant/arrière et en charge différentes). Le sous-gonflage provoque surchauffe, usure des épaules, direction dure, surconsommation et éclatements. Le surgonflage provoque une usure au centre et une mauvaise adhérence. Baisser la pression en tout-terrain (sable) augmente la motricité mais doit être corrigé sur le goudron.
+
+## Profondeur des sculptures
+Le minimum légal varie selon les pays (1,6 mm dans beaucoup) ; les témoins d'usure dans les rainures indiquent 1,6 mm. Pour la sécurité sous la pluie, remplacer plus tôt (3 mm).
+
+## Types d'usure
+| Usure | Cause |
+|---|---|
+| Les deux épaules usées | Sous-gonflage, surcharge |
+| Centre usé | Surgonflage |
+| Une seule épaule | Erreur de carrossage, suspension usée |
+| Bords en dents de scie | Erreur de parallélisme |
+| Facettes | Amortisseurs usés, déséquilibre |
+| Méplat | Freinage roue bloquée |
+
+## Roues
+Jantes en acier ou en alliage. Rechercher les déformations, les fissures autour des trous d'écrous. **Couple des écrous de roue** : toujours serrer à la clé dynamométrique en étoile (en croix) ; revérifier après 50–100 km sur un nouveau montage, surtout sur camions et jantes alliage. Sur les camions, des indicateurs d'écrous (flèches en plastique) montrent un desserrage. Équilibrer les roues (petites masses) pour éviter les vibrations à 80–120 km/h.
+
+## Réparations
+Les crevaisons dans la bande de roulement jusqu'à environ 6 mm peuvent être réparées avec une mèche-champignon posée par l'intérieur ; les dégâts au flanc ne se réparent pas en sécurité. Les mèches simples sont une réparation de dépannage.
+
+?? Dans 265/65 R17, que signifie 65 ?
++ La hauteur du flanc fait 65 % de la largeur du pneu
+- Une pression de 65 psi
+- 65 km/h maximum
+- Une charge de 65 kg
+= C'est le rapport hauteur/largeur.
+?? Où trouve-t-on la bonne pression des pneus d'un véhicule ?
++ Sur l'étiquette du montant de portière ou dans le manuel
+- Sur la valeur maximale inscrite sur le flanc
+- Sur la jante
+- Dans le réservoir
+= Le flanc indique le maximum du pneu, pas la pression recommandée pour le véhicule.
+?? Une usure des deux épaules du pneu indique :
++ Un sous-gonflage ou une surcharge
+- Un surgonflage
+- Une géométrie parfaite
+- Un pneu neuf
+= Le centre du pneu se soulève quand la pression est basse.
+?? Le code DOT « 1522 » signifie :
++ Fabriqué la semaine 15 de 2022
+- 15 kg, 22 psi
+- Taille 15 pouces, 22 mm de large
+- Indice de vitesse
+= 4 derniers chiffres = semaine + année.
+?? Quel dégât de pneu ne peut en général PAS être réparé en sécurité ?
++ Les coupures ou hernies du flanc
+- Un petit clou au centre de la bande de roulement
+- Une pression basse
+- Un pneu sale
+= Le flanc fléchit en permanence ; les réparations y lâchent.
+?? Pourquoi recontrôler le couple des écrous après une courte distance sur des roues fraîchement montées ?
++ La mise en place de la roue peut réduire le serrage ; les écrous peuvent se desserrer
+- Pour polir les écrous
+- Pour la consommation
+- Pour changer la taille des pneus
+= Particulièrement important sur camions et jantes alliage.
+?? Un indice de charge 112 signifie que chaque pneu peut porter :
++ 1 120 kg
+- 112 kg
+- 112 tonnes
+- 11,2 kg
+= Les indices de charge figurent dans un tableau normalisé.
+?? Une vibration ressentie à 90–110 km/h qui varie avec la vitesse vient le plus souvent :
++ D'un déséquilibre de roue ou d'une jante voilée
+- D'un manque d'huile moteur
+- D'une batterie faible
+- De balais d'essuie-glace usés
+= Équilibrer les roues et vérifier les jantes.
+
+# L2-06 | Électricité | Bases de l'électricité et utilisation du multimètre
+@practical Mesurer au multimètre la tension de la batterie, la résistance d'une ampoule et d'un fusible, et faire un test de chute de tension sur un câble de batterie pendant le démarrage.
+## Les trois grandeurs
+- **Tension (U, volt, V)** : différence de pression électrique entre deux points. Une batterie de voiture donne environ 12,6 V pleinement chargée et au repos ; les camions utilisent 24 V (deux batteries de 12 V en série).
+- **Intensité (I, ampère, A)** : le débit de charges électriques. Une ampoule de phare consomme ~5 A ; un démarreur 150–400 A (voiture) ou plus (camion).
+- **Résistance (R, ohm, Ω)** : opposition au passage du courant. Les fils doivent avoir une résistance très faible ; la corrosion l'augmente.
+**Loi d'Ohm** : U = I × R. Exemple : un circuit de 12 V avec 2,4 Ω de résistance laisse passer I = 12 ÷ 2,4 = 5 A. **Puissance** P = U × I (watts) : 12 V × 5 A = 60 W (un phare typique).
+
+## Circuits
+Un circuit complet a besoin : d'une source (batterie), d'une protection (fusible), d'une commande (interrupteur ou relais), d'un récepteur (ampoule, moteur) et d'un chemin de retour. Dans les véhicules, le retour se fait en général par le **châssis/la caisse (masse, négatif)**. Beaucoup de pannes électriques sont des **mauvaises masses** : tresses de masse corrodées ou desserrées entre moteur, caisse et batterie.
+- **Circuit ouvert** : une coupure → rien ne fonctionne.
+- **Court-circuit** : le courant contourne le récepteur vers la masse → le fusible grille.
+- **Résistance élevée** : corrosion, borne desserrée → le récepteur fonctionne faiblement (éclairage faible, moteur lent).
+
+## Série et parallèle
+En **série**, les composants partagent un seul chemin : l'intensité est la même, les tensions s'additionnent (deux batteries de 12 V en série = 24 V, camions). En **parallèle**, chacun a son propre chemin : la tension est la même, les intensités s'additionnent (les lampes du véhicule sont en parallèle ; deux batteries en parallèle = 12 V avec une capacité doublée, double batterie du Land Cruiser 70 diesel).
+
+## Utiliser un multimètre
+- **Tension** : choisir V continu (DC), pointe rouge sur le point à mesurer, noire à la masse. Se mesure sans rien débrancher.
+- **Résistance** : le circuit doit être **hors tension/débranché**. Choisir Ω. Un bon fusible ou un bon fil affiche près de 0 Ω ; un circuit ouvert affiche « OL ».
+- **Continuité** : bip quand c'est relié.
+- **Intensité** : l'appareil doit être placé **en série** (ouvrir le circuit) ; utiliser la borne 10 A ; ne jamais brancher en mode ampèremètre aux bornes d'une batterie – c'est un court-circuit qui grille le fusible de l'appareil.
+- **Test de chute de tension** (le meilleur test du professionnel) : mesurer la tension aux bornes d'un câble ou d'une connexion **pendant que le courant passe**. Plus d'environ 0,2–0,5 V sur un câble/une connexion (selon le circuit) révèle une résistance excessive.
+
+## Lire un schéma électrique
+Les schémas montrent les composants, les couleurs de fils (p. ex. B-W = noir rayé de blanc dans les codes Toyota ; Mercedes utilise des abréviations allemandes comme sw = noir, rt = rouge, br = marron, ws = blanc, gn = vert, bl = bleu, ge = jaune), les numéros de connecteurs, les broches et les masses. Suivre le chemin du courant : fusible → interrupteur → récepteur → masse.
+
+?? D'après la loi d'Ohm, un circuit de 12 V avec 4 Ω de résistance laisse passer :
+- 48 A
++ 3 A
+- 0,33 A
+- 16 A
+= I = U ÷ R = 12 ÷ 4 = 3 A.
+?? Deux batteries de 12 V branchées en série donnent :
++ 24 V
+- 12 V avec capacité doublée
+- 6 V
+- 36 V
+= La série additionne les tensions ; les camions l'utilisent pour leur réseau 24 V.
+?? Pour mesurer une résistance au multimètre, le circuit doit être :
++ Hors tension et débranché de l'alimentation
+- En marche à pleine charge
+- Branché sur 230 V
+- Mouillé
+= Mesurer une résistance sur un circuit alimenté donne de fausses valeurs et peut abîmer l'appareil.
+?? Un court-circuit provoque typiquement :
++ Un fusible grillé
+- Seulement un éclairage faible
+- Aucun changement
+- Une meilleure consommation
+= Un courant très élevé passe directement à la masse.
+?? Qu'est-ce qu'un test de chute de tension ?
++ Mesurer la tension aux bornes d'un câble ou d'une connexion pendant que le courant passe, pour détecter une résistance
+- Mesurer la tension de la batterie au repos
+- Mesurer la pression de carburant
+- Vérifier la couleur d'une ampoule
+= Il trouve la corrosion et les connexions desserrées que les mesures de résistance ne voient pas.
+?? Le réseau électrique d'un camion est typiquement en :
++ 24 V
+- 6 V
+- 230 V
+- 48 V sur tous les camions
+= Deux batteries de 12 V en série.
+?? Des phares faibles et des essuie-glaces lents en même temps indiquent souvent :
++ Une mauvaise masse ou une connexion résistante, ou une tension de réseau basse
+- Une bonne batterie
+- Trop d'huile
+- Un câblage correct
+= Des masses et alimentations communes touchent plusieurs récepteurs.
+?? Dans les schémas électriques Mercedes, « sw » signifie :
++ Noir (schwarz)
+- Interrupteur (switch)
+- Logiciel (software)
+- Suède
+= Abréviations de couleur allemandes : sw noir, rt rouge, gn vert, bl bleu, ge jaune, ws blanc, br marron, gr gris.
+
+# L2-07 | Électricité | Batterie et système de démarrage
+@practical Tester une batterie (tension au repos, test de charge ou testeur de conductance), nettoyer les bornes, faire un test de tension au démarrage, et démarrer un véhicule avec des câbles en sécurité.
+## Batterie au plomb
+Six éléments d'environ 2,1 V chacun = 12,6 V. Des plaques de plomb et de dioxyde de plomb dans un électrolyte d'acide sulfurique. Types : ouverte (à compléter – uniquement avec de l'**eau distillée**), sans entretien (scellée), AGM (fibre de verre absorbante – pour les véhicules start-stop), EFB.
+Caractéristiques : capacité en **Ah** (ampères-heures, p. ex. 70 Ah), courant de démarrage à froid (**CCA**, p. ex. 600 A).
+### État de charge (moteur arrêté, au repos depuis ≥ 1 heure)
+| Tension | Charge approximative |
+|---|---|
+| 12,6–12,7 V | 100 % |
+| 12,4 V | 75 % |
+| 12,2 V | 50 % |
+| 12,0 V | 25 % |
+| sous 11,8 V | déchargée – la sulfatation commence à l'abîmer |
+La chaleur est l'ennemie de la batterie : en climat chaud, les batteries ne durent souvent que 2–3 ans. Une décharge profonde (éclairage resté allumé) raccourcit sa vie.
+### Tests
+- **Test de charge/conductance** : une bonne batterie reste au-dessus de ~9,6 V pendant le démarrage (voiture) à environ 20 °C.
+- **Test de consommation de fuite** : tout éteint, voiture verrouillée (et calculateurs en veille, ce qui peut prendre 20–40 min), le courant doit être inférieur à environ 50 mA (0,05 A) sur la plupart des voitures. Plus = quelque chose reste allumé (lampe de boîte à gants, alarme, calculateur défectueux, radio ajoutée).
+
+## Système de démarrage
+Clé de contact/bouton de démarrage → (contrôle de l'antidémarrage, contacteur d'embrayage/de point mort) → **relais de démarreur** → **solénoïde** sur le démarreur (un puissant électroaimant qui pousse le pignon dans la couronne du volant et ferme de gros contacts) → le **démarreur** fait tourner le moteur à environ 150–300 tr/min.
+### Pannes
+| Symptôme | Cause probable |
+|---|---|
+| Rien du tout, pas d'éclairage | Batterie à plat, fusible principal, borne débranchée |
+| Un seul clic, l'éclairage faiblit | Batterie faible, mauvaise borne ou mauvais câble |
+| Clic mais l'éclairage reste fort | Contacts du solénoïde usés, charbons du démarreur, circuit ouvert au démarreur, pas de masse |
+| Clics rapides | Batterie trop faible pour maintenir le solénoïde |
+| Le démarreur tourne mais pas le moteur | Pignon/roue libre défaillant, dents de la couronne abîmées |
+| Grincement | Dents du pignon ou de la couronne usées |
+| Le moteur tourne normalement mais ne démarre pas | Ce n'est pas le démarreur – carburant, allumage, compression, antidémarrage |
+Les diesels Toyota (Hilux, Land Cruiser) souffrent souvent de **contacts de solénoïde** usés : un kit de contacts bon marché les répare.
+
+## Démarrer avec des câbles en sécurité
+1. Même tension (12 V sur 12 V ; jamais un camion 24 V sur une voiture 12 V !).
+2. Câble rouge : + de la batterie vide → + de la bonne batterie.
+3. Câble noir : – de la bonne batterie → un point de masse en métal nu sur le moteur du véhicule en panne, loin de la batterie (étincelles + hydrogène).
+4. Démarrer le bon véhicule, attendre 2–3 minutes, démarrer le véhicule en panne.
+5. Débrancher dans l'ordre inverse. Chercher pourquoi la batterie s'est vidée.
+
+?? Une batterie au repos à 12,2 V est chargée à environ :
++ 50 %
+- 100 %
+- Complètement à plat
+- Surchargée
+= 12,6 V et plus = pleine ; chaque 0,1 V ≈ 12 %.
+?? Une batterie ouverte se complète avec :
++ De l'eau distillée uniquement
+- De l'acide
+- De l'eau du robinet
+- Du liquide de refroidissement
+= Les minéraux de l'eau du robinet abîment les plaques.
+?? Un seul clic et un éclairage qui faiblit fortement au démarrage indiquent :
++ Une batterie faible ou une mauvaise connexion
+- Une batterie parfaite
+- Un problème de carburant
+- Un pneu à plat
+= Le fort courant ne peut pas être fourni ; contrôler batterie et bornes.
+?? Le moteur tourne normalement au démarreur mais ne démarre pas. Le démarreur est :
++ Probablement bon ; chercher du côté carburant, allumage, compression ou antidémarrage
+- Certainement défectueux
+- En surchauffe
+- Absent
+= Le seul rôle du démarreur est de faire tourner le moteur.
+?? Lors d'un démarrage avec câbles, la dernière connexion du câble noir se fait :
++ Sur une masse en métal nu du moteur du véhicule en panne, loin de la batterie
+- Sur la borne positive de la batterie vide
+- Sur le réservoir de carburant
+- Sur le bouchon du radiateur
+= Les étincelles restent loin de l'hydrogène dégagé par la batterie.
+?? Une consommation de fuite acceptable, une fois les calculateurs en veille, est typiquement inférieure à :
++ Environ 50 mA
+- 5 A
+- 20 A
+- Exactement 0 mA
+= Une consommation plus forte vide la batterie en quelques jours.
+?? Le démarreur tourne librement mais le moteur ne tourne pas. Cause probable :
++ Roue libre du démarreur défaillante ou pignon qui ne s'engage pas
+- Batterie à plat
+- Réservoir vide
+- Bougie cassée
+= Le moteur électrique tourne mais l'entraînement n'est pas transmis.
+?? Pourquoi les batteries lâchent-elles plus vite en climat chaud ?
++ La chaleur accélère la corrosion des plaques et la perte d'eau
+- La chaleur les charge
+- Elles gèlent
+- Aucune différence
+= En chaleur tropicale, leur durée de vie est souvent de 2–3 ans.
+
+# L2-08 | Électricité | Charge, éclairage, fusibles, relais et réparation du câblage
+@practical Mesurer la tension de charge au ralenti et à 2 000 tr/min avec consommateurs allumés ; tester un relais à l'établi ; trouver une panne dans un circuit d'éclairage à l'aide du schéma ; faire une réparation de fil soudée et protégée par gaine thermorétractable.
+## Système de charge
+L'**alternateur** (générateur entraîné par courroie) produit du courant alternatif, redressé en continu par des diodes, et commandé par un **régulateur de tension**. Tension de charge normale à la batterie moteur tournant : **13,8–14,7 V** (voitures) ; 27,5–28,8 V (camions 24 V). Certains véhicules modernes ont une charge pilotée qui varie entre 12,5 et 15 V.
+- Moins de 13,2 V moteur tournant : sous-charge – courroie qui patine, charbons usés, régulateur défaillant, diode défaillante, mauvais câble/mauvaise masse.
+- Plus de 15 V : surcharge – régulateur défaillant – fait bouillir la batterie, grille les ampoules et peut abîmer les calculateurs.
+- **Voyant de batterie** allumé moteur tournant = pas de charge.
+- Diode défectueuse = ondulation alternative (sifflement dans la radio, éclairage qui vacille ; mesurer la tension alternative à la batterie : doit être inférieure à ~0,5 V AC).
+
+## Fusibles et relais
+Les **fusibles** protègent le câblage : une fine lame métallique fond quand le courant dépasse le calibre (p. ex. 10 A rouge, 15 A bleu, 20 A jaune, 30 A vert pour les fusibles à lame ; couleurs normalisées). **Ne montez jamais un fusible de calibre supérieur** – le câblage peut brûler. Un fusible qui grille à répétition indique un court-circuit : trouvez-le.
+Les **relais** sont des interrupteurs commandés électriquement : un petit courant dans une bobine (broches 85, 86) ferme des contacts qui laissent passer un fort courant (broches 30 → 87). Utilisés pour les phares, la pompe à carburant, les ventilateurs, le klaxon, le démarreur. Tester en échangeant avec un relais identique, ou à l'établi : résistance de bobine ~50–120 Ω, les contacts se ferment avec un clic et affichent ~0 Ω.
+
+## Éclairage
+Phares (halogène H4/H7, xénon/HID – haute tension !, LED), clignotants, feux stop, feux de recul, antibrouillards. Pannes typiques : ampoules, douilles corrodées (humidité), mauvaises masses, commandes défaillantes, centrale clignotante (clignotement rapide = une ampoule grillée). Le réglage des phares doit être refait après remplacement des optiques, surtout sur les pick-up chargés.
+
+## Règles de réparation du câblage
+- Trouver la cause première (frottement sur des arêtes métalliques, rongeurs – très fréquent sur les véhicules garés dehors, chaleur de l'échappement, mauvaises réparations antérieures, entrée d'eau).
+- Utiliser la bonne section de fil (en mm², p. ex. 0,5, 0,75, 1,5, 2,5 mm²).
+- Souder ou sertir avec des connecteurs adaptés, protéger avec une gaine thermorétractable à colle. **Jamais « torsader et scotcher »**.
+- Ne pas raccorder sur le câblage du bus CAN ou des airbags sans instructions du constructeur (les fils CAN sont des paires torsadées ; les connecteurs d'airbag sont jaunes).
+- Protéger avec une gaine annelée et fixer loin de la chaleur et des pièces en mouvement.
+
+?? La tension de charge normale à une batterie de voiture de 12 V moteur tournant est d'environ :
++ 13,8–14,7 V
+- 9–10 V
+- 12,0 V
+- 18–20 V
+= Plus élevée que la tension de repos pour que le courant entre dans la batterie.
+?? Un fusible qui grille sans arrêt indique :
++ Un court-circuit ou un circuit surchargé qu'il faut trouver
+- Que le calibre est trop faible et doit être doublé
+- Un bon circuit
+- Une pression de pneus basse
+= Augmenter le calibre risque un incendie du câblage.
+?? Dans un relais standard, les contacts de puissance sont typiquement :
++ Les broches 30 et 87
+- Les broches 85 et 86
+- Les broches 1 et 2
+- Aucune broche
+= 85/86 sont la bobine de commande.
+?? Un clignotement rapide du clignotant signifie en général :
++ Une ampoule de ce côté est grillée ou fait mauvais contact
+- La batterie est pleine
+- Le relais est neuf
+- Le moteur surchauffe
+= La centrale clignotante détecte un courant plus faible.
+?? Une tension de charge de 15,8 V indique :
++ Un régulateur défaillant / une surcharge
+- Un fonctionnement normal
+- Une batterie faible
+- Une courroie d'alternateur détendue
+= La surcharge abîme batteries et électronique.
+?? Quelle est la bonne façon de réparer un fil endommagé ?
++ Souder ou sertir avec le bon connecteur et protéger avec une gaine thermorétractable à colle
+- Torsader les fils et entourer de ruban adhésif
+- Utiliser du chewing-gum
+- Attacher avec de la ficelle
+= Des raccords corrects résistent aux vibrations et à l'humidité.
+?? Les connecteurs et le câblage jaunes des véhicules modernes appartiennent en général :
++ Aux circuits d'airbag (SRS)
+- À la radio
+- À la pompe à carburant
+- Au klaxon
+= Ne jamais sonder ni raccorder le câblage d'airbag sans procédure ; risque de déclenchement accidentel.
+?? Un sifflement dans la radio qui varie avec le régime moteur peut indiquer :
++ Une diode d'alternateur défaillante qui crée une ondulation alternative
+- Un manque de liquide de refroidissement
+- Des pneus neufs
+- Un manque de carburant
+= Mesurer la tension alternative à la batterie pour confirmer.

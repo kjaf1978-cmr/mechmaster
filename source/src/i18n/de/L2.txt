@@ -1,0 +1,606 @@
+%LEVEL L2 | Stufe 2 – Auszubildender II | Grundlagen Fahrwerk und Elektrik: Bremsen, Federung, Lenkung, Reifen, Elektrizität, Batterie, Starten und Laden.
+
+# L2-01 | Bremsen | Wie hydraulische Bremsen arbeiten: Scheiben und Trommeln
+@practical Einen vorderen Bremssattel abbauen, Belag- und Scheibendicke mit dem Messschieber messen, den Scheibenschlag mit der Messuhr messen und mit richtigem Drehmoment wieder zusammenbauen.
+## Prinzip
+Der Fuß des Fahrers drückt auf das **Bremspedal**; ein **Bremskraftverstärker** vervielfacht die Kraft mithilfe des Motorunterdrucks (Benziner) oder einer Vakuumpumpe (Diesel; z. B. sitzt beim Hilux die Vakuumpumpe an der Lichtmaschine). Der Verstärker drückt den Kolben des **Hauptbremszylinders**, der die **Bremsflüssigkeit** unter Druck setzt. Weil sich Flüssigkeit nicht zusammendrücken lässt, gelangt der Druck über Leitungen und Schläuche sofort zu jedem Rad (Prinzip von Pascal). Moderne Anlagen sind **Zweikreis-Bremsanlagen**: ist ein Kreis undicht, bremst der andere das Auto noch (mit längerem Pedalweg).
+
+## Scheibenbremsen
+Eine **Bremsscheibe** aus Grauguss dreht sich mit dem Rad. Ein **Bremssattel** hält die **Bremsbeläge** (Reibmaterial auf einer Stahlträgerplatte). Hydraulikdruck drückt den oder die Kolben des Sattels und presst die Beläge auf die Scheibe. Reibung wandelt Bewegung in Wärme um (Scheiben können bei starkem Bremsen bergab über 500 °C heiß werden).
+- **Schwimmsattel**: Kolben auf einer Seite; der Sattel gleitet auf **Führungsbolzen** – diese müssen sauber und mit speziellem Hochtemperaturfett geschmiert sein, sonst schleift die Bremse oder verschleißt ungleichmäßig.
+- **Festsattel**: Kolben auf beiden Seiten (Land Cruiser 200, Lkw).
+- **Mindestdicke**: bei Belägen meist 2–3 mm Reibmaterial; die Mindestdicke der Scheibe ist auf ihr eingegossen („MIN TH 26 mm“ zum Beispiel). Darunter muss die Scheibe ersetzt werden.
+
+## Trommelbremsen
+Eine **Trommel** dreht sich mit dem Rad; zwei gebogene **Bremsbacken** mit Belägen werden von einem **Radbremszylinder** nach außen gedrückt. Verwendet an den Hinterachsen von Hilux, Hiace, Corolla (manche) und den meisten Lkw (dort mit Druckluft statt Hydraulik). Die Backen müssen nachgestellt werden (manuell oder automatische Nachstellung). Undichte Radbremszylinder tränken die Beläge mit Flüssigkeit → schwache Bremswirkung und Schiefziehen.
+
+## Feststellbremse (Handbremse)
+Mechanische Seile zu den Hinterradbremsen, oder eine separate kleine Trommel in der hinteren Bremsscheibe (Land Cruiser, Prado), oder elektrisch (moderne Autos). Lkw verwenden Federspeicherbremsen.
+
+## Bremsflüssigkeit und Entlüften
+Luft in den Leitungen lässt sich zusammendrücken → weiches, schwammiges Pedal. **Entlüften** entfernt die Luft: am Rad beginnen, das am weitesten vom Hauptbremszylinder entfernt ist (bei Linkslenkern meist hinten rechts – aber dem Handbuch folgen; ABS-Einheiten können ein Verfahren mit dem Diagnosegerät erfordern), das Entlüftungsventil öffnen, während ein Helfer das Pedal tritt, vor dem Loslassen schließen, wiederholen, bis klare Flüssigkeit ohne Blasen kommt. Den Behälter nie leerlaufen lassen.
+
+?? Warum gelangt der Bremsdruck sofort zu allen Rädern?
++ Bremsflüssigkeit ist eine Flüssigkeit, die sich nicht zusammendrücken lässt
+- Bremsleitungen sind elektrisch
+- Luft in den Leitungen drückt die Beläge
+- Die Räder saugen die Flüssigkeit an
+= Prinzip von Pascal: Druck in einer eingeschlossenen Flüssigkeit wirkt in alle Richtungen gleich.
+?? Trockene oder festgesetzte Führungsbolzen eines Schwimmsattels verursachen:
++ Ungleichmäßigen Belagverschleiß und schleifende Bremsen
+- Bessere Bremswirkung
+- Motorüberhitzung
+- Leichtere Lenkung
+= Der Sattel kann nicht gleiten und sich nicht zentrieren.
+?? Wo findet man meist die Mindestdicke der Bremsscheibe?
++ Auf der Scheibe selbst eingegossen oder eingeprägt (z. B. MIN TH 26)
+- Auf dem Reifen
+- Auf der Windschutzscheibe
+- Im Radio
+= Immer mit Bügelmessschraube oder Messschieber an mehreren Stellen messen.
+?? Ein schwammiges Bremspedal bedeutet meist:
++ Luft in der Hydraulik oder siedende, wasserhaltige Bremsflüssigkeit
+- Neue Beläge
+- Zu viel Flüssigkeit
+- Niedriger Reifendruck
+= Luft lässt sich zusammendrücken, also geht das Pedal weiter durch.
+?? Was versorgt den Bremskraftverstärker bei vielen Dieselmotoren?
++ Eine Vakuumpumpe (Diesel haben wenig Ansaugunterdruck)
+- Der Kraftstofftank
+- Der Kühler
+- Eine Batterieheizung
+= Benziner nutzen den Saugrohrunterdruck; Diesel brauchen eine Pumpe.
+?? Eine Zweikreis-Bremsanlage bedeutet:
++ Zwei unabhängige Hydraulikkreise, damit ein Leck nicht zum Totalausfall führt
+- Zwei Bremspedale
+- Bremsen nur an zwei Rädern
+- Zwei Flüssigkeitsarten
+= Aufteilung vorne/hinten oder diagonal.
+?? Nasse Bremsbacken durch einen undichten Radbremszylinder verursachen:
++ Schwache Bremswirkung und Ziehen zu einer Seite
+- Stärkere Bremswirkung
+- Keine Wirkung
+- Zündaussetzer
+= Mit Flüssigkeit getränkte Beläge verlieren Reibung und müssen ersetzt, nicht gereinigt werden.
+?? Beim Entlüften ohne besonderes ABS-Verfahren beginnt man meist:
++ Am Rad, das am weitesten vom Hauptbremszylinder entfernt ist
+- Am nächstgelegenen Rad
+- Nur am Hauptbremszylinder
+- An der Lenkung
+= Dem jeweiligen Handbuch folgen; viele Fahrzeuge geben eine Reihenfolge vor.
+
+# L2-02 | Bremsen | Bremsenwartung, Fehler und ABS-Grundlagen
+@practical Vordere Bremsbeläge erneuern und die Sattelführungen warten; eine Bremsprobefahrt durchführen; ABS-Fehlercodes mit dem Diagnosegerät lesen und einen Raddrehzahlsensor prüfen.
+## Belagwechsel – wichtige Schritte
+1. Fahrzeug anheben und abstützen; Rad abnehmen.
+2. Behälterdeckel leicht öffnen; den Kolben mit einem Rücksetzwerkzeug zurückdrücken (auf Überlaufen des Behälters achten – Bremsflüssigkeit zerstört Lack). Bei hinteren Sätteln mit integrierter Handbremse muss der Kolben **zurückgedreht** werden.
+3. Führungsschrauben, Sattel, alte Beläge, Dämpfungsbleche und Halteklammern entfernen.
+4. Halter reinigen, neue Klammern einsetzen, Führungsbolzen schmieren (Silikon- oder spezielles Bremsenfett), Anti-Quietsch-Paste auf die Belagrücken (nie auf die Reibfläche).
+5. Scheibe prüfen: Dicke, Riefen, blaue Hitzeflecken, Schlag (seitliches Taumeln, typisch höchstens 0,05–0,10 mm).
+6. Mit richtigem Drehmoment montieren; das Pedal pumpen, bis es fest ist, **bevor man losfährt** (sonst geht der erste Tritt bis zum Boden).
+7. **Einbremsen**: mehrere mäßige Bremsungen aus 60 km/h, ohne ganz anzuhalten, damit die Beläge gleichmäßig Material übertragen.
+
+## Häufige Bremsbeanstandungen
+- **Quietschen**: Vibration der Beläge – verschlissene Dämpfungsbleche, verglaste Beläge oder Verschleißanzeiger (ein Metallplättchen, das bei verschlissenen Belägen quietscht – eine Warnung!).
+- **Schleifen**: Metall auf Metall – Beläge völlig verschlissen. Dringend.
+- **Pulsierendes Pedal / Lenkradzittern beim Bremsen**: Dickenschwankung der Scheibe („verzogene Scheibe“), oft durch ungleichmäßiges Anziehen der Radmuttern oder Belagablagerungen. Scheiben abdrehen oder ersetzen, Radmuttern richtig über Kreuz anziehen.
+- **Ziehen zu einer Seite**: festgesetzter Sattelkolben oder Führung, verschmutzte Beläge, innen verengter Schlauch, ungleicher Reifendruck, Fahrwerksfehler.
+- **Hartes Pedal**: Bremskraftverstärker defekt, Unterdruckleck, Vakuumpumpe ausgefallen.
+- **Absinkendes Pedal**: innere Undichtigkeit des Hauptbremszylinders, äußeres Leck.
+- **Schleifende Bremsen / heißes Rad**: festgesetzter Kolben, festgesetztes Handbremsseil, aufgequollener Schlauch, zu stark nachgestellte Trommeln.
+
+## ABS – Antiblockiersystem
+Blockiert ein Rad, rutscht der Reifen und die Lenkfähigkeit geht verloren. Das ABS nutzt **Raddrehzahlsensoren** (induktiv oder Hall-Sensoren, die einen Zahnring – „Geberring“ – abtasten) an jedem Rad. Sieht das Steuergerät, dass ein Rad zu schnell verzögert (kurz vor dem Blockieren), baut der **Hydraulikmodulator** den Druck bis zu 15-mal pro Sekunde ab und wieder auf. Zusatzfunktionen auf ABS-Basis: **EBD** (elektronische Bremskraftverteilung), **TRC/TCS** (Antriebsschlupfregelung), **VSC/ESP** (Stabilitätskontrolle), **Berganfahrhilfe**, **Bergabfahrhilfe (DAC)** bei Toyota-Allradfahrzeugen.
+Häufige ABS-Fehler: beschädigte Sensorkabel (Schlamm, Gelände), verschmutzte Sensorspitzen oder Geberringe (Metallstaub), gerissene Geberringe an Gleichlaufgelenken, korrodierte Stecker, niedrige Batteriespannung. ABS-Leuchte an = ABS aus, aber die normalen Bremsen funktionieren meist weiter.
+
+?? Schleifgeräusche der Bremsen bedeuten meist:
++ Die Beläge sind bis auf die Trägerplatte verschlissen – dringend erneuern, wahrscheinlich auch neue Scheiben
+- Normalen Betrieb
+- Zu wenig Motoröl
+- Die Handbremse ist gelöst
+= Metall auf Metall zerstört die Scheibe schnell und verringert die Bremswirkung.
+?? Warum nach dem Einbau neuer Beläge und vor der Fahrt das Bremspedal pumpen?
++ Die Kolben wurden zurückgedrückt; durch Pumpen kommen die Beläge an die Scheiben
+- Um das System zu entlüften
+- Um die Batterie zu laden
+- Um die Bremsen aufzuwärmen
+= Sonst kann der erste Tritt bis zum Boden gehen.
+?? Lenkradzittern beim Bremsen aus hoher Geschwindigkeit wird typischerweise verursacht durch:
++ Dickenschwankung der Bremsscheibe (oft „verzogene Scheibe“ genannt)
+- Zu wenig Kühlmittel
+- Verschlissene Zündkerzen
+- Verstopften Luftfilter
+= Ungleichmäßige Scheiben lassen die Beläge bei jeder Umdrehung pulsieren.
+?? Was tasten ABS-Raddrehzahlsensoren ab?
++ Einen gezahnten Geberring, der sich mit dem Rad dreht
+- Den Bremsflüssigkeitsstand
+- Den Reifendruck
+- Die Motordrehzahl
+= Der Sensor erzeugt ein Signal, dessen Frequenz proportional zur Raddrehzahl ist.
+?? Leuchtet nur die ABS-Warnleuchte, dann meist:
++ Ist das ABS abgeschaltet, aber die normale Bremse funktioniert – bald reparieren
+- Hat das Auto gar keine Bremsen
+- Geht der Motor aus
+- Lösen die Airbags aus
+= Leuchtet auch die rote BRAKE-Leuchte, kann ein Hydraulik- oder EBD-Problem vorliegen: nicht fahren.
+?? Wo darf Anti-Quietsch-Paste nie aufgetragen werden?
++ Auf die Reibfläche von Belägen oder Scheiben
+- Auf die Trägerplatten der Beläge
+- Auf die Kontaktflächen der Dämpfungsbleche
+- Auf die Sattelfinger hinter dem Belag
+= Verschmutzte Reibflächen verlieren Haftung.
+?? Neue Beläge einbremsen bedeutet:
++ Eine Reihe mäßiger Bremsungen, damit Belagmaterial gleichmäßig auf die Scheibe übertragen wird
+- Das Auto über Nacht stehen lassen
+- Mit angezogener Handbremse fahren
+- Mit Wasser waschen
+= Richtiges Einbremsen verhindert Vibrationen und verbessert die Reibung.
+?? Ungleichmäßiges Anziehen der Radmuttern (z. B. nur mit dem Schlagschrauber) kann führen zu:
++ Verzogenen Scheiben und Pulsieren
+- Besserer Bremswirkung
+- Höherem Reifendruck
+- Schnellerer Beschleunigung
+= Immer mit dem Drehmomentschlüssel über Kreuz abschließen.
+
+# L2-03 | Federung | Federungssysteme
+@practical Fahrwerk prüfen: Wipptest, Stoßdämpfer auf Lecks prüfen, Buchsen und Traggelenke mit dem Montierhebel prüfen, Blattfedern auf gebrochene Blätter und festen Sitz der Federbügel prüfen.
+Die Federung verbindet die Räder mit der Karosserie, hält die Reifen in Kontakt mit der Straße und dämpft Stöße für Komfort und Fahrzeugbeherrschung.
+
+## Federn
+- **Schraubenfedern**: Corolla, RAV4, Land Cruiser 80/100/200 (hinten), Prado.
+- **Blattfedern**: Pakete aus gebogenen Stahlblättern; sehr stabil und einfach; Hilux hinten, Land Cruiser 70 (vorne bei älteren, hinten), Hiace, alle Lkw, Coaster. Fehler: gebrochene Blätter, verschlissene Laschenbuchsen, lockere Federbügel (die Achse kann sich verschieben → gefährliche Lenkung).
+- **Drehstäbe**: sich verdrehende Stahlstäbe (Hilux 5. Generation 4×4 vorne, Einzelradaufhängung vorne bei Land Cruiser 100 und Prado 90, ältere Generationen Mitsubishi Pajero/L200). Die Höhe lässt sich durch Drehen der Ankerschraube einstellen.
+- **Luftfedern**: Gummibälge mit Druckluft – Lkw (MAN TGS/TGX hinten, Mercedes Actros), Reisebusse, Land Cruiser 100/200 mit AHC/Höhenregelung, Mercedes-Pkw mit Airmatic.
+
+## Stoßdämpfer
+Sie bremsen die Federschwingungen, indem sie Öl durch kleine Ventile pressen. Ein Auto mit verschlissenen Dämpfern schwingt nach, die Reifen verlieren auf Unebenheiten den Kontakt (längerer Bremsweg, schlechtes Kurvenverhalten), und die Reifen verschleißen „auswaschungsartig“. Auf Öllecks und gebrochene Befestigungen achten und den Wipptest machen (eine Ecke kräftig herunterdrücken; sie sollte zurückkommen und sich nach etwa einer Schwingung beruhigen).
+
+## Aufhängungsarten
+- **Starrachse**: ein Achskörper verbindet beide Räder; sehr robust im Gelände. Land Cruiser 70 (vorne und hinten), Hilux hinten, Lkw.
+- **Einzelradaufhängung**: jedes Rad bewegt sich getrennt – Doppelquerlenker (Hilux vorne, Land Cruiser 100/200 vorne, Prado vorne) oder **McPherson-Federbein** (Corolla, RAV4, Yaris, Camry, Hyundai Tucson vorne).
+- **Mehrlenkeraufhängung**: hinten bei vielen modernen Autos.
+
+## Gelenke und Buchsen
+- **Traggelenke (Kugelgelenke)**: erlauben dem Rad zu lenken und ein- und auszufedern. Verschleiß verursacht Poltern und unsicheren Geradeauslauf; ein Bruch kann das Rad unter das Fahrzeug klappen lassen. Spiel bei angehobenem Rad prüfen.
+- **Gummibuchsen**: in Querlenkern, Koppelstangen und Lagern des Stabilisators. Gerissene oder verschlissene Buchsen verursachen Poltern und Änderungen der Achsgeometrie.
+- **Stabilisator**: verringert die Seitenneigung in Kurven. Verschlissene Koppelstangen klappern auf schlechten Straßen – sehr häufig.
+
+?? Was machen Stoßdämpfer?
++ Sie dämpfen die Federschwingungen, damit die Reifen in Kontakt mit der Straße bleiben
+- Sie tragen das Fahrzeuggewicht
+- Sie lenken die Räder
+- Sie bremsen das Fahrzeug
+= Federn tragen das Gewicht; Dämpfer kontrollieren die Bewegung.
+?? Welches Fahrzeug hat typischerweise hinten Blattfedern?
++ Toyota Hilux
+- Toyota Yaris
+- Honda Civic
+- Toyota Corolla Limousine
+= Blattfedern sind an Pick-up- und Lkw-Hinterachsen Standard.
+?? Lockere Federbügel an Blattfedern sind gefährlich, weil:
++ Die Achse sich verschieben kann, was die Lenkung beeinflusst und Federbrüche verursacht
+- Sie das Radio lauter machen
+- Sie nur Kraftstoff verschwenden
+- Sie nicht gefährlich sind
+= Federbügel immer mit Drehmoment anziehen und nach den ersten paar hundert km nachprüfen.
+?? Ein Klappern der Vorderachse auf schlechten Straßen kommt oft von:
++ Verschlissenen Koppelstangen oder Stabilisatorlagern
+- Motorlagern
+- Injektoren
+- Abgas
+= Koppelstangen sind ein sehr häufiges Verschleißteil.
+?? Das McPherson-Federbein ist typisch für:
++ Toyota Corolla und RAV4 vorne
+- Land Cruiser 70 vorne
+- MAN-Lkw hinten
+- Caterpillar-Ketten
+= Es vereint Feder und Dämpfer in einem Bauteil, das als oberer Lenkdrehpunkt dient.
+?? Auswaschungen (Schüsselungen) am Reifen deuten meist auf:
++ Verschlissene Stoßdämpfer
+- Richtige Achsgeometrie
+- Nur zu hohen Reifendruck
+- Neue Bremsbeläge
+= Springende Räder berühren die Straße ungleichmäßig.
+?? Wie prüft man ein Traggelenk auf Verschleiß?
++ Rad anheben und oben/unten sowie innen/außen hebeln und auf Spiel achten
+- Den Reifendruck messen
+- Radio hören
+- Den Ölstand prüfen
+= Zulässiges Spiel laut Handbuch (bei modernen Gelenken oft null).
+?? Luftfedern findet man häufig an:
++ Lkw- und Reisebus-Hinterachsen (z. B. MAN TGS, Mercedes Actros)
+- Fahrradrahmen
+- Toyota Yaris
+- Rasenmähern
+= Sie ermöglichen eine Niveauregulierung bei unterschiedlicher Beladung.
+
+# L2-04 | Lenkung | Lenksysteme und Achsvermessung
+@practical Lenkungsspiel prüfen; Lenkgetriebemanschetten, Spurstangenköpfe und Lenkzwischenhebel prüfen; Spur mit einer Schnur oder einem Spurmessgerät messen und einstellen; Probefahrt.
+## Lenkungsarten
+- **Zahnstangenlenkung**: die Lenksäule dreht ein kleines Zahnrad (Ritzel), das eine Zahnstange seitlich verschiebt und über **Spurstangen** die Räder bewegt. Verwendet bei den meisten Pkw und Allradfahrzeugen mit Einzelradaufhängung vorne (Hilux 4×2 und 4×4 mit Einzelradaufhängung, Prado, RAV4).
+- **Kugelumlauflenkung (Lenkgetriebe)**: ein robustes, am Rahmen befestigtes Getriebe mit Lenkstockhebel, Lenkschubstange, Spurstange und manchmal einem Lenkzwischenhebel. Verwendet bei Land Cruiser 70, älteren Hilux 4×4 mit Starrachse, Lkw. Verschleiß zeigt sich als Spiel.
+- **Servounterstützung**: hydraulische Pumpe mit Riemenantrieb (Öl), elektrohydraulisch oder **EPS** (elektrische Servolenkung – ein Elektromotor an Säule oder Lenkgetriebe, Corolla ab E140, Yaris, RAV4 ab XA30). EPS-Fehler zeigen eine Warnleuchte und schwergängige Lenkung.
+- **Lkw**: Achsschenkelbolzen (senkrechte Drehpunkte an der Vorderachse) müssen regelmäßig abgeschmiert werden; verschlissene Bolzen verursachen unsicheren Geradeauslauf und Reifenverschleiß.
+
+## Achsvermessung
+Winkel, die die Reifen geradeaus rollen lassen:
+- **Spur**: ob die Vorderkanten der Reifen nach innen (Vorspur) oder außen (Nachspur) zeigen. Falsche Spur ist die häufigste Ursache für Verschleiß an den Reifenkanten („sägezahnartiger“ Verschleiß).
+- **Sturz**: die Neigung des Rades nach innen/außen, von vorne gesehen. Zu viel → Verschleiß an einer Schulter.
+- **Nachlauf**: die Neigung der Lenkachse nach hinten, von der Seite gesehen; sorgt für Rückstellung und Geradeauslauf. Ungleicher Nachlauf → Ziehen zu einer Seite.
+Die Achsgeometrie ändert sich nach Schlaglochtreffern, nach dem Ersatz von Spurstangen oder Fahrwerksteilen und nach dem Höher- oder Tieferlegen eines Fahrzeugs. Nach solchen Arbeiten immer neu vermessen.
+
+## Häufige Lenkungsbeanstandungen
+- **Ziehen**: ungleicher Reifendruck, Achsgeometrie, schleifende Bremse, Konstruktionsfehler im Reifen (Vorderreifen links und rechts tauschen, um zu testen).
+- **Unsicherer Geradeauslauf / Spiel**: verschlissene Spurstangenköpfe, Traggelenke, Lenkgetriebe, Lenkzwischenhebel, Achsschenkelbolzen.
+- **Flattern bei einer bestimmten Geschwindigkeit**: Radunwucht, verbogene Felge, Reifenfehler; bei Allradfahrzeugen mit Starrachse das „**Death Wobble**“: heftiges Aufschaukeln nach einer Bodenwelle, verursacht durch verschlissene Spurstangengelenke, Lenkungsdämpfer, Buchsen des Panhardstabs oder lockere Bauteile.
+- **Schwergängige Lenkung**: niedriger Reifendruck, zu wenig Servoöl, rutschender Riemen, Pumpenausfall, festsitzende Gelenke, EPS-Fehler.
+- **Geräusch beim Lenken**: Heulen der Servopumpe (Ölmangel/Luft), Klicken des Gleichlaufgelenks (siehe Antriebsstrang).
+
+?? Eine falsche Spureinstellung verursacht typischerweise:
++ Sägezahnartigen Verschleiß an den Reifenkanten und schnellen Reifenverschleiß
+- Motorüberhitzung
+- Entladene Batterie
+- Bremsflüssigkeitsverlust
+= Spurfehler lassen den Reifen ständig seitlich radieren.
+?? Der Nachlauf sorgt für:
++ Rückstellung der Lenkung und Geradeauslauf
+- Mehr Motorleistung
+- Nur bessere Bremswirkung
+- Kühlung
+= Wie das Rad eines Einkaufswagens, das hinter seinem Drehpunkt nachläuft.
+?? Welche Lenkungsart hat die vordere Starrachse des Land Cruiser 70?
++ Kugelumlauf-Lenkgetriebe mit Lenkschubstange und Spurstange
+- Nur Zahnstangenlenkung
+- Elektrisches Lenkgetriebe
+- Hinterradlenkung
+= Lenkgetriebe sind robust und passen zu Starrachsen.
+?? Was sollte man nach dem Ersatz von Spurstangenköpfen tun?
++ Eine Achsvermessung durchführen
+- Nichts
+- Motoröl wechseln
+- Die Batterie ersetzen
+= Der Ersatz verändert die Spur.
+?? Ein Test, ob ein Ziehen vom Reifen kommt:
++ Die Vorderreifen links und rechts tauschen und sehen, ob das Ziehen die Seite wechselt
+- Auf 5 bar aufpumpen
+- Ein Rad abnehmen
+- Rückwärts fahren
+= Innere Konstruktionsfehler des Reifens („Konizität“) verursachen Ziehen.
+?? Achsschenkelbolzen an Lkw-Vorderachsen brauchen:
++ Regelmäßiges Abschmieren und Prüfung auf Spiel
+- Lack
+- Kühlmittel
+- Nichts
+= Trockene Achsschenkelbolzen verschleißen schnell und verursachen unsicheren Geradeauslauf.
+?? Ein Heulen der Servopumpe beim Lenken deutet meist auf:
++ Zu wenig Öl oder Luft im System
+- Normales Radiogeräusch
+- Motorklopfen
+- Neue Reifen
+= Stand prüfen und Lecks an Schläuchen und Lenkgetriebedichtungen suchen.
+?? Was ist das „Death Wobble“ bei Allradfahrzeugen mit Starrachse?
++ Heftiges Aufschaukeln der Lenkung nach einer Bodenwelle durch verschlissene oder lockere Lenkungs-/Fahrwerksteile
+- Ein Tanz
+- Zündaussetzer im Leerlauf
+- Ein Bremsgeräusch
+= Spurstangengelenke, Lenkungsdämpfer, Panhardstab, Radlager und Achsgeometrie prüfen.
+
+# L2-05 | Reifen | Reifen und Räder
+@practical Jede Angabe auf einer Reifenflanke lesen, die Profiltiefe messen, die Drücke laut Türaufkleber einstellen, Reifen umsetzen und Radmuttern im richtigen Kreuzmuster mit Drehmoment anziehen.
+## Einen Reifen lesen: 265/65 R17 112S
+- **265**: Reifenbreite in mm.
+- **65**: Querschnittsverhältnis – die Flankenhöhe beträgt 65 % der Breite.
+- **R**: Radialbauweise.
+- **17**: Felgendurchmesser in Zoll.
+- **112**: Tragfähigkeitsindex (112 = 1 120 kg pro Reifen).
+- **S**: Geschwindigkeitsindex (S = 180 km/h).
+- **DOT-Code**: die letzten 4 Ziffern geben Produktionswoche und -jahr an (z. B. 2423 = Woche 24 von 2023). Reifen, die älter als etwa 6 Jahre sind, sollten auch bei gutem Profil kritisch geprüft werden; Gummi verhärtet und reißt, besonders bei Sonne und Hitze.
+- Präfix **LT** oder Suffix **C**: Leicht-Lkw- / Transporterbauweise (stärker, höherer Druck) – z. B. Hiace 195R15C.
+- **A/T, M/T, H/T**: All-Terrain-, Mud-Terrain-, Straßenprofil.
+
+## Druck
+Den Druck laut **Aufkleber an der Türsäule** oder Handbuch verwenden, kalt gemessen, an die Beladung angepasst (Pick-ups haben unterschiedliche Werte vorne/hinten und beladen). Zu niedriger Druck verursacht Überhitzung, Schulterverschleiß, schwergängige Lenkung, hohen Verbrauch und Reifenplatzer. Zu hoher Druck verursacht Verschleiß in der Mitte und schlechte Haftung. Druckabsenkung im Gelände (Sand) erhöht die Traktion, muss auf Asphalt aber wieder ausgeglichen werden.
+
+## Profiltiefe
+Das gesetzliche Minimum ist je nach Land verschieden (in vielen 1,6 mm); die Verschleißanzeiger in den Rillen zeigen 1,6 mm. Für die Sicherheit bei Regen früher ersetzen (3 mm).
+
+## Verschleißbilder
+| Bild | Ursache |
+|---|---|
+| Beide Schultern abgefahren | Zu niedriger Druck, Überladung |
+| Mitte abgefahren | Zu hoher Druck |
+| Eine Schulter | Sturzfehler, verschlissenes Fahrwerk |
+| Sägezahnartige Kanten | Spurfehler |
+| Auswaschungen | Verschlissene Stoßdämpfer, Unwucht |
+| Bremsplatte | Bremsen mit blockiertem Rad |
+
+## Räder
+Stahl- oder Leichtmetallfelgen. Auf Verbiegungen und Risse um die Mutternlöcher prüfen. **Anzugsdrehmoment der Radmuttern**: immer mit dem Drehmomentschlüssel über Kreuz anziehen; bei Neumontage nach 50–100 km nachprüfen, besonders bei Lkw und Leichtmetallfelgen. Bei Lkw zeigen Radmutterindikatoren (Kunststoffpfeile) ein Lösen an. Räder auswuchten (kleine Gewichte), um Vibrationen bei 80–120 km/h zu vermeiden.
+
+## Reparaturen
+Löcher in der Lauffläche bis etwa 6 mm können mit einem Pilz-Reparaturstopfen von innen repariert werden; Flankenschäden lassen sich nicht sicher reparieren. Schnurstopfen sind eine Notlösung.
+
+?? Was bedeutet bei 265/65 R17 die 65?
++ Die Flankenhöhe beträgt 65 % der Reifenbreite
+- 65 psi Druck
+- Höchstens 65 km/h
+- 65 kg Last
+= Es ist das Querschnittsverhältnis.
+?? Wo findet man den richtigen Reifendruck für ein Fahrzeug?
++ Auf dem Aufkleber an der Türsäule oder im Handbuch
+- Auf der Reifenflanke als Höchstwert
+- Auf der Felge
+- Im Kraftstofftank
+= Die Flanke zeigt den Höchstwert des Reifens, nicht den empfohlenen Fahrzeugdruck.
+?? Verschleiß an beiden Schultern des Reifens deutet auf:
++ Zu niedrigen Druck oder Überladung
+- Zu hohen Druck
+- Perfekte Achsgeometrie
+- Neuen Reifen
+= Bei niedrigem Druck hebt sich die Reifenmitte ab.
+?? Der DOT-Code „1522“ bedeutet:
++ Hergestellt in Woche 15 von 2022
+- 15 kg, 22 psi
+- Größe 15 Zoll, 22 mm breit
+- Geschwindigkeitsindex
+= Letzte 4 Ziffern = Woche + Jahr.
+?? Welcher Reifenschaden lässt sich in der Regel NICHT sicher reparieren?
++ Schnitte oder Beulen an der Flanke
+- Kleiner Nagel in der Mitte der Lauffläche
+- Niedriger Druck
+- Verschmutzter Reifen
+= Flanken walken ständig; Reparaturen dort halten nicht.
+?? Warum das Anzugsdrehmoment der Radmuttern nach kurzer Strecke bei neu montierten Rädern nochmals prüfen?
++ Das Rad kann sich setzen und die Klemmkraft verringern; Muttern können sich lösen
+- Um die Muttern zu polieren
+- Wegen des Verbrauchs
+- Um die Reifengröße zu ändern
+= Besonders wichtig bei Lkw und Leichtmetallfelgen.
+?? Tragfähigkeitsindex 112 bedeutet, dass jeder Reifen tragen kann:
++ 1 120 kg
+- 112 kg
+- 112 Tonnen
+- 11,2 kg
+= Tragfähigkeitsindizes stehen in einer genormten Tabelle.
+?? Vibrationen bei 90–110 km/h, die sich mit der Geschwindigkeit ändern, kommen am häufigsten von:
++ Radunwucht oder einer verbogenen Felge
+- Zu wenig Motoröl
+- Schwacher Batterie
+- Verschlissenen Wischerblättern
+= Räder auswuchten und Felgen prüfen.
+
+# L2-06 | Elektrik | Grundlagen der Elektrizität und Umgang mit dem Multimeter
+@practical Mit einem Multimeter die Batteriespannung, den Widerstand einer Glühlampe und einer Sicherung messen und während des Anlassens einen Spannungsfalltest an einem Batteriekabel durchführen.
+## Die drei Größen
+- **Spannung (U, Volt, V)**: elektrischer Druckunterschied zwischen zwei Punkten. Eine Autobatterie liefert voll geladen und in Ruhe etwa 12,6 V; Lkw verwenden 24 V (zwei 12-V-Batterien in Reihe).
+- **Strom (I, Ampere, A)**: der Fluss elektrischer Ladung. Eine Scheinwerferlampe zieht ~5 A; ein Anlasser 150–400 A (Pkw) oder mehr (Lkw).
+- **Widerstand (R, Ohm, Ω)**: hemmt den Fluss. Leitungen sollten sehr niedrigen Widerstand haben; Korrosion erhöht ihn.
+**Ohmsches Gesetz**: U = I × R. Beispiel: ein 12-V-Stromkreis mit 2,4 Ω Widerstand führt I = 12 ÷ 2,4 = 5 A. **Leistung** P = U × I (Watt): 12 V × 5 A = 60 W (ein typischer Scheinwerfer).
+
+## Stromkreise
+Ein vollständiger Stromkreis braucht: eine Quelle (Batterie), eine Schutzeinrichtung (Sicherung), eine Steuerung (Schalter oder Relais), einen Verbraucher (Lampe, Motor) und einen Rückweg. In Fahrzeugen ist der Rückweg meist das **Fahrgestell/die Karosserie (Masse, Minus)**. Viele elektrische Fehler sind **schlechte Masseverbindungen**: korrodierte oder lockere Massebänder zwischen Motor, Karosserie und Batterie.
+- **Unterbrechung**: ein Bruch → nichts funktioniert.
+- **Kurzschluss**: der Strom umgeht den Verbraucher zur Masse → die Sicherung brennt durch.
+- **Übergangswiderstand**: Korrosion, lockere Klemme → der Verbraucher arbeitet schwach (schwaches Licht, langsamer Motor).
+
+## Reihe und parallel
+In **Reihe** teilen sich die Bauteile einen Weg: der Strom ist gleich, die Spannungen addieren sich (zwei 12-V-Batterien in Reihe = 24 V, Lkw). **Parallel** hat jedes seinen eigenen Weg: die Spannung ist gleich, die Ströme addieren sich (Fahrzeuglampen sind parallel geschaltet; zwei Batterien parallel = 12 V mit doppelter Kapazität, Doppelbatterie des Land Cruiser 70 Diesel).
+
+## Umgang mit dem Multimeter
+- **Spannung**: V DC (Gleichspannung) wählen, rote Prüfspitze an den Messpunkt, schwarze an Masse. Misst ohne Abklemmen.
+- **Widerstand**: der Stromkreis muss **ausgeschaltet/abgeklemmt** sein. Ω wählen. Eine gute Sicherung oder Leitung zeigt nahe 0 Ω; eine Unterbrechung zeigt „OL“.
+- **Durchgang**: piept bei Verbindung.
+- **Strom**: das Messgerät muss **in Reihe** geschaltet werden (Kreis auftrennen); die 10-A-Buchse verwenden; im Strommessbereich nie direkt an eine Batterie anschließen – das ist ein Kurzschluss und zerstört die Gerätesicherung.
+- **Spannungsfalltest** (der beste Test des Profis): die Spannung über einem Kabel oder einer Verbindung messen, **während Strom fließt**. Mehr als etwa 0,2–0,5 V über einem Kabel/einer Verbindung (je nach Stromkreis) zeigt zu hohen Widerstand.
+
+## Schaltpläne lesen
+Schaltpläne zeigen Bauteile, Leitungsfarben (z. B. B-W = schwarz mit weißem Streifen in Toyota-Codes; Mercedes verwendet deutsche Abkürzungen wie sw = schwarz, rt = rot, br = braun, ws = weiß, gn = grün, bl = blau, ge = gelb), Steckernummern, Pins und Masseverbindungen. Dem Stromweg folgen: Sicherung → Schalter → Verbraucher → Masse.
+
+?? Nach dem Ohmschen Gesetz führt ein 12-V-Stromkreis mit 4 Ω Widerstand:
+- 48 A
++ 3 A
+- 0,33 A
+- 16 A
+= I = U ÷ R = 12 ÷ 4 = 3 A.
+?? Zwei in Reihe geschaltete 12-V-Batterien ergeben:
++ 24 V
+- 12 V mit doppelter Kapazität
+- 6 V
+- 36 V
+= Reihenschaltung addiert die Spannungen; Lkw nutzen das für 24-V-Bordnetze.
+?? Um mit einem Multimeter Widerstand zu messen, muss der Stromkreis:
++ Ausgeschaltet und von der Spannungsversorgung getrennt sein
+- Unter Volllast laufen
+- An 230 V angeschlossen sein
+- Nass sein
+= Widerstandsmessung an einem Kreis unter Spannung ergibt falsche Werte und kann das Gerät beschädigen.
+?? Ein Kurzschluss verursacht typischerweise:
++ Eine durchgebrannte Sicherung
+- Nur schwaches Licht
+- Keine Änderung
+- Geringeren Verbrauch
+= Ein sehr hoher Strom fließt direkt zur Masse.
+?? Was ist ein Spannungsfalltest?
++ Die Spannung über einem Kabel oder einer Verbindung messen, während Strom fließt, um Widerstand zu finden
+- Die Batteriespannung in Ruhe messen
+- Den Kraftstoffdruck messen
+- Die Lampenfarbe prüfen
+= Er findet Korrosion und lockere Verbindungen, die Widerstandsmessungen übersehen.
+?? Das Bordnetz eines Lkw hat typischerweise:
++ 24 V
+- 6 V
+- 230 V
+- 48 V bei allen Lkw
+= Zwei 12-V-Batterien in Reihe.
+?? Schwache Scheinwerfer und langsame Wischer gleichzeitig deuten oft auf:
++ Eine schlechte Masse oder Verbindung mit Übergangswiderstand, oder niedrige Bordnetzspannung
+- Eine gute Batterie
+- Zu viel Öl
+- Richtige Verkabelung
+= Gemeinsame Masse und Versorgung betreffen mehrere Verbraucher.
+?? In Mercedes-Schaltplänen bedeutet „sw“:
++ Schwarz
+- Schalter (switch)
+- Software
+- Schweden
+= Deutsche Farbabkürzungen: sw schwarz, rt rot, gn grün, bl blau, ge gelb, ws weiß, br braun, gr grau.
+
+# L2-07 | Elektrik | Batterie und Startsystem
+@practical Eine Batterie prüfen (Ruhespannung, Belastungstest oder Leitwerttester), Pole reinigen, einen Startspannungstest durchführen und ein Fahrzeug sicher fremdstarten.
+## Bleibatterie
+Sechs Zellen mit je etwa 2,1 V = 12,6 V. Platten aus Blei und Bleidioxid in einem Elektrolyt aus Schwefelsäure. Typen: Nassbatterie (nachfüllbar – nur mit **destilliertem Wasser**), wartungsfrei (verschlossen), AGM (Glasfaservlies – für Start-Stopp-Fahrzeuge), EFB.
+Kennwerte: Kapazität in **Ah** (Amperestunden, z. B. 70 Ah), Kälteprüfstrom (**CCA**, z. B. 600 A).
+### Ladezustand (Motor aus, mindestens 1 Stunde in Ruhe)
+| Spannung | Ladung ungefähr |
+|---|---|
+| 12,6–12,7 V | 100 % |
+| 12,4 V | 75 % |
+| 12,2 V | 50 % |
+| 12,0 V | 25 % |
+| unter 11,8 V | entladen – Sulfatierungsschäden beginnen |
+Hitze ist der Feind der Batterie: in heißem Klima halten Batterien oft nur 2–3 Jahre. Tiefentladung (Licht angelassen) verkürzt die Lebensdauer.
+### Prüfung
+- **Belastungs-/Leitwerttest**: eine gute Batterie bleibt beim Anlassen (Pkw) bei etwa 20 °C über ~9,6 V.
+- **Ruhestromtest**: alles aus, Auto verriegelt (und Steuergeräte im Ruhezustand, was 20–40 min dauern kann) – der Strom sollte bei den meisten Pkw unter etwa 50 mA (0,05 A) liegen. Mehr = etwas bleibt an (Handschuhfachleuchte, Alarmanlage, defektes Steuergerät, nachgerüstetes Radio).
+
+## Startsystem
+Zündschlüssel/Startknopf → (Prüfung der Wegfahrsperre, Kupplungs-/Neutralschalter) → **Anlasserrelais** → **Magnetschalter** am Anlasser (ein starker Elektromagnet, der das Ritzel in den Zahnkranz des Schwungrads schiebt und dicke Kontakte schließt) → der **Anlasser** dreht den Motor mit etwa 150–300/min.
+### Fehler
+| Symptom | Wahrscheinliche Ursache |
+|---|---|
+| Gar nichts, kein Licht | Batterie leer, Hauptsicherung, abgeklemmter Pol |
+| Ein Klicken, Licht wird dunkel | Schwache Batterie, schlechter Pol oder schlechtes Kabel |
+| Klicken, aber Licht bleibt hell | Magnetschalterkontakte verschlissen, Anlasserkohlen, Unterbrechung am Anlasser, keine Masse |
+| Schnelles Klicken | Batterie zu schwach, um den Magnetschalter zu halten |
+| Anlasser dreht, Motor aber nicht | Ritzel/Freilauf defekt, beschädigte Zähne am Zahnkranz |
+| Kratzen | Verschlissene Zähne an Ritzel oder Zahnkranz |
+| Dreht normal, springt aber nicht an | Kein Anlasserproblem – Kraftstoff, Zündung, Kompression, Wegfahrsperre |
+Toyota-Diesel (Hilux, Land Cruiser) leiden oft unter verschlissenen **Magnetschalterkontakten**: ein günstiger Kontaktsatz repariert sie.
+
+## Sicher fremdstarten
+1. Gleiche Spannung (12 V an 12 V; nie 24-V-Lkw an 12-V-Pkw!).
+2. Rotes Kabel: + der leeren Batterie → + der guten Batterie.
+3. Schwarzes Kabel: – der guten Batterie → ein blanker Massepunkt aus Metall am Motor des liegengebliebenen Fahrzeugs, entfernt von der Batterie (Funken + Wasserstoff).
+4. Das gute Fahrzeug starten, 2–3 Minuten warten, das liegengebliebene starten.
+5. In umgekehrter Reihenfolge abklemmen. Herausfinden, warum die Batterie leer war.
+
+?? Eine ruhende Batterie mit 12,2 V ist etwa:
++ Zu 50 % geladen
+- Zu 100 % geladen
+- Völlig leer
+- Überladen
+= Ab 12,6 V voll; jedes 0,1 V ≈ 12 %.
+?? Nassbatterien werden nachgefüllt mit:
++ Nur destilliertem Wasser
+- Säure
+- Leitungswasser
+- Kühlmittel
+= Mineralien im Leitungswasser schädigen die Platten.
+?? Ein Klicken und stark dunkler werdendes Licht beim Starten deutet auf:
++ Eine schwache Batterie oder schlechte Verbindung
+- Eine perfekte Batterie
+- Ein Kraftstoffproblem
+- Einen platten Reifen
+= Der hohe Strom kann nicht geliefert werden; Batterie und Pole prüfen.
+?? Der Motor dreht beim Anlassen normal, springt aber nicht an. Der Anlasser ist:
++ Wahrscheinlich in Ordnung; bei Kraftstoff, Zündung, Kompression oder Wegfahrsperre suchen
+- Sicher defekt
+- Überhitzt
+- Nicht vorhanden
+= Die einzige Aufgabe des Anlassers ist das Durchdrehen.
+?? Beim Fremdstarten kommt die letzte Verbindung des schwarzen Kabels an:
++ Eine blanke Metallmasse am Motor des liegengebliebenen Fahrzeugs, entfernt von der Batterie
+- Den Pluspol der leeren Batterie
+- Den Kraftstofftank
+- Den Kühlerdeckel
+= Funken weg vom Wasserstoffgas der Batterie.
+?? Ein üblicher zulässiger Ruhestrom nach dem Einschlafen der Steuergeräte liegt unter:
++ Etwa 50 mA
+- 5 A
+- 20 A
+- Genau 0 mA
+= Höherer Verbrauch entlädt die Batterie innerhalb von Tagen.
+?? Der Anlasser dreht frei, aber der Motor dreht nicht. Wahrscheinliche Ursache:
++ Defekter Anlasserfreilauf oder Ritzel spurt nicht ein
+- Leere Batterie
+- Leerer Tank
+- Gebrochene Zündkerze
+= Der Motor läuft, aber der Antrieb wird nicht übertragen.
+?? Warum fallen Batterien in heißem Klima schneller aus?
++ Hitze beschleunigt die Korrosion der Platten und den Wasserverlust
+- Hitze lädt sie
+- Sie frieren ein
+- Kein Unterschied
+= In tropischer Hitze halten sie oft 2–3 Jahre.
+
+# L2-08 | Elektrik | Laden, Beleuchtung, Sicherungen, Relais und Kabelreparatur
+@practical Die Ladespannung im Leerlauf und bei 2 000/min mit eingeschalteten Verbrauchern messen; ein Relais auf der Werkbank prüfen; einen Fehler in einem Lichtstromkreis mit dem Schaltplan finden; eine gelötete und mit Schrumpfschlauch isolierte Kabelreparatur ausführen.
+## Ladesystem
+Die **Lichtmaschine** (riemengetriebener Generator) erzeugt Wechselstrom, der von Dioden in Gleichstrom gleichgerichtet und von einem **Spannungsregler** geregelt wird. Normale Ladespannung an der Batterie bei laufendem Motor: **13,8–14,7 V** (Pkw); 27,5–28,8 V (24-V-Lkw). Manche modernen Fahrzeuge haben ein intelligentes Laden, das zwischen 12,5 und 15 V schwankt.
+- Unter 13,2 V bei laufendem Motor: Unterladung – rutschender Riemen, verschlissene Kohlen, defekter Regler, Diodenausfall, schlechtes Kabel/schlechte Masse.
+- Über 15 V: Überladung – Reglerausfall – kocht die Batterie, lässt Lampen durchbrennen und kann Steuergeräte beschädigen.
+- **Ladekontrollleuchte** leuchtet bei laufendem Motor = keine Ladung.
+- Defekte Diode = Wechselspannungsanteil (Pfeifen im Radio, flackerndes Licht; AC-Spannung an der Batterie messen: sollte unter ~0,5 V AC liegen).
+
+## Sicherungen und Relais
+**Sicherungen** schützen die Verkabelung: ein dünner Metallstreifen schmilzt, wenn der Strom den Nennwert überschreitet (z. B. 10 A rot, 15 A blau, 20 A gelb, 30 A grün bei Flachsicherungen; die Farben sind genormt). **Nie eine stärkere Sicherung einsetzen** – die Verkabelung kann verbrennen. Eine Sicherung, die immer wieder durchbrennt, zeigt einen Kurzschluss an: ihn finden.
+**Relais** sind elektrisch betätigte Schalter: ein kleiner Strom durch eine Spule (Pins 85, 86) schließt Kontakte, die hohen Strom führen (Pins 30 → 87). Verwendet für Scheinwerfer, Kraftstoffpumpe, Lüfter, Hupe, Anlasser. Prüfen durch Tausch mit einem gleichen Relais oder auf der Werkbank: Spulenwiderstand ~50–120 Ω, die Kontakte schließen mit einem Klicken und zeigen ~0 Ω.
+
+## Beleuchtung
+Scheinwerfer (Halogen H4/H7, Xenon/HID – Hochspannung!, LED), Blinker, Bremsleuchten, Rückfahrscheinwerfer, Nebelscheinwerfer. Typische Fehler: Lampen, korrodierte Fassungen (Feuchtigkeit), schlechte Masse, defekte Schalter, Blinkrelais (schnelles Blinken = eine Lampe durchgebrannt). Die Scheinwerfereinstellung muss nach dem Tausch von Scheinwerfern neu eingestellt werden, besonders bei beladenen Pick-ups.
+
+## Regeln für Kabelreparaturen
+- Die eigentliche Ursache finden (Scheuern an Metallkanten, Nagerschäden – sehr häufig bei draußen abgestellten Fahrzeugen, Hitze vom Auspuff, frühere schlechte Reparaturen, Wassereintritt).
+- Den richtigen Leitungsquerschnitt verwenden (in mm², z. B. 0,5, 0,75, 1,5, 2,5 mm²).
+- Löten oder mit passenden Verbindern crimpen, mit Schrumpfschlauch mit Kleber abdichten. **Nie „verdrillen und mit Klebeband umwickeln“**.
+- Nicht ohne Herstelleranweisung in CAN-Bus- oder Airbagleitungen einspleißen (CAN-Leitungen sind verdrillte Paare; Airbagstecker sind gelb).
+- Mit Wellrohr schützen und entfernt von Hitze und beweglichen Teilen befestigen.
+
+?? Die normale Ladespannung an einer 12-V-Pkw-Batterie bei laufendem Motor beträgt etwa:
++ 13,8–14,7 V
+- 9–10 V
+- 12,0 V
+- 18–20 V
+= Höher als die Ruhespannung, damit Strom in die Batterie fließt.
+?? Eine Sicherung, die immer wieder durchbrennt, zeigt:
++ Einen Kurzschluss oder überlasteten Stromkreis, der gefunden werden muss
+- Der Nennwert ist zu niedrig und sollte verdoppelt werden
+- Einen guten Stromkreis
+- Niedrigen Reifendruck
+= Eine größere Sicherung birgt die Gefahr eines Kabelbrands.
+?? Bei einem Standardrelais sind die Hochstromkontakte typischerweise:
++ Pins 30 und 87
+- Pins 85 und 86
+- Pins 1 und 2
+- Keine Pins
+= 85/86 sind die Steuerspule.
+?? Schnelles Blinken des Blinkers bedeutet meist:
++ Eine Lampe auf dieser Seite ist durchgebrannt oder hat schlechten Kontakt
+- Die Batterie ist voll
+- Das Relais ist neu
+- Der Motor überhitzt
+= Das Blinkrelais erkennt einen geringeren Strom.
+?? Eine Ladespannung von 15,8 V zeigt:
++ Reglerausfall / Überladung
+- Normalen Betrieb
+- Schwache Batterie
+- Lockeren Lichtmaschinenriemen
+= Überladung schädigt Batterien und Elektronik.
+?? Wie repariert man eine beschädigte Leitung richtig?
++ Löten oder crimpen mit dem richtigen Verbinder und mit Schrumpfschlauch mit Kleber abdichten
+- Drähte verdrillen und mit Klebeband umwickeln
+- Kaugummi verwenden
+- Mit einer Schnur zusammenbinden
+= Richtige Verbindungen halten Vibrationen und Feuchtigkeit stand.
+?? Gelbe Stecker und Leitungen gehören in modernen Fahrzeugen meist zu:
++ Airbag-Stromkreisen (SRS)
+- Radio
+- Kraftstoffpumpe
+- Hupe
+= Airbagleitungen nie ohne Verfahren anpiksen oder einspleißen; Gefahr einer ungewollten Auslösung.
+?? Ein Pfeifen im Radio, das sich mit der Motordrehzahl ändert, kann bedeuten:
++ Eine defekte Lichtmaschinendiode erzeugt einen Wechselspannungsanteil
+- Zu wenig Kühlmittel
+- Neue Reifen
+- Zu wenig Kraftstoff
+= Zur Bestätigung die AC-Spannung an der Batterie messen.
