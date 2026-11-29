@@ -1,0 +1,584 @@
+%LEVEL L1 | Stufe 1 – Auszubildender I | Motor und Routinewartung: wie Motoren arbeiten, Schmierung, Kühlung, Luft, Kraftstoff, Riemen und die regelmäßige Inspektion.
+
+# L1-01 | Motor | Der Viertaktprozess: Benziner und Diesel
+@practical Einen Motor langsam von Hand durchdrehen (Zünd- oder Glühkerzen ausgebaut, mit einer Nuss auf der Schraube der Kurbelwellen-Riemenscheibe, im Uhrzeigersinn) und die Verdichtungstakte fühlen und beobachten. Den OT (oberen Totpunkt) anhand der Steuermarken finden.
+Fast jeder Motor in Pkw, Lkw und Maschinen ist ein **Viertakt-Verbrennungsmotor**. Kraftstoff verbrennt in einem geschlossenen Raum (dem Zylinder); das heiße Gas dehnt sich aus und drückt einen **Kolben**, der über ein **Pleuel** eine **Kurbelwelle** dreht. „Viertakt“ bedeutet, dass der Kolben vier Bewegungen (Takte) macht – ab, auf, ab, auf – um einen Arbeitsspiel zu vollenden. Die Kurbelwelle dreht sich dabei zweimal (720°).
+
+## Die vier Takte
+1. **Ansaugen**: der Kolben bewegt sich nach unten, das Einlassventil ist offen, Luft (Diesel) oder Luft-Kraftstoff-Gemisch (ältere Benziner) wird angesaugt.
+2. **Verdichten**: beide Ventile geschlossen, der Kolben bewegt sich nach oben und verdichtet die Füllung. **Verdichtungsverhältnis** = Volumen bei Kolben unten ÷ Volumen bei Kolben oben. Benziner: etwa 9:1 bis 13:1. Diesel: etwa 15:1 bis 22:1.
+3. **Arbeiten (Verbrennung)**: kurz vor oben entzündet sich die Füllung. Benziner: eine **Zündkerze** zündet. Diesel: Kraftstoff wird in Luft eingespritzt, die durch die Verdichtung auf 500–700 °C erhitzt ist, und entzündet sich selbst (**Selbstzündung**). Das sich ausdehnende Gas drückt den Kolben nach unten – das ist der einzige Takt, der Arbeit leistet.
+4. **Ausstoßen**: das Auslassventil öffnet, der Kolben bewegt sich nach oben und schiebt die verbrannten Gase hinaus.
+**OT** (oberer Totpunkt) ist der höchste Punkt des Kolbens; **UT** (unterer Totpunkt) sein tiefster.
+
+## Benziner und Diesel auf einen Blick
+| | Benziner | Diesel |
+|---|---|---|
+| Zündung | Zündkerze | Verdichtungswärme |
+| Leistungsregelung | Drosselklappe begrenzt die Luft | Eingespritzte Kraftstoffmenge (Luft weitgehend ungedrosselt) |
+| Kaltstarthilfe | Gemischanreicherung | Glühkerzen (Pkw) / Ansaugluftvorwärmung (Lkw) |
+| Typischer Einsatz in Kamerun | Corolla, Yaris, RAV4 Benziner, Camry | Hilux, Land Cruiser, Hiace, alle Lkw, Caterpillar-Maschinen |
+| Typische Fehler | Zündaussetzer, Sensoren, Katalysator | Injektorverschleiß, verunreinigter Kraftstoff, Turbo, AGR-Verkokung |
+
+## Zündfolge und Mehrzylindermotoren
+Motoren haben 3, 4, 5, 6, 8 oder mehr Zylinder für eine gleichmäßigere Leistung. Die Zylinder zünden in einer festen **Zündfolge**, z. B. 1-3-4-2 bei den meisten Vierzylinder-Reihenmotoren, 1-5-3-6-2-4 bei Reihensechszylindern (Mercedes OM906, MAN D26, Toyota 1HZ). Zylinder 1 liegt meist auf der Seite von Zahnriemen/Steuerkette (im Handbuch prüfen).
+
+## Zweitaktmotoren
+Kommen in manchen Motorrädern, Motorsägen und sehr großen Schiffsmotoren vor. In modernen Pkw und Lkw dieses Kurses nicht verwendet.
+
+?? Wie viele Kurbelwellenumdrehungen dauert ein Viertakt-Arbeitsspiel?
+- Eine
++ Zwei
+- Vier
+- Eine halbe
+= Vier Takte × 180° = 720° = 2 Umdrehungen.
+?? Welcher Takt leistet Arbeit?
+- Ansaugen
+- Verdichten
++ Arbeiten (Verbrennung)
+- Ausstoßen
+= Die anderen drei Takte verbrauchen Energie, die im Schwungrad gespeichert ist.
+?? Wie entzündet sich Dieselkraftstoff?
+- Mit einer Zündkerze
++ Durch die Wärme der stark verdichteten Luft
+- Ständig mit einer Glühkerze
+- Mit einer Batterieheizung
+= Glühkerzen helfen nur beim Kaltstart; die normale Zündung erfolgt durch Verdichtungswärme.
+?? Das typische Verdichtungsverhältnis eines Diesels ist:
+- 5:1
+- 9:1
++ 15:1 bis 22:1
+- 50:1
+= Eine hohe Verdichtung ist nötig, um die Luft genug zu erhitzen.
+?? OT bedeutet:
++ Oberer Totpunkt – die höchste Kolbenstellung
+- Ölthermostat
+- Obere Turboladerdrehzahl
+- Ottomotor-Takt
+= Im OT bleibt der Kolben kurz stehen, bevor er die Richtung umkehrt.
+?? Eine übliche Zündfolge bei einem Vierzylinder-Reihenmotor ist:
++ 1-3-4-2
+- 1-2-3-4
+- 4-3-2-1
+- 1-4-2-3-5
+= 1-3-4-2 gleicht die Kräfte auf die Kurbelwelle aus.
+?? Bei einem Benziner wird die Motorleistung hauptsächlich geregelt durch:
++ Die Drosselklappe, die den Luftstrom regelt
+- Die Glühkerzen
+- Den Kühler
+- Die Größe des Auslassventils
+= Öffnet man die Drosselklappe, strömt mehr Luft ein; das Steuergerät gibt passend Kraftstoff dazu.
+?? Während des Verdichtungstakts sind die Ventile:
+- Beide offen
++ Beide geschlossen
+- Nur Einlass offen
+- Nur Auslass offen
+= Geschlossene Ventile dichten den Brennraum ab, damit Druck aufgebaut wird.
+
+# L1-02 | Motor | Mechanische Motorteile: Block, Kopf, Ventile, Steuertrieb
+@practical An einem zerlegten Motor (oder auf deutlichen Bildern) erkennen: Block, Zylinder, Kolben, Kolbenringe, Pleuel, Kurbelwelle, Hauptlager, Nockenwelle, Ventile, Federn, Zahnriemen oder Steuerkette, Spanner, Zylinderkopfdichtung.
+## Kurbeltrieb (unterer Teil)
+- **Zylinderblock (Motorblock)**: das Hauptgussteil (Grauguss oder Aluminium) mit den Zylindern, Kühlmittelkanälen (Wassermantel) und Ölkanälen.
+- **Kolben**: Aluminiumteile, die sich in den Zylindern bewegen, abgedichtet durch **Kolbenringe**: zwei Verdichtungsringe (dichten Gas ab) und ein Ölabstreifring (streift Öl von der Wand). Verschlissene Ringe → niedrige Kompression, blauer Rauch, Ölverbrauch, Kurbelgehäusedruck (Blow-by).
+- **Pleuel** verbinden die Kolben mit der **Kurbelwelle**, die die hin- und hergehende Bewegung in Drehung umwandelt. Die Kurbelwelle läuft in **Hauptlagern**; die Pleuel laufen auf **Pleuellagern** – dünnen Lagerschalen, die von einem nur 0,02–0,08 mm dicken Ölfilm geschmiert werden. Niedriger Öldruck zerstört sie in Sekunden: die Folge ist ein tiefes Klopfen („Pleuellagerschaden“).
+- **Schwungrad**: schwere Scheibe am Ende der Kurbelwelle, die die Drehung glättet und Kupplung oder Wandler trägt. Viele moderne Diesel (Toyota 1KD/2KD, Hyundai D4CB, Nissan YD25) haben bei Schaltgetriebe ein **Zweimassenschwungrad (ZMS)**, das verschleißt und klappert.
+- **Ölwanne**: Ölvorrat unten am Motor.
+
+## Zylinderkopf (oberer Teil)
+- **Zylinderkopf**: oben auf den Block geschraubt, enthält Brennräume, Ventile, Kanäle, Bohrungen für Injektoren oder Zündkerzen. Zwischen Kopf und Block liegt die **Zylinderkopfdichtung**, die Verbrennungsgase, Kühlmittel und Öl gegeneinander abdichtet. Überhitzung verzieht Köpfe und lässt Kopfdichtungen durchbrennen.
+- **Ventile**: Einlass (größer) und Auslass. Moderne Motoren haben 4 Ventile pro Zylinder (Toyota-Kennbuchstabe „F“). Die Ventile werden von der **Nockenwelle** (Welle mit eiförmigen Nocken) geöffnet und von **Federn** geschlossen.
+- **DOHC/SOHC/OHV**: zwei obenliegende Nockenwellen (zwei Wellen im Kopf), eine obenliegende Nockenwelle, oder hängende Ventile mit untenliegender Nockenwelle im Block und Stoßstangen (z. B. hat der Toyota 1HZ SOHC; viele Lkw- und Caterpillar-Motoren haben Stoßstangen).
+- **Ventilspiel**: ein kleiner Spalt, der sicherstellt, dass die Ventile auch heiß ganz schließen. Eingestellt über Schrauben oder Plättchen; mit Fühlerlehren geprüft. Hydraulische Stößel stellen sich selbst nach.
+
+## Steuertrieb
+Die Nockenwelle muss genau mit halber Kurbelwellendrehzahl drehen und synchron bleiben. Drei Lösungen:
+- **Zahnriemen**: verzahnter Gummiriemen. Muss in festem Intervall ersetzt werden (oft 90 000–150 000 km oder 5–6 Jahre; unter heißen, staubigen Bedingungen den kürzeren Plan für erschwerte Bedingungen befolgen). Beispiele: Toyota 1KZ-TE, 5L-E, 2L, 3L, 1HD-FTE, Hyundai D4BH, Mitsubishi 4D56, Honda J35.
+- **Steuerkette**: Stahlkette, hält länger, aber Spanner und Gleitschienen verschleißen: Rasseln beim Kaltstart. Beispiele: Toyota 1GD/2GD, 2TR, 1GR, 2ZR, Nissan YD25 und QR25, Mercedes OM651.
+- **Zahnräder**: bei Lkw und großen Dieseln (MAN D20/D26, Mercedes OM906/OM457, Caterpillar C-Serie, Toyota 1HZ teilweise für den Pumpenantrieb, der 1VD hat Ketten und Zahnräder).
+**Freiläufer und Nicht-Freiläufer**: Reißt beim Nicht-Freiläufer (englisch „interference engine“) der Zahnriemen, schlagen die Kolben gegen offene Ventile → schwerer Schaden. Die meisten modernen Diesel sind Nicht-Freiläufer. **Riemenwechselintervalle nie überschreiten.**
+
+?? Wozu dienen die Verdichtungsringe des Kolbens?
++ Sie dichten den Verbrennungsdruck im Zylinder ab
+- Sie kühlen den Kühler
+- Sie halten die Ventile
+- Sie erzeugen den Zündfunken
+= Verdichtungsringe dichten ab; der Ölabstreifring regelt das Öl an der Zylinderwand.
+?? Ein tiefes, rhythmisches Klopfen, das mit der Drehzahl steigt und nach niedrigem Öldruck auftritt, deutet auf:
++ Verschlissene oder beschädigte Pleuellager
+- Eine lose Radkappe
+- Neue Zündkerzen
+- Niedrigen Reifendruck
+= Der Verlust des Ölfilms führt zu Metall-auf-Metall-Kontakt im Lager.
+?? Die Nockenwelle dreht sich:
+- Doppelt so schnell wie die Kurbelwelle
++ Mit halber Kurbelwellendrehzahl
+- So schnell wie die Räder
+- Nur beim Bremsen
+= Jedes Ventil öffnet einmal pro Arbeitsspiel (2 Kurbelwellenumdrehungen).
+?? Was ist ein Nicht-Freiläufer-Motor?
++ Ein Motor, bei dem Kolben und Ventile zusammenstoßen können, wenn der Steuertrieb versagt
+- Ein Motor mit Funkstörungen
+- Ein Diesel mit zwei Turbos
+- Ein Motor ohne Ventile
+= Gerissene Riemen verbiegen bei Nicht-Freiläufern die Ventile und können Kolben zerbrechen.
+?? Die Zylinderkopfdichtung dichtet ab:
++ Verbrennungsgase, Kühlmittel- und Ölkanäle zwischen Kopf und Block
+- Den Kraftstofftank
+- Das Getriebe
+- Die Windschutzscheibe
+= Versagt sie, vermischen sich diese oder treten aus.
+?? Ein Rasseln für einige Sekunden nach einem Kaltstart bei einem Motor mit Steuerkette kann bedeuten:
++ Eine verschlissene Steuerkette, Spanner oder Gleitschienen
+- Normaler Ölstand
+- Neue Bremsbeläge
+- Voller Tank
+= Hydraulische Spanner verlieren über Nacht Druck; eine verschlissene Kette schlägt, bis Öldruck aufgebaut ist.
+?? Welcher Motortyp hat typischerweise einen Steuertrieb mit Zahnrädern?
++ Schwere Lkw-Diesel wie MAN D26 oder Caterpillar C-Serie
+- Kleine Benzin-Stadtautos
+- Zweitakt-Motorräder
+- Elektromotoren
+= Zahnräder sind langlebig und präzise für hoch belastete Motoren.
+?? Der Toyota-Kennbuchstabe „F“ (z. B. 1KD-FTV) bedeutet:
++ 4 Ventile pro Zylinder (DOHC mit engem Ventilwinkel)
+- Frontantrieb
+- Von Ford gebaut
+- Nur Einspritzung
+= In Toyota-Codes: F = sparsamer Vierventil-DOHC, T = Turbo, V = Common Rail (Diesel), E = elektronische Einspritzung (Benziner).
+
+# L1-03 | Schmierung | Motorschmierung und Ölwechsel
+@practical Einen vollständigen Öl- und Filterwechsel durchführen: Motor warm, Öl ablassen, abgelassenes Öl prüfen, Dichtring der Ablassschraube erneuern, neuen Filter montieren (Öl auf die Dichtung, nach Anlage ¾ Umdrehung von Hand oder laut Vorgabe anziehen), auf richtigen Stand auffüllen, laufen lassen, auf Lecks prüfen, Stand erneut prüfen, Serviceanzeige zurückstellen.
+## Aufgaben des Öls
+1. Reibung und Verschleiß verringern (der Ölfilm trennt Metallteile).
+2. Kolben, Lager und Turbolader kühlen (Turbowellen drehen bis 200 000/min und werden sehr heiß).
+3. Reinigen: Detergentien halten Ruß und Schmutz in Schwebe, bis der Filter sie zurückhält.
+4. Abdichten: hilft den Kolbenringen beim Abdichten.
+5. Vor Korrosion schützen.
+
+## Der Ölkreislauf
+Ölwanne → Ansaugsieb → **Ölpumpe** (von der Kurbelwelle angetrieben) → **Überdruckventil** (begrenzt den Höchstdruck) → **Ölfilter** (mit Umgehungsventil bei Verstopfung) → Hauptölkanal → Kurbelwellenlager, Nockenwelle, Ventiltrieb, Turbo, Kolbenkühldüsen → Rücklauf zur Ölwanne. Viele Diesel haben einen **Ölkühler** (Wärmetauscher mit Kühlmittel; ist er undicht, gelangt Öl ins Kühlmittel oder umgekehrt).
+Der **Öldruck** wird von einem Öldruckschalter (rote Ölkannen-Warnleuchte) oder einem Sensor überwacht. Typische Werte: 0,5–1,5 bar im heißen Leerlauf, 3–5 bar bei höherer Drehzahl (Vorgabe prüfen). **Leuchtet die Öldruckleuchte während der Fahrt auf, den Motor sofort abstellen.**
+
+## Ölstand prüfen
+Auto auf ebenem Boden, Motor seit 5 Minuten aus (oder laut Handbuch), Peilstab ziehen, abwischen, ganz einstecken, wieder ziehen. Stand zwischen MIN- und MAX-Markierung (der Abstand entspricht bei Pkw meist ~1 Liter). Überfüllen schadet ebenfalls: die Kurbelwelle schlägt das Öl zu Schaum und Dichtungen können undicht werden.
+
+## Ablauf des Ölwechsels (Pkw)
+1. Motor kurz warmlaufen lassen (warmes Öl fließt besser ab) – Vorsicht: heißes Öl verbrennt.
+2. Sicher anheben (L0-01), Auffangwanne unterstellen.
+3. Ablassschraube herausdrehen; Ölfarbe und -geruch prüfen (Kraftstoffgeruch = Injektor- oder Verdünnungsproblem), auf Metallpartikel oder milchige Emulsion achten.
+4. Einen **neuen Dichtring** (Kupfer oder Aluminium) auf die Ablassschraube setzen; mit Vorgabedrehmoment anziehen (bei Aluminiumölwannen oft 30–40 N·m – nicht zu fest, das Gewinde reißt leicht aus).
+5. Alten Filter abnehmen (Filterschlüssel); prüfen, dass der alte Gummidichtring mit abgekommen ist (eine doppelte Dichtung leckt massiv).
+6. Die Dichtung des neuen Filters mit sauberem Öl benetzen; von Hand bis zur Anlage aufschrauben, dann die vorgeschriebene zusätzliche Umdrehung (oft ¾ Umdrehung). Patronenfilter (Papiereinsatz in einem Gehäuse, z. B. Toyota 1GD/2GD, viele Mercedes) brauchen neue O-Ringe und einen mit Vorgabedrehmoment angezogenen Gehäusedeckel (oft 25 N·m).
+7. Mit richtiger Ölsorte und -menge laut Handbuch auffüllen, starten, prüfen, dass die Warnleuchte innerhalb von Sekunden erlischt, auf Lecks prüfen, abstellen, warten, Stand erneut prüfen.
+8. Kilometerstand und Datum notieren; Serviceerinnerung zurückstellen.
+
+## Ölverbrauch
+Etwas Verbrauch ist normal (bis etwa 0,5 L pro 1 000 km wird bei älteren Motoren oft toleriert; Herstellerangabe prüfen). Ursachen für höheren Verbrauch: verschlissene Kolbenringe (blauer Rauch unter Last), verschlissene Ventilschaftdichtungen (blauer Rauch beim Start oder nach Leerlauf), undichte Turboladerdichtungen, hängendes Ventil der Kurbelgehäuseentlüftung (englisch PCV), äußere Lecks.
+
+?? Leuchtet die Öldruckleuchte während der Fahrt auf, sollten Sie:
++ Den Motor so bald wie sicher möglich abstellen und die Ursache suchen
+- Bis zur nächsten Stadt weiterfahren
+- Die Drehzahl erhöhen
+- Die Klimaanlage einschalten
+= Ohne Druck fallen Lager und Turbo innerhalb von Minuten aus.
+?? Warum muss der Dichtring der Ablassschraube erneuert werden?
++ Er ist ein Quetschring, der durch Verformen abdichtet; wiederverwendet kann er lecken
+- Er ist Zierde
+- Er enthält die Ölsorte
+- Er ist magnetisch
+= Kupfer-/Aluminiumringe verformen sich nur einmal zum Abdichten.
+?? Welches Bauteil begrenzt den maximalen Öldruck?
+- Ölfilter
++ Überdruckventil
+- Peilstab
+- Ölkühler
+= Das Überdruckventil öffnet und leitet Öl zurück in die Wanne, wenn der Druck zu hoch ist.
+?? Kraftstoffgeruch im abgelassenen Motoröl deutet auf:
++ Kraftstoffverdünnung – z. B. undichte Injektoren, zu viele DPF-Regenerationen oder Zündaussetzer
+- Einwandfreien Zustand
+- Kühlmittelleck
+- Zu viel Luftfilter
+= Kraftstoff verdünnt das Öl und verringert den Schutz.
+?? Warum schadet Überfüllen mit Öl?
++ Die Kurbelwelle schlägt das Öl zu Schaum, das verschlechtert die Schmierung und drückt Öl an Dichtungen vorbei
+- Es macht Öl billiger
+- Es verbessert den Druck
+- Es schadet nicht
+= Mit Luft durchsetztes Öl lässt sich nicht richtig pumpen.
+?? Was müssen Sie beim Abnehmen eines alten Anschraubölfilters prüfen?
++ Dass der alte Gummidichtring mit abgekommen ist
+- Dass er warm ist
+- Die Filterfarbe
+- Dass er Wasser enthält
+= Eine doppelte Dichtung wird herausgedrückt und der Motor läuft leer.
+?? Blauer Rauch vor allem beim Start nach längerem Stehen deutet auf:
++ Verschlissene Ventilschaftdichtungen
+- Verbrennendes Kühlmittel
+- Fettes Gemisch
+- Normales Kondenswasser
+= Öl sickert beim Stehen an verschlissenen Schaftdichtungen vorbei und verbrennt beim Start.
+?? Warum braucht ein Turbomotor besonders gutes Öl?
++ Die Turbowelle dreht extrem schnell und heiß und hängt völlig vom Motoröl ab
+- Turbos haben ihren eigenen Kraftstoff
+- Turbos brauchen kein Öl
+- Öl macht den Turbo leise
+= Verkoktes Öl in den Turbolagern ist eine Hauptursache für Turboschäden.
+
+# L1-04 | Kühlung | Das Kühlsystem
+@practical Eine Kühlsystemprüfung durchführen: Motor kalt, Schläuche prüfen, Stand und Konzentration prüfen (Refraktometer oder Aräometer), System und Deckel abdrücken, Lüfterfunktion prüfen und nach dem Befüllen entlüften.
+Die Verbrennung erzeugt viel mehr Wärme als nutzbare Arbeit: etwa ein Drittel der Kraftstoffenergie geht ins Kühlmittel. Ohne Kühlung überhitzt der Motor in Minuten.
+
+## Bauteile
+- **Wasserpumpe**: vom Riemen oder Zahnriemen angetrieben, lässt das Kühlmittel umlaufen. Ausfallzeichen: Leck an der Kontrollbohrung, Lagergeräusch, Überhitzung.
+- **Thermostat**: ein Ventil, das geschlossen bleibt, bis der Motor Betriebstemperatur erreicht (öffnet typisch bei 82–90 °C), damit er schnell warm wird, und dann öffnet, um Kühlmittel zum Kühler zu leiten. Klemmt geschlossen → Überhitzung; klemmt offen → Motor bleibt kalt, schwache Heizung, höherer Verbrauch.
+- **Kühler**: dünne Rohre und Lamellen tauschen Wärme mit der Luft aus. Verstopfte Lamellen (Staub, Insekten, Schlamm – sehr häufig auf kamerunischen Straßen) oder innerer Kalk verringern die Kühlung.
+- **Lüfter**: mechanischer Visco-Lüfter (Hilux, Land Cruiser, Lkw; eine Flüssigkeitskupplung schließt bei Hitze) oder elektrischer Lüfter, gesteuert durch Thermoschalter oder Steuergerät.
+- **Druckdeckel**: hält das System bei etwa 0,9–1,4 bar und hebt den Siedepunkt auf rund 120 °C.
+- **Ausgleichsbehälter**: nimmt das zusätzliche Kühlmittel bei der Ausdehnung auf.
+- **Schläuche, Heizungswärmetauscher** (kleiner Kühler im Armaturenbrett für die Innenraumheizung), **Temperatursensor** (für Anzeige und Steuergerät).
+
+## Kühlmittel
+Frostschutzkonzentrat (Ethylenglykol + Inhibitoren), mit Wasser gemischt. Auch in heißem Klima nötig: es hebt den Siedepunkt und verhindert Korrosion. Toyota verwendet rosa „Super Long Life Coolant“ (fertig gemischt, 50 %). Nie verschiedene Kühlmitteltechnologien ohne Spülen mischen (manche reagieren und bilden Schlamm).
+
+## Überhitzung – Ursachen (siehe auch Diagnose)
+Zu wenig Kühlmittel (Leck), defekter Thermostat, verstopfter Kühler, defekter Lüfter oder Visco-Kupplung, defekte Wasserpumpe, rutschender Riemen, Luftblase nach dem Befüllen, undichte Kopfdichtung, die Verbrennungsgas ins Kühlmittel drückt, falscher Zünd-/Einspritzzeitpunkt, Überlastung bei Hitze.
+**Steigt die Anzeige in den roten Bereich: anhalten, abstellen, warten.** Weiterfahren zerstört Kopfdichtungen und kann den Motor festfressen lassen. (Im Notfall kann man die Heizung auf maximal warm und das Gebläse auf Maximum stellen, um etwas Wärme abzuführen, während man einen sicheren Halteplatz sucht.)
+
+## Entlüften
+Nach dem Befüllen verursachen Lufteinschlüsse Überhitzung und eine kalte Heizung. Viele Motoren haben **Entlüftungsschrauben**; sonst mit offenem Deckel laufen lassen (nur nach Kaltstart), Heizung auf warm, Schläuche zusammendrücken, bis keine Blasen mehr kommen, dann auffüllen und schließen.
+
+?? Was macht der Thermostat?
++ Er hält das Kühlmittel vom Kühler fern, bis der Motor Betriebstemperatur erreicht
+- Er misst den Öldruck
+- Er steuert die Einspritzung
+- Er lädt die Batterie
+= Er lässt den Motor schnell warm werden und auf stabiler Temperatur bleiben.
+?? Warum arbeitet das Kühlsystem unter Druck?
++ Um den Siedepunkt des Kühlmittels auf etwa 120 °C anzuheben
+- Um Kühlmittel in die Zylinder zu drücken
+- Um den Kühler leichter zu machen
+- Um ohne Wasserpumpe auszukommen
+= Jedes 0,1 bar hebt den Siedepunkt um etwa 2–3 °C.
+?? Ein offen klemmender Thermostat verursacht:
++ Zu kalt laufenden Motor, schwache Heizung, höheren Kraftstoffverbrauch
+- Sofortige Überhitzung
+- Bremsversagen
+- Kein Starten
+= Das Kühlmittel fließt ständig durch den Kühler.
+?? Kühlmittel, das aus einer kleinen Bohrung unter der Wasserpumpe tritt, zeigt:
++ Die Pumpendichtung versagt (Kontrollbohrung)
+- Normalen Betrieb
+- Defekte Kopfdichtung
+- Kraftstoffmangel
+= Die Kontrollbohrung zeigt Dichtungsverschleiß, bevor das Lager ausfällt.
+?? Bei einem Hilux mit mechanischem Lüfter kann Überhitzung bei niedriger Geschwindigkeit und im Stau verursacht werden durch:
++ Eine nachlassende Visco-Kupplung, die nicht mehr schließt
+- Neue Reifen
+- Einen vollen Tank
+- Saubere Kühlerlamellen
+= Heiß sollte sich der Visco-Lüfter bei abgestelltem Motor schwer drehen lassen (mit einem Lappen, nie bei laufendem Motor).
+?? Was sollte ein Fahrer tun, wenn die Temperaturanzeige den roten Bereich erreicht?
++ Sicher anhalten, abstellen, abkühlen lassen; den Deckel nicht heiß öffnen
+- Schneller fahren für mehr Fahrtwind
+- Kaltes Wasser auf den heißen Motor gießen
+- Den Thermostat während der Fahrt ausbauen
+= Weiterfahren riskiert Kopfdichtungsschaden und Motorfresser.
+?? Warum braucht man Frostschutz auch in tropischem Klima?
++ Er hebt den Siedepunkt und enthält Korrosionsinhibitoren
+- Man braucht ihn nicht
+- Nur wegen der Farbe
+- Um den Kühler einzufrieren
+= Wasser allein lässt den Motor rosten und siedet früher.
+?? Ständige Luftblasen im Ausgleichsbehälter bei laufendem Motor können bedeuten:
++ Verbrennungsgas gelangt ins Kühlmittel (Kopfdichtung oder gerissener Kopf)
+- Normale Zirkulation
+- Zu viel Öl
+- Einen guten Thermostat
+= Mit einem CO₂-Tester bestätigen, dessen blaue Flüssigkeit gelb wird.
+
+# L1-05 | Luftansaugung | Luftansaugung, Filter und Turbolader
+@practical Einen Luftfilter ausbauen, prüfen und reinigen/ersetzen; die Ansaugschläuche nach dem Filter auf Risse prüfen (Eintritt ungefilterten Staubs). Das Wellenspiel des Turbos von Hand bei kaltem, abgestelltem Motor prüfen.
+Ein Motor braucht etwa 14,7 kg Luft, um 1 kg Benzin zu verbrennen. Ein 2,5-L-Diesel kann bei Volllast mehrere Kubikmeter Luft pro Minute ansaugen. Jedes Staubkorn, das eindringt, wirkt wie Schleifpapier auf Kolben, Ringe und Zylinderwände: das nennt man **Staubverschleiß** (englisch „dusting“), und er kann einen Motor in wenigen tausend Kilometern zerstören.
+
+## Luftfilter
+Papiereinsatz in einem Gehäuse. Unter staubigen Bedingungen (Harmattan, Lateritpisten im Osten und Norden) alle 2 500–5 000 km prüfen. Viele Lkw und Caterpillar-Maschinen haben einen **Vorabscheider** (Zyklon), ein **Staubaustragsventil** (Gummiklappe, die den gesammelten Staub entleert) und eine **Wartungsanzeige** (zeigt rot, wenn der Filter verstopft ist). Ein zugesetzter Filter verursacht beim Diesel schwarzen Rauch, Leistungsverlust und Mehrverbrauch. **Nie ohne Filter fahren und ihn nie mit Hochdruckluft von innen ausblasen** – das zerreißt das Papier.
+Nach dem Filter muss jeder Schlauch und jede Schelle luftdicht sein: ein gerissener Schlauch lässt ungefilterte Luft herein.
+
+## Schnorchel
+Hochgelegte Luftansaugungen an Land Cruisern und Hilux holen sauberere Luft aus Dachhöhe und ermöglichen Wasserdurchfahrten; aber Wasser in der Ansaugung (**Wasserschlag**) verbiegt sofort die Pleuel. Wasser lässt sich nicht verdichten.
+
+## Turbolader
+Ein Turbolader nutzt die Energie des Abgases, um eine **Turbine** zu drehen, die auf derselben Welle einen **Verdichter** antreibt und zusätzliche Luft in den Motor drückt (**Ladedruck**, typisch 0,8–2,0 bar über Atmosphärendruck). Mehr Luft erlaubt mehr Kraftstoff → mehr Leistung aus einem kleineren Motor.
+- **Wastegate (Ladedruckregelventil)**: ein Ventil, das Abgas an der Turbine vorbeileitet, um den Ladedruck zu begrenzen (z. B. Toyota 1KZ-TE, frühe 2KD-FTV).
+- **VGT/VNT (Turbo mit variabler Geometrie)**: bewegliche Leitschaufeln regeln den Ladedruck; sie können durch Ruß festsitzen (z. B. spätere Toyota 1KD-FTV, 1GD, spätere Nissan YD25, spätere Hyundai D4CB). Symptom: Notlauf, Leistungsverlust, Codes für Überladedruck.
+- **Ladeluftkühler (Intercooler)**: Kühler, der die verdichtete Luft kühlt (kühle Luft ist dichter), oben auf dem Motor (Hilux) oder vor dem Kühler.
+### Turbopflege
+Sanft warmfahren, nach harter Fahrt nicht sofort abstellen (30–60 s Leerlauf, damit Öl die Lager kühlt, außer der Motor hat ein automatisches System), Öl rechtzeitig wechseln, Luftfilter einwandfrei halten.
+### Zeichen eines Turboschadens
+Blauer/grauer Rauch, Öl im Ladeluftkühler und in den Schläuchen, Pfeifen oder Sirenengeräusch, Wellenspiel mit Schaufelkontakt am Gehäuse, zu wenig Ladedruck.
+**Wichtig**: die meisten Turbos fallen durch Ölmangel, verschmutztes Öl oder Staub/Fremdkörper aus – die Ursache finden und beheben, bevor ein neuer Turbo eingebaut wird, sonst fällt er erneut aus.
+
+?? Warum ist Staub, der in den Motor gelangt, so zerstörerisch?
++ Er wirkt als Schleifmittel und verschleißt Ringe, Kolben und Zylinder rasch
+- Er kühlt den Motor zu stark
+- Er verbessert die Verbrennung
+- Er betrifft nur den Lack
+= Staubverschleiß kann einen Motor auf kurzer Strecke ruinieren.
+?? Was treibt die Turbine eines Turboladers an?
+- Die Batterie
++ Die Energie des Abgases
+- Der Zahnriemen
+- Der Bremsdruck
+= Abgas dreht die Turbine, die den Verdichter antreibt.
+?? Die Aufgabe eines Wastegates ist:
++ Den Ladedruck zu begrenzen, indem Abgas an der Turbine vorbeigeleitet wird
+- Kraftstoff zu erhöhen
+- Öl zu filtern
+- Den Ladeluftkühler zu kühlen
+= Ohne es würde der Ladedruck unkontrolliert steigen.
+?? Was ist ein Wasserschlag?
++ Motorschaden, wenn Wasser in die Zylinder gelangt; Wasser lässt sich nicht verdichten
+- Eine Art hydraulische Kupplung
+- Eine Getriebesperre
+- Ein Bremsflüssigkeitstest
+= Zu tiefe Wasserdurchfahrten ohne Schnorchel sind eine klassische Ursache.
+?? Warum sollte ein Turbomotor nach harter Fahrt kurz im Leerlauf laufen?
++ Damit Öl und Kühlmittel Wärme aus den Turbolagern abführen
+- Um die Klimaanlage zu laden
+- Um den Tank zu füllen
+- Um die Reifen zu wärmen
+= Einen glühend heißen Turbo abzustellen kann das Öl in seinen Lagern verkoken lassen.
+?? Bevor ein Austauschturbo eingebaut wird, muss man:
++ Die Ausfallursache finden und beheben (Ölversorgung, Ölqualität, Luftfilter, Fremdkörper)
+- Den Luftfilter ausbauen
+- Dickere Bremsflüssigkeit verwenden
+- Nichts weiter
+= Sonst fällt der neue Turbo auf dieselbe Weise aus.
+?? Ein Ladeluftkühler:
++ Kühlt die verdichtete Ansaugluft, um ihre Dichte zu erhöhen
+- Heizt den Innenraum
+- Kühlt nur das Motoröl
+- Ist Teil der Abgasanlage
+= Dichtere Luft erlaubt mehr Kraftstoff und niedrigere Verbrennungstemperaturen.
+?? Richtige Reinigung eines leicht staubigen Luftfilters (falls Reinigen überhaupt erlaubt ist):
++ Vorsichtig ausklopfen oder mit Niederdruckluft von der Reinluftseite nach außen ausblasen; bei Beschädigung oder starker Verstopfung ersetzen
+- Mit Diesel waschen
+- Mit Hochdruckluft von außen nach innen blasen
+- Mit einem Hammer daraufschlagen
+= Die Luft muss entgegen der normalen Strömung fließen; Hochdruck zerreißt das Papier.
+
+# L1-06 | Kraftstoff | Kraftstoffgrundlagen, Kraftstoffqualität und Wasserabscheidung
+@practical Wasser aus einem Dieselfilter/Wasserabscheider ablassen, den Kraftstofffilter ersetzen und das System mit der Handpumpe entlüften, bis keine Luft mehr vorhanden ist.
+## Benzin
+Bewertet nach der **Oktanzahl** (ROZ: Research-Oktanzahl): Klopffestigkeit (Widerstand gegen unkontrollierte Frühzündung). Mindestens die vom Hersteller vorgeschriebene Oktanzahl tanken. Benzin mit zu niedriger Oktanzahl oder verunreinigtes Benzin → Klopfen (metallisches Klingeln unter Last), Leistungsverlust, und bei modernen Motoren verstellt der Klopfsensor den Zündzeitpunkt nach spät.
+
+## Diesel
+Bewertet nach der **Cetanzahl** (Zündwilligkeit) und dem Schwefelgehalt (ppm = Teile pro Million). Moderne Common-Rail-Motoren mit DPF (Dieselpartikelfilter) brauchen schwefelarmen Kraftstoff (z. B. 10–50 ppm). In Kamerun und großen Teilen der Region schwankt die Dieselqualität und es gibt schwefelreicheren Diesel: deshalb sind viele in Afrika neu verkaufte Fahrzeuge „Euro 2/3“-Versionen ohne DPF (z. B. Hilux und Land Cruiser für allgemeine Märkte). Ein importiertes europäisches Euro-5/6-Fahrzeug mit DPF und AdBlue kann mit schwefelreichem Kraftstoff wiederholt ausfallen.
+
+## Wasser und Schmutz: der größte Feind des Diesels
+Dieseleinspritzanlagen sind mit Toleranzen von 2–3 Mikrometern (0,002–0,003 mm) gefertigt. Wasser verursacht Korrosion und Festfressen von Pumpen und Injektoren; Schmutz trägt sie ab. Häufige Quellen: Kanister von Straßenhändlern, Kondenswasser in halbleeren Tanks, verunreinigte Kanister, rostige Lagerfässer.
+- **Wasserabscheider**: eine Schale im Kraftstofffilter, in der sich das Wasser absetzt. Viele Fahrzeuge haben eine **Warnleuchte für Wasser im Kraftstoff** (Tropfensymbol). **Bei jeder Inspektion und immer, wenn die Leuchte angeht, entleeren**.
+- **Kraftstofffilter**: nach Plan wechseln – bei schlechtem Kraftstoff öfter (z. B. alle 10 000 km oder früher). Qualitätsfilter verwenden; gefälschte Filter sind häufig und lassen Schmutz durch.
+- **Entlüften**: nach einem Filterwechsel oder Leerfahren muss die Luft mit der Handpumpe (Kolben oder Gummiball oben auf dem Filter) herausgepumpt werden. Luft im Dieselsystem verursacht schlechtes Anspringen, Absterben oder kein Starten.
+
+## Gepanschter Kraftstoff
+Benzin (oder Petroleum/Kerosin) im Diesel verringert die Schmierung und beschädigt Einspritzpumpen. Diesel in einem Benziner verursacht starken Rauch und Aussetzer. Wurde falsch getankt: **den Motor nicht starten**; den Tank entleeren.
+
+## Gute Praxis bei der Kraftstofflagerung
+Bei seriösen Tankstellen tanken, den Tank über einem Viertel halten (weniger Kondenswasser), Kraftstoff aus Fässern durch einen Trichter mit Feinfilter filtern, bei Fahrzeugen in abgelegenen Gebieten einen zusätzlichen Vorfilter mit Wasserabscheider einbauen (eine sehr häufige Nachrüstung bei Land Cruisern und Lkw).
+
+?? Die Oktanzahl beschreibt beim Benzin:
++ Die Klopffestigkeit (Widerstand gegen unkontrollierte Zündung)
+- Die Farbe
+- Den Energiepreis
+- Den Schwefelgehalt
+= Höhere Oktanzahl widersteht der Selbstzündung unter Verdichtung.
+?? Warum ist Wasser in Dieseleinspritzanlagen so schädlich?
++ Präzisionsteile mit Toleranzen von Mikrometern korrodieren und fressen fest; Wasser schmiert nicht
+- Wasser erhöht die Leistung
+- Wasser verstopft den Auspuff
+- Es ist nicht schädlich
+= Pumpen und Injektoren werden vom Diesel geschmiert.
+?? Wenn die Warnleuchte für Wasser im Kraftstoff angeht, sollten Sie:
++ Den Wasserabscheider so bald wie möglich entleeren
+- Sie ignorieren
+- Motoröl in den Tank geben
+- Die Batterie ersetzen
+= Die Schale ist voll; bald gelangt Wasser zur Pumpe.
+?? Was müssen Sie nach dem Wechsel eines Dieselfilters tun?
++ Das System mit der Handpumpe entlüften, um die Luft zu entfernen
+- Nichts
+- Benzin in den Filter geben
+- Die Injektoren dauerhaft abklemmen
+= Luft verhindert die Kraftstoffförderung und führt dazu, dass der Motor nicht anspringt.
+?? Warum können europäische Euro-5/6-Diesel mit DPF in Regionen mit schwefelreichem Kraftstoff Probleme haben?
++ Schwefel und Asche schädigen DPF und Katalysatoren und vermehren Regenerationsprobleme
+- Sie fahren mit Benzin
+- Die Reifen sind anders
+- Ihre Radios funktionieren nicht
+= DPF-Systeme brauchen schwefelarmen Kraftstoff und aschearmes Öl.
+?? Hat ein Fahrer Benzin in ein Dieselauto getankt, ist die beste Maßnahme:
++ Den Motor nicht starten; Tank und Leitungen entleeren
+- Starten und schnell fahren, um es zu verbrennen
+- Zum Ausgleich Motoröl dazugeben
+- Zucker dazugeben
+= Laufen lässt Benzin durch Pumpe und Injektoren zirkulieren und beschädigt sie.
+?? Warum den Dieseltank bei langem Abstellen über einem Viertel voll halten?
++ Es verringert die Bildung von Kondenswasser im Tank
+- Es macht das Auto schwerer und sicherer
+- Die Tankanzeige funktioniert besser
+- Es ist gesetzlich vorgeschrieben
+= Weniger Luftraum bedeutet weniger Kondenswasser.
+?? Klopfen (Klingeln) beim Beschleunigen eines Benziners kann verursacht werden durch:
++ Benzin mit niedriger Oktanzahl oder verunreinigtes Benzin, Ölkohle oder Überhitzung
+- Neue Reifen
+- Einen sauberen Luftfilter
+- Einen vollen Tank
+= Klopfsensoren verstellen die Zündung, aber die Leistung sinkt und Schäden können entstehen.
+
+# L1-07 | Wartung | Riemen, Schläuche und die vollständige Inspektion
+@practical Eine vollständige kleine Inspektion an einem Fahrzeug nach der Checkliste dieser Lektion durchführen, die Ergebnisse auf einem Arbeitsauftrag festhalten und die Befunde einem „Kunden“ in einfacher Sprache erklären.
+## Antriebsriemen
+- **Keilriemen**: älter, keilförmig (z. B. Hilux 5. Generation, Land Cruiser 1HZ), muss nachgespannt werden.
+- **Keilrippenriemen (Poly-V)**: ein breiter flacher Riemen mit Rippen, der Lichtmaschine, Wasserpumpe, Servopumpe und Klimakompressor antreibt, oft mit automatischem Spanner.
+Prüfen auf Risse quer über die Rippen, Verglasung (glänzende Oberfläche), Ausfransen, fehlende Stücke, Ölverschmutzung. Quietschen beim Start oder bei vollem Lenkeinschlag = rutschender Riemen oder verschlissener Spanner. Riemenscheiben auf Taumeln und Geräusche prüfen.
+
+## Schläuche
+Kühlmittelschläuche im kalten Zustand zusammendrücken: sie müssen fest sein, nicht weich/schwammig oder hart/rissig. Aufgequollene Enden an den Schellen zeigen inneren Zerfall. Kraftstoffschläuche, Unterdruckschläuche, Bremsschläuche (Risse, Beulen) und Turbo-/Ladeluftschläuche prüfen (Ölfeuchte ist ein Zeichen für Turbodichtungen).
+
+## Checkliste der regelmäßigen Inspektion (kleine Inspektion)
+1. Kundenbeanstandung lesen, Warnleuchten im Armaturenbrett bei Zündung an und laufendem Motor prüfen.
+2. Motoröl und Filter (L1-03).
+3. Luftfilter prüfen/ersetzen (L1-05). Innenraumfilter.
+4. Kraftstofffilter / Wasser ablassen (Diesel) (L1-06).
+5. Kühlmittelstand und -zustand, Schläuche (L1-04).
+6. Bremsflüssigkeitsstand und -farbe; Dicke von Bremsbelägen und Scheiben, Trommeln (Stufe 2).
+7. Riemen und Spanner.
+8. Batteriepole sauber und fest; Batteriespannung/-test (Stufe 2).
+9. Beleuchtung, Hupe, Wischer, Waschwasser.
+10. Reifen: Druck, Profiltiefe, ungleichmäßiger Verschleiß, Flankenschäden, Ersatzrad, Anzugsdrehmoment der Radmuttern.
+11. Lenkung und Fahrwerk: Traggelenke, Spurstangenköpfe, Buchsen, Lecks an Stoßdämpfern (Stufe 2).
+12. Unterboden: Lecks (Motor, Getriebe, Achsen), Abgasanlagenbefestigungen, Gelenke der Kardanwelle, Abschmieren der Schmiernippel (Lkw und Allradfahrzeuge: Kreuzgelenke der Kardanwelle, Schiebestücke, Federlaschen der Blattfedern, Achsschenkelbolzen bei Lkw).
+13. Ölstände von Getriebe, Verteilergetriebe und Differenzial (und Wechsel nach Plan).
+14. Probefahrt, erneute Leckprüfung, Serviceanzeige zurückstellen, Arbeitsauftrag und Serviceheft ausfüllen.
+
+## Zusätzlich bei der großen Inspektion
+Zündkerzen (Benziner), Ventilspielprüfung (wo vorgeschrieben), Zahnriemen und Wasserpumpe (nach Intervall), Kühlmittelwechsel, Bremsflüssigkeitswechsel (typisch alle 2 Jahre), Automatikgetriebeöl, Differenzial- und Verteilergetriebeöl, Injektorprüfung, Klimaservice.
+
+## Fett
+Für Fahrgestellschmierstellen Lithiumkomplex- oder Calciumsulfonatfett verwenden; pumpen, bis frisches Fett an der Dichtung austritt, Überschuss abwischen. Abgedichtete Gelenkmanschetten oder Radlager nicht ohne richtiges Verfahren überfetten.
+
+?? Ein Quietschen aus dem Motor beim Start, das nach dem Warmlaufen aufhört, bedeutet meist:
++ Einen rutschenden oder verschlissenen Antriebsriemen / Spanner
+- Niedrigen Reifendruck
+- Motorlagerschaden
+- Kraftstoffpumpengeräusch
+= Riemen rutschen bei Kälte und Feuchtigkeit stärker.
+?? Ein Kühlmittelschlauch, der sich kalt weich und schwammig anfühlt:
++ Zerfällt innen und sollte ersetzt werden
+- Ist einwandfrei
+- Braucht mehr Druck
+- Ist ein Kraftstoffschlauch
+= Gummi zersetzt sich durch Hitze und Öl.
+?? Ölfeuchte in den Ladeluftschläuchen deutet auf:
++ Undichte Turboladerdichtungen oder zu viel Blow-by aus dem Kurbelgehäuse
+- Nur normales Kondenswasser
+- Kühlmittelleck
+- Bremsflüssigkeitsleck
+= Ein dünner Film aus der Entlüftung kann normal sein; Ölpfützen nicht.
+?? Welcher Punkt gehört bei den meisten Fahrzeugen zur großen statt zur kleinen Inspektion?
++ Wechsel von Zahnriemen und Wasserpumpe im vorgeschriebenen Intervall
+- Reifendruck prüfen
+- Waschwasser nachfüllen
+- Beleuchtung prüfen
+= Der Zahnriemenwechsel ist intervallgebunden und zeitaufwendig.
+?? Was ist ein Keilrippenriemen (Poly-V)?
++ Ein Rippenriemen, der mehrere Nebenaggregate antreibt, oft mit automatischem Spanner
+- Eine Steuerkette
+- Ein Sicherheitsgurt
+- Ein Reifentyp
+= Seine Rippen greifen gut in die Riemenscheiben.
+?? Warum die Kreuzgelenke der Kardanwelle an Allradfahrzeugen und Lkw abschmieren?
++ Um Verschleiß und Ausfall der Nadellager zu verhindern
+- Nur damit sie leiser sind
+- Um den Verbrauch drastisch zu senken
+- Sie brauchen nie Fett
+= Trockene Kreuzgelenke verschleißen, vibrieren und können brechen.
+?? Die letzten Schritte einer Inspektion sind:
++ Probefahrt, erneute Leckprüfung, Anzeige zurückstellen, auf Arbeitsauftrag und im Serviceheft dokumentieren
+- Sofort gehen
+- Die Batterie abklemmen
+- Den Luftfilter ausbauen
+= Prüfung und Dokumentation schließen die Arbeit ab.
+?? Risse quer über die Rippen eines Riemens zeigen:
++ Alterung und Ermüdung – Wechsel einplanen
+- Einen neuen Riemen
+- Richtige Spannung
+- Dass es ein Zahnriemen ist
+= Mehrere Risse pro Zoll bedeuten, dass der Riemen am Ende seiner Lebensdauer ist.
+
+# L1-08 | Abgas | Abgasanlage und Rauchfarben
+@practical Eine Abgasanlage auf Lecks prüfen (beim Kaltstart abhören, mit behandschuhter Hand aus sicherem Abstand Pulsieren fühlen), Befestigungen prüfen und die Rauchfarbe beim Start, im Leerlauf und unter Last notieren.
+## Bauteile
+Abgaskrümmer (sammelt das Gas der Zylinder) → Turbo (falls vorhanden) → **Katalysator** (wandelt Schadgase: CO, HC – Kohlenwasserstoffe, NOx – Stickoxide – in CO₂, Wasser und Stickstoff um) → **DPF** (Dieselpartikelfilter, bei modernen Euro-5/6-Dieseln) → Schalldämpfer → Endrohr. **Lambdasonden (Sauerstoffsonden)** vor und nach dem Katalysator melden beim Benziner dem Steuergerät die Gemischqualität.
+Abgaslecks vor der Lambdasonde verwirren das Steuergerät; Lecks unter dem Innenraum können Kohlenmonoxid ins Fahrzeug lassen. Ein Tickern beim Kaltstart, das warm verschwindet, bedeutet oft einen gerissenen Krümmer oder eine durchgebrannte Krümmerdichtung.
+
+## Rauch lesen – ein schnelles Diagnosewerkzeug
+| Farbe | Bedeutung | Häufige Ursachen |
+|---|---|---|
+| **Schwarz** | Zu viel Kraftstoff für die Luft (unvollständige Verbrennung) | Zugesetzter Luftfilter, undichte oder verschlissene Injektoren, Turbo lädt nicht, Ladeluftschlauch gerissen, AGR hängt offen, Überladung, falscher Einspritzzeitpunkt |
+| **Blau / blaugrau** | Motoröl verbrennt | Verschlissene Kolbenringe, Ventilschaftdichtungen, Turbodichtungen, zu viel Öl, Fehler der Kurbelgehäuseentlüftung |
+| **Weiß (dick, süßlicher Geruch, bleibt warm bestehen)** | Kühlmittel verbrennt | Kopfdichtung, gerissener Kopf, undichter AGR-Kühler (bei manchen Dieseln häufig) |
+| **Weiß/grau (kalter Diesel, verschwindet warm)** | Unverbrannter Kraftstoff bei niedriger Temperatur | Schwache Glühkerzen, niedrige Kompression, später Zeitpunkt, Wasser im Kraftstoff |
+| **Dünner weißer Dampf an kühlen Morgen** | Normales Kondenswasser | Verschwindet nach dem Warmlaufen |
+
+Rauch muss immer im Zusammenhang beurteilt werden: beim Kaltstart, im Leerlauf, beim Beschleunigen und warm.
+
+?? Was macht ein Katalysator?
++ Er wandelt CO, Kohlenwasserstoffe und NOx in weniger schädliche Gase um
+- Er erhöht den Ladedruck
+- Er kühlt das Kühlmittel
+- Er macht den Motor nur leiser
+= Platin-, Palladium- und Rhodium-Katalysatoren lösen chemische Reaktionen aus.
+?? Dicker schwarzer Rauch beim Beschleunigen eines Diesels bedeutet meist:
++ Zu viel Kraftstoff für die verfügbare Luft (z. B. zugesetzter Luftfilter, undichte Injektoren, Ladeluftleck)
+- Verbrennendes Kühlmittel
+- Nur verbrennendes Öl
+- Perfekte Verbrennung
+= Schwarzer Rauch ist Ruß aus unvollständiger Verbrennung.
+?? Blauer Rauch zeigt:
++ Verbrennendes Motoröl
+- Überschüssigen Kraftstoff
+- Verbrennendes Kühlmittel
+- Normales Kondenswasser
+= Kolbenringe, Ventildichtungen oder Turbodichtungen sind die üblichen Verdächtigen.
+?? Dicker weißer, süßlich riechender Rauch, der auch bei warmem Motor anhält, deutet auf:
++ Kühlmittel gelangt in die Verbrennung (Kopfdichtung, gerissener Kopf, AGR-Kühler)
+- Normales Kondenswasser
+- Fettes Gemisch
+- Saubere Injektoren
+= Kühlmittelverlust und Verbrennungsgas im Kühlmittel prüfen.
+?? Ein Tickern der Abgasanlage beim Kaltstart, das warm nachlässt, kommt oft von:
++ Einem gerissenen Krümmer oder durchgebrannter Krümmerdichtung, die sich warm durch Ausdehnung schließt
+- Den Reifen
+- Der Hupe
+- Der Batterie
+= Die Wärmeausdehnung des Metalls schließt kleine Risse.
+?? Warum sind Abgaslecks unter dem Innenraum gefährlich?
++ Kohlenmonoxid kann in den Innenraum gelangen
+- Sie verbessern den Verbrauch
+- Sie beschädigen das Radio
+- Sie sind nicht gefährlich
+= CO-Vergiftung verursacht Kopfschmerzen, Benommenheit und Tod.
+?? Was messen Lambdasonden (Sauerstoffsonden)?
++ Den Restsauerstoff im Abgas, um das Luft-Kraftstoff-Gemisch zu beurteilen
+- Den Reifendruck
+- Die Öltemperatur
+- Den Ladezustand der Batterie
+= Das Steuergerät korrigiert anhand ihres Signals die Kraftstoffmenge.
+?? Grauweißer Rauch bei einem kalten Diesel, der warm verschwindet, wird häufig verursacht durch:
++ Schwache Glühkerzen, niedrige Kompression oder späten Einspritzzeitpunkt
+- Nur eine durchgebrannte Kopfdichtung
+- Zu viel Luft
+- Bremsverschleiß
+= Unverbrannter Kraftstoffdampf erscheint weiß/grau, wenn die Verbrennung kalt ist.

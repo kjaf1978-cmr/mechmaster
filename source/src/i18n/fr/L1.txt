@@ -1,0 +1,584 @@
+%LEVEL L1 | Niveau 1 – Apprenti I | Le moteur et l'entretien courant : fonctionnement du moteur, lubrification, refroidissement, air, carburant, courroies et révision périodique.
+
+# L1-01 | Moteur | Le cycle à quatre temps : essence et diesel
+@practical Tourner lentement un moteur à la main (bougies d'allumage ou de préchauffage déposées, avec une douille sur la vis de poulie de vilebrequin, dans le sens horaire) et sentir et observer les temps de compression. Repérer le PMH (point mort haut) grâce aux repères de calage.
+Presque tous les moteurs de voitures, camions et engins sont des **moteurs à combustion interne à quatre temps**. Le carburant brûle dans une chambre fermée (le cylindre) ; les gaz chauds se dilatent et poussent un **piston**, qui fait tourner un **vilebrequin** par l'intermédiaire d'une **bielle**. « Quatre temps » signifie que le piston fait quatre mouvements (courses) – bas, haut, bas, haut – pour accomplir un cycle. Le vilebrequin fait deux tours (720°) par cycle.
+
+## Les quatre temps
+1. **Admission** : le piston descend, la soupape d'admission est ouverte, l'air (diesel) ou le mélange air-carburant (anciens moteurs essence) est aspiré.
+2. **Compression** : les deux soupapes sont fermées, le piston monte et comprime la charge. **Taux de compression** = volume quand le piston est en bas ÷ volume quand il est en haut. Essence : environ 9:1 à 13:1. Diesel : environ 15:1 à 22:1.
+3. **Combustion-détente** : près du haut, la charge s'enflamme. Essence : une **bougie** produit une étincelle. Diesel : le carburant est injecté dans l'air que la compression a chauffé à 500–700 °C, et il s'enflamme tout seul (**allumage par compression**). Les gaz qui se dilatent poussent le piston vers le bas – c'est le seul temps qui produit du travail.
+4. **Échappement** : la soupape d'échappement s'ouvre, le piston monte et chasse les gaz brûlés.
+Le **PMH** (point mort haut) est le point le plus haut du piston ; le **PMB** (point mort bas) son point le plus bas.
+
+## Essence et diesel en un coup d'œil
+| | Essence | Diesel |
+|---|---|---|
+| Allumage | Bougie | Chaleur de compression |
+| Réglage de la puissance | Le papillon limite l'air | Quantité de carburant injectée (air peu ou pas étranglé) |
+| Aide au démarrage à froid | Mélange enrichi | Bougies de préchauffage (voitures) / réchauffeur d'admission (camions) |
+| Usage typique au Cameroun | Corolla, Yaris, RAV4 essence, Camry | Hilux, Land Cruiser, Hiace, tous les camions, engins Caterpillar |
+| Pannes typiques | Ratés d'allumage, capteurs, catalyseur | Usure des injecteurs, carburant contaminé, turbo, encrassement EGR |
+
+## Ordre d'allumage et moteurs multicylindres
+Les moteurs ont 3, 4, 5, 6, 8 cylindres ou plus pour une puissance plus régulière. Les cylindres s'allument dans un **ordre d'allumage** défini, p. ex. 1-3-4-2 pour la plupart des 4 cylindres en ligne, 1-5-3-6-2-4 pour les 6 en ligne (Mercedes OM906, MAN D26, Toyota 1HZ). Le cylindre 1 est en général du côté de la courroie/chaîne de distribution (vérifier dans le manuel).
+
+## Moteurs deux temps
+On les trouve sur certaines motos, tronçonneuses et très gros moteurs de navires. Ils ne sont pas utilisés dans les voitures et camions modernes de ce cours.
+
+?? Combien de tours de vilebrequin dure un cycle à quatre temps ?
+- Un
++ Deux
+- Quatre
+- Un demi
+= Quatre temps × 180° = 720° = 2 tours.
+?? Quel temps produit du travail ?
+- L'admission
+- La compression
++ La combustion-détente
+- L'échappement
+= Les trois autres temps consomment de l'énergie stockée dans le volant moteur.
+?? Comment le gasoil s'enflamme-t-il ?
+- Avec une bougie d'allumage
++ Par la chaleur de l'air fortement comprimé
+- Avec une bougie de préchauffage en permanence
+- Avec un réchauffeur alimenté par la batterie
+= Les bougies de préchauffage n'aident qu'au démarrage à froid ; l'allumage normal vient de la chaleur de compression.
+?? Le taux de compression typique d'un diesel est :
+- 5:1
+- 9:1
++ 15:1 à 22:1
+- 50:1
+= Une forte compression est nécessaire pour chauffer suffisamment l'air.
+?? PMH signifie :
++ Point mort haut – la position la plus haute du piston
+- Puissance maximale horaire
+- Pression moyenne de l'huile
+- Pompe mécanique haute
+= Au PMH, le piston s'arrête un instant avant de repartir dans l'autre sens.
+?? Un ordre d'allumage courant pour un 4 cylindres en ligne est :
++ 1-3-4-2
+- 1-2-3-4
+- 4-3-2-1
+- 1-4-2-3-5
+= 1-3-4-2 équilibre les efforts sur le vilebrequin.
+?? Sur un moteur essence, la puissance est réglée principalement par :
++ Le papillon qui règle le débit d'air
+- Les bougies de préchauffage
+- Le radiateur
+- La taille de la soupape d'échappement
+= Ouvrir le papillon laisse entrer plus d'air ; le calculateur ajoute le carburant correspondant.
+?? Pendant le temps de compression, les soupapes sont :
+- Toutes les deux ouvertes
++ Toutes les deux fermées
+- Seule l'admission ouverte
+- Seul l'échappement ouvert
+= Les soupapes fermées rendent la chambre étanche pour que la pression monte.
+
+# L1-02 | Moteur | Pièces mécaniques du moteur : bloc, culasse, soupapes, distribution
+@practical Identifier sur un moteur démonté (ou des photos nettes) : bloc, cylindre, piston, segments, bielle, vilebrequin, paliers, arbre à cames, soupapes, ressorts, courroie ou chaîne de distribution, tendeur, joint de culasse.
+## Partie basse
+- **Bloc-cylindres** : la pièce coulée principale (fonte ou aluminium) qui contient les cylindres, les passages de liquide de refroidissement (chemise d'eau) et les canalisations d'huile.
+- **Pistons** : bouchons en aluminium qui coulissent dans les cylindres, rendus étanches par des **segments** : deux segments de compression (étanchéité aux gaz) et un segment racleur (racle l'huile sur la paroi). Segments usés → compression faible, fumée bleue, consommation d'huile, pression dans le carter (gaz de carter).
+- Les **bielles** relient les pistons au **vilebrequin**, qui transforme le mouvement alternatif (montée-descente) en rotation. Le vilebrequin tourne dans des **paliers** ; les bielles tournent sur des **coussinets de tête de bielle** – coquilles minces lubrifiées par un film d'huile de 0,02–0,08 mm seulement. Une pression d'huile faible les détruit en quelques secondes : il en résulte un cognement sourd (« coulage de bielle »).
+- **Volant moteur** : disque lourd en bout de vilebrequin qui régularise la rotation et porte l'embrayage ou le convertisseur. Beaucoup de diesels modernes (Toyota 1KD/2KD, Hyundai D4CB, Nissan YD25) ont un **volant moteur bimasse** sur les versions manuelles, qui s'use et cliquette.
+- **Carter d'huile** : réservoir d'huile en bas du moteur.
+
+## Partie haute
+- **Culasse** : boulonnée sur le bloc, elle contient les chambres de combustion, les soupapes, les conduits, les logements d'injecteurs ou de bougies. Entre culasse et bloc se trouve le **joint de culasse**, qui sépare de façon étanche les gaz de combustion, le liquide de refroidissement et l'huile. La surchauffe voile les culasses et fait claquer les joints.
+- **Soupapes** : admission (plus grande) et échappement. Les moteurs modernes ont 4 soupapes par cylindre (lettre « F » dans les codes Toyota). Les soupapes sont ouvertes par l'**arbre à cames** (arbre à bossages en forme d'œuf) et fermées par des **ressorts**.
+- **DOHC/SOHC/OHV** : double arbre à cames en tête (deux arbres dans la culasse), simple arbre à cames en tête, ou soupapes en tête avec arbre à cames dans le bloc et tiges de culbuteurs (p. ex. le Toyota 1HZ est SOHC ; beaucoup de camions et de moteurs Caterpillar ont des tiges de culbuteurs).
+- **Jeu aux soupapes** : petit jeu qui garantit que les soupapes ferment complètement à chaud. Réglé par vis ou pastilles ; contrôlé avec des cales d'épaisseur. Les poussoirs hydrauliques se règlent seuls.
+
+## Entraînement de la distribution
+L'arbre à cames doit tourner exactement à la moitié de la vitesse du vilebrequin et rester synchronisé. Trois solutions :
+- **Courroie de distribution** : courroie crantée en caoutchouc. Doit être remplacée à intervalle fixe (souvent 90 000–150 000 km ou 5–6 ans ; en conditions chaudes et poussiéreuses, suivre le plan sévère plus court). Exemples : Toyota 1KZ-TE, 5L-E, 2L, 3L, 1HD-FTE, Hyundai D4BH, Mitsubishi 4D56, Honda J35.
+- **Chaîne de distribution** : chaîne en acier, dure plus longtemps mais tendeurs et patins s'usent : cliquetis au démarrage à froid. Exemples : Toyota 1GD/2GD, 2TR, 1GR, 2ZR, Nissan YD25 et QR25, Mercedes OM651.
+- **Pignons** : sur camions et gros diesels (MAN D20/D26, Mercedes OM906/OM457, Caterpillar série C, Toyota 1HZ en partie pour l'entraînement de pompe, le 1VD a chaînes et pignons).
+**Moteur à interférence** : si la courroie casse, les pistons frappent les soupapes ouvertes → dégâts importants. La plupart des diesels modernes sont des moteurs à interférence. **Ne dépassez jamais l'intervalle de remplacement de la courroie.**
+
+?? À quoi servent les segments de compression du piston ?
++ À maintenir la pression des gaz de combustion dans le cylindre
+- À refroidir le radiateur
+- À tenir les soupapes
+- À produire l'étincelle
+= Les segments de compression assurent l'étanchéité ; le segment racleur gère l'huile sur la paroi.
+?? Un cognement sourd et rythmé qui augmente avec le régime et apparaît après une baisse de pression d'huile fait penser à :
++ Des coussinets de tête de bielle usés ou endommagés
+- Un enjoliveur desserré
+- Des bougies neuves
+- Une pression de pneus basse
+= La perte du film d'huile provoque un contact métal contre métal dans le coussinet.
+?? L'arbre à cames tourne :
+- Deux fois plus vite que le vilebrequin
++ À la moitié de la vitesse du vilebrequin
+- À la même vitesse que les roues
+- Seulement au freinage
+= Chaque soupape s'ouvre une fois par cycle (2 tours de vilebrequin).
+?? Qu'est-ce qu'un moteur à interférence ?
++ Un moteur où pistons et soupapes peuvent se heurter si la distribution lâche
+- Un moteur qui brouille la radio
+- Un diesel à deux turbos
+- Un moteur sans soupapes
+= Une courroie cassée sur un moteur à interférence tord les soupapes et peut casser les pistons.
+?? Le joint de culasse assure l'étanchéité :
++ Des gaz de combustion, du liquide de refroidissement et des passages d'huile entre culasse et bloc
+- Du réservoir de carburant
+- De la boîte de vitesses
+- Du pare-brise
+= S'il lâche, ces fluides se mélangent ou s'échappent.
+?? Un cliquetis de quelques secondes après un démarrage à froid sur un moteur à chaîne peut indiquer :
++ Une chaîne de distribution, un tendeur ou des patins usés
+- Un niveau d'huile normal
+- Des plaquettes de frein neuves
+- Un réservoir plein
+= Les tendeurs hydrauliques perdent leur pression la nuit ; une chaîne usée bat jusqu'à ce que la pression d'huile monte.
+?? Quel type de moteur a typiquement une distribution par pignons ?
++ Les gros diesels de camion comme le MAN D26 ou la série C de Caterpillar
+- Les petites citadines à essence
+- Les motos deux temps
+- Les moteurs électriques
+= Les pignons sont durables et précis pour les moteurs à usage intensif.
+?? La lettre « F » dans un code moteur Toyota (p. ex. 1KD-FTV) indique :
++ 4 soupapes par cylindre (DOHC à angle étroit)
+- Une traction avant
+- Fabriqué par Ford
+- Uniquement à injection
+= Dans les codes Toyota : F = 4 soupapes DOHC économique, T = turbo, V = common rail (diesel), E = injection électronique (essence).
+
+# L1-03 | Lubrification | Lubrification du moteur et vidange
+@practical Réaliser une vidange complète avec remplacement du filtre : moteur chaud, vidanger, examiner l'huile vidangée, remplacer le joint du bouchon de vidange, monter un filtre neuf (huile sur le joint, serrer à la main ¾ de tour après contact ou selon spécification), remplir au bon niveau, faire tourner, chercher les fuites, recontrôler le niveau, réinitialiser l'indicateur d'entretien.
+## Rôle de l'huile
+1. Réduire frottement et usure (le film d'huile sépare les pièces métalliques).
+2. Refroidir pistons, paliers et turbocompresseur (l'arbre du turbo tourne jusqu'à 200 000 tr/min et chauffe énormément).
+3. Nettoyer : les détergents maintiennent suie et saletés en suspension jusqu'à ce que le filtre les retienne.
+4. Étancher : aide les segments à être étanches.
+5. Protéger contre la corrosion.
+
+## Le circuit d'huile
+Carter → crépine d'aspiration → **pompe à huile** (entraînée par le vilebrequin) → **clapet de décharge** (limite la pression maximale) → **filtre à huile** (avec clapet de dérivation s'il est colmaté) → rampe principale → paliers de vilebrequin, arbre à cames, culbuterie, turbo, gicleurs de refroidissement des pistons → retour au carter. Beaucoup de diesels ont un **refroidisseur d'huile** (échangeur utilisant le liquide de refroidissement ; s'il fuit, l'huile passe dans le liquide ou inversement).
+La **pression d'huile** est surveillée par un manocontact (voyant rouge en forme de burette) ou un capteur. Valeurs typiques : 0,5–1,5 bar au ralenti à chaud, 3–5 bar à régime plus élevé (vérifier la spécification). **Si le voyant d'huile s'allume en roulant, coupez le moteur immédiatement.**
+
+## Contrôler le niveau d'huile
+Voiture sur sol plat, moteur arrêté depuis 5 minutes (ou selon le manuel), sortir la jauge, l'essuyer, la renfoncer à fond, la ressortir. Niveau entre les repères MIN et MAX (l'écart vaut en général ~1 litre sur les voitures). Trop d'huile nuit aussi : le vilebrequin bat l'huile en mousse et les joints peuvent fuir.
+
+## Procédure de vidange (voiture)
+1. Chauffer brièvement le moteur (l'huile chaude s'écoule mieux) – attention : l'huile chaude brûle.
+2. Lever en sécurité (L0-01), placer le bac de vidange.
+3. Retirer le bouchon de vidange ; examiner la couleur et l'odeur de l'huile (odeur de carburant = problème d'injecteur ou de dilution), chercher des particules métalliques ou une émulsion laiteuse.
+4. Mettre un **joint neuf** (cuivre ou aluminium) sur le bouchon ; serrer au couple prescrit (souvent 30–40 N·m sur carter aluminium – ne pas trop serrer, le filetage s'arrache facilement).
+5. Retirer l'ancien filtre (clé à filtre) ; vérifier que l'ancien joint en caoutchouc est bien parti avec (un double joint fuit massivement).
+6. Huiler le joint du filtre neuf avec de l'huile propre ; visser à la main jusqu'au contact, puis le tour supplémentaire prescrit (souvent ¾ de tour). Les filtres à cartouche (élément papier dans un boîtier, p. ex. Toyota 1GD/2GD, beaucoup de Mercedes) demandent des joints toriques neufs et un couvercle serré au couple (souvent 25 N·m).
+7. Remplir avec la bonne huile et la quantité du manuel, démarrer, vérifier que le voyant s'éteint en quelques secondes, chercher les fuites, arrêter, attendre, recontrôler le niveau.
+8. Noter kilométrage et date ; réinitialiser le rappel d'entretien.
+
+## Consommation d'huile
+Une certaine consommation est normale (jusqu'à environ 0,5 L aux 1 000 km est souvent toléré sur les moteurs anciens ; vérifier chez le constructeur). Causes d'une consommation plus forte : segments usés (fumée bleue en charge), joints de queue de soupape usés (fumée bleue au démarrage ou après un ralenti), fuite aux joints du turbo, clapet de recyclage des gaz de carter (en anglais PCV) bloqué, fuites externes.
+
+?? Si le voyant de pression d'huile s'allume en roulant, il faut :
++ Couper le moteur dès que possible en sécurité et rechercher la cause
+- Continuer jusqu'à la ville suivante
+- Augmenter le régime
+- Allumer la climatisation
+= Sans pression, les coussinets et le turbo lâchent en quelques minutes.
+?? Pourquoi faut-il remplacer le joint du bouchon de vidange ?
++ C'est un joint qui s'écrase pour étancher ; réutilisé, il peut fuir
+- Il est décoratif
+- Il indique la qualité d'huile
+- Il est aimanté
+= Les joints en cuivre/aluminium ne se déforment qu'une fois pour étancher.
+?? Quel élément limite la pression d'huile maximale ?
+- Le filtre à huile
++ Le clapet de décharge
+- La jauge
+- Le refroidisseur d'huile
+= Le clapet s'ouvre et renvoie l'huile au carter quand la pression est trop haute.
+?? Une odeur de carburant dans l'huile vidangée fait penser à :
++ Une dilution par le carburant – p. ex. injecteurs qui fuient, régénérations FAP excessives ou ratés
+- Un état parfait
+- Une fuite de liquide de refroidissement
+- Trop de filtre à air
+= Le carburant fluidifie l'huile et réduit la protection.
+?? Pourquoi trop d'huile est-il nuisible ?
++ Le vilebrequin bat l'huile en mousse, ce qui réduit la lubrification et pousse l'huile au-delà des joints
+- Cela rend l'huile moins chère
+- Cela améliore la pression
+- Il n'y a aucun inconvénient
+= Une huile émulsionnée d'air ne se pompe pas correctement.
+?? Que faut-il vérifier en retirant un ancien filtre à huile vissé ?
++ Que l'ancien joint en caoutchouc est parti avec le filtre
+- Qu'il est chaud
+- La couleur du filtre
+- Qu'il contient de l'eau
+= Un joint doublé se déchire et vide le moteur.
+?? Une fumée bleue surtout au démarrage après un arrêt prolongé indique :
++ Des joints de queue de soupape usés
+- Du liquide de refroidissement qui brûle
+- Un mélange trop riche
+- De la condensation normale
+= L'huile s'infiltre par les joints usés pendant l'arrêt et brûle au démarrage.
+?? Pourquoi un moteur turbo a-t-il besoin d'une huile particulièrement bonne ?
++ L'arbre du turbo tourne extrêmement vite et chaud et dépend entièrement de l'huile moteur
+- Les turbos ont leur propre carburant
+- Les turbos n'ont pas besoin d'huile
+- L'huile rend le turbo silencieux
+= L'huile calcinée dans les paliers du turbo est une cause majeure de panne de turbo.
+
+# L1-04 | Refroidissement | Le circuit de refroidissement
+@practical Contrôler un circuit de refroidissement : moteur froid, inspecter les durites, vérifier niveau et concentration (réfractomètre ou densimètre), mettre sous pression le circuit et le bouchon, vérifier le fonctionnement du ventilateur, et purger l'air après remplissage.
+La combustion produit beaucoup plus de chaleur que de travail utile : environ un tiers de l'énergie du carburant part dans le liquide de refroidissement. Sans refroidissement, le moteur surchauffe en quelques minutes.
+
+## Composants
+- **Pompe à eau** : entraînée par courroie ou par la courroie de distribution, fait circuler le liquide. Signes de panne : fuite par le trou de contrôle, bruit de roulement, surchauffe.
+- **Thermostat** : une vanne qui reste fermée jusqu'à ce que le moteur atteigne sa température de fonctionnement (s'ouvre typiquement à 82–90 °C), ce qui permet au moteur de chauffer vite, puis s'ouvre pour envoyer le liquide au radiateur. Bloqué fermé → surchauffe ; bloqué ouvert → moteur trop froid, chauffage faible, consommation plus élevée.
+- **Radiateur** : fins tubes et ailettes qui échangent la chaleur avec l'air. Des ailettes bouchées (poussière, insectes, boue – très fréquent sur les routes camerounaises) ou du tartre interne réduisent le refroidissement.
+- **Ventilateur** : mécanique à visco-coupleur (Hilux, Land Cruiser, camions ; un coupleur à fluide se bloque à chaud) ou électrique commandé par un thermocontact ou le calculateur.
+- **Bouchon de pression** : maintient le circuit à environ 0,9–1,4 bar, ce qui élève le point d'ébullition vers 120 °C.
+- **Vase d'expansion (réservoir)** : reçoit le surplus de liquide quand il se dilate.
+- **Durites, radiateur de chauffage** (petit radiateur dans le tableau de bord pour chauffer l'habitacle), **sonde de température** (pour l'indicateur et le calculateur).
+
+## Liquide de refroidissement
+Concentré d'antigel (éthylène glycol + inhibiteurs) mélangé à de l'eau. Il est nécessaire même en climat chaud : il élève le point d'ébullition et empêche la corrosion. Toyota utilise un liquide rose « Super Long Life Coolant » (prémélangé à 50 %). Ne mélangez jamais des technologies de liquide différentes sans rinçage (certaines réagissent et forment des boues).
+
+## Surchauffe – causes (voir aussi le Diagnostic)
+Manque de liquide (fuite), thermostat défaillant, radiateur bouché, ventilateur ou visco-coupleur en panne, pompe à eau défaillante, courroie qui patine, bulle d'air après remplissage, joint de culasse qui pousse des gaz de combustion dans le liquide, mauvais calage d'allumage/d'injection, surcharge par forte chaleur.
+**Si l'aiguille monte dans le rouge : arrêtez-vous, coupez, attendez.** Continuer détruit le joint de culasse et peut gripper le moteur. (En urgence, vous pouvez mettre le chauffage au maximum chaud et la ventilation au maximum pour évacuer un peu de chaleur en cherchant un endroit sûr où s'arrêter.)
+
+## Purger l'air
+Après remplissage, des poches d'air causent surchauffe et chauffage froid. Beaucoup de moteurs ont des **vis de purge** ; sinon faire tourner bouchon ouvert (seulement après un démarrage à froid), chauffage sur chaud, en pressant les durites jusqu'à ce qu'il n'y ait plus de bulles, puis compléter et refermer.
+
+?? À quoi sert le thermostat ?
++ À empêcher le liquide d'aller au radiateur tant que le moteur n'a pas atteint sa température de fonctionnement
+- À mesurer la pression d'huile
+- À commander l'injection
+- À charger la batterie
+= Il permet au moteur de chauffer vite et de rester à une température stable.
+?? Pourquoi le circuit de refroidissement fonctionne-t-il sous pression ?
++ Pour élever le point d'ébullition du liquide vers 120 °C
+- Pour pousser le liquide dans les cylindres
+- Pour alléger le radiateur
+- Pour se passer de pompe à eau
+= Chaque 0,1 bar ajoute environ 2–3 °C au point d'ébullition.
+?? Un thermostat bloqué ouvert provoque :
++ Un moteur trop froid, un chauffage faible, une consommation plus élevée
+- Une surchauffe immédiate
+- Une panne de freins
+- Un non-démarrage
+= Le liquide passe en permanence par le radiateur.
+?? Du liquide qui fuit par un petit trou sous la pompe à eau indique :
++ Que la garniture de la pompe lâche (trou de contrôle)
+- Un fonctionnement normal
+- Un joint de culasse défectueux
+- Un manque de carburant
+= Le trou de contrôle révèle l'usure de la garniture avant que le roulement lâche.
+?? Sur un Hilux à ventilateur mécanique, une surchauffe à basse vitesse et dans les embouteillages peut venir :
++ D'un visco-coupleur défaillant qui ne se bloque plus
+- De pneus neufs
+- D'un réservoir plein
+- D'ailettes de radiateur propres
+= À chaud, le ventilateur visco doit devenir dur à tourner moteur arrêté (avec un chiffon, jamais moteur tournant).
+?? Que doit faire un conducteur si l'aiguille de température atteint le rouge ?
++ S'arrêter en sécurité, couper le moteur, laisser refroidir ; ne pas ouvrir le bouchon à chaud
+- Rouler plus vite pour avoir plus d'air
+- Verser de l'eau froide sur le moteur chaud
+- Retirer le thermostat en roulant
+= Continuer risque le joint de culasse et le grippage du moteur.
+?? Pourquoi l'antigel est-il nécessaire même en climat tropical ?
++ Il élève le point d'ébullition et contient des inhibiteurs de corrosion
+- Il n'est pas nécessaire
+- Seulement pour la couleur
+- Pour geler le radiateur
+= L'eau seule fait rouiller le moteur et bout plus tôt.
+?? Des bulles d'air permanentes dans le vase d'expansion moteur tournant peuvent indiquer :
++ Des gaz de combustion qui passent dans le liquide (joint de culasse ou culasse fissurée)
+- Une circulation normale
+- Trop d'huile
+- Un bon thermostat
+= Confirmer avec un testeur de gaz de combustion dont le liquide bleu vire au jaune.
+
+# L1-05 | Admission d'air | Admission d'air, filtres et turbocompresseurs
+@practical Déposer, inspecter et nettoyer/remplacer un filtre à air ; inspecter les durites d'admission après le filtre à la recherche de fissures (entrée de poussière non filtrée). Contrôler à la main le jeu de l'arbre du turbo, moteur arrêté et froid.
+Un moteur a besoin d'environ 14,7 kg d'air pour brûler 1 kg d'essence. Un diesel de 2,5 L à pleine charge peut aspirer plusieurs mètres cubes d'air par minute. Chaque grain de poussière qui entre agit comme du papier de verre sur les pistons, les segments et les cylindres : c'est ce qu'on appelle l'**aspiration de poussière** (en anglais « dusting »), qui peut détruire un moteur en quelques milliers de kilomètres.
+
+## Filtre à air
+Élément en papier dans un boîtier. En conditions poussiéreuses (harmattan, pistes en latérite dans l'Est et le Nord), inspecter tous les 2 500–5 000 km. Beaucoup de camions et d'engins Caterpillar ont un **préfiltre** (cyclone), une **valve à poussière** (clapet en caoutchouc qui vide la poussière collectée) et un **indicateur de colmatage** (devient rouge quand le filtre est bouché). Un filtre colmaté cause de la fumée noire sur les diesels, une perte de puissance et une surconsommation. **Ne roulez jamais sans filtre et ne le soufflez jamais à l'air haute pression de l'intérieur** – cela déchire le papier.
+Après le filtre, chaque durite et chaque collier doivent être étanches : une durite fendue laisse entrer de l'air non filtré.
+
+## Snorkels
+Les prises d'air surélevées des Land Cruiser et Hilux prennent un air plus propre à hauteur du toit et permettent de passer à gué ; mais de l'eau qui entre dans l'admission (**coup d'eau**) plie immédiatement les bielles. L'eau est incompressible.
+
+## Turbocompresseur
+Un turbocompresseur utilise l'énergie des gaz d'échappement pour faire tourner une **turbine**, qui entraîne un **compresseur** sur le même arbre, ce qui pousse de l'air en plus dans le moteur (**pression de suralimentation**, typiquement 0,8–2,0 bar au-dessus de la pression atmosphérique). Plus d'air permet plus de carburant → plus de puissance avec un moteur plus petit.
+- **Wastegate (soupape de décharge)** : une soupape qui laisse les gaz contourner la turbine pour limiter la suralimentation (p. ex. Toyota 1KZ-TE, premiers 2KD-FTV).
+- **Turbo à géométrie variable (VGT/VNT)** : des ailettes mobiles règlent la suralimentation ; elles peuvent gripper à cause de la suie (p. ex. Toyota 1KD-FTV récents, 1GD, Nissan YD25 récents, Hyundai D4CB récents). Symptôme : mode dégradé, perte de puissance, codes de surpression.
+- **Échangeur (intercooler)** : radiateur qui refroidit l'air comprimé (l'air froid est plus dense), sur le moteur (Hilux) ou devant le radiateur.
+### Entretien du turbo
+Chauffer en douceur, éviter de couper le moteur tout de suite après une conduite intense (ralenti 30–60 s pour que l'huile refroidisse les paliers, sauf si le moteur a un système automatique), vidanger à temps, garder un filtre à air parfait.
+### Signes de panne du turbo
+Fumée bleue/grise, huile dans l'échangeur et les durites, sifflement ou bruit de sirène, jeu de l'arbre avec contact des ailettes contre le carter, suralimentation faible.
+**Important** : la plupart des turbos lâchent par manque d'huile, huile sale ou poussière/corps étrangers – trouvez et corrigez la cause avant de monter un turbo neuf, sinon il lâchera à nouveau.
+
+?? Pourquoi la poussière qui entre dans le moteur est-elle si destructrice ?
++ Elle agit comme un abrasif et use rapidement segments, pistons et cylindres
+- Elle refroidit trop le moteur
+- Elle améliore la combustion
+- Elle n'affecte que la peinture
+= L'aspiration de poussière peut ruiner un moteur en peu de kilomètres.
+?? Qu'est-ce qui entraîne la turbine d'un turbocompresseur ?
+- La batterie
++ L'énergie des gaz d'échappement
+- La courroie de distribution
+- La pression de freinage
+= Les gaz d'échappement font tourner la turbine, qui entraîne le compresseur.
+?? Le rôle d'une wastegate est de :
++ Limiter la pression de suralimentation en faisant contourner la turbine par les gaz
+- Augmenter le carburant
+- Filtrer l'huile
+- Refroidir l'échangeur
+= Sans elle, la suralimentation monterait sans contrôle.
+?? Qu'est-ce qu'un coup d'eau ?
++ Des dégâts moteur quand de l'eau entre dans les cylindres ; l'eau est incompressible
+- Un type d'embrayage hydraulique
+- Un blocage de boîte de vitesses
+- Un test de liquide de frein
+= Passer à gué trop profond sans snorkel en est une cause classique.
+?? Pourquoi un moteur turbo doit-il tourner brièvement au ralenti après une conduite intense ?
++ Pour que l'huile et le liquide évacuent la chaleur des paliers du turbo
+- Pour charger la climatisation
+- Pour remplir le réservoir
+- Pour chauffer les pneus
+= Couper un turbo chauffé au rouge peut calciner l'huile dans ses paliers.
+?? Avant de monter un turbo de remplacement, il faut :
++ Trouver et corriger la cause de la panne (alimentation en huile, qualité d'huile, filtre à air, corps étrangers)
+- Retirer le filtre à air
+- Utiliser un liquide de frein plus épais
+- Rien d'autre
+= Sinon le nouveau turbo lâchera de la même façon.
+?? Un échangeur (intercooler) :
++ Refroidit l'air d'admission comprimé pour augmenter sa densité
+- Chauffe l'habitacle
+- Refroidit seulement l'huile moteur
+- Fait partie de l'échappement
+= Un air plus dense permet plus de carburant et des températures de combustion plus basses.
+?? La bonne façon de nettoyer un filtre à air légèrement poussiéreux (si le nettoyage est autorisé) :
++ Le tapoter doucement ou souffler à basse pression du côté propre vers l'extérieur ; le remplacer s'il est abîmé ou très colmaté
+- Le laver au gasoil
+- Souffler à haute pression de l'extérieur vers l'intérieur
+- Le frapper avec un marteau
+= L'air doit passer en sens inverse du flux normal ; la haute pression déchire le papier.
+
+# L1-06 | Carburant | Bases du carburant, qualité du carburant et séparation de l'eau
+@practical Purger l'eau d'un filtre/décanteur de gasoil, remplacer le filtre à gasoil et amorcer (purger) le circuit avec la pompe à main jusqu'à ce qu'il ne reste plus d'air.
+## Essence
+Caractérisée par son **indice d'octane** (RON : indice d'octane recherche) : résistance au cliquetis (inflammation prématurée incontrôlée). Utilisez au moins l'indice prescrit par le constructeur. Une essence à faible octane ou contaminée → cliquetis (bruit métallique en charge), perte de puissance, et sur les moteurs modernes le capteur de cliquetis retarde l'allumage.
+
+## Gasoil
+Caractérisé par son **indice de cétane** (qualité d'inflammation) et sa teneur en soufre (ppm = parties par million). Les moteurs common rail modernes avec FAP (filtre à particules) exigent un carburant pauvre en soufre (p. ex. 10–50 ppm). Au Cameroun et dans une grande partie de la région, la qualité du gasoil varie et du gasoil plus soufré existe : c'est pourquoi beaucoup de véhicules vendus neufs en Afrique sont des versions « Euro 2/3 » sans FAP (p. ex. Hilux et Land Cruiser pour marchés généraux). Importer un véhicule européen Euro 5/6 avec FAP et AdBlue peut mener à des pannes répétées avec un carburant soufré.
+
+## Eau et saleté : l'ennemi numéro un du diesel
+Les systèmes d'injection diesel sont fabriqués avec des tolérances de 2–3 micromètres (0,002–0,003 mm). L'eau provoque corrosion et grippage des pompes et injecteurs ; la saleté les érode. Sources courantes : bidons des vendeurs au bord de la route, condensation dans les réservoirs à moitié vides, jerricans contaminés, fûts de stockage rouillés.
+- **Séparateur d'eau / décanteur** : un bol dans le filtre à gasoil où l'eau se dépose. Beaucoup de véhicules ont un **voyant d'eau dans le carburant** (symbole de goutte). **Purgez-le à chaque révision et dès que le voyant s'allume**.
+- **Filtre à gasoil** : remplacer selon le plan – plus souvent avec un carburant médiocre (p. ex. tous les 10 000 km ou moins). Utilisez des filtres de qualité ; les faux filtres sont courants et laissent passer la saleté.
+- **Amorçage** : après un changement de filtre ou une panne sèche, l'air doit être chassé avec la pompe d'amorçage à main (piston ou poire en caoutchouc sur le filtre). De l'air dans un circuit diesel provoque démarrage difficile, calage ou non-démarrage.
+
+## Carburant frelaté
+Mélanger de l'essence au gasoil (ou du pétrole lampant/kérosène) réduit la lubrification et abîme les pompes d'injection. Du gasoil dans un moteur essence provoque beaucoup de fumée et des ratés. En cas d'erreur de carburant : **ne démarrez pas le moteur** ; vidangez le réservoir.
+
+## Bonnes pratiques de stockage du carburant
+Acheter dans des stations réputées, garder le réservoir au-dessus du quart (moins de condensation), filtrer le carburant des fûts avec un entonnoir à filtre fin, monter un préfiltre supplémentaire avec séparateur d'eau sur les véhicules utilisés en zones reculées (une amélioration très courante sur Land Cruiser et camions).
+
+?? L'indice d'octane décrit, pour l'essence :
++ Sa résistance au cliquetis (inflammation incontrôlée)
+- Sa couleur
+- Son prix énergétique
+- Sa teneur en soufre
+= Un octane plus élevé résiste à l'auto-inflammation sous compression.
+?? Pourquoi l'eau est-elle si nocive dans les systèmes d'injection diesel ?
++ Les pièces de précision aux tolérances de quelques micromètres se corrodent et grippent ; l'eau ne lubrifie pas
+- L'eau augmente la puissance
+- L'eau bouche l'échappement
+- Elle n'est pas nocive
+= Les pompes et injecteurs dépendent du gasoil pour leur lubrification.
+?? Quand le voyant d'eau dans le carburant s'allume, il faut :
++ Purger le séparateur d'eau dès que possible
+- L'ignorer
+- Ajouter de l'huile moteur dans le réservoir
+- Remplacer la batterie
+= Le bol est plein ; l'eau va bientôt passer vers la pompe.
+?? Que faut-il faire après avoir changé un filtre à gasoil ?
++ Amorcer/purger le circuit avec la pompe à main pour chasser l'air
+- Rien
+- Mettre de l'essence dans le filtre
+- Débrancher définitivement les injecteurs
+= L'air empêche l'arrivée du carburant et provoque un non-démarrage.
+?? Pourquoi les diesels européens Euro 5/6 avec FAP peuvent-ils avoir des problèmes dans les régions à carburant soufré ?
++ Le soufre et les cendres abîment le FAP et les catalyseurs et augmentent les problèmes de régénération
+- Ils roulent à l'essence
+- Les pneus sont différents
+- Leur radio ne fonctionne pas
+= Les systèmes avec FAP exigent un carburant pauvre en soufre et une huile pauvre en cendres.
+?? Si un conducteur a mis de l'essence dans une voiture diesel, la meilleure action est :
++ Ne pas démarrer le moteur ; vidanger le réservoir et les conduites
+- Démarrer et rouler vite pour la brûler
+- Ajouter de l'huile moteur pour compenser
+- Ajouter du sucre
+= Faire tourner le moteur fait circuler l'essence dans la pompe et les injecteurs et les abîme.
+?? Pourquoi garder un réservoir de gasoil au-dessus du quart lors d'un long stationnement ?
++ Cela réduit la condensation d'humidité dans le réservoir
+- Cela rend la voiture plus lourde et plus sûre
+- La jauge fonctionne mieux
+- C'est exigé par la loi
+= Moins d'air dans le réservoir signifie moins d'eau de condensation.
+?? Un cliquetis à l'accélération sur un moteur essence peut venir :
++ D'une essence à faible octane ou contaminée, de calamine ou d'une surchauffe
+- De pneus neufs
+- D'un filtre à air propre
+- D'un réservoir plein
+= Le capteur de cliquetis retarde l'allumage, mais la puissance baisse et des dégâts peuvent survenir.
+
+# L1-07 | Entretien | Courroies, durites et révision périodique complète
+@practical Réaliser une petite révision complète d'un véhicule en suivant la liste de cette leçon, noter les résultats sur un ordre de réparation et présenter les constatations à un « client » en langage simple.
+## Courroies d'accessoires
+- **Courroie trapézoïdale** : ancienne, en forme de coin (p. ex. Hilux 5e génération, Land Cruiser 1HZ), demande un réglage de tension.
+- **Courroie poly-V (striée, multi-accessoires)** : une seule courroie plate et large à nervures qui entraîne l'alternateur, la pompe à eau, la pompe de direction assistée, le compresseur de clim, souvent avec un tendeur automatique.
+Inspecter : fissures en travers des nervures, glaçage (surface brillante), effilochage, morceaux manquants, souillure d'huile. Sifflement au démarrage ou en braquant à fond = courroie qui patine ou tendeur usé. Vérifier que les poulies ne voilent pas et ne font pas de bruit.
+
+## Durites
+Pressez les durites de refroidissement à froid : elles doivent être fermes, ni molles/spongieuses ni dures/craquelées. Des extrémités gonflées près des colliers signalent une dégradation interne. Contrôlez les durites de carburant, de dépression, les flexibles de frein (fissures, hernies) et les durites de turbo/échangeur (de l'huile dessus signale les joints de turbo).
+
+## Liste de la révision périodique (petite révision)
+1. Lire la plainte du client, contrôler les voyants du tableau de bord contact mis et moteur tournant.
+2. Huile moteur et filtre (L1-03).
+3. Contrôle/remplacement du filtre à air (L1-05). Filtre d'habitacle.
+4. Filtre à gasoil / purge d'eau (diesel) (L1-06).
+5. Niveau et état du liquide de refroidissement, durites (L1-04).
+6. Niveau et couleur du liquide de frein ; épaisseur des plaquettes et disques, tambours (niveau 2).
+7. Courroies et tendeurs.
+8. Bornes de batterie propres et serrées ; tension/test de la batterie (niveau 2).
+9. Éclairage, klaxon, essuie-glaces, lave-glace.
+10. Pneus : pression, profondeur des sculptures, usure irrégulière, dégâts aux flancs, roue de secours, couple des écrous de roue.
+11. Direction et suspension : rotules, rotules de direction, silentblocs, fuites d'amortisseurs (niveau 2).
+12. Soubassement : fuites (moteur, boîte, ponts), fixations d'échappement, croisillons d'arbre de transmission, graissage des graisseurs (camions et 4×4 : croisillons d'arbre de transmission, coulisseaux, jumelles de ressorts à lames, pivots de fusée sur camions).
+13. Niveaux d'huile de boîte, de transfert et de pont (et vidange selon le plan).
+14. Essai routier, nouvelle recherche de fuites, réinitialisation du voyant d'entretien, remplir l'ordre de réparation et le carnet d'entretien.
+
+## Ajouts de la grande révision
+Bougies (essence), contrôle du jeu aux soupapes (si prescrit), courroie de distribution et pompe à eau (à l'échéance), remplacement du liquide de refroidissement, remplacement du liquide de frein (en général tous les 2 ans), huile de boîte automatique, huiles de pont et de transfert, contrôle des injecteurs, entretien de la climatisation.
+
+## Graisse
+Utiliser une graisse au complexe de lithium ou au sulfonate de calcium pour les points du châssis ; pomper jusqu'à ce que de la graisse fraîche sorte au joint, essuyer l'excédent. Ne pas surgraisser les soufflets de cardan étanches ou les roulements de roue sans la bonne procédure.
+
+?? Un sifflement du moteur au démarrage qui cesse une fois chaud indique en général :
++ Une courroie d'accessoires ou un tendeur qui patine ou est usé
+- Une pression de pneus basse
+- Des coussinets moteur défaillants
+- Un bruit de pompe à carburant
+= Les courroies patinent davantage à froid et à l'humidité.
+?? Une durite de refroidissement molle et spongieuse quand on la presse à froid :
++ Se dégrade de l'intérieur et doit être remplacée
+- Est parfaite
+- A besoin de plus de pression
+- Est une durite de carburant
+= Le caoutchouc se dégrade sous l'effet de la chaleur et de l'huile.
+?? De l'huile à l'intérieur des durites d'échangeur fait penser à :
++ Une fuite aux joints du turbo ou des gaz de carter excessifs
+- Seulement de la condensation normale
+- Une fuite de liquide de refroidissement
+- Une fuite de liquide de frein
+= Un léger film peut être normal à cause du reniflard ; des flaques d'huile ne le sont pas.
+?? Quel point relève de la grande révision plutôt que de la petite sur la plupart des véhicules ?
++ Le remplacement de la courroie de distribution et de la pompe à eau à l'échéance prescrite
+- Le contrôle de la pression des pneus
+- Le remplissage du lave-glace
+- Le contrôle de l'éclairage
+= Le remplacement de la courroie de distribution dépend d'une échéance et prend du temps.
+?? Qu'est-ce qu'une courroie poly-V (multi-accessoires) ?
++ Une seule courroie à nervures qui entraîne plusieurs accessoires, souvent avec un tendeur automatique
+- Une chaîne de distribution
+- Une ceinture de sécurité
+- Un type de pneu
+= Ses nervures adhèrent efficacement aux poulies.
+?? Pourquoi graisser les croisillons d'arbre de transmission des 4×4 et camions ?
++ Pour empêcher l'usure et la casse des roulements à aiguilles
+- Seulement pour les rendre plus silencieux
+- Pour améliorer énormément la consommation
+- Ils n'ont jamais besoin de graisse
+= Des croisillons secs s'usent, vibrent et peuvent casser.
+?? Les dernières étapes d'une révision sont :
++ Essai routier, nouvelle recherche de fuites, réinitialisation de l'indicateur, documentation sur l'ordre de réparation et le carnet
+- Partir immédiatement
+- Débrancher la batterie
+- Retirer le filtre à air
+= La vérification et la documentation terminent le travail.
+?? Des fissures en travers des nervures d'une courroie indiquent :
++ Vieillissement et fatigue – prévoir le remplacement
+- Une courroie neuve
+- Une tension correcte
+- Qu'il s'agit d'une courroie de distribution
+= Plusieurs fissures par pouce signifient que la courroie arrive en fin de vie.
+
+# L1-08 | Échappement | Échappement et couleurs de fumée
+@practical Inspecter une ligne d'échappement à la recherche de fuites (écouter au démarrage à froid, sentir les pulsations avec une main gantée à distance sûre), contrôler les fixations et noter la couleur de la fumée au démarrage, au ralenti et en charge.
+## Composants
+Collecteur d'échappement (recueille les gaz des cylindres) → turbo (s'il y en a un) → **catalyseur** (transforme les gaz nocifs : CO, HC – hydrocarbures, NOx – oxydes d'azote – en CO₂, eau et azote) → **FAP** (filtre à particules, sur les diesels modernes Euro 5/6) → silencieux → sortie d'échappement. Les **sondes lambda (à oxygène)** avant et après le catalyseur des voitures à essence renseignent le calculateur sur la qualité du mélange.
+Une fuite d'échappement avant la sonde lambda trompe le calculateur ; une fuite sous l'habitacle peut faire entrer du monoxyde de carbone dans le véhicule. Un tic-tic au démarrage à froid qui disparaît à chaud signifie souvent un collecteur fissuré ou un joint de collecteur claqué.
+
+## Lire la fumée – un outil de diagnostic rapide
+| Couleur | Signification | Causes courantes |
+|---|---|---|
+| **Noire** | Trop de carburant pour l'air (combustion incomplète) | Filtre à air colmaté, injecteurs qui fuient ou usés, turbo qui ne suralimente pas, durite de suralimentation fendue, EGR bloquée ouverte, surcharge, mauvais calage d'injection |
+| **Bleue / gris-bleu** | Huile moteur qui brûle | Segments usés, joints de queue de soupape, joints de turbo, trop d'huile, défaut du recyclage des gaz de carter |
+| **Blanche (épaisse, odeur sucrée, persiste à chaud)** | Liquide de refroidissement qui brûle | Joint de culasse, culasse fissurée, refroidisseur EGR qui fuit (fréquent sur certains diesels) |
+| **Blanche/grise (diesel froid, disparaît à chaud)** | Carburant imbrûlé à basse température | Bougies de préchauffage faibles, compression faible, calage retardé, eau dans le carburant |
+| **Fine vapeur blanche les matins frais** | Condensation d'eau normale | Disparaît une fois chaud |
+
+La fumée se juge toujours dans son contexte : au démarrage à froid, au ralenti, à l'accélération et à chaud.
+
+?? Que fait un catalyseur ?
++ Il transforme CO, hydrocarbures et NOx en gaz moins nocifs
+- Il augmente la pression de suralimentation
+- Il refroidit le liquide de refroidissement
+- Il ne fait que rendre le moteur silencieux
+= Les catalyseurs au platine, palladium et rhodium déclenchent des réactions chimiques.
+?? Une épaisse fumée noire à l'accélération sur un diesel signifie en général :
++ Trop de carburant pour l'air disponible (p. ex. filtre à air colmaté, injecteurs qui fuient, fuite de suralimentation)
+- Du liquide de refroidissement qui brûle
+- Seulement de l'huile qui brûle
+- Une combustion parfaite
+= La fumée noire est de la suie due à une combustion incomplète.
+?? Une fumée bleue indique :
++ De l'huile moteur qui brûle
+- Un excès de carburant
+- Du liquide de refroidissement qui brûle
+- De la condensation normale
+= Segments, joints de soupape ou joints de turbo sont les suspects habituels.
+?? Une épaisse fumée blanche à l'odeur sucrée qui persiste moteur chaud fait penser à :
++ Du liquide de refroidissement qui entre dans la combustion (joint de culasse, culasse fissurée, refroidisseur EGR)
+- De la condensation normale
+- Un mélange riche
+- Des injecteurs propres
+= Vérifier la perte de liquide et la présence de gaz de combustion dans le liquide.
+?? Un tic-tic d'échappement au démarrage à froid qui disparaît à chaud vient souvent :
++ D'un collecteur fissuré ou d'un joint de collecteur claqué qui redevient étanche en se dilatant à chaud
+- Des pneus
+- Du klaxon
+- De la batterie
+= La dilatation du métal referme les petites fissures.
+?? Pourquoi les fuites d'échappement sous l'habitacle sont-elles dangereuses ?
++ Du monoxyde de carbone peut entrer dans l'habitacle
+- Elles améliorent la consommation
+- Elles abîment la radio
+- Elles ne sont pas dangereuses
+= L'intoxication au CO cause maux de tête, somnolence et mort.
+?? Que mesurent les sondes lambda (à oxygène) ?
++ L'oxygène restant dans les gaz d'échappement pour juger du mélange air-carburant
+- La pression des pneus
+- La température d'huile
+- La charge de la batterie
+= Le calculateur corrige la quantité de carburant d'après leur signal.
+?? Une fumée gris-blanc sur un diesel froid qui disparaît à chaud vient couramment :
++ De bougies de préchauffage faibles, d'une compression faible ou d'un calage d'injection retardé
+- Seulement d'un joint de culasse claqué
+- De trop d'air
+- De l'usure des freins
+= La vapeur de carburant imbrûlé paraît blanche/grise quand la combustion est froide.
