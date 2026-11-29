@@ -964,3 +964,113 @@ C amtfault
  p Nach Arbeiten an Kupplung oder Stellern das Anlernen der Kupplung / die Getriebekalibrierung mit dem Diagnosegerät durchführen.
  v Weiche automatische Schaltvorgänge, keine Getriebewarnungen, Kupplungsgreifpunkt angelernt.
  x Trocknerpatrone jährlich (oder laut Vorgabe) ersetzen; Behälter täglich entwässern, wenn keine automatische Entwässerung vorhanden ist.
+
+# ---------- BREMSEN ----------
+C pads
+ ! Bremsen sind Sicherheitsteile: immer eine Seite nach der anderen bearbeiten (die andere zeigt, wie alles zusammengehört), das Fahrzeug auf Unterstellböcke stellen und den Sattel nie am Schlauch hängen lassen. Bremsstaub: nicht wegblasen – mit Bremsenreiniger abwischen.
+ k Neue Beläge (beide Räder der Achse), neue Scheiben bei Unterschreiten der Mindeststärke, Bremsenreiniger, Hochtemperatur-Bremsenfett (nur für Führungsbolzen und Belagrücken), Kolbenrücksetzwerkzeug, Drehmomentschlüssel, Mikrometerschraube.
+ p Belagstärke messen: unter etwa 3 mm (oder bei Verschleißanzeige) ersetzen. Scheibendicke mit der Mikrometerschraube an mehreren Stellen messen: unter der auf der Scheibe eingeprägten Mindeststärke (z. B. „MIN TH 22 mm“) oder tief eingelaufen = Scheiben paarweise ersetzen.
+ p Deckel des Bremsflüssigkeitsbehälters öffnen und den Kolben langsam zurückdrücken (darauf achten, dass der Behälter nicht überläuft). Hintere Sättel mit Schraubkolben oder elektrischer Parkbremse brauchen das Rückdrehwerkzeug oder den Servicemodus des Diagnosegeräts.
+ p Bremsträger und Belaganlageflächen metallisch blank reinigen (Rost hebt die Beläge an und verursacht Geräusche/Klemmen). Führungsbolzen reinigen und fetten; eingerissene Gummimanschetten ersetzen.
+ p Neue Beläge mit Dämpfungsblechen und Verschleißsensoren einsetzen, Sattel montieren, Schrauben mit vorgeschriebenem Drehmoment anziehen. Vor der Fahrt das Bremspedal mehrmals treten, um die Kolben anzulegen.
+ p Einbremsen: 8–10 mäßige Bremsungen von etwa 60 auf 10 km/h, ohne ganz anzuhalten, dann 5 Minuten ohne Bremsen fahren zum Abkühlen.
+ v Festes Pedal, geradliniges Bremsen, keine Geräusche; die Räder drehen nach dem Bremsen frei (kein Schleifen).
+ x Beläge auf Bergstrecken oder mit schweren Lasten alle 10 000 km prüfen; ersetzen, bevor Metall die Scheibe berührt.
+
+C squealpads
+ k Anti-Quietsch-Paste oder neue Dämpfungsbleche, Bremsenreiniger, feines Schleifpapier, Qualitätsbeläge, Hochtemperaturfett.
+ p Beläge prüfen: verglaste (glänzende, harte) Oberfläche, fehlende Bleche oder Klammern, ungleichmäßiger Verschleiß; die Scheibe auf verglaste Oberfläche oder Rand.
+ p Anlageflächen der Beläge am Träger reinigen; eine verglaste Belagfläche leicht plan schleifen oder minderwertige Beläge ersetzen.
+ p Dämpfungsbleche montieren (oder Anti-Quietsch-Paste auf die Belagrückenplatte – nie auf die Reibfläche); die Vorderkante der Beläge anfasen, wenn empfohlen.
+ p Beläge wie beim Belagwechsel beschrieben einbremsen.
+ v Nach 100 km kein Quietschen beim Bremsen mit niedriger Geschwindigkeit.
+ x Qualitätsbeläge für das Fahrzeug verwenden; Dämpfungsbleche immer wieder verwenden oder ersetzen.
+
+C disc
+ ! Das Fahrzeug auf Unterstellböcke stellen; Radmuttern über Kreuz von Hand und zuletzt mit dem Drehmomentschlüssel anziehen.
+ k Messuhr mit Magnetfuß, Mikrometerschraube, neue Scheiben (oder Bremsscheibendrehbank am oder außerhalb des Fahrzeugs), Drehmomentschlüssel, Bremsenreiniger.
+ p Bestätigen: Lenkradflattern oder pulsierendes Pedal beim Bremsen aus höherer Geschwindigkeit. Seitenschlag der Scheibe mit der Messuhr messen (Grenze oft etwa 0,05 mm) und Dickenschwankung mit der Mikrometerschraube an mehreren Stellen (Grenze oft etwa 0,01–0,02 mm).
+ p Rost von der Nabenanlagefläche entfernen – Rost zwischen Nabe und Scheibe verursacht Schlag.
+ p Scheiben abdrehen, wenn sie danach noch über der Mindeststärke liegen, sonst paarweise mit neuen Belägen ersetzen.
+ p Radmuttern über Kreuz mit dem vorgeschriebenen Drehmoment anziehen (z. B. 100–140 Nm beim Pkw, siehe Handbuch) – ungleichmäßiges Anziehen mit dem Schlagschrauber verzieht Scheiben.
+ v Kein Pulsieren oder Flattern beim Bremsen aus 100 km/h.
+ x Nach starkem Bremsen im Stand nicht fest auf der Bremse bleiben (Belagmaterial prägt sich in die heiße Scheibe); Räder mit Drehmomentschlüssel anziehen.
+
+C caliper
+ ! Bremsflüssigkeit greift Lack an; nach dem Abbau eines Bremsschlauchs muss entlüftet werden.
+ k Bremssattel-Reparatursatz (Dichtungen, Manschette, Kolben) oder Austauschsattel, Führungsbolzensatz, neuer Bremsschlauch bei innerem Zusammenfallen, Bremsenreiniger, Bremsenfett, DOT-Flüssigkeit, Entlüftungsausrüstung.
+ p Bestätigen: Fahrzeug zieht zu einer Seite, ein Rad nach der Fahrt viel heißer (Infrarotthermometer), Geruch heißer Bremsen, ungleicher Belagverschleiß.
+ p Rad anheben und von Hand drehen; Pedal treten und loslassen – das Rad muss wieder frei drehen. Wenn nicht, die Entlüftungsschraube öffnen: wird es frei, ist der Bremsschlauch innen zusammengefallen (wirkt wie ein Rückschlagventil) – Schlauch ersetzen.
+ p Sattel ausbauen: prüfen, ob die Führungsbolzen frei gleiten (reinigen, fetten, Manschetten ersetzen). Kolben prüfen: rostig, narbig oder klemmend = mit Dichtungssatz instand setzen oder Sattel ersetzen.
+ p Einbauen, Bremsen entlüften und prüfen.
+ v Das Rad dreht nach dem Bremsen frei; gleiche Temperaturen auf beiden Seiten nach einer Fahrt; kein Ziehen.
+ x Bremsflüssigkeit alle 2 Jahre wechseln; Führungsbolzen bei jedem Belagwechsel fetten.
+
+C brakeair
+ ! Mit weichem Pedal nicht fahren. Bremsflüssigkeit ist giftig und greift Lack an.
+ k Neue Bremsflüssigkeit des auf dem Behälterdeckel angegebenen Typs (DOT 3, 4 oder 5.1 – nie DOT 5 Silikon in einem nicht dafür ausgelegten System), durchsichtiger Schlauch und Flasche, Ringschlüssel für die Entlüftungsschrauben, Helfer oder Entlüfter mit Rückschlagventil; Diagnosegerät für die ABS-Entlüftung, wenn erforderlich.
+ p Flüssigkeit prüfen: dunkelbraune Flüssigkeit oder Teststreifen/Tester mit mehr als etwa 3 % Wasser = die gesamte Flüssigkeit ersetzen.
+ p In der Reihenfolge laut Handbuch entlüften (oft zuerst das vom Hauptzylinder am weitesten entfernte Rad: hinten rechts, hinten links, vorne rechts, vorne links).
+ p An jedem Rad: Schlauch auf die Entlüftungsschraube, in eine Flasche mit etwas Flüssigkeit, Helfer tritt das Pedal langsam und hält es unten, Schraube eine Vierteldrehung öffnen, vor dem Zurückkommen des Pedals schließen, wiederholen, bis saubere Flüssigkeit ohne Blasen fließt. Den Behälter nie leer laufen lassen.
+ p Manche ABS-Einheiten brauchen die Entlüftungsroutine des Diagnosegeräts, wenn Luft in die ABS-Pumpe gelangt ist.
+ v Pedal nach einigen Betätigungen bei laufendem Motor fest und hoch; das Fahrzeug bremst gerade.
+ x Bremsflüssigkeit alle 2 Jahre ersetzen.
+
+C brakeleak
+ ! Nicht fahren: ein Flüssigkeitsleck kann zum totalen Bremsausfall führen. Fahrzeug abschleppen oder vor Ort reparieren.
+ k Ersatzteil (Sattel, Radbremszylinder, Schlauch oder Leitung), Bördelgerät und Verschraubungen für Stahlleitungen, Bremsflüssigkeit, Entlüftungsausrüstung.
+ p Leck finden: Flüssigkeitsstand niedrig, nasse Reifeninnenflanke oder Ankerplatte, feuchte Schlauchverbindungen, Tropfen unter dem Fahrzeug entlang der Leitungsführung.
+ p Undichte Radbremszylinder (Trommelbremsen – Staubkappen zurückziehen: Flüssigkeit dahinter = undicht), Sättel, Schläuche (rissig, aufgequollen) oder korrodierte Stahlleitungen ersetzen (neue Leitungen mit richtigem Doppelbördel anfertigen; keine Klemmringverschraubungen verwenden).
+ p Mit Flüssigkeit verunreinigte Beläge müssen achsweise paarweise ersetzt werden.
+ p Das ganze System entlüften und das Pedal prüfen.
+ v Kein Flüssigkeitsverlust über eine Woche, festes Pedal, trockene Verbindungen.
+ x Bremsleitungen und -schläuche bei jeder Wartung prüfen; rostige Leitungen ersetzen, bevor sie platzen.
+
+C mastercyl
+ ! Ein Pedal, das bis zum Boden durchsinkt, ist gefährlich: nicht fahren.
+ k Neuer oder überholter Hauptbremszylinder, Bremsflüssigkeit, Bremsleitungsschlüssel, Werkbank-Entlüftungssatz.
+ p Bestätigen: bei laufendem Motor das Pedal 30 Sekunden mit gleichmäßigem Druck halten – sinkt es ohne äußeres Leck langsam durch = innere Undichtigkeit im Hauptzylinder. Auch hinter dem Hauptzylinder prüfen (Leck in den Bremskraftverstärker).
+ p Den neuen Hauptzylinder auf der Werkbank entlüften (füllen und pumpen, während seine Ausgänge zum Behälter zurückgeführt sind, bis keine Blasen mehr kommen), bevor er eingebaut wird.
+ p Einbauen, Leitungen anschließen, das ganze System entlüften.
+ v Das Pedal bleibt bei gleichmäßigem Druck 30 Sekunden fest; normaler Pedalweg.
+ x Regelmäßiger Flüssigkeitswechsel verhindert innere Korrosion.
+
+C booster
+ ! Ein defekter Bremskraftverstärker macht das Bremsen sehr schwer: vorsichtig zur Werkstatt fahren oder abschleppen.
+ k Unterdruckmesser, Hand-Vakuumpumpe, neues Rückschlagventil, Unterdruckschlauch, Bremskraftverstärker oder Vakuumpumpe (Diesel).
+ p Test: Motor aus, das Pedal 5-mal treten, um den Verstärker zu entleeren; Pedal getreten halten und den Motor starten – das Pedal sollte etwas nachgeben. Wenn nicht, fehlt die Unterdruckunterstützung.
+ p Unterdruck am Verstärkerschlauch messen: Benziner etwa 0,6–0,7 bar Unterdruck im Leerlauf; Diesel haben eine eigene Vakuumpumpe (deren Leistung und Ölversorgung prüfen).
+ p Das Rückschlagventil im Schlauch prüfen (es darf Luft nur vom Verstärker weg durchlassen) und den Schlauch auf Risse.
+ p Ist der Unterdruck gut, aber keine Unterstützung vorhanden oder zischt es am Pedal: die Membran des Verstärkers ist gerissen – Verstärker ersetzen.
+ v Das Pedal gibt beim Starten des Motors etwas nach; normale, leichte Pedalkraft.
+ x Rissige Unterdruckschläuche ersetzen; bei Dieseln die Ölversorgung der Vakuumpumpe sauber halten.
+
+C brakefade
+ ! Wird das Pedal bergab weich oder die Bremse schwach, sofort herunterschalten, bei Bedarf die Feststellbremse dosiert einsetzen und sicher anhalten, damit die Bremsen abkühlen.
+ k Bremsflüssigkeitstester, neue Bremsflüssigkeit, Qualitätsbeläge/-backen, neue Trommeln oder Scheiben bei Überhitzung (blau angelaufen).
+ p Anhalten und die Bremsen mindestens 20–30 Minuten abkühlen lassen. Kein Wasser auf heiße Scheiben oder Trommeln gießen (sie reißen).
+ p Wassergehalt der Flüssigkeit prüfen (alte Flüssigkeit kocht bei niedrigerer Temperatur) – ersetzen, wenn mehr als etwa 3 % Wasser oder älter als 2 Jahre. System entlüften.
+ p Beläge/Backen auf Verglasung oder verbrannte Beläge und Scheiben/Trommeln auf Blaufärbung oder Risse prüfen; nach Bedarf ersetzen.
+ p Die Fahrtechnik erklären: auf langen Gefällen einen niedrigen Gang (denselben wie beim Bergauffahren) und die Motorbremse/den Retarder nutzen; kurz und kräftig statt dauernd bremsen.
+ v Festes Pedal beim nächsten Gefälle, kein Brandgeruch.
+ x Bergab die Motorbremse nutzen; die Flüssigkeit alle 2 Jahre ersetzen.
+
+C handbrake
+ ! Vor dem Lösen der Handbremse für Arbeiten die Räder mit Keilen sichern.
+ k Neue Seilzüge, neue Backen (Trommel-in-Scheibe oder Trommel), Nachstellteile, Bremsenfett, Diagnosegerät für elektrische Parkbremsen.
+ p Hebelweg prüfen (typisch 5–8 Raststufen, um das Fahrzeug am Hang zu halten). Zu viele Raststufen = Einstellung nötig oder verschlissene Backen; schwergängig oder löst nicht = festgerostete Seilzüge.
+ p Hinterräder anheben, Seilzüge auf Rost und gerissene Litzen prüfen; festsitzende Seilzüge ersetzen.
+ p Backen und Nachsteller prüfen (Trommel oder Trommel-in-Scheibe): reinigen, Kontaktpunkte leicht fetten, verschlissene Backen ersetzen.
+ p Zuerst an den Radnachstellern einstellen (Backen nahe an der Trommel), dann am Hebel/Seilzugeinsteller auf die vorgeschriebene Rastenzahl. Elektrische Parkbremsen: Servicemodus und Kalibrierung des Diagnosegeräts verwenden.
+ v Das Fahrzeug hält an einem steilen Hang mit der vorgeschriebenen Rastenzahl; die Räder drehen gelöst frei.
+ x Die Handbremse regelmäßig benutzen, damit die Seilzüge nicht festrosten.
+
+C rearbrakes
+ ! Staub von Trommelbremsen: nicht ausblasen; Bremsenreiniger verwenden. Immer eine Seite nach der anderen.
+ k Neue Bremsbacken (Achssatz), Zubehörsatz (Federn, Nachsteller), neue Trommeln bei Überschreiten des Maximaldurchmessers, Bremsenreiniger, Bremsenfett, Trommelmesslehre.
+ p Trommel abnehmen (bei Hängenbleiben am Rand den Nachsteller durch das Loch zurückstellen). Trommelinnendurchmesser messen: über dem auf der Trommel eingeprägten Maximum = ersetzen.
+ p Backen (Belagstärke über etwa 1,5–2 mm; kein Öl/keine Flüssigkeit), Radbremszylinder (keine Lecks hinter den Kappen) und Federn prüfen.
+ p Den automatischen Nachsteller (Gewinde und Lager) gängig machen und schmieren; bei Festsitzen ersetzen. Die Anlagepunkte der Backen an der Ankerplatte leicht fetten.
+ p Neue Backen und Federn wie auf der anderen Seite einbauen, vorstellen, bis die Trommel gerade noch aufgleitet, dann Bremspedal/Handbremse betätigen, um die Selbstnachstellung abzuschließen.
+ v Höheres Pedal, die Handbremse hält mit weniger Raststufen, Hinterräder nach dem Bremsen frei.
+ x Hintere Backen bei jeder zweiten Wartung prüfen; den Zubehörsatz mit den Backen ersetzen.

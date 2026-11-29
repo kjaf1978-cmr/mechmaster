@@ -964,3 +964,113 @@ C amtfault
  p Après un travail sur l'embrayage ou un actionneur, faire l'apprentissage de l'embrayage / l'étalonnage de la boîte avec l'outil de diagnostic.
  v Passages automatiques souples, pas d'alerte de boîte, point d'embrayage appris.
  x Remplacer la cartouche du dessiccateur chaque année (ou selon la prescription) ; purger les réservoirs chaque jour s'il n'y a pas de purge automatique.
+
+# ---------- FREINS ----------
+C pads
+ ! Les freins sont des pièces de sécurité : travailler un côté à la fois (l'autre montre comment tout se remonte), mettre le véhicule sur chandelles, ne jamais laisser l'étrier pendre par son flexible. Poussière de frein : ne pas la souffler – l'essuyer au nettoyant freins.
+ k Plaquettes neuves (les deux roues de l'essieu), disques neufs s'ils sont sous la cote mini, nettoyant freins, graisse haute température pour freins (axes de coulissement et dos des plaquettes seulement), repousse-piston, clé dynamométrique, micromètre.
+ p Mesurer la garniture : remplacer sous environ 3 mm (ou au témoin d'usure). Mesurer l'épaisseur du disque au micromètre en plusieurs points : sous l'épaisseur minimale gravée sur le disque (p. ex. « MIN TH 22 mm ») ou profondément rayé = remplacer les disques par paire.
+ p Ouvrir le bouchon du réservoir de liquide et repousser lentement le piston (surveiller que le réservoir ne déborde pas). Les étriers arrière à piston vissé ou à frein de stationnement électrique demandent l'outil de rappel ou le mode entretien de la valise.
+ p Nettoyer la chape de l'étrier et les points d'appui des plaquettes jusqu'au métal (la rouille soulève les plaquettes et provoque bruit/grippage). Nettoyer et graisser les axes de coulissement ; remplacer les soufflets déchirés.
+ p Poser les plaquettes neuves avec cales et témoins d'usure, remonter l'étrier, serrer les vis au couple prescrit. Pomper plusieurs fois la pédale pour faire sortir les pistons avant de rouler.
+ p Rodage : 8–10 freinages modérés d'environ 60 à 10 km/h sans s'arrêter complètement, puis rouler 5 minutes sans freiner pour refroidir.
+ v Pédale ferme, freinage en ligne droite, pas de bruit ; les roues tournent librement après le freinage (pas de frottement).
+ x Contrôler les plaquettes tous les 10 000 km sur routes de montagne ou avec de lourdes charges ; les remplacer avant que le métal touche le disque.
+
+C squealpads
+ k Pâte anti-bruit ou cales neuves, nettoyant freins, papier abrasif fin, plaquettes de qualité, graisse haute température.
+ p Examiner les plaquettes : surface glacée (brillante, dure), cales ou agrafes manquantes, usure irrégulière, et le disque : surface glacée ou bourrelet.
+ p Nettoyer les points de contact des plaquettes sur la chape ; poncer à plat une surface de plaquette glacée, ou remplacer les plaquettes de mauvaise qualité.
+ p Poser les cales (ou appliquer de la pâte anti-bruit sur le dos de la plaquette – jamais sur la garniture) ; chanfreiner le bord d'attaque des plaquettes si c'est recommandé.
+ p Roder les plaquettes comme pour un remplacement.
+ v Plus de sifflement en freinant à basse vitesse après 100 km.
+ x Utiliser des plaquettes de qualité adaptées au véhicule ; toujours remonter ou remplacer les cales.
+
+C disc
+ ! Mettre le véhicule sur chandelles ; serrer les écrous de roue à la main en étoile, puis finir à la clé dynamométrique.
+ k Comparateur avec base magnétique, micromètre, disques neufs (ou tour sur véhicule/à l'établi), clé dynamométrique, nettoyant freins.
+ p Confirmer : volant qui tremble ou pédale qui pulse en freinant à vitesse élevée. Mesurer le voile du disque au comparateur (limite souvent environ 0,05 mm) et la variation d'épaisseur au micromètre en plusieurs points (limite souvent environ 0,01–0,02 mm).
+ p Nettoyer la rouille de la face du moyeu – de la rouille entre moyeu et disque provoque du voile.
+ p Rectifier les disques s'ils restent au-dessus de l'épaisseur mini après rectification, sinon les remplacer par paire avec des plaquettes neuves.
+ p Serrer les écrous de roue en étoile au couple prescrit (p. ex. 100–140 Nm pour une voiture, voir le manuel) – un serrage inégal au pistolet déforme les disques.
+ v Plus de pulsation ni de tremblement en freinant à partir de 100 km/h.
+ x Éviter de garder le frein fortement serré à l'arrêt après un freinage appuyé (la garniture s'imprime sur le disque chaud) ; serrer les roues à la clé dynamométrique.
+
+C caliper
+ ! Le liquide de frein abîme la peinture ; la dépose d'un flexible impose une purge ensuite.
+ k Kit de réparation d'étrier (joints, soufflet, piston) ou étrier en échange standard, kit d'axes de coulissement, flexible de frein neuf s'il est écrasé, nettoyant freins, graisse pour freins, liquide DOT, matériel de purge.
+ p Confirmer : le véhicule tire d'un côté, une roue beaucoup plus chaude après un trajet (thermomètre infrarouge), odeur de freins chauds, usure inégale des plaquettes.
+ p Lever la roue et la faire tourner à la main ; appuyer puis relâcher la pédale – la roue doit de nouveau tourner librement. Sinon, ouvrir la vis de purge : si elle se libère, le flexible est écrasé à l'intérieur (il fait clapet anti-retour) – remplacer le flexible.
+ p Déposer l'étrier : vérifier que les axes coulissent librement (nettoyer, graisser, remplacer les soufflets). Contrôler le piston : rouillé, piqué ou qui grippe = refaire avec un kit de joints ou remplacer l'étrier.
+ p Remonter, purger les freins et tester.
+ v La roue tourne librement après freinage ; températures égales des deux côtés après un trajet ; le véhicule ne tire plus.
+ x Changer le liquide de frein tous les 2 ans ; graisser les axes de coulissement à chaque changement de plaquettes.
+
+C brakeair
+ ! Ne pas rouler avec une pédale spongieuse. Le liquide de frein est toxique et abîme la peinture.
+ k Liquide de frein neuf du type indiqué sur le bouchon du réservoir (DOT 3, 4 ou 5.1 – jamais de DOT 5 silicone dans un circuit qui n'est pas prévu pour), tuyau transparent et bocal, clé polygonale pour les vis de purge, aide ou purgeur à clapet ; valise pour la purge de l'ABS si nécessaire.
+ p Contrôler le liquide : liquide brun foncé ou bandelette/testeur indiquant plus d'environ 3 % d'eau = remplacer tout le liquide.
+ p Purger dans l'ordre donné par le manuel (souvent la roue la plus éloignée du maître-cylindre d'abord : arrière droite, arrière gauche, avant droite, avant gauche).
+ p À chaque roue : tuyau sur la vis de purge plongeant dans un bocal contenant un peu de liquide, l'aide appuie lentement sur la pédale et la maintient, ouvrir la vis d'un quart de tour, la fermer avant que la pédale remonte, recommencer jusqu'à ce que du liquide propre sans bulles s'écoule. Ne jamais laisser le réservoir se vider.
+ p Certains blocs ABS demandent la routine de purge de la valise si de l'air est entré dans la pompe ABS.
+ v Pédale ferme et haute après quelques pressions, moteur tournant ; le véhicule freine droit.
+ x Remplacer le liquide de frein tous les 2 ans.
+
+C brakeleak
+ ! Ne pas rouler : une fuite de liquide peut provoquer une perte totale de freinage. Remorquer le véhicule ou réparer sur place.
+ k Pièce de remplacement (étrier, cylindre de roue, flexible ou conduite), outil à évaser et raccords pour conduites acier, liquide de frein, matériel de purge.
+ p Trouver la fuite : niveau de liquide bas, flanc intérieur du pneu ou flasque mouillé, raccords de flexibles humides, gouttes sous le véhicule le long du trajet des conduites.
+ p Remplacer les cylindres de roue qui fuient (freins à tambour – retrousser les capuchons : du liquide derrière = fuite), étriers, flexibles (fissurés, gonflés) ou conduites acier corrodées (faire des conduites neuves avec le bon double évasement ; ne pas utiliser de raccords à compression).
+ p Les garnitures souillées de liquide doivent être remplacées par paire sur l'essieu.
+ p Purger tout le circuit et contrôler la pédale.
+ v Pas de perte de liquide sur une semaine, pédale ferme, raccords secs.
+ x Inspecter conduites et flexibles de frein à chaque entretien ; remplacer les conduites rouillées avant qu'elles éclatent.
+
+C mastercyl
+ ! Une pédale qui descend jusqu'au plancher est dangereuse : ne pas rouler.
+ k Maître-cylindre neuf ou reconditionné, liquide de frein, clés à tuyauter, kit de purge à l'établi.
+ p Confirmer : moteur tournant, maintenir une pression constante sur la pédale pendant 30 secondes – elle descend lentement sans aucune fuite extérieure = fuite interne du maître-cylindre. Contrôler aussi derrière le maître-cylindre (fuite vers le servofrein).
+ p Purger le maître-cylindre neuf à l'établi (le remplir et pomper avec ses sorties ramenées au réservoir jusqu'à ce qu'il n'y ait plus de bulles) avant de le poser.
+ p Le poser, raccorder les conduites, purger tout le circuit.
+ v La pédale reste ferme sous pression constante pendant 30 secondes ; course normale.
+ x Des changements de liquide réguliers empêchent la corrosion interne.
+
+C booster
+ ! Un servofrein défaillant rend le freinage très dur : rouler prudemment jusqu'à l'atelier ou remorquer.
+ k Dépressiomètre, pompe à vide manuelle, clapet anti-retour neuf, durite de dépression, servofrein ou pompe à vide (diesel).
+ p Test : moteur arrêté, appuyer 5 fois sur la pédale pour vider le servofrein ; maintenir la pédale enfoncée et démarrer – la pédale doit s'enfoncer légèrement. Sinon, il n'y a pas d'assistance par dépression.
+ p Mesurer la dépression à la durite du servofrein : moteurs essence environ 0,6–0,7 bar de dépression au ralenti ; les diesels ont une pompe à vide séparée (contrôler son débit et son alimentation en huile).
+ p Contrôler le clapet anti-retour dans la durite (l'air ne doit passer que dans le sens qui s'éloigne du servofrein) et la durite (fissures).
+ p Si la dépression est bonne mais sans assistance ou avec un sifflement à la pédale : la membrane du servofrein est déchirée – remplacer le servofrein.
+ v La pédale s'enfonce légèrement au démarrage du moteur ; effort à la pédale normal et léger.
+ x Remplacer les durites de dépression fissurées ; sur les diesels, garder propre l'alimentation en huile de la pompe à vide.
+
+C brakefade
+ ! Si la pédale devient molle ou les freins faibles en descente, rétrograder immédiatement, utiliser progressivement le frein de stationnement si nécessaire, et s'arrêter en sécurité pour laisser refroidir les freins.
+ k Testeur de liquide de frein, liquide neuf, plaquettes/garnitures de qualité, tambours ou disques neufs s'ils ont surchauffé (bleuis).
+ p S'arrêter et laisser refroidir les freins au moins 20–30 minutes. Ne pas verser d'eau sur des disques ou tambours chauds (ils se fissurent).
+ p Contrôler la teneur en eau du liquide (il bout à plus basse température quand il est vieux) – le remplacer s'il contient plus d'environ 3 % d'eau ou a plus de 2 ans. Purger le circuit.
+ p Examiner plaquettes/garnitures (glacées ou brûlées) et disques/tambours (bleuis ou fissurés) ; remplacer si nécessaire.
+ p Expliquer la technique de conduite : dans les longues descentes, utiliser un rapport bas (le même que pour monter la côte) et le frein moteur/ralentisseur ; freiner fort et brièvement plutôt qu'en continu.
+ v Pédale ferme dans la descente suivante, pas d'odeur de brûlé.
+ x Utiliser le frein moteur en descente ; remplacer le liquide tous les 2 ans.
+
+C handbrake
+ ! Caler les roues avant de desserrer le frein à main pour travailler.
+ k Câbles neufs, mâchoires neuves (tambour dans disque ou tambour), pièces de réglage, graisse pour freins, valise pour les freins de stationnement électriques.
+ p Contrôler la course du levier (en général 5–8 crans pour tenir le véhicule en pente). Trop de crans = réglage nécessaire ou mâchoires usées ; dur ou qui ne se desserre pas = câbles grippés.
+ p Lever les roues arrière, examiner les câbles (rouille, brins cassés) ; remplacer les câbles grippés.
+ p Examiner mâchoires et dispositifs de réglage (tambour ou tambour dans disque) : nettoyer, graisser légèrement les points de contact, remplacer les mâchoires usées.
+ p Régler d'abord aux roues (mâchoires proches du tambour), puis au levier/au tendeur de câble jusqu'au nombre de crans prescrit. Freins de stationnement électriques : utiliser le mode entretien et l'étalonnage de la valise.
+ v Le véhicule tient dans une pente raide avec le nombre de crans prescrit ; les roues tournent librement une fois desserré.
+ x Utiliser régulièrement le frein à main pour que les câbles ne grippent pas.
+
+C rearbrakes
+ ! Poussière de freins à tambour : ne pas la souffler ; utiliser du nettoyant freins. Travailler un côté à la fois.
+ k Mâchoires neuves (jeu d'essieu), kit d'accessoires (ressorts, rattrapage), tambours neufs s'ils dépassent le diamètre maxi, nettoyant freins, graisse pour freins, jauge de tambour.
+ p Déposer le tambour (desserrer le rattrapage par le trou si le tambour accroche sur le bourrelet). Mesurer le diamètre intérieur du tambour : au-dessus du maximum gravé sur le tambour = remplacer.
+ p Examiner les mâchoires (épaisseur de garniture au-dessus d'environ 1,5–2 mm ; pas d'huile ni de liquide), le cylindre de roue (pas de fuite derrière les capuchons) et les ressorts.
+ p Libérer et lubrifier le rattrapage automatique (filetage et pivot) ; le remplacer s'il est grippé. Graisser légèrement les points de contact des mâchoires sur le flasque.
+ p Poser les mâchoires et ressorts neufs comme de l'autre côté, prérégler jusqu'à ce que le tambour glisse juste, puis actionner pédale/frein à main pour finir le rattrapage automatique.
+ v Pédale plus haute, frein à main qui tient avec moins de crans, roues arrière libres après freinage.
+ x Contrôler les mâchoires arrière un entretien sur deux ; remplacer le kit d'accessoires avec les mâchoires.

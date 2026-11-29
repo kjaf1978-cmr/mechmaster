@@ -966,3 +966,113 @@ C amtfault
  p After clutch or actuator work, perform the clutch teach-in / gearbox calibration with the diagnostic tool.
  v Smooth automatic shifting, no gearbox warnings, clutch engagement point learned.
  x Replace the dryer cartridge every year (or as specified); drain tanks daily if there is no automatic drain.
+
+# ---------- BRAKES ----------
+C pads
+ ! Brakes are safety parts: work on one side at a time (the other side shows how it goes back together), support the vehicle on axle stands, and never let the caliper hang on its hose. Brake dust: do not blow it off – wipe with brake cleaner.
+ k New pads (both wheels on the axle), new discs if below minimum, brake cleaner, high-temperature brake grease (for slide pins and pad backs only), piston rewind/push tool, torque wrench, micrometer.
+ p Measure pad lining: replace when below about 3 mm (or at the wear indicator). Measure the disc thickness with a micrometer at several points: below the minimum thickness stamped on the disc (e.g. "MIN TH 22 mm") or deeply scored = replace the discs in pairs.
+ p Open the brake fluid reservoir cap and push the piston back slowly (watch the reservoir does not overflow). Rear calipers with screw-in pistons or electric parking brakes need the rewind tool or the scan tool's service mode.
+ p Clean the caliper bracket and the pad abutment points to bare metal (rust lifts the pads and causes noise/sticking). Clean and grease the slide pins; replace torn rubber boots.
+ p Fit the new pads with any shims and wear sensors, refit the caliper, tighten bolts to the specified torque. Press the brake pedal several times to bring the pistons out before driving.
+ p Bed in: 8–10 moderate stops from about 60 to 10 km/h without stopping completely, then drive 5 minutes without braking to cool.
+ v Firm pedal, straight-line braking, no noise; wheels turn freely after braking (no drag).
+ x Check pads every 10 000 km on hilly roads or with heavy loads; replace before metal touches the disc.
+
+C squealpads
+ k Anti-squeal paste or new shims, brake cleaner, fine sandpaper, quality pads, high-temperature grease.
+ p Inspect pads: glazed (shiny, hard) surface, missing shims or clips, uneven wear, and the disc for a glazed or lipped surface.
+ p Clean the pads' contact points on the bracket; lightly sand a glazed pad surface flat, or replace poor-quality pads.
+ p Fit the shims (or apply anti-squeal paste on the pad backing plate – never on the friction surface); chamfer the leading edge of the pads if recommended.
+ p Bed in the pads as described for pad replacement.
+ v No squeal at low speed braking after 100 km.
+ x Use quality pads matched to the vehicle; always reuse or replace shims.
+
+C disc
+ ! Support the vehicle on axle stands; tighten wheel nuts by hand in a star pattern and finally with a torque wrench.
+ k Dial gauge with magnetic base, micrometer, new discs (or on-car/off-car lathe), torque wrench, brake cleaner.
+ p Confirm: steering wheel shake or pedal pulsation when braking from speed. Measure disc run-out with a dial gauge (limit often about 0.05 mm) and thickness variation with a micrometer at several points (limit often about 0.01–0.02 mm).
+ p Clean rust from the hub face – rust between hub and disc causes run-out.
+ p Machine the discs if above minimum thickness after machining, otherwise replace in pairs with new pads.
+ p Tighten the wheel nuts in a star pattern to the specified torque (e.g. 100–140 Nm for cars, see manual) – uneven impact-gun tightening distorts discs.
+ v No pulsation or shake when braking from 100 km/h.
+ x Avoid holding the brake hard while stopped after heavy braking (pad material prints on the hot disc); tighten wheels with a torque wrench.
+
+C caliper
+ ! Brake fluid damages paint; brake hose removal requires bleeding afterwards.
+ k Caliper repair kit (seals, boot, piston) or exchange caliper, slide pin kit, new brake hose if collapsed, brake cleaner, brake grease, DOT fluid, bleeding equipment.
+ p Confirm: vehicle pulls to one side, one wheel much hotter after a drive (infrared thermometer), smell of hot brakes, uneven pad wear.
+ p Lift the wheel and spin it by hand; press and release the pedal – the wheel must turn freely again. If not, open the bleed screw: if it frees, the brake hose is collapsed inside (acting as a non-return valve) – replace the hose.
+ p Remove the caliper: check the slide pins move freely (clean, grease, replace boots). Check the piston: rusted, pitted or sticking = recondition with a seal kit or replace the caliper.
+ p Refit, bleed the brakes and test.
+ v The wheel turns freely after braking; equal temperatures on both sides after a drive; no pulling.
+ x Change brake fluid every 2 years; grease slide pins at every pad change.
+
+C brakeair
+ ! Do not drive with a spongy pedal. Brake fluid is poisonous and damages paint.
+ k New brake fluid of the type on the reservoir cap (DOT 3, 4 or 5.1 – never DOT 5 silicone in a system not made for it), clear hose and bottle, ring spanner for bleed screws, helper or one-way bleeder; scan tool for ABS bleeding if required.
+ p Check the fluid: dark brown fluid or a test strip/tester showing more than about 3 % water = replace all fluid.
+ p Bleed in the order given by the manual (often furthest wheel from the master cylinder first: rear right, rear left, front right, front left).
+ p At each wheel: hose on the bleed screw into a bottle with some fluid, helper presses the pedal slowly and holds it down, open the screw a quarter turn, close it before the pedal comes up, repeat until clean fluid without bubbles flows. Never let the reservoir run empty.
+ p Some ABS units need the scan tool's bleeding routine if air entered the ABS pump.
+ v Pedal firm and high after a few presses, engine running; vehicle stops straight.
+ x Replace brake fluid every 2 years.
+
+C brakeleak
+ ! Do not drive: a fluid leak can cause total brake failure. Tow the vehicle or repair on site.
+ k Replacement part (caliper, wheel cylinder, hose or pipe), flare tool and pipe fittings for steel pipes, brake fluid, bleeding equipment.
+ p Find the leak: fluid level low, wet inner tyre wall or backing plate, wet hose joints, drips under the vehicle along the pipe route.
+ p Replace leaking wheel cylinders (drum brakes – pull back the boots, fluid behind = leaking), calipers, hoses (cracked, swollen) or corroded steel pipes (make new pipes with the correct double flare; do not use compression fittings).
+ p Clean brake linings contaminated with fluid – oil-soaked linings must be replaced in axle pairs.
+ p Bleed the whole system and check the pedal.
+ v No fluid loss over a week, firm pedal, dry joints.
+ x Inspect brake pipes and hoses at every service; replace rusty pipes before they burst.
+
+C mastercyl
+ ! A pedal that sinks to the floor is dangerous: do not drive.
+ k New or reconditioned master cylinder, brake fluid, pipe spanners, bench-bleeding kit.
+ p Confirm: with engine running, hold steady pressure on the pedal for 30 seconds – it slowly sinks without any external leak = internal leak in the master cylinder. Check also behind the master cylinder (leaks into the booster).
+ p Bench-bleed the new master cylinder (fill it and pump with its outlets looped back to the reservoir until no bubbles appear) before fitting.
+ p Fit it, connect the pipes, bleed the whole system.
+ v The pedal stays firm under steady pressure for 30 seconds; normal travel.
+ x Regular fluid changes prevent internal corrosion.
+
+C booster
+ ! A failed booster makes braking very heavy: drive carefully to the workshop or tow.
+ k Vacuum gauge, hand vacuum pump, new check valve, vacuum hose, booster or vacuum pump (diesel).
+ p Test: engine off, press the pedal 5 times to empty the booster; hold the pedal down and start the engine – the pedal should drop slightly. If not, there is no vacuum assistance.
+ p Measure vacuum at the booster hose: petrol engines about 0.6–0.7 bar of vacuum at idle; diesels have a separate vacuum pump (check its output and oil supply).
+ p Check the one-way valve in the hose (it must let air flow only away from the booster) and the hose for cracks.
+ p If vacuum is good but no assistance or a hissing at the pedal: the booster diaphragm is torn – replace the booster.
+ v Pedal drops slightly when the engine starts; normal light pedal force.
+ x Replace cracked vacuum hoses; on diesels keep the vacuum pump oil supply clean.
+
+C brakefade
+ ! If the pedal becomes soft or brakes weak on a descent, select a lower gear immediately, use the parking brake gradually if necessary, and stop safely to let the brakes cool.
+ k Brake fluid tester, new brake fluid, pads/shoes of good quality, new drums or discs if overheated (blue).
+ p Stop and let the brakes cool for at least 20–30 minutes. Do not pour water on hot discs or drums (they crack).
+ p Check the fluid for water content (boils at lower temperature when old) – replace it if more than about 3 % water or older than 2 years. Bleed the system.
+ p Inspect pads/shoes for glazing or burnt linings and discs/drums for blue discolouration or cracks; replace as needed.
+ p Teach the driving technique: on long descents use a low gear (the same gear you would use to climb the hill) and the exhaust brake/retarder; brake firmly and briefly rather than continuously.
+ v Firm pedal on the next descent, no burnt smell.
+ x Use engine braking downhill; replace fluid every 2 years.
+
+C handbrake
+ ! Chock the wheels before releasing the handbrake for work.
+ k New cables, new shoes (drum-in-disc or drum), adjuster parts, brake grease, scan tool for electric parking brakes.
+ p Check the lever travel (typically 5–8 clicks to hold the vehicle on a slope). Too many clicks = adjustment needed or worn shoes; stiff or not releasing = seized cables.
+ p Lift the rear wheels, inspect cables for rust and frayed strands; replace seized cables.
+ p Inspect shoes and adjusters (drum or drum-in-disc): clean, grease the contact points lightly, replace worn shoes.
+ p Adjust at the wheel adjusters first (shoes close to the drum), then at the lever/cable adjuster to the specified number of clicks. Electric parking brakes: use the scan tool's service mode and calibration.
+ v The vehicle holds on a steep slope with the specified clicks; wheels turn freely when released.
+ x Use the handbrake regularly so cables do not seize.
+
+C rearbrakes
+ ! Drum brake dust: do not blow it out; use brake cleaner. Work one side at a time.
+ k New brake shoes (axle set), hardware kit (springs, adjuster), new drums if worn above maximum diameter, brake cleaner, brake grease, drum gauge.
+ p Remove the drum (back off the adjuster through the hole if the drum is stuck on the lip). Measure the drum inside diameter: above the maximum stamped on the drum = replace.
+ p Inspect shoes (lining thickness above about 1.5–2 mm; no oil/fluid contamination), wheel cylinder (no leaks behind the boots) and springs.
+ p Free and lubricate the self-adjuster (thread and pivot); replace if seized. Lightly grease the shoe contact points on the backing plate.
+ p Fit new shoes and springs as on the other side, pre-adjust until the drum just slides on, then operate the brake pedal/handbrake to finish self-adjustment.
+ v Higher pedal, handbrake holds with fewer clicks, rear wheels free after braking.
+ x Check rear shoes at every second service; replace the hardware kit with the shoes.
