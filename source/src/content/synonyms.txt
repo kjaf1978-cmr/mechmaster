@@ -1,0 +1,85 @@
+# canonical | variants (EN colloquial, FR, misspellings) – all lower case, accents removed by the app
+overheat | overheating, overheats, overheated, hot engine, boiling, boils, boil over, temperature high, temp high, gauge red, needle red, chauffe, surchauffe, surchauffer, moteur chauffe, ca chauffe, bouillir, bout, temperature monte, aiguille rouge, temperatur, heats up
+smoke | smoking, smokes, fumee, fume, fumes, fumer, smoke from exhaust, pot fume, exhaust smoke
+black | noir, noire, dark, sooty, soot, suie
+blue | bleu, bleue, bluish, grey blue, gris bleu
+white | blanc, blanche, whitish
+noise | noisy, sound, bruit, bruits, bruyant
+knock | knocking, knocks, cogne, cognement, cognement moteur, tapping, toc toc, bang, banging
+tick | ticking, tic tic, tac, clicking engine, cliquetis
+squeal | squeak, squeaking, squealing, screech, screeching, grince, grincement, couine, siffle courroie
+grind | grinding, grinds, metal on metal, frotte, frottement, crissement, raclement
+whine | whining, whines, sifflement, siffle, howl, howling, hum, humming, ronronnement, ronfle, drone
+clunk | clunks, thud, clonk, choc, coup, claquement sourd
+rattle | rattles, rattling, claque, claquement, ferraille, vibre bruit
+click | clicking, clicks, clic, clac
+start | starting, demarre, demarrer, demarrage, demarrage difficile, crank, cranking, ignition
+nostart | won't start, wont start, does not start, doesn't start, no start, cannot start, will not start, ne demarre pas, demarre pas, refuse de demarrer, pas de demarrage, impossible de demarrer, dead, morte
+stall | stalls, stalling, dies, cuts out, cale, cale au ralenti, s'arrete, coupe, moteur coupe, shuts off
+power | puissance, pulling power, accelere pas, n avance pas, manque de puissance, sluggish, no power, lack of power, low power, perte de puissance, loses power, loss of power, perd de la puissance
+limp | limp mode, mode degrade, mode secours, reduced power, power reduced, derate, derated, bride
+misfire | misfiring, rough, shakes, shaking, runs rough, broute, tremble, tousse, coughing, hesitates, rate, ratés, raté
+idle | idling, ralenti, at rest, stationary, au ralenti, stopped engine running
+vibration | vibrate, vibrates, vibrating, vibre, vibrer, shake, shaking, shudder, shudders, wobble, tremblement, tremble, volant vibre
+leak | leaks, leaking, fuite, fuit, coule, drip, dripping, goutte, gouttes, perd, perte, flaque, puddle
+oil | huile, engine oil, lubricant, oil level, niveau d'huile
+coolant | antifreeze, liquide de refroidissement, liquide refroidissement, water, eau, radiator water, eau du radiateur
+fuel | carburant, gasoil, gazoil, diesel, essence, petrol, gasoline, gas
+water | eau, humid, flood, inondation, wet, mouille, rain, pluie
+battery | batterie, accu, battery flat, battery dead, batterie a plat, batterie morte, decharge
+light | lamp, voyant, warning, temoin, signal, indicator, symbol, allume, comes on, came on, lit
+brake | brakes, braking, frein, freins, freinage, freine, stopping
+pedal | pedale
+soft | spongy, mou, molle, sinks, s'enfonce, goes to floor, au plancher
+steering | volant, direction, steering wheel, wheel turns
+pull | pulls, pulling, drifts, tire, tire a gauche, tire a droite, deporte, part sur le cote
+tyre | tire, tyres, tires, pneu, pneus, pneumatique, rim, jante, wheel, roue
+clutch | embrayage, embraye, pedale d'embrayage
+slip | slips, slipping, patine, patiner, glisse, rpm rises
+gear | gears, gearbox, transmission, boite, boite de vitesse, vitesse, vitesses, shift, shifting, passage de vitesse
+automatic | auto, automatique, boite auto, bva
+ac | a/c, air con, aircon, air conditioning, clim, climatisation, clime, cooling cabin, froid clim, air conditionne
+cold | froid, morning, matin, cold start, a froid, first start
+hot | chaud, a chaud, warm, after driving, apres roulage
+uphill | climbing, climb, montee, cote, en cote, hill, hills, colline, load, loaded, charge, heavy load, surcharge
+turning | turn, turns, virage, braquage, tourner, en tournant, corner, cornering, manoeuvre, parking
+bumps | bump, pothole, potholes, nid de poule, nids de poule, rough road, piste, mauvaise route, dos d'ane, speed bump
+speed | highway, motorway, autoroute, km/h, fast, vite, grande vitesse, 80, 100, 120
+electrical | electric, electrique, electricite, wiring, cable, fil, fils, court-circuit, short
+fuse | fusible, fusibles
+headlight | headlights, phare, phares, bulb, ampoule, lights not working, lumiere
+window | windows, vitre, vitres, leve vitre, leve-vitre
+lock | locks, locking, central locking, verrouillage, serrure, condamnation
+horn | klaxon
+wiper | wipers, essuie-glace, essuie glace
+smell | smells, odour, odor, odeur, sent, puanteur, stink
+burning | burnt, burn, brule, brulee, brule odeur, cramé
+sweet | sucre, sucree
+egg | oeuf, oeufs, oeuf pourri, rotten egg, sulphur, soufre
+turbo | turbocompresseur, turbo whistle, sifflement turbo
+injector | injectors, injecteur, injecteurs, injection, buse
+filter | filtre, filtres
+glow | glow plug, glow plugs, bougie de prechauffage, bougies, prechauffage, prechauffe
+spark | spark plug, spark plugs, bougie, bougies d'allumage, allumage
+belt | courroie, courroies, fan belt, serpentine
+exhaust | echappement, pot, pot d'echappement, silencieux, muffler, tailpipe
+suspension | amortisseur, amortisseurs, shock, shocks, shock absorber, ressort, ressorts, spring, springs
+noise_front | front, avant, train avant, front wheel
+air | air brake, air pressure, pression d'air, compressed air
+hydraulic | hydraulique, hydraulics, verin, verins, cylinder, excavator, pelleteuse, chargeuse, bulldozer
+track | tracks, chenille, chenilles, undercarriage, train de roulement
+dpf | fap, filtre a particules, particulate filter
+adblue | ad blue, uree, def, urea
+abs | abs light, voyant abs, antiblocage
+airbag | srs, airbags, coussin gonflable
+4wd | 4x4, four wheel drive, 4 roues motrices, quatre roues, awd, transfer, crabotage, 4l, 4h
+check_engine | check engine, engine light, mil, voyant moteur, voyant orange, engine warning, service engine soon
+drift | drifts, drifting, drops, drop, dropping, creeps down, goes down by itself, descend, descend tout seul, s'affaisse, tombe
+charging | charge light, charging light, battery light, battery warning, voyant batterie, voyant de charge, alternateur, alternator, not charging, ne charge pas
+musty | musty smell, moldy, mouldy, mould, mold, bad smell, smells bad, smell bad, mauvaise odeur, moisi, odeur de moisi, stinks, damp smell
+ac | air conditioner, air conditionner, aircon, a c, climatiseur
+steam | vapour, vapor, vapeur, fumee blanche du capot
+bonnet | hood, capot, under the bonnet, sous le capot, engine bay
+loss | loses, losing, lose, lost, perd, perdre, perte, keeps losing
+heater | heating, chauffage, heat in cabin, cabin heat
+increase | louder, gets louder, increasing, increases, rises, rising, grows, augmente, plus fort, de plus en plus, worse, getting worse, empire

@@ -1,0 +1,17 @@
+[
+["fuel gauge always shows empty", ["gaugesender","clusterfault"]],
+["wipers stopped working in the rain", ["wipermotor"]],
+["Prius dashboard shows check hybrid system and won't go ready", ["hybrid12v","hvbattery"]],
+["starter keeps grinding after the engine has started", ["starterstuck"]],
+["diesel engine revs go up and down on their own at idle", ["governor","dieselair"]],
+["diesel dripping from the injection pump", ["pumpseal"]],
+["no reverse gear in my automatic", ["autonodrive"]],
+["MAN TGS gearbox shows N and won't select a gear", ["amtfault"]],
+["rats chewed the wires under the bonnet", ["rodentdamage","rodent"]],
+["windows fog up inside when it rains", ["fogging","seals"]],
+["camion qui chauffe dans les montées chargé", ["truckcooling","radiator","fan"]],
+["excavator cranks but won't start", ["machinenostart","dieselair","nofuel"]],
+["consomme beaucoup plus de gasoil qu'avant", ["fueleconomy","injectorwear"]],
+["the horn does not work", ["hornfault"]],
+["remote key not detected", ["keybattery","immobiliser"]]
+]

@@ -30,7 +30,8 @@ a{color:var(--blue)}
 header.top{position:sticky;top:0;z-index:20;background:var(--red);color:#fff;display:flex;align-items:center;gap:10px;padding:10px max(4vw,14px)}
 header.top .logo{font:700 22px "Barlow Condensed",Arial,sans-serif;letter-spacing:.3px}
 header.top .ver{font-size:13px;opacity:.9;background:rgba(255,255,255,.18);padding:2px 8px;border-radius:20px}
-header.top .brandchip{margin-left:auto;font-size:14px;background:#fff;color:#c8102e;border:0;border-radius:20px;padding:6px 12px;font-weight:700;min-height:36px}
+header.top .hsearch{margin-left:auto;background:rgba(255,255,255,.18);color:#fff;border:0;border-radius:20px;min-width:44px;min-height:40px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+header.top .brandchip{font-size:14px;background:#fff;color:#c8102e;border:0;border-radius:20px;padding:6px 12px;font-weight:700;min-height:36px}
 main{max-width:860px;margin:0 auto;padding:16px max(4vw,14px)}
 nav.tabs{position:fixed;bottom:0;left:0;right:0;z-index:20;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
 nav.tabs button{background:none;border:0;color:var(--muted);font:600 13px Barlow,Arial,sans-serif;padding:8px 2px 10px;min-height:58px;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer}
@@ -96,7 +97,7 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<header class="top"><span class="logo">MechMaster</span><span class="ver">v{{VERSION}}</span><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
+<header class="top"><span class="logo">MechMaster</span><span class="ver">v{{VERSION}}</span><button class="hsearch" id="hsearch" aria-label="Search: describe the situation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
 <main id="app"><p>Loading…</p></main>
 <nav class="tabs" id="tabs">
 <button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l9-4 9 4-9 4z"/><path d="M7 8v5c0 2 10 2 10 0V8"/></svg>Learn</button>
@@ -105,10 +106,11 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <button data-tab="driver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M3.5 10h17M12 14v7"/></svg>Driver</button>
 <button data-tab="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Progress</button>
 </nav>
-<script src="diagrams.js"></script>
-<script src="diagrams2.js"></script>
-<script src="diagrams3.js"></script>
-<script src="data.js"></script>
+<script src="diagrams.js?v={{VERSION}}"></script>
+<script src="diagrams2.js?v={{VERSION}}"></script>
+<script src="diagrams3.js?v={{VERSION}}"></script>
+<script src="data.js?v={{VERSION}}"></script>
+<script src="search.js?v={{VERSION}}"></script>
 <script>
 {
 const D = window.APPDATA;
@@ -174,6 +176,7 @@ document.addEventListener('click', e=>{
 });
 $('#tabs').addEventListener('click', e=>{ const b=e.target.closest('button[data-tab]'); if(b) go(b.dataset.tab); });
 $('#brandchip').addEventListener('click', ()=>{ TAB='brands'; stack=[]; render(); });
+$('#hsearch').addEventListener('click', ()=>openSearch());
 window.addEventListener('hashchange', ()=>{ const h=location.hash.slice(1); if(['learn','diag','brands','driver','progress'].includes(h) && h!==TAB) go(h); });
 
 // ---------- shared renderers
@@ -304,10 +307,41 @@ async function downloadAllPhotos(btn){
     n++; btn.textContent=`Downloading… ${n}/${ids.length}`; await new Promise(r=>setTimeout(r,700)); }
   btn.textContent = fail?`Done – ${fail} topics busy, tap again later`:'All photos downloaded'; btn.disabled=false; }
 
+
+// ---------- SEARCH ("describe the situation")
+let SE=null; const engine=()=> SE ||= MMSearch.build(D);
+let SQ={text:'', res:null};
+const EXAMPLES=['Black smoke and no power going uphill','La voiture ne démarre pas, juste un clic','Engine overheats in traffic','Grinding noise when braking','Clicking when turning','Voyant huile allumé','AC blows warm air','P0087','Hilux 1KD injector','Leaf spring broken'];
+function snippet(t, q){ const words=t.split(/\s+/); const qs=new Set(q); let best=0,bi=0; for(let i=0;i<words.length;i++){ let sc=0; for(let k=i;k<Math.min(words.length,i+25);k++){ const w=engine().canon(words[k])[0]; if(w&&qs.has(w)) sc++; } if(sc>best){best=sc;bi=i;} } return (bi>0?'… ':'')+words.slice(bi,bi+30).join(' ')+(bi+30<words.length?' …':''); }
+function brandModelPicker(){ const b=brandById(S.brand); return `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))"><label class="small"><b>Brand</b><select data-pick="brand">${D.brands.map(x=>`<option value="${x.id}" ${x.id===S.brand?'selected':''}>${esc(x.name)}</option>`).join('')}</select></label><label class="small"><b>Model</b><select data-pick="model"><option value="">Any ${esc(b.name)} model</option>${b.models.map((m,i)=>`<option value="${i}" ${DX.model===String(i)?'selected':''}>${esc(m.name)} (${esc(m.years)})</option>`).join('')}</select></label></div>`; }
+function bindPicker(){ document.querySelectorAll('[data-pick]').forEach(el=>el.addEventListener('change',()=>{ if(el.dataset.pick==='brand'){ S.brand=el.value; DX.model=''; save(); } else DX.model=el.value; if(SQ.text) SQ.res=engine().search(SQ.text,{brand:S.brand}); render(); })); }
+function searchView(){
+  const r=SQ.res; const b=brandById(S.brand); const model=DX.model!==''?b.models[+DX.model]:null;
+  let h=`${stack.length>1?backBtn():''}<h1>Describe the situation</h1><p>Write what you see, hear, smell or feel, and when it happens – in English or French. You get the likely causes, the lessons that explain them, models with this known issue, and fault codes.</p>
+  <div class="card"><label for="sq" class="small"><b>Your description</b></label><textarea id="sq" style="min-height:90px" placeholder="e.g. My Hilux gives black smoke and loses power uphill since I bought fuel at a roadside seller">${esc(SQ.text)}</textarea>
+   <div class="row" style="margin-top:10px"><button class="btn" data-act="dosearch">Search</button>${SQ.text?'<button class="btn sec" data-act="clearsearch">Clear</button>':''}</div>
+   <div style="margin-top:12px">${brandModelPicker()}</div>
+   ${!r?`<p class="small muted" style="margin:12px 0 6px">Examples:</p><div class="chips">${EXAMPLES.map(e=>`<button class="chip" data-act="example" data-v="${esc(e)}">${esc(e)}</button>`).join('')}</div>`:''}</div>`;
+  if(r===null && SQ.text) h+=`<div class="card flat"><p>Please describe a bit more (at least one symptom, part or situation).</p></div>`;
+  if(r){
+    if(r.syms.length||r.conds.length) h+=`<div class="card flat"><b>Understood as</b><div class="chips" style="margin-top:8px">${r.syms.map(s=>`<span class="chip on">${esc(SYM[s.id].t)}</span>`).join('')}${r.conds.map(c=>`<span class="chip cat on">${esc((CONDS.find(x=>x[0]===c)||[c,c])[1])}</span>`).join('')}</div><div class="row" style="margin-top:10px"><button class="btn sec small" data-act="todiagprefill">Refine in Diagnose ›</button></div></div>`;
+    if(r.codes.length) h+=`<h2>Fault code</h2>`+r.codes.map(x=>`<div class="card"><b>${esc(x.c)}</b> – ${esc(x.d)}<br><span class="small">Typical causes: ${esc(x.x)}</span></div>`).join('');
+    if(r.causes.length){ h+=`<h2>Most likely causes</h2>`;
+      if(model) h+=`<div class="card flat small"><b>${esc(b.name)} ${esc(model.name)}</b> – known issues: ${esc(model.issues.join('; '))}.</div>`;
+      h+=r.causes.slice(0,5).map((x,i)=>{ const c=x.c, u=URG[c.u], note=c.b[S.brand]; return `<div class="res u${c.u}"><h3>${i+1}. ${esc(c.n)}</h3><div class="row"><div class="meter" style="flex:1;min-width:120px"><i style="width:${x.pct}%"></i></div><span class="small"><b>${x.pct} %</b> relative match</span></div><p class="row" style="margin:8px 0"><span class="badge ${u[0]}">${esc(u[1])}</span><span class="badge">${esc(c.who==='DIY'?'Driver can check':c.who==='Mechanic'?'Mechanic job':'Specialist / special tools')}</span></p>${note?`<p class="small"><b>${esc(b.name)}:</b> ${esc(note)}</p>`:''}<details ${i===0?'open':''}><summary>How to confirm</summary><ol>${c.t.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></details><details ${i===0?'open':''}><summary>How to fix</summary><ul>${c.f.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>${LESSON[c.l]?`<button class="btn sec small" data-act="lesson" data-v="${c.l}">Learn: ${esc(LESSON[c.l].title)}</button>`:''}${extLinks(c.n.replace(/\(.*?\)/g,'')+' '+b.name+(model?' '+model.name:''))}</div>`; }).join(''); }
+    if(r.sections.length) h+=`<h2>Lessons that explain it</h2>`+r.sections.slice(0,6).map(x=>{ const sec=D.sections.find(z=>z.id===x.d.ref); const L=LESSON[sec.l]; return `<button class="item" data-act="opensec" data-v="${esc(sec.id)}"><span class="grow"><span class="t">${esc(sec.h)}</span><br><span class="s">${esc(L.id)} · ${esc(L.title)}</span><br><span class="s">${esc(snippet(sec.t,r.q))}</span></span></button>`; }).join('');
+    if(r.models.length) h+=`<h2>Vehicles where this is a known topic</h2>`+r.models.slice(0,5).map(x=>{ const [bid,i]=x.d.ref.split(':'); const bb=brandById(bid), m=bb.models[+i]; return `<div class="card"><b>${esc(bb.name)} ${esc(m.name)}</b> <span class="small muted">${esc(m.code)} · ${esc(m.years)}</span><p class="small" style="margin:.4em 0 0">Engines: ${esc(m.engines.join(', '))}<br>Known issues: ${esc(m.issues.join('; '))}</p></div>`; }).join('');
+    if(!r.causes.length && !r.sections.length && !r.models.length) h+=`<div class="card flat"><p>No match yet. Try other words, e.g. what you hear (noise), see (smoke, leak, warning light), feel (vibration) and when it happens.</p></div>`;
+  }
+  after=()=>{ const t=$('#sq'); t.addEventListener('keydown',e=>{ if(e.key==='Enter'&&!e.shiftKey){ e.preventDefault(); ACT.dosearch(); } }); bindPicker(); };
+  return h;
+}
+function openSearch(){ if(stack.length && stack[stack.length-1]===searchView) return; push(searchView); setTimeout(()=>$('#sq')?.focus(),50); }
+
 // ---------- LEARN tab
 function vLearn(){
   const nx=nextLesson(); const dq=due().length; const lessonsTotal=D.levels.reduce((a,l)=>a+l.lessons.length,0); const passed=D.levels.reduce((a,l)=>a+levelLessonsPassed(l),0);
-  let h=`<div class="hero"><div><h1>Mechanic training: from zero to Meister</h1><p>${passed} of ${lessonsTotal} lessons mastered · ${D.levels.filter(l=>examPassed(l.id)).length} of 6 levels graduated${S.streak.n?` · ${S.streak.n}-day streak`:''}</p></div>
+  let h=`<button class="item" data-act="opensearch" style="border:2px solid var(--red)"><span class="grow"><span class="t">🔍 Describe a problem or search all lessons</span><br><span class="s">English or French · causes, lessons, models, fault codes</span></span></button><div class="hero"><div><h1>Mechanic training: from zero to Meister</h1><p>${passed} of ${lessonsTotal} lessons mastered · ${D.levels.filter(l=>examPassed(l.id)).length} of 6 levels graduated${S.streak.n?` · ${S.streak.n}-day streak`:''}</p></div>
    <div>${nx?`<button class="btn" data-act="${nx.exam?'levelexam':'lesson'}" data-v="${nx.exam?nx.lv.id:nx.l.id}">${nx.exam?'Take '+esc(nx.lv.name.split('–')[0].trim())+' exam':'Continue: '+esc(nx.l.id)}</button>`:`<button class="btn" data-act="meister">Meister exam</button>`}</div></div>`;
   h+=`<div class="card row"><div class="grow" style="flex:1"><b>Review queue</b><br><span class="small muted">${dq} question${dq===1?'':'s'} due for spaced repetition</span></div><button class="btn blue" data-act="review" ${dq?'':'disabled'}>Review now</button></div>`;
   h+=`<div class="card row"><div style="flex:1"><b>Photo drill</b><br><span class="small muted">Identify real parts and vehicles from photos (${drillPool().length} photos available offline)</span></div><button class="btn blue" data-act="drill">Start drill</button></div>`;
@@ -351,12 +385,12 @@ function rank(){ const sel=[...DX.sel]; if(!sel.length) return [];
   res.sort((a,b)=>b.score-a.score); const top=res[0]?.score||1; res.forEach(r=>r.pct=Math.max(5,Math.round(r.score/top*100))); return res.slice(0,8); }
 const URG=[['ok','Usually safe to drive carefully – plan repair'],['warn','Repair soon – drive gently'],['stop','Stop / do not drive until checked']];
 function vDiag(){
-  const b=brandById(S.brand); const sugg=DX.text?matchText(DX.text).filter(id=>!DX.sel.has(id)):[];
+  const b=brandById(S.brand); const er=DX.text?engine().search(DX.text,{brand:S.brand}):null; const sugg=er?er.syms.map(x=>x.id).filter(id=>!DX.sel.has(id)):[];
   let h=`<h1>Diagnose a problem</h1><p>Describe or pick what you <b>observe</b> (noises, smells, lights, behaviour). The app ranks the most likely root causes, shows how to confirm each one and how to fix it.</p>
   <div class="card"><label for="dtext"><b>Describe the problem in your own words</b> <span class="muted small">(English or French)</span></label>
    <input id="dtext" type="search" value="${esc(DX.text)}" placeholder="e.g. black smoke and no power uphill / voyant huile allumé">
-   ${sugg.length?`<p class="small muted" style="margin:10px 0 6px">Tap the symptoms that match:</p><div class="chips">${sugg.map(id=>`<button class="chip" data-act="sym" data-v="${id}">+ ${esc(SYM[id].t)}</button>`).join('')}</div>`:''}
-   <div class="row" style="margin-top:12px"><label for="dmodel" class="small"><b>Vehicle</b> (${esc(b.name)})</label><select id="dmodel"><option value="">Any ${esc(b.name)} model</option>${b.models.map((m,i)=>`<option value="${i}" ${DX.model===String(i)?'selected':''}>${esc(m.name)} (${esc(m.years)})</option>`).join('')}</select></div></div>`;
+   ${sugg.length?`<p class="small muted" style="margin:10px 0 6px">Recognised symptoms – tap to add, or add all:</p><div class="chips">${sugg.map(id=>`<button class="chip" data-act="sym" data-v="${id}">+ ${esc(SYM[id].t)}</button>`).join('')}</div><div class="row" style="margin-top:8px"><button class="btn small" data-act="addall" data-v="${esc(sugg.join(','))}">Add all${er.conds.length?' + conditions':''}</button></div>`:''}
+   <div style="margin-top:12px">${brandModelPicker()}</div></div>`;
   if(DX.sel.size) h+=`<div class="card flat"><b>Selected symptoms</b><div class="chips" style="margin-top:8px">${[...DX.sel].map(id=>`<button class="chip on" data-act="sym" data-v="${id}">✕ ${esc(SYM[id].t)}</button>`).join('')}</div></div>`;
   h+=`<h3>Pick by system</h3><div class="chips">${D.diag.cats.map(c=>`<button class="chip cat ${DX.cat===c.id?'on':''}" data-act="dcat" data-v="${c.id}">${esc(c.name)}</button>`).join('')}</div>`;
   if(DX.cat) h+=`<div class="card"><div class="chips">${D.diag.syms.filter(s=>s.cat===DX.cat).map(s=>`<button class="chip ${DX.sel.has(s.id)?'on':''}" data-act="sym" data-v="${s.id}">${esc(s.t)}</button>`).join('')}</div></div>`;
@@ -378,7 +412,7 @@ function vDiag(){
   } else h+=`<div class="card flat"><p class="muted" style="margin:0">Select at least one symptom to see likely causes.</p></div>`;
   h+=`<h2>Fault code lookup (OBD-II)</h2><div class="card"><label for="obd" class="small"><b>Enter a code</b> (e.g. P0301, P0087, U0100)</label><input id="obd" type="search" placeholder="P0…" autocomplete="off"><div id="obdres"></div><p class="small muted">${D.obd.length} common generic and brand codes. A code tells you what the computer detected, not which part failed – test before replacing.</p></div>`;
   after=()=>{ const t=$('#dtext'); t.addEventListener('input',()=>{ DX.text=t.value; clearTimeout(t._d); t._d=setTimeout(()=>{ const pos=t.selectionStart; render(); const n=$('#dtext'); n.focus(); try{n.setSelectionRange(pos,pos);}catch(e){} },450); });
-    $('#dmodel').addEventListener('change',e=>{ DX.model=e.target.value; render(); });
+    bindPicker();
     const o=$('#obd'); o.addEventListener('input',()=>{ const v=o.value.trim().toUpperCase(); const m=v.length<2?[]:D.obd.filter(x=>x.c.startsWith(v)||x.d.toUpperCase().includes(v)).slice(0,12);
       $('#obdres').innerHTML=m.map(x=>`<div class="card flat" style="margin:8px 0"><b>${esc(x.c)}</b> – ${esc(x.d)}<br><span class="small muted">Typical causes: ${esc(x.x)}</span></div>`).join('') || (v.length>=2?'<p class="small muted">No match in the offline list. The first letter shows the system (P powertrain, C chassis, B body, U network); a second digit 1 means manufacturer-specific.</p>':''); }); };
   return h;
@@ -450,6 +484,13 @@ const ACT = {
   dsave:()=>{ const b=brandById(S.brand); const r=rank(); S.cases.push({date:today(),brand:b.name,model:DX.model!==''?b.models[+DX.model].name:'',syms:[...DX.sel].map(id=>SYM[id].t),top:r.slice(0,3).map(x=>x.c.n)}); S.cases=S.cases.slice(-50); save(); toast('Case saved in Progress'); },
   logprac:v=>{ const note=$('#pn').value.trim(), by=$('#pb').value.trim(); if(!note) return toast('Describe what you did first'); S.prac[v]={date:today(),note,by}; save(); toast('Practical task logged'); render(); },
   cert:v=>push(certView(v)),
+  opensearch:()=>openSearch(),
+  dosearch:()=>{ const t=$('#sq'); SQ.text=t?t.value.trim():SQ.text; SQ.res=SQ.text?engine().search(SQ.text,{brand:S.brand}):null; render(); setTimeout(()=>document.querySelector('.card.flat, h2')?.scrollIntoView({behavior:'smooth',block:'start'}),50); },
+  example:v=>{ SQ.text=v; SQ.res=engine().search(v,{brand:S.brand}); render(); },
+  clearsearch:()=>{ SQ={text:'',res:null}; render(); },
+  todiagprefill:()=>{ const r=SQ.res; DX.sel=new Set(r.syms.map(x=>x.id)); DX.cond=new Set(r.conds.filter(c=>CONDS.some(x=>x[0]===c))); DX.text=''; go('diag'); },
+  addall:v=>{ v.split(',').forEach(id=>DX.sel.add(id)); const er=engine().search(DX.text,{brand:S.brand}); (er?.conds||[]).filter(c=>CONDS.some(x=>x[0]===c)).forEach(c=>DX.cond.add(c)); DX.text=''; render(); },
+  opensec:v=>{ const sec=D.sections.find(z=>z.id===v); const k=+v.split('~')[1]; push(lessonView(sec.l)); if(k>0) setTimeout(()=>{ const hs=document.querySelectorAll('article.lesson h3'); hs[k-1]?.scrollIntoView({behavior:'smooth',block:'start'}); },80); },
   phhide:(v,t)=>{ PM.hide[v]=1; psave(); t.closest('figure').remove(); toast('Photo hidden'); },
   mydel:async v=>{ await delMyPhoto(v); const id=stack.length?null:null; document.querySelector(`[data-act="mydel"][data-v="${v}"]`)?.closest('figure')?.remove(); toast('Deleted'); },
   dlphotos:(v,t)=>downloadAllPhotos(t),
@@ -468,7 +509,7 @@ const ACT = {
 // start
 const h0=location.hash.slice(1); if(['learn','diag','brands','driver','progress'].includes(h0)) TAB=h0;
 render();
-if('serviceWorker' in navigator && location.protocol==='https:' ){ try{ navigator.serviceWorker.register('sw.js').catch(()=>{}); }catch(e){} }
+if('serviceWorker' in navigator && location.protocol==='https:' ){ try{ let had=!!navigator.serviceWorker.controller; navigator.serviceWorker.register('sw.js?v='+D.v).then(r=>{ try{ r.update(); }catch(e){} }).catch(()=>{}); navigator.serviceWorker.addEventListener('controllerchange',()=>{ if(had){ had=false; location.reload(); } }); }catch(e){} }
 }
 </script>
 </body>

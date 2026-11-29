@@ -37,6 +37,9 @@ S en-vibration-idle | Strong vibration at idle (felt in cabin) | vibration idle,
 S en-blowby | Smoke/pressure from oil filler cap or dipstick | blow-by, pression carter, fumée bouchon huile
 S en-whistle | Whistling/siren noise increasing with boost (turbo) | whistle, sifflement, turbo noise
 S en-hiss | Hissing sound from engine bay | hiss, sifflement, vacuum leak
+S en-fuelhigh2 | Fuel consumption suddenly much higher than before | consomme beaucoup, fuel economy bad, uses more fuel, consumption increased, mileage dropped
+S en-runon | Petrol engine keeps running / dieseling after switch-off | run on, dieseling, continues after key off
+S en-hunting | Diesel engine rpm surges up and down by itself | surging, hunting, rpm goes up and down, regime instable, moteur pompe
 
 CAT smoke | Exhaust smoke & smells | Fumée
 S sm-black | Black smoke from exhaust | black smoke, fumée noire
@@ -56,12 +59,12 @@ S co-overheat-load | Overheats uphill or under load | overheat uphill, surchauff
 S co-coolantloss | Coolant level keeps dropping | coolant loss, perte liquide refroidissement
 S co-coolant-leak | Visible coolant leak (green/pink/orange) | coolant leak, fuite liquide, pink leak
 S co-bubbles | Bubbles in expansion tank / pressure in hoses | bubbles coolant, bulles vase expansion
-S co-cold | Engine stays cold / gauge low / weak heater | engine cold, reste froid, thermostat
+S co-cold | Engine stays cold / gauge low / weak heater | engine cold, reste froid, thermostat, heater cold, heater blows cold, no heat, chauffage froid, pas de chauffage, never warms up, temperature stays low
 S co-oil-in-coolant | Oil film in coolant | oil in coolant, huile dans liquide
 S co-steam | Steam from engine bay | steam, vapeur
 
 CAT lube | Lubrication & oil | Lubrification
-S lu-oillight | Oil pressure warning light on | oil light, voyant huile, pression huile
+S lu-oillight | Oil pressure warning light on | oil light, voyant huile, pression huile, oil light flickers, oil light flashing, oil can light, voyant huile clignote
 S lu-milky | Milky / mayonnaise oil on dipstick or cap | milky oil, huile laiteuse, mayonnaise
 S lu-leak | Oil leak under engine | oil leak, fuite d'huile
 S lu-fuel-in-oil | Oil level rising / oil smells of fuel | oil level rising, niveau huile monte, fuel in oil
@@ -75,6 +78,8 @@ S fu-ranout | Ran out of fuel and now won't start (diesel) | ran out of diesel, 
 S fu-wrongfuel | Wrong fuel was filled | wrong fuel, mauvais carburant, petrol in diesel, essence dans diesel
 S fu-dpf-light | DPF warning light | dpf, filtre à particules, FAP
 S fu-adblue | AdBlue warning / power reduced | adblue, DEF, urée
+S fu-pump-leak | Diesel leaking from injection pump | pump leak, fuite pompe injection, gasoil coule pompe
+S fu-hp-noise | Loud ticking/whine from fuel pump area | fuel pump noise, pompe bruyante, whine from tank
 
 CAT elec | Electrical: battery, charging, lights | Électricité
 S el-batlight | Battery/charging warning light on | battery light, voyant batterie, alternator
@@ -86,6 +91,12 @@ S el-dead-item | One electrical item not working (radio, window, wipers) | not w
 S el-fastflash | Indicator flashes fast | fast flash, clignotant rapide
 S el-whine | Whine in radio/speakers rising with rpm | radio whine, sifflement radio
 S el-burnsmell | Electrical burning smell | burning plastic smell, odeur électrique, brûlé
+S el-gauge | Fuel gauge wrong or not moving | fuel gauge, jauge carburant, jauge essence, gauge stuck, fuel level wrong
+S el-speedo | Speedometer / odometer not working | speedometer, compteur de vitesse, odometer, speedo dead, kilometrage
+S el-wiper | Wipers not working or slow | wiper, essuie glace, wipers stopped, essuie-glaces
+S el-horn | Horn not working | horn, klaxon, avertisseur
+S el-cluster | Instrument cluster dead or lights flicker on the dash | dashboard dead, cluster, tableau de bord eteint, compteur eteint, dash lights flicker
+S el-starter-runs | Starter keeps running after engine starts | starter stays engaged, demarreur reste enclenche, grinding after start
 
 CAT warn | Warning lights & electronics | Voyants & électronique
 S wa-mil | Check-engine light on (steady) | check engine, voyant moteur, MIL
@@ -96,6 +107,8 @@ S wa-glow-flash | Glow plug light flashing while driving (diesel) | glow light f
 S wa-4wd-flash | 4WD indicator flashing | 4wd light flashing, voyant 4x4 clignote
 S wa-eps | Power steering warning light | EPS light, direction assistée voyant
 S wa-many | Several warning lights at once / no communication | many warning lights, plusieurs voyants, can bus
+S wa-ready | Hybrid will not go to READY or hybrid warning shown | hybrid warning, ready light, hybride, check hybrid system, prius not starting
+S wa-immo-key | Remote key not detected / smart key light | key not detected, cle non detectee, smart key, remote battery
 
 CAT clutch | Clutch & manual gearbox | Embrayage & boîte manuelle
 S cl-slip | Clutch slips (rpm rises, speed doesn't) | clutch slip, embrayage patine
@@ -115,6 +128,8 @@ S au-noshift | Stuck in one gear / limp mode | no shift, bloquée en 3ème, limp
 S au-shudder | Shudder at light acceleration 50–80 km/h | shudder, tremblement, torque converter
 S au-cvt-whine | CVT whine or judder | cvt whine, cvt bruit
 S au-leak | Red fluid leak under middle of vehicle | atf leak, fuite rouge
+S au-noreverse | No reverse or no drive in automatic | no reverse, pas de marche arriere, no drive, n'avance pas en D
+S au-amt | Automated gearbox (TipMatic/PowerShift/AMT) shift fault, neutral display or will not engage | tipmatic fault, powershift fault, amt, gearbox neutral, boite robotisee, gear not engaged truck
 
 CAT drive | Driveline, axles & 4WD | Transmission & 4x4
 S dr-click-turn | Clicking when turning under power | click turning, claquement en virage, cardan
@@ -134,10 +149,11 @@ S br-pulse | Pedal pulsates / steering shakes when braking | pulsation, vibratio
 S br-spongy | Soft/spongy brake pedal | spongy, pédale molle
 S br-sink | Pedal slowly sinks to floor | pedal sinks, pédale s'enfonce
 S br-hard | Very hard pedal, little braking | hard pedal, pédale dure
-S br-drag | Brakes drag / one wheel hot | brake drag, frein frotte, roue chaude
+S br-drag | Brakes drag / one wheel hot | brake drag, frein frotte, roue chaude, one wheel hot, wheel very hot, hot wheel, burning smell from wheel, jante chaude
 S br-fade | Brakes weaken on long descents | brake fade, freins faiblissent
 S br-fluidlow | Brake fluid level low | brake fluid low, liquide de frein bas
 S br-handbrake | Handbrake weak | handbrake weak, frein à main
+S br-noise-rear | Rear brakes squeak and handbrake travel long | rear brake noise, drum noise, tambour bruit
 
 CAT susp | Suspension | Suspension
 S su-clunk | Clunk over bumps | clunk bumps, cognement suspension
@@ -155,6 +171,7 @@ S stg-wobble | Violent wobble after a bump (solid axle 4×4) | death wobble, shi
 S stg-heavy | Heavy steering | heavy steering, direction dure
 S stg-whine | Whine when turning the steering | power steering whine, pompe direction
 S stg-offcentre | Steering wheel not straight | wheel off centre, volant de travers
+S stg-noise-straight | Knock in steering when driving straight on rough roads | steering knock, cognement direction, play steering column
 
 CAT tyre | Tyres & wheels | Pneus & roues
 S ty-shoulder | Tyre worn on both shoulders | shoulder wear, usure bords
@@ -163,7 +180,7 @@ S ty-onesided | Tyre worn on one edge | one side wear, usure un côté
 S ty-feather | Feathered (saw-tooth) wear | feathered, dents de scie
 S ty-cupped | Cupped/scalloped patches | cupping, usure en plaques
 S ty-bulge | Bulge on tyre sidewall | bulge, hernie pneu
-S ty-lowpressure | Tyre loses pressure slowly | slow puncture, perd de l'air
+S ty-lowpressure | Tyre loses pressure slowly | slow puncture, perd de l'air, tyre losing air, flat tyre, crevaison, pneu creve, pneu a plat, keeps going flat
 S ty-vib | Vibration at 80–110 km/h | vibration high speed, vibration autoroute
 
 CAT hvac | Air conditioning & heating | Climatisation
@@ -174,6 +191,7 @@ S ac-smell | Musty smell from vents | musty smell, odeur moisi clim
 S ac-noise | Noise when A/C switched on | ac noise, bruit compresseur
 S ac-water-floor | Water on passenger floor | water floor, eau sur le tapis
 S ac-intermittent | A/C cold then warm, cycling | ac intermittent, clim coupe
+S ac-fog | Windows fog up inside | buee, windows fog, misting, fogging
 
 CAT body | Body (carrosserie), glass & interior | Carrosserie
 S bo-water-in | Water leaks into cabin when raining or washing | water leak cabin, infiltration eau
@@ -185,6 +203,9 @@ S bo-lock | Central locking not working on one door | central locking, verrouill
 S bo-window | Electric window slow or not working | window slow, lève-vitre
 S bo-gaps | Uneven panel gaps / paint differences | panel gaps, écarts carrosserie, accident
 S bo-crack | Cracks in chassis frame / body (pickup or truck) | frame crack, châssis fissuré
+S bo-paint | Paint fading, peeling or bubbling | paint peeling, peinture qui pele, vernis, decoloration, faded paint
+S bo-glass | Windscreen cracked or leaking | windscreen crack, pare-brise fissure, pare brise, glass crack
+S bo-rodent | Chewed wires, nests or droppings in engine bay | rat, rats, souris, rongeurs, mice, chewed wires, nest
 
 CAT truck | Trucks & air brakes | Camions & freins pneumatiques
 S tr-airslow | Air pressure builds slowly | air slow build, pression air lente
@@ -193,6 +214,7 @@ S tr-water-tanks | Water/oil in air tanks | water air tank, eau réservoir air
 S tr-springbrake | Spring brakes will not release | spring brake won't release, frein de parc bloqué
 S tr-weakbrake | Truck brakes weak / long stopping | truck weak brakes, freinage camion faible
 S tr-retarder | Exhaust brake/retarder not working | exhaust brake, frein moteur, ralentisseur
+S tr-overheat-climb | Truck overheats on long climbs | truck overheating hill, camion chauffe en cote, overheating loaded truck
 
 CAT hyd | Machine hydraulics (Caterpillar etc.) | Hydraulique engins
 S hy-slow | All hydraulic functions slow | hydraulics slow, hydraulique lente
@@ -202,6 +224,7 @@ S hy-hot | Hydraulic oil overheats | hydraulic overheat, huile hydraulique chaud
 S hy-noise | Pump whine/cavitation noise | pump noise, pompe hydraulique bruit
 S hy-jerky | Jerky movements / foam in oil | jerky, saccades, mousse
 S hy-track | Track comes off / excessive track wear | track off, chenille déjante
+S hy-start-machine | Machine engine cranks but won't start | excavator no start, engin ne demarre pas, loader not starting
 
 # ================= CAUSES =================
 
@@ -861,3 +884,106 @@ C fuelcut | Diesel fuel cut (stop) solenoid stuck open, or engine runaway on oil
  test Check voltage at the stop solenoid with key off (should be 0 V); listen for the solenoid click at key on/off.
  test If rpm rises by itself with blue smoke, suspect runaway on engine oil (turbo seal, overfilled sump) – emergency.
  fix Stall a manual vehicle: high gear, brakes on, release clutch; or block the air intake with a flat board (never a hand) – then repair solenoid/wiring or turbo/oil cause.
+
+C gaugesender | Fuel level sender (float) or gauge fault | 2 | 0 | Mechanic | L2-06
+ sym el-gauge 3
+ test Measure sender resistance at empty/full against spec; check connector at tank and ground.
+ fix Replace sender unit or repair wiring; check instrument cluster.
+C speedsensor | Vehicle speed sensor or cluster fault | 2 | 0 | Mechanic | L3-05
+ sym el-speedo 3, au-harsh 1
+ test Read VSS / ABS wheel-speed data; check sensor wiring; on older vehicles inspect the speedometer cable.
+ fix Replace sensor, cable or repair cluster.
+C wipermotor | Wiper motor, relay, switch or seized linkage | 2 | 1 | Mechanic | L2-08
+ sym el-wiper 3
+ test Check fuse and relay, voltage at motor in each speed; free the linkage pivots.
+ fix Replace motor/switch, lubricate or replace linkage.
+C hornfault | Horn, horn relay or clock spring fault | 2 | 1 | Mechanic | L4-07
+ sym el-horn 3, wa-srs 1
+ test Apply 12 V directly to the horn; test relay; check clock spring if steering-wheel buttons also fail.
+ fix Replace horn, relay or clock spring.
+C clusterfault | Instrument cluster power/ground or cluster failure | 1 | 1 | Specialist | L4-02
+ sym el-cluster 3, el-speedo 1, el-gauge 1, wa-many 1
+ test Check cluster fuses, power and ground pins; CAN communication.
+ fix Repair supply/ground, repair or replace cluster (odometer must be coded legally).
+C starterstuck | Starter solenoid stuck or ignition switch fault | 1 | 2 | Mechanic | L2-07
+ sym el-starter-runs 3, st-grind 1
+ test Starter continues after key released: disconnect battery immediately; check relay and ignition switch.
+ fix Replace starter/solenoid, relay or ignition switch; inspect ring gear.
+C fueleconomy | Combined causes of high consumption (tyres, air filter, injectors, sensors, brakes dragging, driving style) | 3 | 0 | Mechanic | D-07
+ sym en-fuelhigh2 3, en-fuelhigh 2
+ test Check tyre pressures, air filter, dragging brakes (wheel temperature), fuel leaks, fault codes, O2/MAF data, injector corrections.
+ test Compare consumption over a fixed route with known load.
+ fix Correct the faults found; on diesels check injectors and turbo/EGR; drive smoothly.
+C dieseling | Carbon deposits / overheating / idle control causing run-on | 1 | 0 | Mechanic | L1-06
+ sym en-runon 3, en-ping 1
+ test Check coolant temperature, idle speed, octane, carbon (endoscope).
+ fix Decarbonise, correct idle and cooling; use correct fuel.
+C governor | Injection pump governor/air in fuel causing hunting | 2 | 1 | Mechanic | L3-07
+ sym en-hunting 3, fu-airbubbles 2, en-idle-unstable 2
+ test Check for air in fuel first (clear hose); check idle and governor linkage; read codes on electronic pumps.
+ fix Fix air leak, adjust or overhaul governor, replace electronic pump actuator.
+C pumpseal | Injection pump seal leak (shaft, distributor head, cover) | 2 | 1 | Specialist | L3-07
+ sym fu-pump-leak 3, st-hardcold 1, fu-airbubbles 1
+ test Clean pump, run engine, locate leak (shaft seal, head, cover O-rings).
+ fix Fit seal kit or recondition pump at a diesel specialist; check fuel quality.
+C fuelpumpnoise | Failing electric fuel pump or blocked strainer | 2 | 1 | Mechanic | L3-05
+ sym fu-hp-noise 3, fu-run-out 2, en-lowpower 1
+ test Measure fuel pressure and volume; listen at tank; check current draw.
+ fix Replace pump and in-tank strainer; clean tank.
+C autonodrive | Automatic gearbox: low fluid, failed pump/clutch, broken linkage or range sensor | 2 | 2 | Specialist | L3-02
+ sym au-noreverse 3, au-slip 1
+ test Check ATF level/condition; check selector linkage/range switch; read TCM codes; line pressure test.
+ fix Correct fluid/linkage; repair valve body or overhaul gearbox.
+C amtfault | Automated manual gearbox (TipMatic/PowerShift/AMT) fault: air supply, actuator, clutch teach-in | 2 | 1 | Specialist | MAN-02
+ sym au-amt 3, tr-airslow 1, tr-water-tanks 1
+ test Check air pressure and water in tanks; read gearbox codes; check clutch wear value; perform teach-in.
+ fix Dry the air system (dryer cartridge), replace actuator valves, calibrate clutch.
+ note man: TipMatic faults follow water in the air system very often.
+ note mercedes: Telligent/PowerShift: check air quality and clutch calibration.
+C rearbrakes | Rear drum shoes worn / self-adjuster seized | 2 | 1 | Mechanic | L2-01
+ sym br-noise-rear 3, br-handbrake 2, br-pull 1
+ test Remove drums; measure linings and drum diameter; free adjusters.
+ fix Replace shoes/drums, service adjusters and cables.
+C steercoupling | Worn steering intermediate shaft / column coupling or box mounting loose | 2 | 1 | Mechanic | L2-04
+ sym stg-noise-straight 3, stg-wander 1
+ test Watch the steering shaft while a helper rocks the wheel; check box mounting bolts.
+ fix Replace intermediate shaft/coupling, tighten box mountings.
+ note toyota: RAV4/Corolla intermediate shaft clunk is a known TSB item.
+C paintfail | UV-damaged clearcoat or poor previous repaint | 2 | 0 | Specialist | L4-06
+ sym bo-paint 3
+ test Check paint thickness and clearcoat condition; look for repair edges.
+ fix Polish if shallow; otherwise sand and repaint panel (basecoat + clearcoat).
+C glassdamage | Stone chip crack or failed windscreen bond | 2 | 1 | Specialist | L4-05
+ sym bo-glass 3, bo-water-in 1
+ test Inspect crack length and position (driver's view); water test the bond.
+ fix Repair small chips by resin injection; replace windscreen with correct primer and curing time.
+C rodentdamage | Rodents chewing wiring and nesting | 2 | 1 | Mechanic | L2-08
+ sym bo-rodent 3, el-dead-item 1, wa-many 1
+ test Inspect harnesses, intake and cabin filter for nests and chewing.
+ fix Repair wiring properly, clean, fit deterrents; park away from food sources.
+C hybrid12v | Weak 12 V auxiliary battery (hybrid) | 3 | 1 | Mechanic | L4-10
+ sym wa-ready 3, el-dim 1
+ test Measure 12 V auxiliary battery voltage and load test.
+ fix Charge/replace 12 V battery (correct AGM type).
+C hvbattery | Hybrid high-voltage battery degradation / cooling fan blocked | 2 | 1 | Specialist | L4-10
+ sym wa-ready 2, en-fuelhigh2 1
+ test Read block voltages and HV codes with a scan tool; inspect battery cooling fan filter.
+ fix Clean fan filter; recondition or replace HV battery (trained technicians only).
+C keybattery | Weak key fob battery or unprogrammed key | 3 | 0 | DIY | L4-07
+ sym wa-immo-key 3, st-security 1
+ test Try the spare key; replace the key's coin battery.
+ fix Replace battery or program key with brand procedure.
+C fogging | Cabin humidity: blocked drains, recirculation stuck, wet carpets, heater core leak | 2 | 0 | DIY | L4-04
+ sym ac-fog 3, sm-sweet-cabin 1, bo-water-in 1
+ test Use A/C with fresh-air mode; check for wet carpets and blocked drains; sweet smell = heater core.
+ fix Dry the cabin, clear drains, replace cabin filter, repair leaks.
+C truckcooling | Truck cooling package blocked / fan clutch / overload on climbs | 3 | 2 | Mechanic | L4-08
+ sym tr-overheat-climb 3, co-overheat-load 2
+ test Inspect radiator/intercooler/condenser stack for dust and insects; check fan engagement and coolant level.
+ fix Clean cores from the engine side; repair fan clutch; use lower gear and retarder; respect load limits.
+ note man: TGS/TGA dusty-road clogging is the main cause.
+ note mercedes: Actros/Axor: check fan and core stack.
+C machinenostart | Machine no-start: fuel/air, safety interlocks, batteries (24 V), ECM codes | 2 | 1 | Mechanic | CAT-01
+ sym hy-start-machine 3
+ test Check 24 V battery voltage, neutral/seat/hydraulic lockout interlocks, fuel and water separator; read codes with Cat ET.
+ fix Charge/replace batteries, fix interlock, bleed fuel system, repair per codes.
