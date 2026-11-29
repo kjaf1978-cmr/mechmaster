@@ -1,0 +1,465 @@
+%LEVEL TOY | Module spécialiste Toyota | Véhicules Toyota vendus au Cameroun de 1995 à 2025 : identification, moteurs, transmission, entretien et pannes connues. Terminer d'abord les niveaux 0–2 pour de meilleurs résultats.
+
+# TOY-01 | Toyota | Toyota au Cameroun et comment identifier n'importe quelle Toyota
+@practical Décoder le VIN, le code modèle et le code moteur de trois véhicules Toyota ; trouver le code couleur et la date de fabrication sur les plaques.
+Toyota est la marque de véhicules la plus répandue au Cameroun et en Afrique centrale. Les véhicules neufs sont vendus par le réseau du distributeur officiel (historiquement CFAO Motors), et beaucoup arrivent en occasion importée (« venants ») d'Europe, du Moyen-Orient, du Japon et des États-Unis. Les véhicules importés peuvent différer des versions « marchés généraux » vendues localement : moteurs, équipements de dépollution (FAP), conduite à droite ou à gauche, caractéristiques et état des rappels.
+
+## Le code modèle Toyota – l'identifiant le plus utile
+Les codes modèle (châssis) Toyota codent le moteur et la gamme. Les **premières lettres identifient la famille de moteur**, les lettres suivantes la gamme, et les chiffres la génération/variante de carrosserie. Exemples :
+| Code | Signification |
+|---|---|
+| **HZJ79** | Moteur HZ (1HZ) · J = Land Cruiser · 79 = pick-up série 70 simple/double cabine |
+| **HDJ80** | Moteur HD (1HD-T/FT) · Land Cruiser 80 |
+| **VDJ200** | Moteur VD (1VD-FTV) · Land Cruiser 200 |
+| **GRJ79** | Moteur GR (1GR-FE) · Land Cruiser 79 |
+| **KDJ120 / KDJ150** | Moteur KD (1KD-FTV) · Prado 120 / 150 |
+| **KZJ95** | Moteur KZ (1KZ-TE) · Prado série 90/95 |
+| **LN145 / LN167** | Moteur L (2L, 3L, 5L) · Hilux (N) 6e génération |
+| **KUN25/26** | Moteur KD (1KD-FTV / 2KD-FTV) · Hilux (UN) 7e génération (Vigo) 4×4 |
+| **GUN125/126** | Moteur GD (2GD/1GD-FTV) · Hilux 8e génération (Revo) |
+| **TGN** | Moteur TR (2TR-FE) · Hilux/Fortuner/Hiace essence |
+| **KDH200/222** | Moteur KD · Hiace H200 |
+| **LH112/LH125** | Moteur L · Hiace H100 |
+| **ZZE122** | Moteur ZZ (1ZZ-FE) · Corolla (E) E120 |
+| **NZE121** | Moteur NZ (1NZ-FE) · Corolla E120 |
+| **ZRE152** | Moteur ZR (1ZR/2ZR-FE) · Corolla E150 |
+| **ACV30/ACV40** | Moteur AZ (2AZ-FE) · Camry XV30/XV40 |
+| **ACA21/ACA33** | Moteur AZ · RAV4 XA20/XA30 |
+Utilisez toujours ce code pour commander des pièces – il est imprimé sur la plaque d'identification dans le compartiment moteur ou sur le montant de portière, avec le code couleur (C/TR) et, sur beaucoup de véhicules, les codes de boîte et de pont.
+
+## Système des codes moteur Toyota
+Exemple **1KD-FTV** : **1** = première version de la famille ; **KD** = famille de moteur ; après le tiret : **F** = 4 soupapes DOHC économique, **G** = 4 soupapes DOHC performance, **T** = turbocompresseur, **E** = injection électronique (essence) ou gestion électronique, **V** = diesel common rail (D-4D), **S** = injection directe essence (D-4S/D-4), **X** = hybride (Atkinson), **K** = Dual VVT-iE sur les moteurs récents. Le **1HZ** n'a pas de lettres après la famille : simple, atmosphérique, non électronique.
+
+## Date de fabrication
+Sur beaucoup de Toyota, la date de fabrication (mois/année) figure sur la plaque d'identification ou les étiquettes des ceintures ; le 10e caractère du VIN donne l'année modèle seulement sur les véhicules du marché américain/canadien. Les véhicules du marché japonais ont un numéro de châssis (p. ex. NZE121-1234567) au lieu d'un VIN à 17 caractères.
+
+?? Dans le code modèle HZJ79, « HZ » identifie :
++ La famille de moteur (1HZ)
+- La couleur
+- Le pays
+- La boîte de vitesses
+= Premières lettres = famille de moteur ; J = Land Cruiser.
+?? Un Hilux de code modèle GUN126 a quelle famille de moteur ?
++ GD (1GD-FTV 2,8 L ou 2GD-FTV 2,4 L)
+- KD
+- HZ
+- TR
+= GUN = Hilux à moteur GD (8e génération).
+?? Dans le code moteur Toyota 1KD-FTV, la lettre V signifie :
++ Injection diesel common rail (D-4D)
+- Moteur en V
+- Volume
+- Seulement distribution variable
+= T = turbo, F = 4 soupapes DOHC économique.
+?? Pourquoi utiliser le code modèle pour commander des pièces ?
++ Il identifie exactement le moteur et la gamme ; le nom du modèle seul est ambigu
+- Il est plus court
+- Pour les impôts
+- Il n'indique que la couleur
+= Les Hilux KUN25 et GGN25 partagent une caisse mais diffèrent par le moteur et beaucoup de pièces.
+?? Le code moteur 1HZ n'a pas de lettres après « HZ » parce que :
++ C'est un moteur atmosphérique simple, sans turbo ni injection électronique
+- Il n'a pas été terminé
+- C'est un moteur essence
+- C'est un hybride
+= La simplicité est sa principale force.
+?? ZZE122 est :
++ Une Corolla E120 à moteur de la famille ZZ (1ZZ-FE)
+- Un Land Cruiser
+- Un Hiace
+- Un camion
+= E = gamme Corolla.
+?? Quelle est une différence typique des diesels Toyota d'importation européenne par rapport aux versions marchés généraux ?
++ Ils peuvent avoir un FAP et des équipements de dépollution plus stricts qui exigent un carburant pauvre en soufre
+- Ils n'ont pas de moteur
+- Ils sont toujours à essence
+- Ils n'ont pas de freins
+= Vérifier les équipements de dépollution avant d'acheter.
+?? La lettre moteur Toyota « X » (p. ex. 2ZR-FXE) indique :
++ Un moteur hybride à cycle Atkinson
+- Une puissance supplémentaire
+- Un modèle d'exportation
+- L'absence de soupapes
+= Utilisé dans les Prius, Corolla Hybrid, C-HR.
+
+# TOY-02 | Toyota | Moteurs diesel Toyota : L, KZ, HZ, PZ, HD, KD, GD, VD
+@practical Sur un diesel Toyota de votre choix : purger l'eau et changer le filtre, inspecter les rondelles d'injecteurs (KD), tester les bougies de préchauffage, et relever les valeurs de rétroaction des injecteurs avec une valise compatible.
+## Les bêtes de somme à injection indirecte (avant le common rail)
+| Moteur | Cylindrée / architecture | Véhicules typiques | Points forts | À surveiller |
+|---|---|---|---|---|
+| **2L / 3L** | 2,4 / 2,8 L 4 cyl., injection indirecte, courroie | Hilux LN, Hiace LH, Dyna | Simple, pièces bon marché | La surchauffe fissure la culasse entre sièges de soupape/préchambres ; échéance de courroie ; injecteurs usés |
+| **5L / 5L-E** | 3,0 L 4 cyl., injection indirecte, courroie (E = pompe à commande électronique) | Hilux LN/LAN, Hiace LH | Durable, tolérant au carburant | Même risque de fissure de culasse en surchauffe ; manque de puissance en surcharge |
+| **2L-T / 1KZ-T / 1KZ-TE** | 2,4 T / 3,0 L turbo, injection indirecte, courroie | Hilux Surf, Prado 90/95, Hiace | Bonne puissance pour un moteur à injection indirecte | **1KZ-TE : la fissure de culasse après surchauffe est la panne classique** ; garder un refroidissement parfait ; pannes de pompe électronique |
+| **1HZ** | 4,2 L 6 cyl. en ligne SOHC, injection indirecte, pompe VE, courroie | Land Cruiser 70/80/105, Coaster | Robustesse légendaire, simplicité mécanique | Peu puissant, surchauffe en côte avec de lourdes charges → culasse fissurée ; entretien des injecteurs ; échéance de courroie |
+| **1PZ** | 3,5 L 5 cyl., injection indirecte | Land Cruiser 70 (certains marchés) | Durable | Comme le 1HZ |
+| **1HD-T / 1HD-FT / 1HD-FTE** | 4,2 L 6 cyl. injection directe turbo (FTE : pompe électronique) | Land Cruiser 80/100, 78/79 (certains), Coaster | Couple élevé | Problèmes de pompe électronique/calculateur (FTE), joints d'huile du turbo, courroie de distribution |
+| **15B-F / 14B** | 4,1 / 3,7 L 4 cyl., injection directe | Coaster, Dyna | Usage intensif | Distribution par pignons ; entretien des injecteurs |
+
+## La génération common rail (D-4D)
+| Moteur | Cylindrée | Véhicules | Distribution | Problèmes connus (à vérifier d'abord) |
+|---|---|---|---|---|
+| **1CD-FTV** | 2,0 L | Corolla E120 D-4D, Avensis, RAV4 XA20 (Europe) | Courroie | Injecteurs, volant bimasse, EGR |
+| **1KD-FTV** | 3,0 L | Hilux Vigo, Prado 120/150, Fortuner, Hiace | **Courroie** | Fuites des rondelles cuivre d'injecteurs (« chuffing », goudron noir autour des injecteurs), pistons fissurés sur les premiers (~2005–2008), usure des injecteurs, calamine EGR/admission, SCV qui colle (P1229), ailettes VNT du turbo qui grippent sur les versions récentes |
+| **2KD-FTV** | 2,5 L | Hilux Vigo/Revo (certains), Hiace, Innova, Fortuner | **Courroie** | Mêmes problèmes que le 1KD ; SCV ; rondelles d'injecteurs |
+| **1GD-FTV / 2GD-FTV** | 2,8 / 2,4 L | Hilux Revo, Fortuner AN150, Prado 150 (depuis 2015), Hiace H300, LC70 (depuis 2023 sur certains marchés) | **Chaîne** | Colmatage du FAP sur les versions à FAP (trajets courts, qualité du carburant), EGR, sensibilité des injecteurs au carburant, turbo VNT ; utiliser l'huile low-SAPS prescrite sur les versions à FAP |
+| **1VD-FTV** | 4,5 L V8 bi-turbo/mono-turbo | Land Cruiser 200, série 70 (versions V8) | Chaîne + pignons | Consommation d'huile sur certains, problèmes d'injecteurs, perte de liquide/joint de culasse sur certains, fuites d'huile du turbo, fuites du tube de liquide dans le V |
+| **F33A-FTV** | 3,3 L V6 bi-turbo | Land Cruiser 300 | Chaîne | Plus récent ; suivre les notes techniques |
+
+## L'essentiel de l'entretien des diesels Toyota
+- Huile : grades diesel selon le manuel (souvent API CF-4/CH-4/CI-4 15W-40 pour les anciens moteurs marchés généraux ; ACEA C2/DL-1 low-ash 0W-30/5W-30 pour les versions à FAP). En usage sévère, vidanger tous les 5 000 km.
+- Filtre à gasoil avec séparateur d'eau et contacteur d'alerte ; Toyota recommande de purger quand le voyant s'allume et de remplacer à intervalles – au Cameroun, remplacer plus souvent ; filtres d'origine ou de haute qualité uniquement.
+- Moteurs KD : remplacer les **rondelles cuivre d'injecteurs à chaque dépose des injecteurs** ; les injecteurs doivent être codés avec leur code de compensation à 30 caractères (Techstream : « Injector Compensation »). Après un travail sur injecteurs ou pompe, faire la procédure d'**apprentissage de la quantité pilote/des injecteurs** quand elle s'applique.
+- Courroie de distribution des familles L, KZ, HZ, HD, KD : respecter l'échéance (souvent 150 000 km en usage normal ; réduire en usage sévère) et remplacer galet/tendeur ; sur les moteurs KD, remplacer en même temps la pompe à eau est une pratique courante.
+- Échangeur (monté sur le moteur sur le Hilux) : nettoyer les ailettes ; rechercher de l'huile (gaz de carter/turbo).
+
+?? La panne classique du 1KZ-TE après une surchauffe est :
++ La fissure de la culasse
+- L'allongement de la chaîne de distribution
+- Le colmatage du FAP
+- La panne de boîte
+= Garder le circuit de refroidissement en parfait état.
+?? Quel diesel Toyota a une chaîne de distribution plutôt qu'une courroie ?
++ Le 1GD-FTV
+- Le 1KD-FTV
+- Le 1HZ
+- Le 5L-E
+= La famille GD a introduit les chaînes ; les KD et plus anciens ont des courroies.
+?? Des dépôts noirs goudronneux autour des injecteurs d'un 1KD-FTV indiquent :
++ Des rondelles d'étanchéité cuivre d'injecteurs qui fuient
+- De la suie normale
+- Une fuite de liquide de refroidissement
+- Des injecteurs neufs
+= Remplacer les rondelles ; nettoyer les puits ; rechercher des dégâts.
+?? Après avoir remplacé un injecteur de 2KD-FTV, il faut :
++ Entrer le code de compensation de l'injecteur dans le calculateur
+- Rien
+- Remplacer la boîte de vitesses
+- Purger les freins
+= Des injecteurs non codés font tourner le moteur mal et fumer.
+?? Le moteur 1HZ est apprécié en Afrique surtout pour :
++ Sa simplicité mécanique et sa robustesse
+- Sa forte puissance
+- Son faible poids
+- Sa capacité hybride
+= Il tolère les mauvaises conditions mais ne doit pas surchauffer.
+?? Quel diesel Toyota équipe le Land Cruiser 200 ?
++ Le V8 1VD-FTV
+- Le 2L
+- Le 1NZ-FE
+- Le 2TR-FE
+= Code VDJ200.
+?? Pourquoi les versions à FAP du 1GD-FTV doivent-elles utiliser une huile low-SAPS ?
++ Les cendres d'une huile high-SAPS bouchent définitivement le FAP
+- Elle est moins chère
+- Pour la couleur
+- Ce n'est pas nécessaire
+= SAPS = cendres sulfatées, phosphore, soufre.
+?? Le code P1229 sur un moteur Toyota KD est souvent lié à :
++ Des problèmes du système de pompe à carburant / de la vanne de régulation d'aspiration (SCV)
+- L'airbag
+- La boîte de vitesses
+- La radio
+= Souvent lié à la qualité du carburant.
+
+# TOY-03 | Toyota | Moteurs essence Toyota : A, S, ZZ, NZ, ZR, AZ, AR, TR, RZ, GR, MZ, UZ/UR, FZ
+@practical Remplacer les bougies et une bobine sur un moteur Toyota à bobines sur bougies ; nettoyer un boîtier papillon et faire l'apprentissage du ralenti ; lire les données VVT-i.
+| Moteur | Cylindrée | Véhicules | Distribution | Problèmes connus |
+|---|---|---|---|---|
+| **4A-FE / 7A-FE / 4E-FE** | 1,6 / 1,8 / 1,3 L | Corolla E100/E110, Starlet | Courroie | Robuste ; allumage par allumeur ; fuites d'huile avec l'âge |
+| **3S-FE / 5S-FE** | 2,0 / 2,2 L | RAV4 XA10, Camry XV20, Carina | Courroie | Robuste ; respecter l'échéance de courroie – qu'une courroie cassée torde les soupapes dépend de la version exacte, donc toujours la traiter comme critique |
+| **1ZZ-FE / 3ZZ-FE** | 1,8 / 1,6 L | Corolla E120, RAV4 XA20 (1ZZ), Avensis | Chaîne | **Consommation d'huile sur les premiers moteurs (segments racleurs collés)** |
+| **1NZ-FE / 2NZ-FE** | 1,5 / 1,3 L | Yaris/Vitz, Corolla (certains marchés), Probox | Chaîne | Robuste ; bobines ; VVT-i ; pompe à eau |
+| **1ZR / 2ZR / 3ZR-FE(E)** | 1,6 / 1,8 / 2,0 L | Corolla E140/150/170/210, Auris, RAV4 XA40 (3ZR) | Chaîne | Fuites de pompe à eau, claquement du déphaseur VVT au démarrage, un peu de consommation d'huile |
+| **1AZ-FE / 2AZ-FE** | 2,0 / 2,4 L | Camry XV30/XV40, RAV4 XA20/XA30, Avensis | Chaîne | **Les filetages des vis de culasse du 2AZ-FE dans le bloc peuvent s'arracher → perte de liquide/surchauffe (réparation : inserts filetés)** ; consommation d'huile sur certains 2AZ 2006–2011 |
+| **2AR-FE** | 2,5 L | Camry XV50, RAV4 XA40 | Chaîne | En général fiable ; électrovanne de VVT |
+| **1TR / 2TR-FE** | 2,0 / 2,7 L | Hilux, Fortuner, Hiace, Prado (2TR) | Chaîne | Très durable ; contrôler le jeu aux soupapes (pastilles) à fort kilométrage |
+| **2RZ / 3RZ-FE** | 2,4 / 2,7 L | Hilux 6e génération, Hiace, Prado 90 | Chaîne | Durable ; patins de chaîne à fort kilométrage |
+| **1GR-FE** | 4,0 L V6 | Hilux Vigo/Revo V6, Prado 120/150, LC70 GRJ, FJ Cruiser, 4Runner | Chaîne | Robuste ; quelques fuites de joint de culasse sur les premières versions ; pompe à eau |
+| **1MZ-FE / 3MZ-FE** | 3,0 / 3,3 L V6 | Camry XV20/30, Highlander, Lexus RX | Courroie | **Boues d'huile si les vidanges sont négligées (fin des années 1990–début des années 2000)** |
+| **2GR-FE** | 3,5 L V6 | Camry XV40/50, RAV4 V6, Highlander | Chaîne | Fuite du tuyau d'huile de VVT (section caoutchouc) sur les premières versions – rappel/note technique |
+| **5VZ-FE** | 3,4 L V6 | Prado 90, 4Runner, Hilux Surf | Courroie | Durable ; échéance de courroie |
+| **1FZ-FE** | 4,5 L 6 cyl. en ligne | Land Cruiser 80/100 | Chaîne | Durable, forte consommation |
+| **2UZ / 1UR / 3UR-FE** | 4,7 / 4,6 / 5,7 L V8 | Land Cruiser 100/200, Lexus LX | Courroie (UZ) / chaîne (UR) | Échéance de courroie (UZ) ; pompe à eau (UR) |
+| **A25A / M20A (Dynamic Force)** | 2,5 / 2,0 L | Camry XV70, RAV4 XA50, Corolla E210 | Chaîne | Plus récents ; suivre les notes techniques ; injection directe + indirecte (D-4S) |
+
+## L'essentiel de l'entretien des moteurs essence Toyota
+- Bougies iridium : souvent 100 000 km en usage normal ; inspecter plus tôt en usage sévère. Couple selon le manuel (souvent ~18–25 N·m).
+- Utiliser la viscosité d'huile prescrite (beaucoup de moteurs récents demandent du 0W-20 – une huile plus épaisse peut perturber la VVT-i et la consommation). En conditions chaudes sévères, suivre la plage autorisée par le manuel.
+- Nettoyer le boîtier papillon et refaire l'apprentissage du ralenti quand le ralenti est instable.
+- Les filtres des électrovannes de VVT-i peuvent se boucher avec des boues → codes P0011/P0012/P0014/P1349.
+
+?? Un point faible connu du 2AZ-FE est :
++ L'arrachement des filetages des vis de culasse dans le bloc, qui provoque des fuites de liquide
+- La rupture de la courroie de distribution
+- Les fuites d'injecteurs diesel
+- Le colmatage du FAP
+= Réparé avec des inserts filetés dans le bloc.
+?? Les premiers moteurs 1ZZ-FE sont connus pour :
++ Une consommation d'huile due aux segments racleurs
+- La fissure de culasse
+- Les pannes d'AdBlue
+- Les pannes de suspension pneumatique
+= Des pistons/segments modifiés résolvent le problème.
+?? Le V6 1MZ-FE peut souffrir :
++ De boues d'huile si les vidanges sont négligées
+- D'une panne de freinage pneumatique
+- De fuites d'injecteurs common rail
+- D'aucune panne
+= Des intervalles de vidange stricts l'évitent.
+?? Quel moteur essence Toyota a une courroie de distribution ?
++ Le 5VZ-FE
+- Le 2TR-FE
+- Le 1GR-FE
+- Le 1NZ-FE
+= Aussi les 1MZ, 3S, 4A, 2UZ.
+?? Pourquoi ne faut-il pas remplir automatiquement d'huile épaisse un moteur Toyota prescrit en 0W-20 ?
++ Le système VVT-i et la consommation sont conçus pour la viscosité prescrite
+- L'huile épaisse est interdite
+- Cela change la peinture
+- Ce n'est pas important
+= Suivre le tableau des viscosités du manuel.
+?? Quelle famille de moteur équipe le Hilux 2,7 L essence ?
++ Le 2TR-FE
+- Le 1KD-FTV
+- Le 1ZZ-FE
+- Le 3UR-FE
+= Codes modèle TGN.
+?? Les problèmes d'électrovanne de VVT-i sont souvent causés par :
++ Une huile moteur boueuse ou négligée
+- Une pression de pneus basse
+- Le liquide de frein
+- La radio
+= La propreté de l'huile est essentielle.
+?? Les moteurs Dynamic Force (A25A/M20A) utilisent :
++ L'injection directe et indirecte combinées (D-4S)
+- Une pompe d'injection mécanique
+- Des carburateurs
+- Le gasoil
+= Combiner les deux réduit les dépôts et améliore le rendement.
+
+# TOY-04 | Toyota | 4×4, châssis et technologies de sécurité Toyota
+@practical Sur un 4×4 Toyota, démontrer 2H/4H/4L, l'engagement du blocage de différentiel arrière, vérifier le fonctionnement de l'actionneur ADD et identifier les composants KDSS (LC200/Prado 150) s'il y en a.
+| Technologie | Ce que c'est | Véhicules | Entretien et pannes |
+|---|---|---|---|
+| **4×4 non permanent avec ADD** | Essieu avant connecté par un actionneur à dépression ou électrique | Hilux Vigo/Revo, Fortuner (certains) | Prises d'air, actionneur défaillant : voyant 4×4 qui clignote, pas d'entraînement avant |
+| **Moyeux débrayables manuels** | Tourner les molettes sur LOCK pour le 4×4 | Hilux 6e génération, LC70 | Usure interne des moyeux ; graisser |
+| **4×4 permanent + blocage de différentiel central** | Différentiel central Torsen ou libre | LC80/100/200/300, Prado 90/120/150 | Vidanger l'huile de transfert ; le Torsen demande la bonne huile |
+| **Blocages de différentiel arrière (et avant)** | Blocage électrique/à dépression | LC70, LC80 (certains), LC100/200 (certains), Hilux (blocage arrière électrique sur beaucoup) | À utiliser seulement en tout-terrain ; pannes d'actionneur/de contacteur |
+| **A-TRAC / Active TRC** | Freine les roues qui patinent pour simuler un blocage | Hilux, Prado, LC200, Fortuner | Les capteurs ABS doivent être bons |
+| **DAC / HAC** | Aide à la descente / aide au démarrage en côte | Prado, LC200, Hilux Revo | Utilise l'hydraulique ABS ; bruit normal en action |
+| **KDSS** | Kinetic Dynamic Suspension System : liaison hydraulique entre les barres stabilisatrices avant et arrière | LC200, Prado 150 (finitions supérieures) | Fuites aux vérins/conduites, accumulateur ; procédure spécifique de purge et de verrouillage pour lever ou travailler sur la suspension |
+| **AHC** | Active Height Control (suspension hydraulique) | LC100/200 (certains), Lexus LX | Fuites, perte de pression des sphères/accumulateurs ; liquide spécifique |
+| **Crawl Control / Multi-Terrain Select** | Régulateur de vitesse tout-terrain à basse vitesse | LC200, Prado 150 | Électronique |
+| **Suspension avant indépendante à barres de torsion** | Suspension avant indépendante avec barres de torsion | LC100, Prado 90 | Réglage de hauteur ; soufflets de cardan |
+| **Ressorts à lames arrière** | Charge utile | Hilux, LC70, Hiace, Dyna | Lames cassées en surcharge ; silentblocs de jumelle |
+
+## Problèmes de châssis Toyota typiques en usage au Cameroun
+- Hilux Vigo/Revo : rotules inférieures et silentblocs avant, biellettes de stabilisateur, soufflets de cardan (suspension indépendante), mains de ressort arrière et fissures de châssis en forte surcharge, usure d'embrayage.
+- Land Cruiser 70 : joints et roulements des fusées avant (pivots) – suintements d'huile (« swivel hub weeping »), jeu du boîtier de direction, croisillons d'arbre de transmission, silentblocs de ressort.
+- Prado 120/150 : fuites KDSS (150), suspension pneumatique arrière (certains), soufflets de cardan avant.
+- Hiace : ressorts à lames arrière, silentblocs de suspension avant, embrayage usé par la surcharge.
+- Corolla/Camry/RAV4 : biellettes de stabilisateur, coupelles de jambe de force avant, silentblocs arrière.
+
+?? Le KDSS du Land Cruiser 200 est :
++ Un système hydraulique qui relie les barres stabilisatrices avant et arrière pour améliorer le débattement en tout-terrain et la stabilité sur route
+- Un système de clés
+- Un système d'injection diesel
+- Un type de liquide de frein
+= Demande des procédures spécifiques pour l'entretien de la suspension.
+?? Un Hilux à ADD montre un voyant 4×4 clignotant et pas d'entraînement avant. Contrôler d'abord :
++ L'actionneur ADD et son alimentation en dépression/électricité
+- La radio
+- Le filtre à air
+- Les bougies
+= Les prises d'air sont courantes.
+?? De l'huile qui suinte aux fusées avant d'un LC70 indique :
++ Des joints de fusée usés (et peut-être des roulements) – entretien nécessaire
+- Un état normal pour toujours
+- Un joint de culasse défectueux
+- Du liquide de frein
+= Contrôler aussi la précharge des roulements de pivot.
+?? L'A-TRAC fonctionne :
++ En freinant une roue qui patine pour envoyer le couple à la roue qui adhère
+- En bloquant la boîte de vitesses
+- En ajoutant du carburant
+- En relevant la suspension
+= Blocages de différentiel simulés électroniquement.
+?? Le DAC (aide à la descente) :
++ Contrôle automatiquement une faible vitesse dans les descentes raides en utilisant les freins
+- Augmente la vitesse en descente
+- Est une fonction de la radio
+- Désactive les freins
+= Un bruit de grincement/pulsation du bloc ABS en action est normal.
+?? Les dégâts typiques d'une forte surcharge sur un Hilux comprennent :
++ Des ressorts à lames cassés et des fissures du châssis près des mains de ressort
+- Une meilleure consommation
+- Des freins plus puissants
+- Une durée de vie des pneus plus longue
+= Respecter la charge utile.
+?? L'AHC des Land Cruiser est :
++ Active Height Control – un système de suspension hydraulique
+- La climatisation
+- Une boîte de vitesses
+- Un système de carburant
+= Utilise un liquide spécifique et des sphères sous pression.
+?? Sur quelle position faut-il mettre les moyeux débrayables manuels pour le 4×4 ?
++ LOCK
+- FREE
+- OFF
+- N'importe laquelle
+= Les roues avant se relient aux arbres de roue.
+
+# TOY-05 | Toyota | Plans d'entretien, réinitialisations et diagnostic Toyota
+@practical Établir un plan d'entretien en conditions sévères pour un Hilux 2KD-FTV et une Corolla 1ZZ-FE ; réinitialiser le rappel d'entretien ; lire les codes avec un outil compatible Techstream et noter les données figées.
+## Conditions sévères (définition Toyota)
+Les manuels Toyota énumèrent des conditions d'utilisation particulières comme rouler sur des routes dégradées, boueuses ou poussiéreuses, remorquer ou transporter de lourdes charges, faire des trajets courts répétés, beaucoup tourner au ralenti et rouler à basse vitesse, et des températures ambiantes élevées. **La plupart des véhicules au Cameroun remplissent plusieurs de ces conditions**, donc utilisez le plan sévère (les intervalles plus courts imprimés dans le carnet de garantie et d'entretien du véhicule et du marché concernés).
+
+## Exemple de plan en usage sévère (repère général – vérifier le carnet du véhicule)
+| Élément | Hilux / Hiace / Land Cruiser diesel | Corolla / Yaris / Camry essence |
+|---|---|---|
+| Huile moteur et filtre | 5 000 km | 5 000 km |
+| Filtre à gasoil (diesel) / purge d'eau | Purger à chaque révision ; remplacer à 10 000–20 000 km | – |
+| Filtre à air | Inspecter/nettoyer tous les 2 500–5 000 km ; remplacer au besoin | Inspecter à chaque révision |
+| Plaquettes/mâchoires/disques | Inspecter tous les 5 000 km | Inspecter tous les 5 000 km |
+| Graissage du châssis (arbre de transmission, moyeux) | Tous les 5 000 km | – |
+| Inspection direction et suspension | Tous les 5 000 km | Tous les 10 000 km |
+| Huile de boîte, de transfert, de pont | Remplacer vers 20 000–40 000 km (plus tôt après de l'eau) | Boîte manuelle selon le plan |
+| ATF | Selon le carnet ; beaucoup d'huiles « à vie » gagnent quand même à être changées en usage sévère | Selon le carnet |
+| Liquide de frein | 2 ans / 40 000 km | 2 ans |
+| Liquide de refroidissement (SLLC rose) | Premier changement ~160 000 km, puis 80 000 km (vérifier le carnet) | Idem |
+| Courroie de distribution (KD/KZ/L/HZ/HD) | Selon le carnet (souvent 150 000 km) – plus tôt en usage sévère | Moteurs à courroie selon le carnet |
+| Jeu aux soupapes | Contrôler à l'échéance du carnet (p. ex. KD/TR à pastilles) | ZZ/NZ/ZR selon le carnet |
+| Bougies (iridium) | – | Selon le carnet (souvent 100 000 km ; inspecter plus tôt) |
+
+## Réinitialiser le rappel d'entretien (méthodes typiques)
+- **Anciens modèles (bouton du compteur)** : contact coupé, mettre l'affichage sur trip A ou ODO, maintenir le bouton trip, mettre le contact, garder appuyé jusqu'à la réinitialisation de « MAINT REQD »/du voyant d'huile (environ 5–10 s).
+- **Récents (écran multi-informations)** : utiliser les boutons du volant : Réglages → Réglages du véhicule → Entretien/Entretien programmé → réinitialiser.
+Les procédures diffèrent selon le modèle ; consulter le manuel du propriétaire.
+
+## Diagnostic
+- **Techstream** est le logiciel concessionnaire de Toyota (via une interface compatible). Beaucoup de valises multimarques professionnelles couvrent les données Toyota, la compensation des injecteurs et les réinitialisations.
+- Les anciennes Toyota (avant l'OBD-II, p. ex. marchés généraux des années 1990) ont un **connecteur DLC1/DLC2** : relier les bornes **TE1–E1** (ou Tc–CG sur la prise OBD des modèles plus récents) fait **clignoter le voyant moteur en codes à deux chiffres** (p. ex. 12 = pas de signal NE/G, 22 = sonde de température d'eau, 13 = pas de signal NE, 42 = capteur de vitesse). Compter les clignotements longs et courts. (Toujours utiliser le tableau du manuel du véhicule concerné.)
+- Données en direct diesel à connaître (KD/GD) : pression rail consigne et réelle, valeurs de compensation (rétroaction) des injecteurs par cylindre (valeurs saines proches de zéro, p. ex. dans environ ±3 mm³ – vérifier la spécification), débitmètre, suralimentation, rapport cyclique EGR, courant de la SCV.
+
+?? Pourquoi la plupart des Toyota au Cameroun doivent-elles suivre le plan d'entretien sévère ?
++ Routes poussiéreuses et dégradées, lourdes charges, chaleur et trajets courts correspondent à la définition Toyota des conditions sévères
+- C'est moins cher
+- Toyota interdit les plans normaux
+- Aucune raison
+= Utiliser les intervalles plus courts.
+?? Sur les anciennes Toyota sans lecture OBD-II, on peut lire les codes :
++ En reliant TE1–E1 (ou Tc–CG) et en comptant les clignotements du voyant moteur
+- En écoutant la radio
+- En mesurant la pression des pneus
+- On ne peut pas les lire
+= Codes clignotants à deux chiffres ; utiliser le tableau des codes du modèle.
+?? Des valeurs saines de compensation des injecteurs sur les diesels KD/GD sont en général :
++ Proches de zéro (petites corrections)
+- De très grandes valeurs positives
+- Toujours exactement 10
+- Illisibles
+= De grandes corrections indiquent un cylindre à problème.
+?? Le logiciel de diagnostic concessionnaire de Toyota s'appelle :
++ Techstream
+- Xentry
+- Consult
+- Cat ET
+= Xentry = Mercedes ; Consult = Nissan ; Cat ET = Caterpillar.
+?? Un intervalle de vidange typique en usage sévère pour un Hilux diesel est :
++ Environ 5 000 km
+- 30 000 km
+- 50 000 km
+- Jamais
+= Vérifier le carnet du véhicule concerné.
+?? Après une traversée de rivière profonde, les huiles de boîte, de transfert et de pont doivent être :
++ Contrôlées à la recherche d'eau et remplacées si elles sont laiteuses
+- Laissées telles quelles
+- Mélangées au liquide de refroidissement
+- Remplacées par du liquide de frein
+= L'eau détruit les roulements.
+?? Le liquide de refroidissement rose SLLC de Toyota :
++ Est un liquide longue durée prémélangé avec un long intervalle avant le premier changement
+- Doit être mélangé au liquide de frein
+- Est pour les réservoirs de gasoil
+- Est de l'huile moteur
+= Ne pas le mélanger avec d'autres technologies de liquide.
+?? Comment réinitialise-t-on le rappel d'entretien sur beaucoup de Toyota récentes ?
++ Par le menu des réglages de l'écran multi-informations avec les boutons du volant
+- En débranchant la batterie pendant une semaine
+- En changeant les pneus
+- On ne peut pas le réinitialiser
+= Les anciens modèles utilisent la méthode du bouton trip.
+
+# TOY-06 | Toyota | Pannes connues par modèle : Hilux, Land Cruiser, Prado, Fortuner, Hiace, Coaster, Corolla, Camry, RAV4, Yaris
+@practical Choisir un modèle dans la base de modèles Toyota de cette application et préparer une liste de contrôle « avant achat et première révision » à partir de ses pannes connues.
+Cette leçon fait la synthèse. Ouvrez la liste **Marques → Toyota → Modèles** pour les moteurs et notes détaillées de chaque génération.
+## Utilitaires et 4×4
+- **Hilux 6e génération (1997–2005)** : culasse des diesels de la famille L fissurée après surchauffe ; fuites de pompe d'injection ; ressorts à lames ; rouille de la benne et du châssis en zone côtière.
+- **Hilux Vigo (2004–2015)** : fuites des rondelles d'injecteurs et injecteurs 1KD/2KD ; problèmes de pistons sur les premiers 1KD ; calamine EGR/admission ; embrayage et bimasse sur certains ; silentblocs de suspension avant ; actionneur ADD.
+- **Hilux Revo (depuis 2015)** : FAP des 1GD/2GD sur les versions à FAP, EGR, sensibilité des injecteurs au carburant, température d'huile de la boîte automatique AC60 en remorquage lourd ; dégâts de surcharge au châssis/ressorts.
+- **Land Cruiser 70 (1HZ, 1VD, 1GR)** : joints de fusée, boîtier de direction, croisillons ; consommation d'huile du 1VD sur certains ; surchauffe du 1HZ en charge.
+- **Land Cruiser 80 / 100 / 105** : 1HZ/1HD robustes ; soufflets de cardan et barres de torsion de la suspension indépendante des séries 100 ; hydraulique AHC ; pompe/calculateur du 1HD-FTE ; câblage vieillissant.
+- **Land Cruiser 200** : injecteurs du 1VD, consommation d'huile sur certains, perte de liquide ; fuites KDSS ; vibrations des disques de frein (véhicule lourd).
+- **Prado 90/95** : fissure de culasse du 1KZ-TE après surchauffe ; courroie du 5VZ ; suspension indépendante.
+- **Prado 120/150** : problèmes du 1KD comme sur le Hilux ; KDSS (150) ; ressorts pneumatiques arrière sur certains.
+- **Fortuner** : comme le Hilux (plateforme et moteurs communs).
+- **Hiace H100/H200/H300** : problèmes des moteurs L/KD ; embrayage et suspension par surcharge ; moteur du H200 sous les sièges avant – accès et refroidissement délicats ; rouille.
+- **Coaster** : moteurs 1HZ/15B-F/N04C, freinage pneumatique ou hydraulique selon la version, dégâts de surcharge.
+## Voitures et SUV
+- **Corolla E110 (4A/7A)** : robuste ; allumage par allumeur et supports vieillissants.
+- **Corolla E120 (1ZZ/3ZZ)** : consommation d'huile des premiers 1ZZ ; qualité de passage des automatiques série U avec un vieil ATF.
+- **Corolla E140/150/170 (ZR)** : fuites de pompe à eau ; claquement VVT au démarrage ; direction assistée électrique.
+- **Corolla E210 (2ZR, M20A, hybride)** : soin de l'huile CVT ; batterie hybride (occasions importées).
+- **Camry XV30/XV40 (2AZ, 1MZ/3MZ, 2GR)** : filetages des vis de culasse et consommation d'huile du 2AZ ; boues du 1MZ en cas de négligence ; tuyau d'huile VVT du 2GR.
+- **RAV4 XA20/XA30 (1AZ/2AZ)** : problèmes du 2AZ ; coupleur arrière (transmission intégrale) avec pneus dépareillés ; claquement de l'arbre intermédiaire de direction (note technique).
+- **Yaris/Vitz (1NZ/1KR/1NR)** : en général fiable ; bobines ; direction assistée électrique.
+Toujours vérifier aussi : les rappels en cours (p. ex. générateurs d'airbags Takata sur beaucoup de modèles des années 2000), les dégâts d'inondation sur les importations, le compteur trafiqué.
+
+?? La fissure de culasse après surchauffe est un souci typique :
++ Des diesels de la famille L du Hilux 6e génération et du 1KZ-TE
+- Seulement de la Toyota Yaris 1NZ
+- De tous les hybrides
+- Du 2TR-FE
+= Les culasses diesel à injection indirecte se fissurent entre sièges de soupape et préchambres.
+?? Quelle Toyota a le KDSS sur les finitions supérieures ?
++ Le Land Cruiser 200 et le Prado 150
+- La Corolla E110
+- Le Hiace H100
+- La Yaris
+= Rechercher des fuites aux vérins KDSS.
+?? Un RAV4 à transmission intégrale avec des tailles de pneus différentes à l'avant et à l'arrière risque :
++ La surchauffe et la détérioration du coupleur arrière
+- Une meilleure adhérence
+- Une consommation plus faible
+- Aucun effet
+= Monter des pneus identiques sur toutes les roues.
+?? Le Fortuner partage plateforme et moteurs avec :
++ Le Hilux
+- La Corolla
+- Le Coaster
+- La Yaris
+= Plateforme IMV.
+?? Le moteur d'un Hiace H200 se trouve :
++ Sous les sièges avant (cabine avancée)
+- Dans le coffre
+- Sur le toit
+- Devant le radiateur
+= L'accès et le refroidissement demandent de l'attention.
+?? Un point connu du 2GR-FE de la Camry est :
++ La fuite du tuyau d'huile de VVT (section caoutchouc) sur les premières versions
+- Les rondelles d'injecteurs diesel
+- Le FAP
+- Le freinage pneumatique
+= Un tuyau modifié entièrement métallique existe.
+?? Que faut-il vérifier sur beaucoup de Toyota importées des années 2000, quel que soit le modèle ?
++ Les rappels de sécurité en cours, comme les générateurs d'airbags Takata
+- Les stations de radio mémorisées
+- La couleur des sièges
+- La couleur des essuie-glaces
+= Vérifier par le VIN.
+?? Quelle famille de moteur est commune au Hilux Vigo, au Prado 120 et au Fortuner ?
++ KD (1KD-FTV / 2KD-FTV)
+- ZZ
+- AZ
+- UR
+= Moteurs D-4D communs.
