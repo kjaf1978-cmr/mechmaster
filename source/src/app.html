@@ -81,6 +81,7 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 .cert h2{font-size:34px}
 .back{background:none;border:0;color:var(--blue);font:700 16px Barlow,Arial,sans-serif;padding:8px 0;min-height:44px;cursor:pointer}
 .lock{opacity:.55}
+.swipe{display:none}@media(max-width:600px){.swipe{display:inline}}
 .gal{display:grid;grid-auto-flow:column;grid-auto-columns:min(82%,420px);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
 .gal figure{scroll-snap-align:start;margin:0}
 .gal figure img{height:240px;object-fit:cover;background:var(--card2)}
@@ -105,6 +106,7 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <button data-tab="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Progress</button>
 </nav>
 <script src="diagrams.js"></script>
+<script src="diagrams2.js"></script>
 <script src="data.js"></script>
 <script>
 {
@@ -181,7 +183,7 @@ function lessonItem(l, extra=''){
 }
 function figure(l){
   let h='';
-  for(const id of l.dg){ if(DG[id]) h += `<figure>${DG[id]}<figcaption>Diagram: ${esc(DG[id].match(/<title>(.*?)<\/title>/)?.[1]||id)}</figcaption></figure>`; }
+  for(const id of l.dg){ if(DG[id]) h += `<figure>${DG[id]}<figcaption>Diagram: ${esc(DG[id].match(/<title>(.*?)<\/title>/)?.[1]||id)}<span class="swipe"> · swipe sideways to see all of it</span></figcaption></figure>`; }
   for(const id of l.ph){ const p=D.photos[id]; if(!p) continue;
     h += `<figure><img src="img/${esc(p.file)}" alt="${esc(p.title.replace(/^File:/,'').replace(/\.\w+$/,''))}" loading="lazy"><figcaption>Photo: ${esc(p.title.replace(/^File:/,''))} – ${esc(p.artist||'unknown')}, ${esc(p.license)} – <a href="${esc(p.source)}" target="_blank" rel="noopener">source (Wikimedia Commons)</a></figcaption></figure>`; }
   return h;
