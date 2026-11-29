@@ -1,0 +1,213 @@
+%LEVEL MB | Module spécialiste Mercedes-Benz | Voitures, fourgons et camions Mercedes-Benz au Cameroun de 1995 à 2025 : identification, moteurs, électronique, systèmes camion et pannes connues.
+
+# MB-01 | Mercedes-Benz | Identifier les véhicules et moteurs Mercedes-Benz ; diagnostic
+@practical Lire le VIN et la fiche de données d'une voiture et d'un camion Mercedes ; identifier le code moteur (numéro OM/M) et la série du modèle (numéros W/S/V/C) ; brancher une valise et lire tous les calculateurs.
+Les véhicules Mercedes-Benz au Cameroun vont des Classe E et Classe C des années 1990–2000 utilisées comme taxis et voitures particulières (beaucoup importées d'occasion d'Europe), aux fourgons et minibus Sprinter, aux SUV Classe G et ML/GLE, jusqu'aux très courants **camions** : Actros, Axor, Atego, et anciens SK/NG et série L, plus les bus Mercedes.
+
+## Codes de série des modèles
+- Voitures : **W** (berline), **S** (break), **C** (coupé), **A** (cabriolet), **V** (empattement long), et **X/H** pour certains SUV. Exemples : **W124** (Classe E 1985–1996), **W210** (Classe E 1995–2002), **W211** (Classe E 2002–2009), **W212** (2009–2016), **W213** (2016–2023) ; **W202/W203/W204/W205/W206** (Classe C) ; **W163/W164/W166** (ML/GLE) ; **W463** (Classe G) ; **W906/W907** (Sprinter).
+- Camions : **Actros MP1–MP5** (1996–2025), **Axor** (2001–2013), **Atego** (1998–2025), **Zetros** (camion tout-terrain).
+
+## Codes moteur
+- **OM** = Ölmotor (diesel), **M** = Motor (essence). Le numéro désigne la famille.
+- Diesels de voitures : **OM601/602/603/605/606** (injection mécanique, très durables – les moteurs de « taxi »), **OM611/612/613** (premiers CDI common rail), **OM646/647/648**, **OM642** (V6 CDI), **OM651** (4 cylindres CDI 2,1 L), **OM654/656** (actuels).
+- Moteurs essence de voitures : **M111, M112, M113, M271, M272, M273, M274, M276, M264**.
+- Diesels de camions/fourgons : **OM904/906** (Atego/Axor), **OM926**, **OM457** (Axor/Actros 12 L), **OM501/502** (Actros V6/V8), **OM470/471/473** (nouvel Actros), **OM934/936** (nouvel Atego).
+
+## Diagnostic
+Mercedes utilise le logiciel concessionnaire **Xentry** (anciennement **DAS** sur Star Diagnosis). Les voitures Mercedes ont de nombreux calculateurs reliés par CAN ; un **test rapide** complet (lecture de tous les calculateurs) doit être la première étape. Les camions Mercedes utilisent aussi Xentry Truck. La **fiche de données** du véhicule (Datenkarte) liste toutes les options d'usine (codes SA) – indispensable pour commander les pièces. Beaucoup de pièces Mercedes doivent être codées (codage SCN) en ligne avec le système concessionnaire après remplacement (p. ex. calculateurs moteur, calculateurs de boîte).
+
+?? Dans les codes moteur Mercedes, « OM » signifie :
++ Moteur diesel (Ölmotor)
+- Modèle d'origine
+- Huile Mercedes
+- Ancien moteur essence
+= « M » seul = essence.
+?? Quelle famille de diesels de voitures Mercedes a une injection mécanique et est réputée pour sa robustesse ?
++ Les OM601/602/603/606
+- L'OM651
+- L'OM654
+- Le M274
+= Ils équipaient beaucoup de taxis W124/W210.
+?? W210 désigne :
++ La Mercedes Classe E 1995–2002
+- Un fourgon Sprinter
+- Un camion Actros
+- Une Classe G
+= W = code de série des berlines.
+?? Le logiciel de diagnostic concessionnaire de Mercedes s'appelle :
++ Xentry (anciennement : DAS)
+- Techstream
+- MUT-III
+- Cat ET
+= Le test rapide lit tous les calculateurs.
+?? Pourquoi la fiche de données Mercedes est-elle importante ?
++ Elle liste toutes les options montées en usine, nécessaires pour commander les bonnes pièces
+- C'est le code radio
+- Elle indique le prix du carburant
+- Elle remplace le VIN
+= Les codes SA définissent l'équipement exact.
+?? L'OM457 équipe principalement :
++ Les camions Axor et Actros
+- Les voitures Classe A
+- Les voitures Smart
+- Les motos
+= 6 cylindres en ligne de 12 L à pompes unitaires.
+?? Beaucoup de calculateurs Mercedes remplacés doivent être :
++ Codés/programmés avec le système concessionnaire (codage SCN)
+- Peints
+- Laissés débranchés
+- Remplis d'huile
+= Sans codage, ils peuvent ne pas fonctionner.
+?? La première étape sur une Mercedes qui a plusieurs défauts doit être :
++ Un test rapide complet qui lit tous les calculateurs
+- Remplacer la batterie
+- Remplacer le calculateur
+- Effacer les codes sans les lire
+= Les défauts d'un calculateur en affectent souvent d'autres.
+
+# MB-02 | Mercedes-Benz | Moteurs et boîtes des voitures et fourgons Mercedes ; pannes connues
+@practical Sur un diesel CDI Mercedes, rechercher les fuites aux joints d'injecteurs (dépôts noirs), lire la pression rail et les corrections d'injecteurs ; sur une boîte 7G-Tronic, contrôler le niveau d'huile avec la jauge-outil à la température prescrite.
+| Moteur / système | Véhicules | Problèmes connus à vérifier d'abord |
+|---|---|---|
+| **OM601/602/603/605/606** | W124, W201, W202, W210, Classe G, anciens Sprinter | Très durables ; entretien de la pompe d'injection/des injecteurs, circuit de dépression (arrêt moteur, serrures, climatisation), allongement de la chaîne de distribution à très fort kilométrage, bougies de préchauffage |
+| **OM611/612/613** (CDI) | W202, W203, W210, W211, Sprinter W901–905, ML W163 | Fuites des joints cuivre d'injecteurs (« black death » – calamine autour des injecteurs), fuites des tuyaux de retour d'injecteurs, régulateurs de pression rail, volets de turbulence d'admission |
+| **OM646/647/648** | W203, W211, Sprinter W906, Vito W639 | Joints d'injecteurs, EGR, chaîne de distribution sur certains, volets du collecteur d'admission |
+| **OM642 V6 CDI** | W211/W212, ML/GL W164/W166, Sprinter W906, Classe G | Joints du refroidisseur d'huile qui fuient dans le V, actionneur des volets de turbulence, FAP/EGR, AdBlue sur les BlueTEC |
+| **OM651** | C/E W204/W212, Sprinter W906 2.1, Vito W639/W447 | Premiers injecteurs piézo Delphi (rappels/campagnes), chaîne de distribution sur certains, EGR, FAP |
+| **M112/M113 V6/V8 essence** | W210/W211, ML W163 | Fuites d'huile, capteur de position vilebrequin, bobines d'allumage, supports moteur |
+| **M271/M272/M273** | W203/W204/W211 | M271 : allongement de la chaîne de distribution ; M272/M273 : usure du pignon d'arbre d'équilibrage (premiers), électroaimants de déphaseur qui laissent passer l'huile dans le câblage |
+| **Automatique 722.6 (5G-Tronic)** | Années 1996–2010 | Plaque conductrice/capteurs de vitesse, huile qui passe par le connecteur 13 broches dans le câblage (remplacer l'adaptateur) |
+| **7G-Tronic 722.9** | 2004–2020 | Plaque conductrice (capteurs de vitesse), état de l'huile, bloc hydraulique |
+| **Sprinter W901–W906** | Fourgons et minibus | Rouille (bas de caisse, passages de roue), train avant, injecteurs, dégâts de surcharge |
+| **Airmatic (suspension pneumatique)** | Classe S, Classe E W211, ML/GL | Fuites des jambes pneumatiques, compresseur défaillant |
+| **SBC (Sensotronic Brake Control)** | W211 (2002–2006), SL R230 | Le bloc de freinage électro-hydraulique a un compteur d'activations limité ; rappel/garantie prolongée sur beaucoup de marchés |
+
+## Règles d'entretien Mercedes
+- Utiliser une huile ayant l'**homologation MB** (p. ex. MB 229.5 pour beaucoup de moteurs essence et de diesels sans FAP ; **MB 229.51/229.52** pour les diesels à FAP).
+- L'indicateur d'entretien ASSYST calcule les intervalles ; en usage sévère au Cameroun, raccourcir les intervalles (5 000–10 000 km).
+- Beaucoup de Mercedes (anciennes) utilisent un **circuit de dépression** pour les serrures, les volets de climatisation et l'arrêt du moteur – des fuites provoquent des pannes étranges.
+- Batterie : beaucoup de modèles demandent un enregistrement/codage de la batterie et le bon type AGM.
+
+?? Le « black death » sur les moteurs CDI Mercedes désigne :
++ Une accumulation de calamine due à des joints d'injecteurs qui fuient
+- Une peinture noire
+- L'usure des pneus
+- La couleur de l'huile
+= Réparer tôt pour éviter des injecteurs grippés.
+?? De l'huile qui passe par le connecteur électrique de la boîte 722.6 peut :
++ Remonter le long du câblage jusqu'au TCM et l'abîmer
+- Améliorer les passages
+- Refroidir le moteur
+- N'avoir aucun effet
+= Remplacer l'adaptateur du connecteur et contrôler le faisceau.
+?? L'homologation d'huile MB 229.51 est typiquement exigée pour :
++ Les moteurs diesel à FAP
+- Seulement les moteurs essence
+- Les boîtes de vitesses
+- La direction assistée
+= Formulation low-SAPS.
+?? Un problème connu des moteurs M272/M273 est :
++ L'usure du pignon d'arbre d'équilibrage/intermédiaire (premiers) et les fuites d'huile des électroaimants d'arbre à cames
+- Le freinage pneumatique
+- La tension des chenilles
+- Les ressorts à lames
+= Cela provoque des codes de calage.
+?? L'OM642 V6 fuit souvent de l'huile :
++ Par les joints du refroidisseur d'huile dans le V du moteur
+- Par le pare-brise
+- Dans le réservoir de carburant
+- Jamais
+= Une réparation longue mais courante.
+?? Le SBC de la Classe E W211 est :
++ Un système de freinage électro-hydraulique à durée d'activation limitée
+- Une ceinture de sécurité
+- Une radio
+- Un ressort de suspension
+= Vérifier l'état des rappels/campagnes.
+?? Sur les anciennes Mercedes, les serrures et les volets de climatisation sont souvent actionnés par :
++ Un circuit de dépression
+- Le freinage pneumatique
+- De l'huile hydraulique
+- Seulement des ressorts
+= Des fuites de dépression provoquent plusieurs pannes étranges à la fois.
+?? Les pannes d'Airmatic concernent en général :
++ Des jambes pneumatiques qui fuient et des compresseurs usés
+- Les bougies
+- Les filtres à carburant
+- Les balais d'essuie-glace
+= La voiture est basse après un stationnement.
+
+# MB-03 | Mercedes-Benz | Camions Mercedes : Actros, Axor, Atego – systèmes, pannes et entretien
+@practical Sur un Actros ou un Axor, faire un contrôle quotidien complet, lire les défauts avec Xentry Truck ou équivalent, vérifier le fonctionnement de la boîte Telligent/PowerShift, inspecter les pompes unitaires ou les injecteurs, et tester le circuit d'air.
+## Moteurs et systèmes d'injection
+- **OM904/906/926 (Atego, Axor)** : pompes unitaires (PLD – Pumpe-Leitung-Düse, pompe-conduite-injecteur) entraînées par l'arbre à cames, à commande électronique. Pannes : électrovannes/câblage des pompes unitaires, pompe d'alimentation, injecteurs.
+- **OM457 (Axor/Actros MP2/MP3)** : 6 cylindres en ligne de 12 L, pompes unitaires PLD ; robuste ; surveiller les restrictions d'alimentation en carburant, les douilles d'injecteurs, le refroidissement.
+- **OM501/502 (Actros MP1–MP3)** : V6/V8 ; PLD ; connecteurs de carburant et électriques ; turbo.
+- **OM470/471/473 (Actros MP4/MP5, depuis 2011)** : common rail X-Pulse à amplification de pression ; SCR AdBlue (Euro V/VI), FAP en Euro VI. La qualité du carburant et l'approvisionnement en AdBlue sont critiques au Cameroun.
+
+## Boîtes de vitesses et électronique
+- **Telligent** (passage électropneumatique, Actros MP1/MP2, Axor) : passage des vitesses par air et commande électronique – pannes dues aux fuites d'air, à l'eau dans l'air, aux capteurs de position et à l'actionneur d'embrayage.
+- **PowerShift** (boîte robotisée, à partir du MP2) : embrayage et passages entièrement automatisés ; demande une bonne alimentation en air et un étalonnage de l'embrayage (apprentissage) après réparation.
+- **Ralentisseur / frein moteur** : ralentisseur Voith ou systèmes de frein moteur Mercedes ; indispensables dans les longues descentes.
+- **EBS** (système de freinage électronique) avec ABS, composants Knorr/WABCO.
+- **Régulation de niveau Telligent** (suspension pneumatique) sur beaucoup de tracteurs.
+
+## Pannes courantes des camions en usage au Cameroun
+- Surchauffe dans les longues montées : ailettes de radiateur/échangeur bouchées (poussière, insectes), visco-coupleur, manque de liquide.
+- Circuit d'air : eau dans les réservoirs (cartouche de dessiccateur non changée), fuites qui provoquent des défauts de passage, problèmes de freins à ressort.
+- Châssis : ressorts à lames, mains de ressort, pivots de fusée (graisser !), usure de la sellette, pompe de basculement de cabine.
+- Électricité : faisceaux usés par frottement aux charnières de cabine, connecteurs corrodés sous la cabine, surcharge de l'alternateur.
+- Carburant : contamination qui abîme pompes unitaires/injecteurs → monter une filtration de haute qualité et purger l'eau chaque jour.
+
+## Entretien des camions
+Utiliser des huiles homologuées MB 228.3 / 228.5 / 228.51 (selon le moteur et le niveau d'émissions), suivre l'intervalle de l'ordinateur d'entretien mais le raccourcir en usage sévère ; contrôles quotidiens par le chauffeur (fluides, pneus, écrous de roue, purge d'air, éclairage) ; graissage selon le tableau de graissage.
+
+?? PLD dans les moteurs de camion Mercedes signifie :
++ Système d'injection pompe unitaire – conduite – injecteur
+- Dispositif de levage motorisé
+- Affichage des feux de stationnement
+- Limite de pression diesel
+= Une pompe unitaire par cylindre, entraînée par l'arbre à cames.
+?? Les défauts de passage Telligent sont souvent causés par :
++ Des fuites d'air ou de l'eau dans le circuit d'air
+- Un manque de liquide de refroidissement
+- La pression des pneus
+- Des interférences radio
+= Le Telligent utilise l'air comprimé pour passer les vitesses.
+?? Après avoir réparé un embrayage PowerShift, il faut :
++ Faire l'étalonnage de l'embrayage (apprentissage) avec l'outil de diagnostic
+- Rien
+- Mettre du liquide de frein dans le moteur
+- Changer les pneus
+= Le calculateur doit apprendre la nouvelle position de l'embrayage.
+?? Les moteurs OM471 des camions Euro V/VI ont besoin :
++ D'un approvisionnement fiable en AdBlue et d'un gasoil pauvre en soufre
+- D'essence
+- D'aucun entretien
+- D'huile deux temps
+= Les systèmes SCR et FAP en dépendent.
+?? De l'eau dans les réservoirs d'air d'un camion signifie en général :
++ Que la cartouche du dessiccateur est saturée / le dessiccateur est défaillant
+- Une fuite de liquide de refroidissement
+- Un fonctionnement normal pour toujours
+- Trop de carburant
+= Changer la cartouche et purger les réservoirs.
+?? Pourquoi graisser régulièrement les pivots de fusée des camions ?
++ Pour éviter l'usure et le flottement de la direction
+- Pour améliorer la peinture
+- Seulement pour la consommation
+- Ils n'ont pas besoin de graisse
+= Contrôler le jeu à chaque révision.
+?? Un Actros qui surchauffe dans les longues montées : contrôler d'abord :
++ Les ailettes du radiateur/de l'échangeur (poussière/insectes), le niveau de liquide, le visco-coupleur
+- La radio
+- Les ceintures de sécurité
+- Les essuie-glaces
+= La plupart des surchauffes viennent d'un passage d'air obstrué.
+?? MB 228.51 est :
++ Une homologation d'huile moteur camion (pauvre en cendres, pour les systèmes de dépollution)
+- Un type de boîte de vitesses
+- Un liquide de frein
+- Une taille de pneu
+= Utiliser l'homologation prescrite pour le moteur.

@@ -1,0 +1,213 @@
+%LEVEL MB | Mercedes-Benz-Spezialmodul | Mercedes-Benz-Pkw, Transporter und Lkw in Kamerun 1995–2025: Identifikation, Motoren, Elektronik, Lkw-Systeme und bekannte Fehler.
+
+# MB-01 | Mercedes-Benz | Mercedes-Benz-Fahrzeuge und Motoren identifizieren; Diagnose
+@practical FIN und Datenkarte eines Mercedes-Pkw und eines Mercedes-Lkw lesen; Motorcode (OM-/M-Nummer) und Baureihe (W-/S-/V-/C-Nummern) bestimmen; ein Diagnosegerät anschließen und alle Steuergeräte auslesen.
+Mercedes-Benz-Fahrzeuge in Kamerun reichen von E- und C-Klasse der 1990er–2000er als Taxis und Privatwagen (viele als Gebrauchte aus Europa importiert) über Sprinter-Transporter und -Kleinbusse, G-Klasse und ML/GLE-SUV bis zu den sehr verbreiteten **Lkw**: Actros, Axor, Atego und ältere SK/NG- und L-Baureihen, dazu Mercedes-Busse.
+
+## Baureihencodes
+- Pkw: **W** (Limousine), **S** (Kombi/T-Modell), **C** (Coupé), **A** (Cabriolet), **V** (langer Radstand) sowie **X/H** bei manchen SUV. Beispiele: **W124** (E-Klasse 1985–1996), **W210** (E-Klasse 1995–2002), **W211** (E-Klasse 2002–2009), **W212** (2009–2016), **W213** (2016–2023); **W202/W203/W204/W205/W206** (C-Klasse); **W163/W164/W166** (ML/GLE); **W463** (G-Klasse); **W906/W907** (Sprinter).
+- Lkw: **Actros MP1–MP5** (1996–2025), **Axor** (2001–2013), **Atego** (1998–2025), **Zetros** (Geländelastwagen).
+
+## Motorcodes
+- **OM** = Ölmotor (Diesel), **M** = Motor (Benziner). Die Nummer bezeichnet die Familie.
+- Pkw-Diesel: **OM601/602/603/605/606** (mechanische Einspritzung, sehr langlebig – die „Taxi“-Motoren), **OM611/612/613** (erste Common-Rail-CDI), **OM646/647/648**, **OM642** (V6-CDI), **OM651** (2,1-L-Vierzylinder-CDI), **OM654/656** (aktuell).
+- Pkw-Benziner: **M111, M112, M113, M271, M272, M273, M274, M276, M264**.
+- Lkw-/Transporter-Diesel: **OM904/906** (Atego/Axor), **OM926**, **OM457** (Axor/Actros 12 L), **OM501/502** (Actros V6/V8), **OM470/471/473** (neuer Actros), **OM934/936** (neuer Atego).
+
+## Diagnose
+Mercedes verwendet die Händlersoftware **Xentry** (früher **DAS** auf Star Diagnosis). Mercedes-Pkw haben viele über CAN verbundene Steuergeräte; ein vollständiger **Kurztest** (Auslesen aller Steuergeräte) sollte der erste Schritt sein. Mercedes-Lkw nutzen ebenfalls Xentry Truck. Die **Datenkarte** des Fahrzeugs listet alle Werksausstattungen (SA-Codes) auf – unverzichtbar für die Teilebestellung. Viele Mercedes-Teile müssen nach dem Ersatz online mit dem Händlersystem codiert werden (SCN-Codierung), z. B. Motor- und Getriebesteuergeräte.
+
+?? In Mercedes-Motorcodes bedeutet „OM“:
++ Dieselmotor (Ölmotor)
+- Originalmodell
+- Öl Mercedes
+- Alter Benzinmotor
+= „M“ allein = Benziner.
+?? Welche Mercedes-Pkw-Dieselfamilie hat mechanische Einspritzung und ist für ihre Haltbarkeit berühmt?
++ OM601/602/603/606
+- OM651
+- OM654
+- M274
+= Sie trieben viele W124/W210-Taxis an.
+?? W210 bezeichnet:
++ Mercedes E-Klasse 1995–2002
+- Einen Sprinter
+- Einen Actros-Lkw
+- Eine G-Klasse
+= W = Baureihencode für Limousinen.
+?? Die Händler-Diagnosesoftware von Mercedes heißt:
++ Xentry (früher: DAS)
+- Techstream
+- MUT-III
+- Cat ET
+= Der Kurztest liest alle Steuergeräte aus.
+?? Warum ist die Mercedes-Datenkarte wichtig?
++ Sie listet alle Werksausstattungen, die für die richtige Teilebestellung nötig sind
+- Sie ist der Radiocode
+- Sie zeigt den Kraftstoffpreis
+- Sie ersetzt die FIN
+= SA-Codes legen die genaue Ausstattung fest.
+?? Der OM457 wird hauptsächlich verwendet in:
++ Axor- und Actros-Lkw
+- A-Klasse-Pkw
+- Smart
+- Motorrädern
+= 12-L-Reihensechszylinder mit Pumpe-Leitung-Düse.
+?? Viele ersetzte Mercedes-Steuergeräte müssen:
++ Mit dem Händlersystem codiert/programmiert werden (SCN-Codierung)
+- Lackiert werden
+- Abgesteckt bleiben
+- Mit Öl gefüllt werden
+= Ohne Codierung funktionieren sie eventuell nicht.
+?? Der erste Schritt bei einem Mercedes mit mehreren Fehlern sollte sein:
++ Ein vollständiger Kurztest, der alle Steuergeräte ausliest
+- Die Batterie ersetzen
+- Das Steuergerät ersetzen
+- Codes ohne Auslesen löschen
+= Fehler in einem Steuergerät beeinflussen oft andere.
+
+# MB-02 | Mercedes-Benz | Motoren und Getriebe von Mercedes-Pkw und Transportern; bekannte Fehler
+@practical An einem Mercedes-CDI-Diesel die Injektordichtungen auf Lecks prüfen (schwarze Ablagerungen), Raildruck und Injektorkorrekturen lesen; an einem 7G-Tronic-Getriebe den Ölstand mit dem Peilstab-Werkzeug bei vorgeschriebener Temperatur prüfen.
+| Motor / System | Fahrzeuge | Bekannte Probleme, zuerst prüfen |
+|---|---|---|
+| **OM601/602/603/605/606** | W124, W201, W202, W210, G-Klasse, ältere Sprinter | Sehr langlebig; Wartung von Einspritzpumpe/Düsen, Unterdrucksystem (Motorabstellung, Türschlösser, Klima), Steuerkettenlängung bei sehr hoher Laufleistung, Glühkerzen |
+| **OM611/612/613** (CDI) | W202, W203, W210, W211, Sprinter W901–905, ML W163 | Undichte Kupferdichtungen der Injektoren („Black Death“ – Verkokung um die Injektoren), undichte Leckölleitungen, Raildruckregler, Drallklappen im Ansaugtrakt |
+| **OM646/647/648** | W203, W211, Sprinter W906, Vito W639 | Injektordichtungen, AGR, Steuerkette bei manchen, Saugrohrklappen |
+| **OM642 V6 CDI** | W211/W212, ML/GL W164/W166, Sprinter W906, G-Klasse | Ölkühlerdichtungen lecken in das V, Drallklappensteller, DPF/AGR, AdBlue bei BlueTEC |
+| **OM651** | C/E W204/W212, Sprinter W906 2.1, Vito W639/W447 | Frühe Delphi-Piezoinjektoren (Rückruf/Aktionen), Steuerkette bei manchen, AGR, DPF |
+| **M112/M113 V6/V8 Benziner** | W210/W211, ML W163 | Öllecks, Kurbelwellensensor, Zündspulen, Motorlager |
+| **M271/M272/M273** | W203/W204/W211 | M271 Steuerkettenlängung; M272/M273 Verschleiß des Ausgleichswellenrads (frühe), Nockenwellenmagnete lassen Öl in die Verkabelung |
+| **Automatik 722.6 (5G-Tronic)** | 1996–2010er | Leiterplatte/Drehzahlsensoren, Öl dringt durch den 13-poligen Stecker in die Verkabelung (Adapterstecker ersetzen) |
+| **7G-Tronic 722.9** | 2004–2020 | Leiterplatte (Drehzahlsensoren), Ölzustand, Schieberkasten |
+| **Sprinter W901–W906** | Transporter und Kleinbusse | Rost (Schweller, Radläufe), Vorderachse, Injektoren, Überladungsschäden |
+| **Airmatic (Luftfederung)** | S-Klasse, E-Klasse W211, ML/GL | Undichte Luftfederbeine, Kompressorausfall |
+| **SBC (Sensotronic Brake Control)** | W211 (2002–2006), SL R230 | Die elektrohydraulische Bremseinheit hat einen begrenzten Betätigungszähler; Rückruf/verlängerte Garantie auf vielen Märkten |
+
+## Mercedes-Wartungsregeln
+- Öl mit **MB-Freigabe** verwenden (z. B. MB 229.5 für viele Benziner und Diesel ohne DPF; **MB 229.51/229.52** für Diesel mit DPF).
+- Die Serviceanzeige ASSYST berechnet die Intervalle; bei erschwertem Einsatz in Kamerun die Intervalle verkürzen (5 000–10 000 km).
+- Viele (ältere) Mercedes nutzen ein **Unterdrucksystem** für Türschlösser, Klimaklappen und Motorabstellung – Lecks verursachen seltsame Fehler.
+- Batterie: viele Modelle brauchen eine Batterieanmeldung/-codierung und den richtigen AGM-Typ.
+
+?? „Black Death“ bei Mercedes-CDI-Motoren bezeichnet:
++ Verkokung durch undichte Injektordichtungen
+- Schwarzen Lack
+- Reifenverschleiß
+- Ölfarbe
+= Früh reparieren, um festsitzende Injektoren zu vermeiden.
+?? Öl, das durch den elektrischen Stecker des 722.6-Getriebes austritt, kann:
++ An der Verkabelung entlang ins TCM kriechen und es beschädigen
+- Das Schalten verbessern
+- Den Motor kühlen
+- Keine Wirkung haben
+= Steckeradapter ersetzen und Kabelbaum prüfen.
+?? Die Ölfreigabe MB 229.51 wird typischerweise verlangt für:
++ Dieselmotoren mit DPF
+- Nur Benzinmotoren
+- Getriebe
+- Servolenkung
+= Low-SAPS-Rezeptur.
+?? Ein bekanntes Problem der M272/M273-Motoren ist:
++ Verschleiß von Ausgleichswellen-/Zwischenrad (frühe) und Öllecks an den Nockenwellenmagneten
+- Druckluftbremsen
+- Kettenspannung
+- Blattfedern
+= Führt zu Steuerzeiten-Codes.
+?? Der OM642-V6 verliert oft Öl:
++ An den Ölkühlerdichtungen in das V des Motors
+- An der Windschutzscheibe
+- In den Kraftstofftank
+- Nie
+= Eine arbeitsaufwendige, aber häufige Reparatur.
+?? SBC bei der E-Klasse W211 ist:
++ Ein elektrohydraulisches Bremssystem mit begrenzter Betätigungslebensdauer
+- Ein Sicherheitsgurt
+- Ein Radio
+- Eine Fahrwerksfeder
+= Rückruf-/Aktionsstatus prüfen.
+?? Ältere Mercedes-Türschlösser und Klimaklappen werden oft betätigt durch:
++ Ein Unterdrucksystem
+- Druckluftbremsen
+- Hydrauliköl
+- Nur Federn
+= Unterdrucklecks verursachen mehrere seltsame Fehler gleichzeitig.
+?? Airmatic-Fehler betreffen meist:
++ Undichte Luftfederbeine und verschlissene Kompressoren
+- Zündkerzen
+- Kraftstofffilter
+- Wischerblätter
+= Das Auto steht nach dem Parken tief.
+
+# MB-03 | Mercedes-Benz | Mercedes-Lkw: Actros, Axor, Atego – Systeme, Fehler und Wartung
+@practical An einem Actros oder Axor eine vollständige tägliche Kontrolle durchführen, Fehler mit Xentry Truck oder Gleichwertigem lesen, die Funktion des Telligent-/PowerShift-Getriebes prüfen, Pumpe-Leitung-Düse-Einheiten oder Injektoren prüfen und die Druckluftanlage testen.
+## Motoren und Einspritzsysteme
+- **OM904/906/926 (Atego, Axor)**: Einzelpumpen (PLD – Pumpe-Leitung-Düse), von der Nockenwelle angetrieben, elektronisch geregelt. Fehler: Magnetventile/Verkabelung der Einzelpumpen, Kraftstoffförderpumpe, Einspritzdüsen.
+- **OM457 (Axor/Actros MP2/MP3)**: 12-L-Reihensechszylinder, PLD-Einzelpumpen; robust; auf Engpässe in der Kraftstoffversorgung, Injektorhülsen und Kühlung achten.
+- **OM501/502 (Actros MP1–MP3)**: V6/V8; PLD; Kraftstoff- und Elektrikstecker; Turbo.
+- **OM470/471/473 (Actros MP4/MP5, ab 2011)**: X-Pulse-Common-Rail mit Druckübersetzung; AdBlue-SCR (Euro V/VI), DPF bei Euro VI. Kraftstoffqualität und AdBlue-Versorgung sind in Kamerun entscheidend.
+
+## Getriebe und Elektronik
+- **Telligent** (elektropneumatische Schaltung, Actros MP1/MP2, Axor): Gangwechsel mit Luft und elektronischer Steuerung – Fehler durch Luftlecks, Wasser in der Luft, Positionssensoren und Kupplungssteller.
+- **PowerShift** (automatisiertes Schaltgetriebe, ab MP2): Kupplung und Schalten vollautomatisch; braucht richtige Luftversorgung und nach Reparaturen eine Kupplungskalibrierung (Anlernen).
+- **Retarder / Motorbremse**: Voith-Retarder oder Mercedes-Motorbremssysteme; auf langen Gefällen unverzichtbar.
+- **EBS** (elektronisches Bremssystem) mit ABS, Knorr/WABCO-Komponenten.
+- **Telligent-Niveauregulierung** (Luftfederung) bei vielen Sattelzugmaschinen.
+
+## Häufige Lkw-Fehler im Einsatz in Kamerun
+- Überhitzung an langen Steigungen: zugesetzte Lamellen von Kühler/Ladeluftkühler (Staub, Insekten), Visco-Lüfter, zu wenig Kühlmittel.
+- Druckluftanlage: Wasser in den Behältern (Trocknerpatrone nicht gewechselt), Lecks, die Schaltfehler verursachen, Probleme mit Federspeicherbremsen.
+- Fahrgestell: Blattfedern, Federböcke, Achsschenkelbolzen (abschmieren!), Verschleiß der Sattelkupplung, Kipppumpe des Fahrerhauses.
+- Elektrik: durchgescheuerte Kabelbäume an den Fahrerhausscharnieren, korrodierte Stecker unter dem Fahrerhaus, Überlastung der Lichtmaschine.
+- Kraftstoff: Verunreinigung zerstört Einzelpumpen/Injektoren → hochwertige Filterung einbauen und täglich Wasser ablassen.
+
+## Lkw-Wartung
+Öle mit Freigabe MB 228.3 / 228.5 / 228.51 verwenden (je nach Motor und Abgasstufe), dem Intervall des Wartungsrechners folgen, ihn aber bei erschwertem Einsatz verkürzen; tägliche Fahrerkontrollen (Flüssigkeiten, Reifen, Radmuttern, Luftbehälter entwässern, Beleuchtung); Abschmieren nach Schmierplan.
+
+?? PLD bei Mercedes-Lkw-Motoren bedeutet:
++ Einspritzsystem Pumpe – Leitung – Düse
+- Kraftbetriebene Hebevorrichtung
+- Parklichtanzeige
+- Druckgrenze Diesel
+= Von der Nockenwelle angetriebene Einzelpumpe je Zylinder.
+?? Telligent-Schaltfehler werden oft verursacht durch:
++ Luftlecks oder Wasser in der Druckluftanlage
+- Zu wenig Kühlmittel
+- Reifendruck
+- Funkstörungen
+= Telligent schaltet mit Druckluft.
+?? Nach der Reparatur einer PowerShift-Kupplung muss man:
++ Mit dem Diagnosegerät die Kupplungskalibrierung (Anlernen) durchführen
+- Nichts
+- Bremsflüssigkeit in den Motor füllen
+- Reifen wechseln
+= Das Steuergerät muss die neue Kupplungsposition lernen.
+?? OM471-Motoren in Euro-V/VI-Lkw brauchen:
++ Zuverlässige AdBlue-Versorgung und schwefelarmen Diesel
+- Benzin
+- Keine Wartung
+- Zweitaktöl
+= SCR- und DPF-Systeme hängen davon ab.
+?? Wasser in den Luftbehältern eines Lkw bedeutet meist:
++ Die Lufttrocknerpatrone ist gesättigt / der Trockner defekt
+- Ein Kühlmittelleck
+- Für immer normaler Betrieb
+- Zu viel Kraftstoff
+= Patrone wechseln und Behälter entwässern.
+?? Warum Achsschenkelbolzen bei Lkw regelmäßig abschmieren?
++ Um Verschleiß und unsicheren Geradeauslauf zu verhindern
+- Um den Lack zu verbessern
+- Nur wegen des Verbrauchs
+- Sie brauchen kein Fett
+= Bei jeder Wartung das Spiel prüfen.
+?? Ein Actros überhitzt an langen Steigungen: zuerst prüfen:
++ Lamellen von Kühler/Ladeluftkühler auf Staub/Insekten, Kühlmittelstand, Visco-Lüfter
+- Radio
+- Sicherheitsgurte
+- Scheibenwischer
+= Die meisten Überhitzungen kommen von behindertem Luftdurchsatz.
+?? MB 228.51 ist:
++ Eine Lkw-Motorölfreigabe (aschearm, für Abgasreinigungssysteme)
+- Ein Getriebetyp
+- Eine Bremsflüssigkeit
+- Eine Reifengröße
+= Die für den Motor vorgeschriebene Freigabe verwenden.
