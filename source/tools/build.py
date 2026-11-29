@@ -2,7 +2,7 @@ import json, re, os, sys, shutil, html
 ROOT = "/home/claude"
 SRC = ROOT + "/src"
 DIST = ROOT + "/dist"
-VERSION = "1.9.0"
+VERSION = "1.10.0"
 
 def inline(s):
     s = html.escape(s, quote=False)
@@ -161,7 +161,7 @@ def build_lang(code, data, allless):
     sections = []
     # full lesson translations: any i18n/<code>/<FILE>.txt that uses the lesson format
     for fn in sorted(os.listdir(f"{I}/{code}")):
-        if fn in ("causes.txt", "syms.txt", "titles.txt", "synonyms.txt", "obd.txt", "fixes.txt", "models.txt") or not fn.endswith(".txt"): continue
+        if fn in ("causes.txt", "syms.txt", "titles.txt", "synonyms.txt", "obd.txt", "fixes.txt", "models.txt", "diagrams.txt") or not fn.endswith(".txt"): continue
         lv = parse_lessons(f"{I}/{code}/{fn}")
         for l in lv["lessons"]:
             e = en_by_id[l["id"]]
@@ -197,7 +197,14 @@ def build_lang(code, data, allless):
     need = {s for bb in data["brands"] for s in [bb["note"]] + [m["drive"] for m in bb["models"]] + [i for m in bb["models"] for i in m["issues"]]}
     assert need <= set(mdl), (code, "models.txt missing", sorted(need - set(mdl))[:10])
     assert set(mdl) <= need, (code, "models.txt unused", sorted(set(mdl) - need)[:10])
-    pack = {"code": code, "models": mdl, "mrules": rules, "ui": {"exact": exact, "rx": rx}, "cats": cats, "syms": syms, "causes": causes, "levels": levels, "lessons": lessons, "obd": obd, "syn": syn, "sections": sections}
+    dgd = {}
+    for ln in open(f"{I}/{code}/diagrams.txt", encoding="utf-8"):
+        if ln.strip() and not ln.startswith("#"):
+            en, tr = [x.strip() for x in ln.rstrip("\n").split("||")]; dgd[en] = tr
+    import subprocess
+    r = subprocess.run(["node", ROOT + "/tools/dgcheck.js", code], capture_output=True, text=True)
+    assert r.returncode == 0, (code, "diagram labels", r.stdout[-800:])
+    pack = {"code": code, "dg": dgd, "models": mdl, "mrules": rules, "ui": {"exact": exact, "rx": rx}, "cats": cats, "syms": syms, "causes": causes, "levels": levels, "lessons": lessons, "obd": obd, "syn": syn, "sections": sections}
     with open(f"{DIST}/lang.{code}.js", "w", encoding="utf-8") as f:
         f.write("window.APPLANG=" + json.dumps(pack, ensure_ascii=False, separators=(",", ":")) + ";")
     full = sum(1 for v in lessons.values() if "html" in v)

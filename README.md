@@ -49,7 +49,7 @@ The OBD-II fault code lookup links each of its 63 codes to the matching causes a
 
 Procedures live in `source/src/content/fixes.txt` (English) and `source/src/i18n/{fr,de}/fixes.txt`. The build stops if any cause has no procedure, or if a translation has a different number of lines in any section.
 
-## Languages (since v1.6.0, complete course since v1.7.0)
+## Languages (since v1.6.0, complete since v1.10.0)
 English, French and German. The phone's language is picked automatically on first start; change it with the EN / FR / DE selector in the header (the app reloads in the new language and keeps your progress).
 
 Translated (v1.7.0):
@@ -59,8 +59,9 @@ Translated (v1.7.0):
 - Search vocabulary for German and French descriptions (compound words such as "Öldruckleuchte" are understood).
 
 - The vehicle model database (v1.9.0): known issues, drive types, brand notes, and model names and engine notes ("6th generation" → "6e génération" / "6. Generation"). Searching a model list in English still works in French and German.
+- All 30 diagrams (v1.10.0): every label, legend and title (681 texts). An automatic check renders each diagram in every language and fails the build if a translated label spills out of its box, runs off the drawing or overlaps another label.
 
-Not yet translated (shown in English): the labels inside the diagrams.
+The whole app is now available in English, French and German.
 
 Translations live in `source/src/i18n/` (`ui.txt` for the interface, then one folder per language). The build checks every translation against the English data (same symptoms, causes, number of tests and fixes, same correct-answer position in each quiz question) and stops if anything does not match.
 

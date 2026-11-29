@@ -1,0 +1,682 @@
+# Texte der Schaubilder: Englisch || Deutsch. Übersetzungen kurz halten (wenig Platz in den Kästen).
+(genuine / quality), labour, warranty || (Original / Qualität), Arbeit, Garantie
+(instead of wastegate) || (statt Wastegate)
+(prevents bigger damage) || (verhindert größere Schäden)
+0 generic · 1 manufacturer-specific || 0 allgemein · 1 herstellerspezifisch
+1 · INTAKE || 1 · ANSAUGEN
+12 V battery || 12-V-Batterie
+1–2 fuel/air · 3 ignition · 4 emissions · 7–8 gearbox || 1–2 Kraftstoff/Luft · 3 Zündung · 4 Abgas · 7–8 Getriebe
+2 · COMPRESSION || 2 · VERDICHTEN
+3 · POWER || 3 · ARBEITEN
+4 · EXHAUST || 4 · AUSSTOSSEN
+4-circuit || 4-Kreis
+A · Disc brake (floating caliper, section) || A · Scheibenbremse (Schwimmsattel, Schnitt)
+A · Inside a relay || A · Im Inneren eines Relais
+A · MacPherson strut (front, car) || A · McPherson-Federbein (vorne, Pkw)
+ABS || ABS
+ABS unit || ABS-Einheit
+ABS/ESP || ABS/ESP
+AMBER (airbag: RED) || GELB (Airbag: ROT)
+AMBER – check soon || GELB – bald prüfen
+AXLE STAND ✓ || BOCK ✓
+AdBlue || AdBlue
+AdBlue doser (injector) || AdBlue-Dosierventil (Düse)
+AdBlue tank || AdBlue-Tank
+AdBlue tank (32.5 % urea) – never mix with diesel || AdBlue-Tank (32,5 % Harnstoff) – nie mit Diesel mischen
+Adjuster (self-adjusting) || Nachsteller (selbsttätig)
+Agree a written quote: priorities, parts || Schriftlichen Kostenvoranschlag vereinbaren: Prioritäten, Teile
+Air conditioning refrigerant cycle || Kältekreislauf der Klimaanlage
+Air dryer – change cartridge; drain tanks || Lufttrockner – Patrone wechseln; Behälter entwässern
+Air-conditioning refrigerant circuit || Kältemittelkreislauf der Klimaanlage
+Airbag (SRS) || Airbag (SRS)
+Anti-roll bar link – common rattle || Koppelstange – häufiges Klappern
+Ask to see it || Zeigen lassen
+Ask why · get a || Warum fragen · eine
+Automatic transmission || Automatikgetriebe
+Automatic transmission: torque converter, planetary gears and hydraulic control || Automatikgetriebe: Wandler, Planetensätze und hydraulische Steuerung
+Axle shaft (left) || Achswelle (links)
+Axle tube / housing || Achsrohr / Achsgehäuse
+B · Drum brake (rear) || B · Trommelbremse (hinten)
+B · Rigid axle with leaf springs (pickup / truck) || B · Starrachse mit Blattfedern (Pick-up / Lkw)
+B · Typical relay circuit (cooling fan) || B · Typischer Relaisstromkreis (Kühlerlüfter)
+BCM || BCM
+BLACK || SCHWARZ
+BLUE-GREY || BLAUGRAU
+Batteries || Batterien
+Battery (must stay above ~9.6 V while cranking) || Batterie (beim Anlassen über ~9,6 V)
+Battery + 12 V (always live) || Batterie + 12 V (Dauerplus)
+Battery + electrics || Batterie + Elektrik
+Big-end bearings (fed through drilled crankshaft) || Pleuellager (über gebohrte Kurbelwelle versorgt)
+Blower motor || Gebläsemotor
+Brake band – holds a member still || Bremsband – hält ein Glied fest
+Brake disc (rotor), ventilated || Bremsscheibe, innenbelüftet
+Brake pad (friction material) || Bremsbelag (Reibmaterial)
+Brake shoe with lining || Bremsbacke mit Belag
+Brake system || Bremsanlage
+Brakes (disc front) || Bremsen (vorne Scheiben)
+Bump stop || Anschlagpuffer
+Bypass – circulation while thermostat is closed || Bypass – Umlauf bei geschlossenem Thermostat
+C · Hydraulic circuit (dual-circuit, diagonal split shown) || C · Hydraulikkreis (Zweikreis, diagonal aufgeteilt)
+CAMBER (from the front) || STURZ (von vorne)
+CAN bus network || CAN-Bus-Netz
+CAN bus network: topology, wiring and signals || CAN-Bus-Netz: Aufbau, Verkabelung und Signale
+CAN-H shorted to CAN-L || CAN-H Kurzschluss mit CAN-L
+CAN-High || CAN-High
+CAN-High / CAN-Low (most cars since ~2008) || CAN-High / CAN-Low (die meisten Pkw seit ~2008)
+CAN-Low || CAN-Low
+CASTER (from the side) || NACHLAUF (von der Seite)
+COOL || KÜHL.
+Cabin (pollen) filter || Innenraumfilter (Pollen)
+Cabin, body (carrosserie), safety systems || Innenraum, Karosserie, Sicherheitssysteme
+Caliper piston pushes inner pad || Kolben drückt den inneren Belag
+Caliper slides and pulls outer pad || Sattel gleitet und zieht den äußeren Belag
+Cam plate and rollers – drive the plunger || Hubscheibe und Rollen – treiben den Kolben an
+Camber error || Sturzfehler
+Camshaft and lobe (opens valve) || Nockenwelle und Nocken (öffnet Ventil)
+Camshaft bearings and valve train || Nockenwellenlager und Ventiltrieb
+Camshaft position sensor – identifies cylinder 1 || Nockenwellensensor – erkennt Zylinder 1
+Carrier (output in many ratios) || Planetenträger (Abtrieb in vielen Gängen)
+Carrier bearings – set backlash || Ausgleichsgehäuselager – Zahnflankenspiel einstellen
+Charging (battery) || Ladung (Batterie)
+Chassis ground / signal ground || Fahrzeugmasse / Signalmasse
+Check engine (MIL) || Motorkontrollleuchte (MIL)
+Check fluids with the engine cold and the vehicle on level ground. Never open the hot radiator cap. || Flüssigkeiten bei kaltem Motor auf ebenem Boden prüfen. Nie den heißen Kühlerdeckel öffnen.
+Clears when the engine is warm || Verschwindet bei warmem Motor
+Click when turning under power → CV joint || Knacken beim Lenken unter Last → Gleichlaufgelenk
+Clunk taking off / reversing → propshaft U-joint || Schlag beim Anfahren / Rückwärts → Kreuzgelenk der Kardanwelle
+Cluster || Kombiinstr.
+Clutch cover bolted to flywheel || Druckplatte am Schwungrad verschraubt
+Clutch cross-section || Kupplung im Schnitt
+Clutch disc linings (wear part) || Kupplungsbeläge (Verschleißteil)
+Clutch pack (friction + steel plates) || Lamellenpaket (Reib- + Stahllamellen)
+Coil spring – carries the weight || Schraubenfeder – trägt das Gewicht
+Common-rail diesel injection system || Common-Rail-Dieseleinspritzung
+Compressor (engine driven) || Kompressor (vom Motor angetrieben)
+Compressor housing (volute) || Verdichtergehäuse (Spirale)
+Compressor wheel (aluminium) – pushes air into engine || Verdichterrad (Alu) – drückt Luft in den Motor
+Compressor – raises pressure and temperature || Kompressor – erhöht Druck und Temperatur
+Condenser fan || Kondensatorlüfter
+Condenser – releases heat; keep fins clean || Kondensator – gibt Wärme ab; Lamellen sauber halten
+Connecting rod || Pleuel
+Coolant is being burnt || Kühlmittel wird verbrannt
+Coolant temperature || Kühlmitteltemperatur
+Coolant temperature sensor || Kühlmitteltemperatursensor
+Cooling fan (electric or viscous) – essential in traffic || Kühlerlüfter (elektrisch oder Visco) – wichtig im Stau
+Cooling system: radiator || Kühlsystem: Kühler
+Crankshaft position sensor – engine speed and position || Kurbelwellensensor – Drehzahl und Stellung
+Crankshaft with counterweight || Kurbelwelle mit Gegengewicht
+Crown wheel (ring gear) || Tellerrad
+Cylinder head (aluminium) with water passages || Zylinderkopf (Alu) mit Kühlkanälen
+Cylinder piston and seals – drift = worn seals || Kolbendichtungen – Absinken = verschlissen
+Cylinder rod – protect from damage || Kolbenstange – vor Schäden schützen
+DOC || DOC
+DOT 4 || DOT 4
+DPF || DPF
+Damper (shock absorber) inside strut || Stoßdämpfer im Federbein
+Dashboard warning lights: colour tells urgency || Warnleuchten: die Farbe zeigt die Dringlichkeit
+Deep knock rising with rpm → engine bearings (stop!) || Tiefes Klopfen, steigt mit Drehzahl → Motorlager (anhalten!)
+Diaphragm spring (fingers) || Tellerfeder (Zungen)
+Diesel emission control: EGR, DOC, DPF and SCR with AdBlue || Diesel-Abgasreinigung: AGR, DOC, DPF und SCR mit AdBlue
+Diesel fuel system with rotary (VE-type) injection pump || Dieselsystem mit Verteilereinspritzpumpe (VE)
+Diesel particulate filter (DPF) – traps soot || Dieselpartikelfilter (DPF) – hält Ruß zurück
+Diesel rotary injection pump system || Diesel mit Verteilereinspritzpumpe
+Differential carrier (case) and cross pin || Ausgleichsgehäuse und Achsbolzen
+Differential cross-section || Differential im Schnitt
+Differential pressure sensor – measures soot load || Differenzdrucksensor – misst die Rußbeladung
+Disc and drum brakes and hydraulic circuit || Scheiben-, Trommelbremse und Hydraulikkreis
+Disc hub splined to input shaft || Nabe auf der Eingangswelle verzahnt
+Downstream O2 sensor (monitors catalyst) || Lambdasonde hinten (überwacht Kat)
+Drive shaft with CV joints || Antriebswelle mit Gleichlaufgelenken
+Drum (turns with wheel) || Trommel (dreht mit dem Rad)
+Dust boot || Staubmanschette
+ECM || ECM
+ECU || Steuergerät
+ECU calculates quantity and timing || Steuergerät berechnet Menge und Zeitpunkt
+EGR cooler || AGR-Kühler
+EGR cooler – a leak causes white smoke and coolant loss || AGR-Kühler – Leck = weißer Rauch und Kühlmittelverlust
+EGR valve || AGR-Ventil
+EGR valve – returns exhaust to intake (reduces NOx) || AGR-Ventil – führt Abgas zurück (weniger NOx)
+EGR, DPF and SCR emission systems || Abgassysteme AGR, DPF und SCR
+ENGINE || MOTOR
+Electromagnetic clutch (or variable displacement) || Magnetkupplung (oder variabler Hub)
+Electronic throttle valve || Elektronische Drosselklappe
+Engine (motor) || Motor
+Engine bay check points (typical layout – confirm in your owner’s manual) || Prüfpunkte im Motorraum (typisch – siehe Bedienungsanleitung)
+Engine construction cross-section || Motoraufbau im Schnitt
+Engine cooling system || Motorkühlsystem
+Engine cooling system (engine at operating temperature, thermostat open) || Motorkühlsystem (Motor warm, Thermostat offen)
+Engine lubrication circuit || Motorschmierkreislauf
+Engine lubrication circuit (pressure-fed) || Motorschmierkreislauf (Druckumlauf)
+Engine oil is being burnt || Motoröl wird verbrannt
+Evaporator – absorbs heat from cabin air || Verdampfer – entzieht der Innenraumluft Wärme
+Excavator hydraulic circuit (simplified) || Hydraulikkreis eines Baggers (vereinfacht)
+Exhaust temperature sensors || Abgastemperatursensoren
+Expansion tank – check level cold between MIN and MAX || Ausgleichsbehälter – kalt zwischen MIN und MAX prüfen
+Expansion valve – pressure drops, refrigerant gets cold || Expansionsventil – Druck fällt, Kältemittel wird kalt
+FAN || LÜFTER
+FUEL TANK || KRAFTSTOFFTANK
+Floating bearings in oil film || Schwimmlager im Ölfilm
+Fluid check locations || Prüfstellen der Flüssigkeiten
+Flywheel (bolted to crankshaft) || Schwungrad (an Kurbelwelle verschraubt)
+Flywheel ring gear || Zahnkranz des Schwungrads
+Foot brake valve (dual circuit) || Betriebsbremsventil (Zweikreis)
+Found under the dashboard, driver side, within reach of the steering wheel. || Unter dem Armaturenbrett, Fahrerseite, in Reichweite des Lenkrads.
+Four-stroke cycle cutaway || Viertaktprinzip im Schnitt
+Front hanger and bush || Vorderer Federbock mit Buchse
+Fuel cut (stop) solenoid || Abstellmagnetventil
+Fuel filter – replace on schedule || Kraftstofffilter – rechtzeitig wechseln
+Fuel rail feeding injectors || Rail versorgt die Injektoren
+Fuel tank || Kraftstofftank
+Fuel tank (pick-up with strainer) || Tank (Ansaugung mit Sieb)
+GEARBOX || GETRIEBE
+Gateway || Gateway
+Gearbox (transmission) || Getriebe
+Gearbox input shaft || Getriebeeingangswelle
+Glow plug – cold starts || Glühkerze – Kaltstart
+Glow plugs (diesel) || Glühkerzen (Diesel)
+Governor – controls engine speed and fuel quantity || Regler – steuert Drehzahl und Menge
+Governor – cut-out/cut-in pressure || Druckregler – Ab-/Einschaltdruck
+Grinding when braking → pads worn to metal || Schleifen beim Bremsen → Beläge bis aufs Metall
+Ground (earth) return – check engine strap || Masserückleitung – Motormasseband prüfen
+Gudgeon (piston) pin || Kolbenbolzen
+Guide pin with rubber boot – keep greased || Führungsbolzen mit Manschette – gefettet halten
+H port || Anschluss H
+HIGH resistance || HOHER Widerstand
+HP liquid || HD-Flüssigkeit
+Hand primer – bleed air after filter change || Handpumpe – nach Filterwechsel entlüften
+Head gasket – seals gas, coolant, oil || Kopfdichtung – dichtet Gas, Kühlmittel, Öl
+Heater core – heats the cabin || Heizungswärmetauscher – heizt den Innenraum
+Heavy contacts switch motor current (wear = click, no crank) || Starke Kontakte für Motorstrom (verschlissen = Klick)
+High-pressure pipes (one per cylinder, equal length) || Hochdruckleitungen (je Zylinder, gleich lang)
+High-pressure pump (Denso HP3/HP4, Bosch CP) || Hochdruckpumpe (Denso HP3/HP4, Bosch CP)
+High-side service port || Serviceanschluss Hochdruck
+Hum rising with speed, changes when weaving → wheel bearing || Brummen steigt mit Tempo, ändert sich beim Schlängeln → Radlager
+Hydraulic tank with breather || Hydrauliktank mit Belüftung
+Ignition switch / start button (with immobiliser check) || Zündschloss / Startknopf (mit Wegfahrsperrenprüfung)
+Impeller (pump) – driven by engine || Pumpenrad – vom Motor angetrieben
+In-tank electric fuel pump || Elektrische Kraftstoffpumpe im Tank
+Injector (diesel) or spark plug (petrol) || Injektor (Diesel) oder Zündkerze (Benzin)
+Injector nozzle + copper sealing washer || Einspritzdüse + Kupferdichtscheibe
+Injector nozzle: spring + shims set opening pressure || Düsenhalter: Feder + Scheiben bestimmen Öffnungsdruck
+Injector solenoid (or piezo) – opened by ECU || Magnetventil (oder Piezo) – vom Steuergerät geöffnet
+Injector – ECU sets opening time (pulse width) || Einspritzventil – Steuergerät bestimmt Öffnungszeit
+Inside the DPF (wall-flow honeycomb) || Im DPF (Wabenkörper mit Filterwänden)
+Is the mechanic’s recommendation justified? || Ist die Empfehlung der Werkstatt berechtigt?
+JACK – lifting only || HEBER – nur anheben
+Judging a recommendation || Eine Empfehlung beurteilen
+K-line / L-line (older Asian & European) || K-/L-Leitung (ältere asiatische und europäische)
+Knock sensor || Klopfsensor
+L port || Anschluss L
+Leaf spring pack || Blattfederpaket
+Leaf springs (rear) || Blattfedern (hinten)
+Lifting a vehicle safely || Fahrzeug sicher anheben
+Lock-up clutch – direct drive at cruise || Überbrückungskupplung – direkter Durchtrieb
+Low pressure (yellow) ·  High pressure 250–2 500 bar (red) ·  Return (dashed) ·  Electric signals (blue) || Niederdruck (gelb) ·  Hochdruck 250–2 500 bar (rot) ·  Rücklauf (gestrichelt) ·  Elektrische Signale (blau)
+Low-side service port || Serviceanschluss Niederdruck
+Lower (cooled) hose back to the pump || Unterer (gekühlter) Schlauch zur Pumpe
+Lower ball joint – check for play || Unteres Traggelenk – auf Spiel prüfen
+Lower control arm and bush || Unterer Querlenker mit Buchse
+MAP || MAP
+MAX || MAX
+MIN || MIN
+Machine hydraulic circuit || Hydraulikkreis einer Maschine
+Main bearing cap and shells || Hauptlagerdeckel und Lagerschalen
+Main bearings || Hauptlager
+Main control valve spools || Schieber des Hauptsteuerventils
+Main oil gallery || Hauptölkanal
+Main positive cable || Hauptpluskabel
+Main relief valve (up to ≈350 bar) || Hauptdruckbegrenzung (bis ≈350 bar)
+Manifold pressure sensor (MAP) || Saugrohrdrucksensor (MAP)
+Mass air flow sensor (MAF) || Luftmassenmesser (LMM)
+Measure current with the meter IN SERIES (10 A socket) – never across the battery. || Strom IN REIHE messen (10-A-Buchse) – nie direkt an der Batterie.
+Measure resistance and continuity only with the circuit switched OFF and disconnected. || Widerstand und Durchgang nur bei AUSGESCHALTETEM, abgestecktem Kreis messen.
+Mechanic recommends a repair || Werkstatt empfiehlt eine Reparatur
+Multi-circuit protection valve || Mehrkreisschutzventil
+NEVER || NIE
+NOx sensors before/after SCR || NOx-Sensoren vor/nach SCR
+Network dead? Unplug modules one by one until communication returns. || Netz tot? Steuergeräte einzeln abstecken, bis die Kommunikation zurückkommt.
+Neutral (auto) or clutch (manual) safety switch || Sicherheitsschalter Neutral/Kupplung
+Noise location guide || Geräuschsuche
+Nozzle needle and spray holes || Düsennadel und Spritzlöcher
+OBD pins 6 / 14 || OBD-Pins 6 / 14
+OBD-II connector and code structure || OBD-II-Buchse und Codeaufbau
+OBD-II diagnostic connector (DLC) and fault-code structure || OBD-II-Diagnosebuchse (DLC) und Aufbau der Fehlercodes
+OIL || ÖL
+OPEN circuit || UNTERBRECHUNG
+Ohm law and simple circuit || Ohmsches Gesetz und einfacher Stromkreis
+Ohm's law, circuits and measuring with a multimeter || Ohmsches Gesetz, Stromkreise und Messen mit dem Multimeter
+Oil cooler (heat exchanger with coolant) || Ölkühler (Wärmetauscher mit Kühlmittel)
+Oil cooler – keep clean || Ölkühler – sauber halten
+Oil drains back to the sump by gravity || Öl läuft durch Schwerkraft in die Wanne zurück
+Oil feed from engine – oil quality is critical || Ölzulauf vom Motor – Ölqualität entscheidend
+Oil filter with bypass valve || Ölfilter mit Umgehungsventil
+Oil level drops between services || Ölstand sinkt zwischen den Wartungen
+Oil pressure || Öldruck
+Oil pressure switch → red warning light || Öldruckschalter → rote Warnleuchte
+Oil pump (gear type, crank driven) || Ölpumpe (Zahnradpumpe, von der Kurbelwelle)
+Oil pump – makes line pressure || Ölpumpe – erzeugt den Arbeitsdruck
+One cycle = 4 strokes = 2 crankshaft turns (720°). Camshafts turn at half crankshaft speed. || Ein Zyklus = 4 Takte = 2 Kurbelwellenumdrehungen (720°). Nockenwellen drehen halb so schnell.
+Oxidation catalyst (DOC) – burns CO, HC, helps regeneration || Oxidationskat (DOC) – verbrennt CO, HC, hilft bei der Regeneration
+P (watts) = V × I || P (Watt) = U × I
+P powertrain · C chassis · B body · U network || P Antrieb · C Fahrwerk · B Karosserie · U Netzwerk
+PS || PS
+Parking (hand) control valve || Feststellbremsventil
+Parking spring: air holds it OFF, loss of air applies it || Federspeicher: Luft hält ihn gelöst, ohne Luft bremst er
+Pedal pressed: the bearing pushes the spring fingers → pressure plate lifts → disc turns freely (no drive). || Pedal getreten: Lager drückt die Federzungen → Druckplatte hebt ab → Scheibe dreht frei (kein Antrieb).
+Pedal released: the diaphragm spring clamps the disc between flywheel and pressure plate → engine drives gearbox. || Pedal los: Tellerfeder klemmt die Scheibe zwischen Schwungrad und Druckplatte → Motor treibt Getriebe.
+Petrol engine management (multi-point injection) || Benzin-Motorsteuerung (Mehrpunkteinspritzung)
+Petrol engine management system || Benzin-Motorsteuerung
+Petrol: spark plug ignites the mixture · Diesel: fuel injected into hot compressed air ignites by itself || Benzin: Zündkerze zündet das Gemisch · Diesel: Kraftstoff in heiße verdichtete Luft entzündet sich selbst
+Pick-up strainer || Ansaugsieb
+Pilot joystick (low-pressure signal) || Vorsteuer-Joystick (Niederdrucksignal)
+Pin 16: || Pin 16:
+Pin 2 / 10: || Pin 2 / 10:
+Pin 4 / 5: || Pin 4 / 5:
+Pin 6 / 14: || Pin 6 / 14:
+Pin 7 / 15: || Pin 7 / 15:
+Pinion bearings – preload is critical || Ritzellager – Vorspannung entscheidend
+Pinion flange / propeller shaft || Ritzelflansch / Kardanwelle
+Pinion gear – sets final drive ratio with crown wheel || Antriebsritzel – bestimmt mit Tellerrad die Achsübersetzung
+Pinion with one-way clutch || Ritzel mit Freilauf
+Piston cooling jets (diesels) || Kolbenkühldüsen (Diesel)
+Piston seal – also retracts piston || Kolbendichtung – stellt den Kolben auch zurück
+Piston with compression and oil rings || Kolben mit Kompressions- und Ölabstreifringen
+Plan it soon || Bald einplanen
+Planet gears on carrier || Planetenräder am Träger
+Plunger and distributor head – make 300–800 bar || Kolben und Verteilerkopf – erzeugen 300–800 bar
+Plunger pushes the pinion forward || Anker schiebt das Ritzel vor
+Power steering || Servolenkung
+Pressure cap (about 0.9–1.4 bar) raises boiling point || Druckdeckel (etwa 0,9–1,4 bar) erhöht den Siedepunkt
+Pressure limiter / relief valve || Druckbegrenzungsventil
+Pressure plate || Druckplatte
+Pressure relief valve – limits maximum pressure || Überdruckventil – begrenzt den Höchstdruck
+Pressure switch – protects system || Druckschalter – schützt die Anlage
+Propeller shaft (drivetrain) || Kardanwelle (Antriebsstrang)
+Q1 · Evidence shown? || F1 · Beweis gezeigt?
+Q2 · Safety-critical? || F2 · Sicherheitsrelevant?
+Q3 · Due by schedule or || F3 · Laut Wartungsplan fällig oder
+Q4 · Root cause addressed? || F4 · Ursache behoben?
+Quick checks (battery disconnected) || Schnellprüfungen (Batterie abgeklemmt)
+RED – stop safely now || ROT – sofort sicher anhalten
+Radiator core – tubes and fins release heat to the air || Kühlernetz – Rohre und Lamellen geben Wärme an die Luft ab
+Rail (pressure accumulator) || Rail (Druckspeicher)
+Rail pressure sensor || Raildrucksensor
+Rattle on rough roads → anti-roll bar links || Klappern auf schlechter Straße → Koppelstangen
+Rattle under car → loose heat shield || Klappern unter dem Auto → loses Hitzeschutzblech
+Rattles from dashboard → loose trim || Klappern im Armaturenbrett → lose Verkleidung
+Reading exhaust smoke colour || Rauchfarbe deuten
+Reading exhaust smoke: colour, when it appears, and what it means || Abgasrauch deuten: Farbe, wann er auftritt und was er bedeutet
+Rear axle + differential || Hinterachse + Differential
+Rear shackle – lets spring length change || Hintere Federlasche – lässt Längenänderung zu
+Receiver-drier – removes moisture (replace when opened) || Trockner – entzieht Feuchtigkeit (nach Öffnen ersetzen)
+Relay operation || Funktion eines Relais
+Relay valve – fast filling of chambers || Relaisventil – schnelles Befüllen der Zylinder
+Release (throw-out) bearing || Ausrücklager
+Release fork and pivot || Ausrückgabel und Lager
+Repair now || Jetzt reparieren
+Reservoirs (air tanks) per circuit || Luftbehälter je Kreis
+Return filter – change at service interval || Rücklauffilter – bei Wartung wechseln
+Return spring || Rückzugfeder
+Ring gear || Hohlrad
+S-cam spreads shoes against drum || S-Nocken spreizt die Backen gegen die Trommel
+SAE J1850 (older US vehicles) || SAE J1850 (ältere US-Fahrzeuge)
+SCR catalyst || SCR-Katalysator
+SCR catalyst – NOx + urea → nitrogen + water || SCR-Kat – NOx + Harnstoff → Stickstoff + Wasser
+SHORT to ground || MASSESCHLUSS
+START || START
+Safe lifting with axle stands || Sicher anheben mit Unterstellböcken
+Service diaphragm – pushes rod when braking || Betriebsmembran – drückt die Stange beim Bremsen
+Shaft – up to about 200 000 rpm || Welle – bis etwa 200 000 1/min
+Shift solenoids in valve body (controlled by TCM) || Schaltmagnetventile im Schieberkasten (vom TCM gesteuert)
+Shock absorber || Stoßdämpfer
+Side gears – splined to axle shafts || Achswellenräder – auf Achswellen verzahnt
+Signal on an oscilloscope || Signal am Oszilloskop
+Slack adjuster – check push-rod stroke || Gestängesteller – Kolbenstangenhub prüfen
+Slave cylinder (hydraulic) || Nehmerzylinder (hydraulisch)
+Solenoid pull-in and hold-in windings || Einzugs- und Haltewicklung des Magnetschalters
+Spark plug with coil-on-plug || Zündkerze mit Einzelzündspule
+Spider (planet) gears – turn only when wheel speeds differ || Ausgleichsräder – drehen nur bei ungleicher Raddrehzahl
+Spring brake chamber (rear axle) – section || Federspeicherzylinder (Hinterachse) – Schnitt
+Squeal at start / full lock → drive belt || Quietschen beim Start / Vollausschlag → Keilrippenriemen
+Starter relay || Anlasserrelais
+Starter ring gear || Anlasserzahnkranz
+Starting circuit || Startstromkreis
+Starting system with solenoid cutaway || Startanlage mit Magnetschalter im Schnitt
+Stator with one-way clutch – multiplies torque || Leitrad mit Freilauf – erhöht das Drehmoment
+Stays when hot; coolant level drops || Bleibt warm; Kühlmittelstand sinkt
+Steering || Lenkung
+Steering knuckle and wheel hub || Achsschenkel und Radnabe
+Steps: chock wheels · handbrake on · lift at the manufacturer point · place stands · lower onto stands · shake-test before going under || Schritte: Keile · Handbremse · am Herstellerpunkt anheben · Böcke setzen · darauf ablassen · vor dem Darunterlegen rütteln
+Suction control valve (SCV) – meters fuel to pump || Saugdrosselventil (SCV) – dosiert Kraftstoff zur Pumpe
+Suction strainer || Saugsieb
+Sump (oil pan) with oil strainer || Ölwanne mit Ansaugsieb
+Sump (oil pan) – oil reservoir || Ölwanne – Ölvorrat
+Sun gear || Sonnenrad
+Supply air (blue) ·  Control / brake air (orange) ·  Working pressure ≈ 8–10 bar ·  Low-pressure warning ≈ 5.5 bar || Vorratsluft (blau) ·  Steuer-/Bremsluft (orange) ·  Betriebsdruck ≈ 8–10 bar ·  Warnung Niederdruck ≈ 5,5 bar
+Suspension (springs, dampers) || Fahrwerk (Federn, Dämpfer)
+Suspension types || Fahrwerksarten
+Swing / travel motor || Schwenk-/Fahrmotor
+TANK || TANK
+TCM || TCM
+TCM (computer) || TCM (Steuergerät)
+TOE (from above) || SPUR (von oben)
+Test point / pressure gauge || Messpunkt / Manometer
+The main systems of a vehicle (pickup shown, X-ray side view) || Die Hauptsysteme eines Fahrzeugs (Pick-up, durchsichtige Seitenansicht)
+Thermostat – opens at about 82–90 °C || Thermostat – öffnet bei etwa 82–90 °C
+Thin white vapour on a cold morning that disappears after warm-up is normal condensation. || Dünner weißer Dampf an kalten Morgen, der nach dem Warmlaufen verschwindet, ist normales Kondenswasser.
+Three fault types || Drei Fehlerarten
+Throttle position sensor || Drosselklappensensor
+Ticking at cold start → exhaust manifold leak || Tickern beim Kaltstart → undichter Abgaskrümmer
+Tie rod (steering) || Spurstange (Lenkung)
+Timing advance piston || Spritzversteller
+Timing belt/chain: crank drives camshaft at ½ speed || Zahnriemen/Kette: Nockenwelle mit ½ Drehzahl
+Toe error || Spurfehler
+Too much fuel for the air (incomplete burning) || Zu viel Kraftstoff für die Luft (unvollständige Verbrennung)
+Top mount with bearing (strut pivots when steering) || Domlager (Federbein dreht beim Lenken)
+Torsion damper springs || Torsionsdämpferfedern
+Truck air brake system || Druckluftbremse eines Lkw
+Turbine housing (very hot, 600–900 °C) || Turbinengehäuse (sehr heiß, 600–900 °C)
+Turbine wheel driven by exhaust gas || Turbinenrad, vom Abgas angetrieben
+Turbine – drives gearbox input || Turbinenrad – treibt Getriebeeingang
+Turbocharger bearings (oil cools the turbo too) || Turbolager (Öl kühlt auch den Turbo)
+Turbocharger cutaway || Turbolader im Schnitt
+Turbocharger cutaway and air path || Turbolader im Schnitt und Luftweg
+Typical tyre wear when out of alignment || Typischer Reifenverschleiß bei falscher Achsgeometrie
+Tyre pressure || Reifendruck
+U-bolts clamp axle to spring – keep torqued || Federbriden klemmen Achse an Feder – Drehmoment halten
+Unburnt diesel in cold engine || Unverbrannter Diesel im kalten Motor
+Unequal caster || Ungleicher Nachlauf
+Upper (hot) hose to radiator || Oberer (heißer) Schlauch zum Kühler
+Upstream O2 / air-fuel sensor (controls mixture) || Lambdasonde vorne (regelt das Gemisch)
+V volt · I ampere · R ohm (Ω) || U Volt · I Ampere · R Ohm (Ω)
+VGT: movable vanes || VTG: bewegliche Leitschaufeln
+VVT, fan, fuel pump relay || VVT, Lüfter, Pumpenrelais
+Valve spring (closes valve) || Ventilfeder (schließt das Ventil)
+Valve: intake left, exhaust right || Ventile: Einlass links, Auslass rechts
+Vane feed (transfer) pump inside injection pump || Flügelzellen-Förderpumpe in der Einspritzpumpe
+Variable displacement piston pump || Verstell-Kolbenpumpe
+Variable geometry vanes (VGT) – stick when sooted || Leitschaufeln (VTG) – klemmen bei Ruß
+Vehicle main systems || Hauptsysteme des Fahrzeugs
+Voltage-drop test (circuit ON): || Spannungsfalltest (Kreis EIN):
+WASH || WASCH.
+WHITE, thick, sweet smell || WEISS, dicht, süßlich
+WHITE-GREY, cold diesel only || WEISSGRAU, nur kalter Diesel
+Warning light colours || Farben der Warnleuchten
+Wastegate – bypasses exhaust to limit boost || Wastegate – leitet Abgas vorbei, begrenzt Ladedruck
+Water in fuel || Wasser im Kraftstoff
+Water jacket (coolant around cylinders) || Wassermantel (Kühlmittel um die Zylinder)
+Water jacket around cylinders and in the head || Wassermantel um Zylinder und im Kopf
+Water pump (belt or timing-belt driven) circulates coolant || Wasserpumpe (über Riemen) wälzt Kühlmittel um
+Water separator + drain screw, hand primer || Wasserabscheider + Ablassschraube, Handpumpe
+Water separator bowl + drain – drain at every service || Abscheiderglas + Ablass – bei jeder Wartung entwässern
+Wheel alignment angles || Achsgeometrie-Winkel
+Wheel cylinder pushes shoes outward || Radbremszylinder drückt die Backen nach außen
+Where does the noise come from? (and when) || Woher kommt das Geräusch? (und wann)
+Whine on acceleration or coasting → differential || Heulen beim Beschleunigen oder Rollen → Differential
+Worst under acceleration / load || Am stärksten bei Beschleunigung / Last
+air || Luft
+air dryer || Lufttrockner
+air filter || Luftfilter
+air in || Luft ein
+airbags may not work || Airbags funktionieren evtl. nicht
+alternator not charging || Lichtmaschine lädt nicht
+auxiliaries || Nebenaggregate
+battery || Batterie
+battery → fuse → switch → lamp → back through chassis ground || Batterie → Sicherung → Schalter → Lampe → zurück über Masse
+before agreeing || vor der Zusage
+before driving || vor der Fahrt
+bell housing || Kupplungsglocke
+belt / chain || Riemen / Kette
+blower || Gebläse
+body || Karosserie
+boom || Ausleger
+boom cylinder || Auslegerzylinder
+boost air → intercooler → engine || Ladeluft → Ladeluftkühler → Motor
+booster || Bremskraftverstärker
+both valves closed || beide Ventile zu
+brake band || Bremsband
+brake fluid || Bremsflüssigkeit
+brakes || Bremsen
+brakes, steering, tyres, fuel leak || Bremsen, Lenkung, Reifen, Kraftstoffleck
+break → nothing works || Unterbrechung → nichts geht
+cam plate + roller || Hubscheibe + Rolle
+camshaft(s) + valve train || Nockenwelle(n) + Ventiltrieb
+catalytic converter || Katalysator
+chassis frame rail || Rahmenlängsträger
+check all tyres || alle Reifen prüfen
+circuit 1 (light) || Kreis 1 (hell)
+circuit 2 (dark) || Kreis 2 (dunkel)
+clutch pack || Lamellenpaket
+coil (control) || Spule (Steuerung)
+coil circuit (85–86) || Spulenkreis (85–86)
+cold air to cabin || kalte Luft in den Innenraum
+combustion || Verbrennung
+compressor || Kompressor
+compressor + clutch || Kompressor + Kupplung
+condenser (front of radiator) || Kondensator (vor dem Kühler)
+control || Steuerung
+control circuit || Steuerkreis
+cool LP gas back to compressor || kaltes ND-Gas zum Kompressor
+coolant tank || Ausgleichsbehälter
+cooled coolant || gekühltes Kühlmittel
+corrosion → weak, dim, slow || Korrosion → schwach, langsam
+crank sensor + 36-2 wheel || Kurbelwellensensor + Geberrad 36-2
+crank, cam, MAF, || Kurbelwelle, Nockenwelle, LMM,
+crankshaft || Kurbelwelle
+cyl 1 || Zyl. 1
+cyl 2 || Zyl. 2
+cyl 3 || Zyl. 3
+cyl 4 || Zyl. 4
+diagnosis link || Diagnoseleitung
+dipstick (yellow) || Peilstab (gelb)
+drain / relief return (no pressure) || Leck-/Entlastungsrücklauf (drucklos)
+drain the separator || Abscheider entwässern
+drive || Antrieb
+drive steadily to clean || gleichmäßig fahren zum Freibrennen
+electric control || elektrische Steuerung
+engine || Motor
+engine block + head (water jacket) || Block + Kopf (Wassermantel)
+engine computer || Motorsteuergerät
+engine oil || Motoröl
+evaporator || Verdampfer
+exhaust || Abgas
+exhaust flow || Abgasstrom
+exhaust from manifold || Abgas vom Krümmer
+exhaust gas || Abgas
+exhaust gas in || Abgas ein
+exhaust valve open || Auslassventil offen
+expansion valve || Expansionsventil
+fan || Lüfter
+fault || Fehler
+feathered (saw-tooth) edges || sägezahnartige Kanten
+filter || Filter
+filter + || Filter +
+filter + water || Filter + Wasser
+filtered || gefiltert
+flashing = severe misfire || blinkt = starke Aussetzer
+fluid || Flüssigkeit
+fluid low / handbrake || Flüssigkeit niedrig / Handbremse
+flywheel || Schwungrad
+flywheel ring gear || Zahnkranz
+foot brake valve || Betriebsbremsventil
+frame rail / sill = lifting points || Längsträger / Schweller = Hebepunkte
+fresh air || Frischluft
+fresh air / mixture || Frischluft / Gemisch
+fresh/boost air || Frisch-/Ladeluft
+front || vorne
+front L || vorne L
+front R || vorne R
+fuel || Kraftstoff
+fuel cut solenoid || Abstellventil
+fuse || Sicherung
+fuse 30 A || Sicherung 30 A
+gas must pass through porous walls; soot stays behind and is burnt off (regeneration) || Gas muss durch poröse Wände; Ruß bleibt zurück und wird verbrannt (Regeneration)
+gearbox || Getriebe
+gives self-centring and stability || sorgt für Rückstellung und Stabilität
+glow plug || Glühkerze
+governor || Regler
+ground || Masse
+ground: battery – body – engine strap || Masse: Batterie – Karosserie – Motorband
+healthy: two 120 Ω in parallel || gesund: zwei 120 Ω parallel
+heater core || Heizungswärmetauscher
+heavy main cable (150–400 A) || starkes Hauptkabel (150–400 A)
+high current || hoher Strom
+high pressure || Hochdruck
+high-pressure gas || Hochdruckgas
+high-pressure liquid || Hochdruckflüssigkeit
+high-pressure pump || Hochdruckpumpe
+hot HP gas || heißes HD-Gas
+hot coolant (~90–105 °C) || heißes Kühlmittel (~90–105 °C)
+hub (turns with wheel) || Nabe (dreht mit dem Rad)
+huge current → fuse blows || Riesenstrom → Sich. durch
+hydraulic pressure to clutches/band || Hydraulikdruck zu Kupplungen/Band
+hydraulic tank || Hydrauliktank
+ignition || Zündung
+ignition: hot gas || Zündung: heißes Gas
+injectors, coils, throttle, || Injektoren, Spulen, Drosselklappe,
+inner wheel – slower || inneres Rad – langsamer
+instruments || Instrumente
+intake valve open || Einlassventil offen
+joystick || Joystick
+known fault for this model? || bekannter Fehler dieses Modells?
+ladder frame (chassis) || Leiterrahmen
+lamp 5 A || Lampe 5 A
+leak-off / return to tank || Lecköl / Rücklauf zum Tank
+load circuit (30–87) || Laststromkreis (30–87)
+locked with pin, under frame || mit Stift, unterm Rahmen
+low pressure supply || Niederdruckversorgung
+low-pressure (cold) || Niederdruck (kalt)
+main control valve || Hauptsteuerventil
+master cyl. || Hauptzyl.
+measured in mm or degrees || in mm oder Grad gemessen
+measurement, old part, photo, code + test || Messwert, Altteil, Foto, Code + Test
+meter across a cable, fuse or switch || Messgerät über Kabel, Sicherung oder Schalter
+negative camber: tops lean inward || negativer Sturz: oben nach innen geneigt
+neutral / clutch sw. || N-/Kuppl.-Schalter
+never work under it || nie darunter arbeiten
+no || nein
+normal brakes still work || Betriebsbremse wirkt weiter
+oil || Öl
+oil cooler || Ölkühler
+oil drain || Ölrücklauf
+oil filler cap || Öleinfülldeckel
+oil in || Öl ein
+oil pump || Ölpumpe
+oil under pressure || Drucköl
+one shoulder worn || eine Schulter abgefahren
+one terminator or branch open || ein Abschluss oder Zweig offen
+or ECU || oder Steuergerät
+outer wheel – faster || äußeres Rad – schneller
+output || Abtrieb
+overflow / bypass || Überlauf / Bypass
+oxidation catalyst || Oxidationskat
+parallel = 12 V, double capacity || parallel = 12 V, doppelte Kapazität
+park / trailer || Feststell / Anhänger
+park valve || Feststellventil
+particulate filter || Partikelfilter
+pedal || Pedal
+pedal, temp, boost || Pedal, Temp., Ladedruck
+pilot || Vorsteuerung
+pins (below) || Pins (unten)
+piston moves down || Kolben geht nach unten
+piston moves up || Kolben geht nach oben
+piston pump || Kolbenpumpe
+planetary gear set || Planetensatz
+plunger + distributor head || Kolben + Verteilerkopf
+positive caster: axis tilted back || positiver Nachlauf: Achse nach hinten geneigt
+power steering || Servolenkung
+pressure || Druck
+propeller shaft from gearbox || Kardanwelle vom Getriebe
+protection valve || Schutzventil
+pump || Pumpe
+pushes piston down || drückt den Kolben nach unten
+radiator (front) || Kühler (vorne)
+reads sensors · drives || liest Sensoren · steuert
+rear L || hinten L
+rear R || hinten R
+receiver-drier || Trockner
+recirculated exhaust (EGR) || rückgeführtes Abgas (AGR)
+relay || Relais
+relay valve || Relaisventil
+reservoir || Behälter
+resting voltages (ignition on) || Ruhespannungen (Zündung an)
+return || Rücklauf
+return (leak-off) fuel back to tank || Leckkraftstoff zurück zum Tank
+return / suction || Rücklauf / Saugseite
+second opinion || zweite Meinung
+sensor / control signals || Sensor-/Steuersignale
+sensors in: || Sensoren:
+separator || Abscheider
+series = 24 V (trucks) || Reihe = 24 V (Lkw)
+service front || Betrieb vorne
+service rear || Betrieb hinten
+service section || Betriebsteil
+shafts || Wellen
+small control current (≈0.15 A) switches large load current (≈20 A) || kleiner Steuerstrom (≈0,15 A) schaltet großen Laststrom (≈20 A)
+spring section (parking) || Federteil (Feststell)
+starter motor (brushes, armature) || Anlasser (Bürsten, Anker)
+starter relay || Anlasserrelais
+steering may be heavy || Lenkung evtl. schwer
+stick || Stiel
+stop engine immediately || Motor sofort abstellen
+stop, let it cool || anhalten, abkühlen lassen
+sub-system || Teilsystem
+swing || Schwenken
+swing motor || Schwenkmotor
+switch || Schalter
+switched contacts || geschaltete Kontakte
+system || System
+tank + electric pump (3–4 bar) || Tank + E-Pumpe (3–4 bar)
+temp switch || Temperaturschalter
+terminating resistors || Abschlusswiderstände
+the specific fault (here: cylinder 1 misfire) || der konkrete Fehler (hier: Aussetzer Zyl. 1)
+thermostat || Thermostat
+timing || Förderbeginn
+timing advance piston || Spritzversteller
+to brake chambers || zu den Bremszylindern
+to exhaust || zum Auspuff
+to gauge / ECU / fan control || zu Anzeige / Steuergerät / Lüfter
+toe-in: front of tyres closer (A < B) || Vorspur: Reifen vorne näher (A < B)
+torque converter || Drehmomentwandler
+turbo || Turbo
+turbo bearings || Turbolager
+type || Art
+upper pivot || oberes Lager
+valve body with shift solenoids || Schieberkasten mit Schaltventilen
+vane feed pump || Flügelzellenpumpe
+vehicle pulls to one side || Fahrzeug zieht zu einer Seite
+voltage-drop test: < 0.5 V while cranking || Spannungsfall: < 0,5 V beim Anlassen
+wait until it goes out || warten, bis sie erlischt
+warning light || Warnleuchte
+washer fluid || Scheibenwaschwasser
+wastegate actuator || Wastegate-Steller
+water bowl || Wasserglas
+wheel chocks || Unterlegkeile
+while current flows. More than || während Strom fließt. Mehr als
+wrong camber → one-shoulder wear || falscher Sturz → einseitiger Verschleiß
+yes || ja
+Δp sensor || Δp-Sensor
+“why did it fail?” || „warum ist es ausgefallen?“
+• Clogged air filter / boost leak || • Verstopfter Luftfilter / Ladeluftleck
+• Cracked cylinder head || • Gerissener Zylinderkopf
+• Head gasket failure || • Defekte Zylinderkopfdichtung
+• Late injection timing / water in fuel || • Zu später Förderbeginn / Wasser im Kraftstoff
+• Leaking EGR cooler || • Undichter AGR-Kühler
+• Low compression || • Geringe Kompression
+• Oil overfilled, PCV/breather fault || • Zu viel Öl, Fehler an Entlüftung/PCV
+• Overloading, wrong injection timing || • Überladung, falscher Förderbeginn
+• Turbo not boosting, EGR stuck open || • Turbo ohne Ladedruck, AGR hängt offen
+• Turbo oil seals || • Öldichtungen des Turbos
+• Valve stem seals (blue at start-up) || • Ventilschaftdichtungen (blau beim Start)
+• Weak glow plugs || • Schwache Glühkerzen
+• Worn or leaking injectors || • Verschlissene oder undichte Injektoren
+• Worn piston rings (blue under load) || • Verschlissene Kolbenringe (blau unter Last)
+← fluid from pedal || ← Flüssigkeit vom Pedal
+≈0.2–0.5 V = too much resistance. || ≈0,2–0,5 V = zu hoher Widerstand.
+✗ body under the vehicle || ✗ Körper unterm Fahrzeug
+✗ bricks or blocks || ✗ Ziegel oder Steine
+✗ lift on the sump || ✗ an der Ölwanne anheben
+✗ only a jack || ✗ nur ein Wagenheber
+✗ or on the gearbox || ✗ oder am Getriebe
+✗ soft or sloping ground || ✗ weicher/schräger Boden
+✗ with engine running || ✗ bei laufendem Motor

@@ -217,7 +217,7 @@ function lessonItem(l, extra=''){
 }
 function figure(l){
   let h='';
-  for(const id of l.dg){ if(DG[id]) h += `<figure>${DG[id]}<figcaption>${t('Diagram:')} ${esc(DG[id].match(/<title>(.*?)<\/title>/)?.[1]||id)}<span class="swipe"> · ${t('swipe sideways to see all of it')}</span></figcaption></figure>`; }
+  for(const id of l.dg){ if(DG[id]){ const sv=dgL(DG[id]); h += `<figure>${sv}<figcaption>${t('Diagram:')} ${sv.match(/<title>(.*?)<\/title>/)?.[1]||esc(id)}<span class="swipe"> · ${t('swipe sideways to see all of it')}</span></figcaption></figure>`; } }
   for(const id of l.ph){ const p=D.photos[id]; if(!p) continue;
     h += `<figure><img src="img/${esc(p.file)}" alt="${esc(p.title.replace(/^File:/,'').replace(/\.\w+$/,''))}" loading="lazy"><figcaption>Photo: ${esc(p.title.replace(/^File:/,''))} – ${esc(p.artist||'unknown')}, ${esc(p.license)} – <a href="${esc(p.source)}" target="_blank" rel="noopener">source (Wikimedia Commons)</a></figcaption></figure>`; }
   return h;
@@ -289,6 +289,10 @@ async function topicPhotos(tid, force){
     if(out.length>=6) break; }
   PM.t[tid]=out; psave(); return out.filter(p=>!PM.hide[p.u]);
 }
+// Translate diagram labels (<text>, <title>, aria-label) with the language pack's dictionary.
+const dgUn=s=>s.replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#39;/g,"'").replace(/&amp;/g,'&');
+function dgL(svg){ const d=PACK.dg; if(!d) return svg; const tr=s=>{ const k=dgUn(s).trim(); return d[k]!==undefined?esc(d[k]):s; };
+  return svg.replace(/(<text[^>]*>)([\s\S]*?)(<\/text>)/g,(m,a,b,c)=>/<[a-z\/]/i.test(b)?m:a+tr(b)+c).replace(/<title>([^<]*)<\/title>/g,(m,b)=>'<title>'+tr(b)+'</title>').replace(/aria-label="([^"]*)"/g,(m,b)=>'aria-label="'+tr(b)+'"'); }
 let _CM; const causeById=id=>(_CM||(_CM=Object.fromEntries(D.diag.causes.map(c=>[c.id,c]))))[id];
 function fixHTML(c,open){
   if(!c.x) return `<details ${open?'open':''}><summary>How to fix</summary><ul>${c.f.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>`;

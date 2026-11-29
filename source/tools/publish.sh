@@ -2,7 +2,7 @@
 # usage: publish.sh "commit subject"
 set -e
 cd /home/claude && python3 tools/build.py | grep lang
-cd test; node langsearch.js >/dev/null || { echo "LANG SEARCH FAILED"; exit 1; }; node langhold.js >/dev/null || { echo "LANG HOLDOUT FAILED"; exit 1; }; node searchtest.js | sed -n 2p
+cd test; node langsearch.js >/dev/null || { echo "LANG SEARCH FAILED"; exit 1; }; node langhold.js >/dev/null || { echo "LANG HOLDOUT FAILED"; exit 1; }; node dgfit.js fr de >/dev/null || { echo "DIAGRAM FIT FAILED"; exit 1; }; node dgleft.js >/dev/null || { echo "DIAGRAM LABELS LEFT IN ENGLISH"; exit 1; }; node searchtest.js | sed -n 2p
 cd /home/claude/mechmaster
 find . -mindepth 1 -maxdepth 1 ! -name .git ! -name README.md -exec rm -r {} +
 cp -r /home/claude/dist/. . && mkdir -p source tests && cp -r /home/claude/src /home/claude/tools source/ && rm -rf source/tools/__pycache__
