@@ -608,3 +608,173 @@ C heatercore
  p Remplir et purger le circuit ; sécher complètement les moquettes pour éviter moisissures et corrosion du câblage en dessous.
  v Plus d'odeur de liquide ni de buée, moquettes sèches, chauffage chaud.
  x Un bon mélange de liquide empêche la corrosion interne des fins tubes du radiateur de chauffage.
+
+# ---------- ÉLECTRICITÉ ----------
+C alternator
+ ! Ne jamais débrancher la batterie moteur tournant (la surtension détruit l'électronique). Garder les mains loin de la courroie et du ventilateur.
+ k Multimètre, tensiomètre de courroie ou valeur de flèche du manuel, courroie/tendeur neufs, alternateur ou régulateur/porte-balais neuf.
+ p Mesurer à la batterie : moteur arrêté 12,4–12,7 V ; moteur à 2 000 tr/min avec phares et ventilation en marche : 13,8–14,6 V. Moins de 13,5 V = charge insuffisante ; plus de 15 V = régulateur qui surcharge (fait bouillir la batterie).
+ p Contrôler la courroie : une courroie craquelée, glacée ou qui siffle patine. Flèche sur le plus long brin en général 5–10 mm sous la pression du pouce, ou repère du tendeur automatique dans la plage. Remplacer la courroie (et le tendeur s'il rebondit).
+ p Test de chute de tension du câble de charge : multimètre entre la borne de sortie de l'alternateur (B+) et le + batterie, moteur à 2 000 tr/min avec consommateurs en marche – plus de 0,5 V = mauvais câble ou mauvaise connexion. Faire de même côté masse (carcasse de l'alternateur au – batterie).
+ p Si courroie et câbles sont bons, l'alternateur ou son régulateur/ses balais sont défectueux : remplacer le porte-balais/régulateur s'il existe, ou l'alternateur. Vérifier que le fil du voyant (borne L/D+) est branché – beaucoup d'alternateurs en ont besoin pour commencer à charger.
+ v 13,8–14,6 V à la batterie avec tous les consommateurs ; voyant de charge éteint ; courroie silencieuse.
+ x Remplacer la courroie tous les 2–4 ans ou dès qu'elle est craquelée ; protéger l'alternateur de l'huile et de l'eau (passages de gué).
+
+C drain
+ ! Ne pas démarrer ni lancer le moteur avec l'ampèremètre branché en série – le courant de démarrage détruit l'appareil.
+ k Multimètre avec calibre 10 A (ou pince ampèremétrique qui mesure les milliampères), extracteur de fusibles, schéma électrique.
+ p Recharger complètement la batterie. Fermer toutes les portes (tromper les contacteurs de capot/portes), retirer la clé, attendre 20–40 minutes que tous les calculateurs se mettent en veille.
+ p Brancher le multimètre en série entre la borne – de la batterie et le câble – (brancher d'abord l'appareil, puis soulever le câble, pour que les calculateurs ne se réveillent pas). Consommation acceptable typique : moins de 50 mA (0,05 A) pour la plupart des voitures ; plus de 100 mA vide une batterie en quelques jours.
+ p Retirer les fusibles un par un en regardant l'appareil : quand la valeur chute, la fuite est dans ce circuit. Chercher quels éléments sont sur ce fusible.
+ p Coupables fréquents : éclairages de boîte à gants/coffre/capot qui restent allumés, autoradios et alarmes rajoutés, traceurs, calculateur défectueux qui ne se met pas en veille, relais collé, diode de l'alternateur (tester en débranchant le câble B+ de l'alternateur).
+ p Réparer le circuit : réparer le contacteur, recâbler ou retirer correctement l'accessoire rajouté, remplacer le calculateur ou le relais défectueux.
+ v Consommation inférieure à 50 mA après la mise en veille ; batterie toujours au-dessus de 12,4 V après 3 jours de stationnement.
+ x Faire installer les accessoires avec des alimentations protégées par fusible et commandées par le contact.
+
+C shortcircuit
+ ! Ne remplacer un fusible grillé que par un fusible de même calibre. Un fusible plus gros ou un pont en fil peut faire brûler le véhicule.
+ k Multimètre, lampe témoin ou détecteur de court-circuit, fusibles de rechange, schéma électrique, soudure et gaine thermorétractable (ou connecteurs à sertir adaptés), ruban de faisceau, gaine de protection.
+ p Identifier le circuit d'après le fusible qui grille. Débrancher la batterie. Mesurer la résistance entre la borne côté consommateur du fusible et la masse : près de 0 ohm = le court-circuit à la masse est toujours présent.
+ p Débrancher un par un les consommateurs de ce circuit ; si le court-circuit disparaît, le dernier élément débranché est défectueux. Sinon, c'est le fil lui-même qui est en court-circuit.
+ p Suivre le faisceau et regarder les endroits où il frotte : bords de tôle, charnières de portes, sous les sièges, près de l'échappement et des supports moteur. Chercher du cuivre à nu ou de l'isolant fondu.
+ p Réparer : couper le fil abîmé, raccorder un fil neuf de même section par soudure avec gaine thermorétractable (ou sertir correctement), isoler et fixer le faisceau loin des arêtes vives avec gaine et agrafes.
+ v Le circuit fonctionne, le fusible tient, la résistance à la masse est normale ; recontrôler après avoir roulé sur mauvaise route.
+ x Utiliser des passe-fils là où les fils traversent la tôle ; fixer les faisceaux avec des agrafes après chaque réparation.
+
+C badground
+ k Multimètre, brosse métallique, papier abrasif, tresses de masse neuves (section suffisante), rondelles éventail, graisse de contact.
+ p Test de chute de tension des masses : une pointe sur le – batterie, l'autre sur le bloc moteur (en lançant le moteur) ou sur la caisse / la masse de l'appareil (appareil en marche). Plus d'environ 0,2 V sur une masse d'éclairage ou 0,5 V sur la masse moteur au démarrage = mauvaise masse.
+ p Trouver les points de masse (schéma électrique) : batterie – caisse, moteur – caisse, caisse – châssis, et les masses des feux et des calculateurs.
+ p Démonter chacun, nettoyer la cosse et la surface de la caisse jusqu'au métal brillant, remonter avec une rondelle éventail, serrer, et protéger avec de la graisse ou de la peinture sur le raccord.
+ p Remplacer les tresses corrodées ou effilochées ; ajouter une tresse de masse moteur – châssis si l'éclairage faiblit ou si les indicateurs restent instables.
+ v Chutes de tension sous les limites ; éclairage stable, indicateurs stables, démarreur vigoureux.
+ x Contrôler les masses après des travaux de carrosserie et après un passage dans l'eau.
+
+C bulb
+ ! Ampoules halogènes : ne pas toucher le verre avec les doigts (elles grillent vite) ; les feux xénon (HID) sont sous très haute tension – les débrancher d'abord et suivre le manuel.
+ k Ampoule du bon type (d'après l'ancienne ou le manuel, p. ex. H4, H7, W21/5W), nettoyant contacts, petite brosse, graisse diélectrique, multimètre.
+ p Retirer l'ampoule et examiner le filament : filament cassé ou verre noirci = remplacer par le même type et la même puissance.
+ p Si l'ampoule neuve ne s'allume pas, mesurer la tension au culot, feu allumé : environ 12 V doivent être présents. Pas de tension = fusible, commutateur, relais ou câblage. Tension présente = contrôler le contact de masse.
+ p Nettoyer la corrosion verte des contacts du culot avec une petite brosse et du nettoyant contacts ; replier doucement les contacts pour une bonne pression ; mettre un peu de graisse diélectrique.
+ p Contrôler le joint du feu : de l'eau dans le feu détruit ampoules et culots – remplacer le joint ou le bloc optique.
+ v Le feu fonctionne avec une luminosité normale ; pour les phares, contrôler le réglage du faisceau contre un mur.
+ x Remplacer les ampoules de phares par paire pour un éclairage égal ; garder les joints des feux intacts.
+
+C rodent
+ k Kit de réparation de câblage (fil de bonne section, soudure, gaine thermorétractable, connecteurs à sertir), ruban de faisceau, ruban anti-rongeurs ou grillage métallique, nettoyant pour compartiment moteur.
+ p Débrancher la batterie. Retirer nids et crottes du compartiment moteur (porter gants et masque – les crottes peuvent transmettre des maladies).
+ p Suivre chaque faisceau et chercher l'isolant rongé et les fils coupés ; regarder sous les caches, autour du boîtier de filtre à air et du tablier.
+ p Réparer chaque fil individuellement : dénuder, raccorder par soudure et gaine thermorétractable (ou sertissage correct), décaler les raccords pour qu'ils ne soient pas tous au même endroit, puis enrubanner le faisceau.
+ p Pour les fils de capteurs (câbles blindés) et le câblage d'airbag, utiliser les pièces de réparation du constructeur.
+ p Poser des protections : ruban anti-rongeurs (avec additif amer), grillage sur les prises d'air, et supprimer les sources de nourriture près du lieu de stationnement.
+ v Tous les circuits fonctionnent, aucun code défaut ; recontrôler le compartiment après une semaine pour voir s'il y a de nouveaux dégâts.
+ x Se garer loin des déchets alimentaires et des grains ; contrôler régulièrement le compartiment des véhicules qui restent longtemps à l'arrêt.
+
+C canbus
+ ! Ne pas percer les fils CAN pour mesurer – piquer par l'arrière des connecteurs. Une mauvaise programmation peut mettre des calculateurs hors service.
+ k Valise qui lit tous les calculateurs, multimètre, schéma électrique, nettoyant contacts, éventuellement un oscilloscope.
+ p Lire tous les calculateurs : les codes U (p. ex. U0100 perte de communication avec le calculateur moteur) indiquent quel calculateur manque. Contrôler d'abord ses fusibles, son alimentation et sa masse (la plupart des « pannes CAN » sont un calculateur non alimenté).
+ p Batterie débranchée, mesurer la résistance entre CAN-High et CAN-Low à la prise diagnostic (broches 6 et 14 en OBD-II) : environ 60 ohms = les deux résistances de terminaison sont présentes ; environ 120 ohms = une branche ouverte ; près de 0 ohm = court-circuit entre les fils.
+ p Examiner les connecteurs (eau, corrosion verte – fréquent sous les sièges, dans les charnières de portes, dans le coffre) ; les nettoyer et les sécher, remplacer les broches abîmées.
+ p Si câblage et alimentation sont bons, le calculateur lui-même est défectueux : le remplacer, puis le coder/programmer avec la procédure de la marque.
+ v Tous les calculateurs communiquent, aucun code U après effacement et essai routier.
+ x Garder l'habitacle sec (des évacuations bouchées et des joints qui fuient noient les connecteurs).
+
+C abssensor
+ ! Mettre le véhicule sur chandelles avant de déposer les roues.
+ k Multimètre, valise avec données ABS en direct, capteur neuf, nettoyant freins, brosse métallique, pâte anti-grippage (sur le corps du capteur seulement si prescrit).
+ p Lire les codes ABS pour identifier la roue. En données en direct, rouler lentement : les quatre vitesses de roues doivent monter ensemble ; une bloquée à 0 ou qui saute = ce capteur ou sa cible.
+ p Examiner le fil du capteur (souvent usé aux points de mouvement de la suspension) et le connecteur (corrosion). Mesurer : les capteurs passifs font en général 800–2 000 ohms ; pour les capteurs actifs, contrôler l'alimentation comme indiqué dans le manuel.
+ p Déposer le capteur, nettoyer rouille et saletés de l'extrémité et du logement (la rouille derrière le capteur l'éloigne de la cible).
+ p Examiner la cible (couronne dentée sur le moyeu ou la transmission) : fissurée, dents manquantes ou boursouflures de rouille = remplacer la cible ou le moyeu.
+ p Poser le capteur neuf ; faire passer et fixer son fil comme d'origine pour qu'il ne puisse pas être tiré par les mouvements de suspension.
+ v Le voyant ABS s'éteint après un court trajet ; vitesses des quatre roues égales en données en direct.
+ x Éviter le nettoyeur haute pression dirigé vers les capteurs ; remplacer tôt les cibles corrodées.
+
+C srs
+ ! Les airbags peuvent se déclencher et blesser : débrancher la batterie et attendre au moins le temps indiqué par le manuel (souvent 1–10 minutes) avant de travailler. Ne jamais mesurer un airbag à l'ohmmètre. Stocker les airbags déposés face vers le haut.
+ k Valise avec fonctions SRS (airbags), outils de court-circuit/résistances de substitution comme prescrit, ressort spiralé (« clock spring ») ou connecteur de siège neuf, instructions de réparation du constructeur.
+ p Lire les codes SRS : ils nomment le circuit (airbag conducteur, passager, prétensionneur de ceinture, airbag latéral, capteur).
+ p Défauts du circuit d'airbag conducteur, souvent avec klaxon muet : le ressort spiralé (câble en spirale derrière le volant) est cassé. Mettre la direction au centre, déposer l'airbag et le volant, poser le ressort spiralé neuf en position centrée.
+ p Défauts d'airbag de siège/prétensionneur : contrôler les connecteurs jaunes sous les sièges – connexions desserrées ou corrodées fréquentes après déplacement des sièges ; nettoyer, fixer, ou poser le connecteur de réparation.
+ p Après réparation, rebrancher la batterie personne à bord, effacer les codes à la valise.
+ v Le voyant SRS s'éteint quelques secondes après la mise du contact et reste éteint ; aucun code.
+ x Ne pas déposer sièges ou volant sans débrancher la batterie ; ne jamais poser d'airbags d'occasion d'origine inconnue.
+
+C eps
+ ! La direction peut devenir dure brusquement : tester à basse vitesse dans un endroit sûr.
+ k Valise avec fonctions EPS (direction assistée électrique), multimètre, testeur de batterie ; éventuellement colonne de direction ou capteur de couple neuf.
+ p Contrôler d'abord batterie et charge (13,8–14,6 V moteur tournant) : les moteurs d'EPS consomment beaucoup de courant et se coupent en cas de tension basse.
+ p Lire les codes EPS. Contrôler le fusible principal de l'EPS (gros calibre) et les connexions d'alimentation et de masse du moteur (traces d'échauffement).
+ p Après débranchement de la batterie ou réglage de la géométrie, beaucoup de systèmes demandent un étalonnage du capteur d'angle/de couple de direction à la valise.
+ p Si les codes désignent le capteur de couple ou le moteur et que le câblage est bon, remplacer l'ensemble colonne/crémaillère et l'étalonner.
+ v Direction légère en manœuvre, pas de voyant, codes effacés.
+ x Garder batterie et charge en bon état ; éviter de tenir longtemps le volant en butée (le moteur surchauffe).
+
+C gaugesender
+ ! Vapeurs de carburant : travailler dehors, pas d'étincelles, batterie débranchée pour déposer la jauge.
+ k Multimètre, schéma électrique, jauge (flotteur et résistance) et joint de réservoir neufs, filtre à carburant neuf si la pompe est dans le même ensemble.
+ p Noter le symptôme : indicateur toujours vide, toujours plein, ou qui saute. Débrancher le connecteur de la jauge et repérer le fil de signal sur le schéma électrique.
+ p Tester l'indicateur : jauge débranchée, l'indicateur doit aller à une extrémité ; relier le fil de signal à la masse (par la résistance prescrite si elle est donnée) doit l'envoyer à l'autre. Si c'est le cas, l'indicateur est bon et la jauge est défectueuse.
+ p Déposer la jauge (trappe d'accès ou dépose du réservoir). Mesurer sa résistance en déplaçant le flotteur de vide à plein : elle doit varier régulièrement (p. ex. d'environ 10 à 180 ohms, selon la marque). Points morts ou circuit ouvert = remplacer.
+ p Poser la jauge neuve avec un joint neuf ; vérifier que le flotteur bouge librement dans le réservoir.
+ v L'indicateur monte après le plein et descend régulièrement en roulant ; l'indication correspond aux litres ajoutés.
+ x Éviter le carburant avec de l'eau ou des saletés – il corrode la piste de la jauge.
+
+C speedsensor
+ k Valise, multimètre, capteur de vitesse ou câble neuf, nettoyant contacts.
+ p Lire les codes (p. ex. P0500 capteur de vitesse du véhicule). Pendant un essai routier, regarder le compteur et la vitesse du véhicule à la valise.
+ p Compteur mécanique (à câble) : contrôler le câble à la boîte – âme cassée ou pignon d'entraînement usé. Remplacer le câble ou le pignon.
+ p Capteur électronique : contrôler connecteur, alimentation et masse ; sur beaucoup de véhicules, le signal de vitesse vient du calculateur ABS – contrôler aussi les codes ABS.
+ p Remplacer le capteur défectueux ; si le compteur ne fonctionne toujours pas alors que la valise affiche la bonne vitesse, le combiné d'instruments est défectueux.
+ v La vitesse affichée correspond à la vitesse GPS à quelques km/h près ; le compteur kilométrique avance.
+ x Garder le connecteur du capteur étanche ; éviter les coudes serrés en posant le câble.
+
+C wipermotor
+ ! La tringlerie d'essuie-glace peut bouger brusquement : couper le contact avant de travailler sur les bras ou la tringlerie.
+ k Multimètre, lampe témoin, graisse, moteur d'essuie-glace, relais ou commodo neuf, bagues de tringlerie.
+ p Mettre les essuie-glaces en marche et écouter au moteur : il ronronne sans bouger = tringlerie ou moteur grippé ; silence = pas d'alimentation.
+ p Pas d'alimentation : contrôler le fusible, le relais/la centrale d'intermittence, puis la tension au connecteur du moteur à chaque vitesse. Tension présente et masse bonne = moteur défectueux.
+ p Tringlerie grippée ou bruyante : déposer la grille d'auvent, désaccoupler la tringlerie du moteur et la bouger à la main. Dure = nettoyer et graisser les pivots ou remplacer les bagues/la tringlerie usées.
+ p Essuie-glaces qui ne reviennent pas en position de repos : contrôler le contact de position repos du moteur (troisième fil) ; remplacer le moteur s'il est défectueux.
+ v Les essuie-glaces fonctionnent à toutes les vitesses et reviennent à la bonne position de repos.
+ x Décoller les balais du pare-brise en plein soleil ; débarrasser l'auvent des feuilles pour que l'évacuation garde le moteur au sec.
+
+C hornfault
+ ! Travaux de klaxon au volant près de l'airbag conducteur : débrancher la batterie et attendre le temps prescrit avant de déposer l'airbag.
+ k Multimètre, fil de pontage avec fusible, klaxon, relais ou ressort spiralé neuf.
+ p Tester le klaxon directement : fil de pontage avec fusible du + batterie à la borne du klaxon (corps du klaxon à la masse). Pas de son = klaxon défectueux ou mauvaise masse.
+ p Le klaxon fonctionne en direct : échanger le relais de klaxon, contrôler le fusible.
+ p Relais et fusible bons : contrôler le circuit du bouton – sur la plupart des voitures, il passe par le ressort spiralé. Si le voyant d'airbag est aussi allumé, le ressort spiralé est probablement en cause (voir SRS).
+ p Remplacer la pièce défectueuse ; nettoyer le point de masse du klaxon.
+ v Le klaxon sonne fort à chaque appui, quelle que soit la position du volant.
+ x Garder propre et sec le point de fixation du klaxon ; remplacer les klaxons abîmés par l'eau.
+
+C clusterfault
+ ! Le kilométrage ne doit pas être modifié : un combiné de remplacement doit être codé avec le bon kilométrage comme l'exige la loi.
+ k Multimètre, schéma électrique, valise, service de réparation de combinés ou combiné neuf/d'occasion codé.
+ p Contrôler les fusibles du combiné, ainsi que les broches d'alimentation et de masse de son connecteur (piquer par l'arrière, connecteur branché).
+ p Plusieurs indicateurs morts ou qui clignotent avec une bonne alimentation : soudures sèches sur le circuit imprimé du combiné (fréquent en climat chaud) – un spécialiste peut les refaire.
+ p Un seul indicateur : contrôler d'abord son capteur et son signal (jauge à carburant, sonde de température, capteur de vitesse).
+ p Remplacer le combiné si nécessaire et le coder avec le véhicule (antidémarrage, kilométrage) selon la procédure de la marque.
+ v Tous les indicateurs et voyants fonctionnent ; au contact, le test des voyants les allume tous.
+ x Se garer à l'ombre ; la chaleur extrême de la planche de bord abîme les soudures.
+
+C rodentdamage
+ k Gants et masque, nettoyant, kit de réparation de câblage, ruban anti-rongeurs, grillage, répulsif à ultrasons ou autre (facultatif).
+ p Débrancher la batterie ; retirer nids, réserves de nourriture et crottes (les rongeurs marquent les lieux avec leur urine, qui en attire d'autres – nettoyer soigneusement au détergent).
+ p Réparer correctement le câblage rongé comme dans la cause câblage rongé ; contrôler aussi les durites de carburant et de dépression et les isolants.
+ p Fermer les accès : grillage sur les entrées d'air de l'habitacle et les ouvertures ; enrouler les faisceaux exposés avec du ruban anti-rongeurs.
+ p Changer de lieu de stationnement ou supprimer ce qui attire à proximité (déchets alimentaires, stocks de grains) ; en stockage long, ouvrir le capot pendant la journée et contrôler chaque semaine.
+ v Pas de nouvelles morsures après deux semaines ; tous les circuits fonctionnent.
+ x Utiliser et contrôler régulièrement le véhicule ; les rongeurs préfèrent les véhicules immobiles.
+
+C hvbattery
+ ! La haute tension (souvent 200–650 V) peut tuer. Seuls des techniciens formés avec outils isolés et gants isolants (classe 0, testés) peuvent ouvrir la batterie ou toucher aux câbles orange. Retirer la prise de service et attendre le temps prescrit (souvent 10 minutes) avant d'intervenir.
+ k Valise avec fonctions hybrides (tensions des blocs, température de la batterie), aspirateur, filtre neuf du ventilateur de refroidissement ; pour les réparations : outils isolés, gants isolants, multimètre haute tension (CAT III), modules ou batterie de remplacement.
+ p Lire les codes hybrides et les tensions des blocs en données en direct : les blocs doivent être à environ 0,3 V les uns des autres. Des écarts plus grands = modules faibles.
+ p Contrôler le refroidissement de la batterie : la grille d'aspiration (souvent à côté de la banquette arrière) et le filtre du ventilateur se bouchent avec la poussière et les poils d'animaux – les nettoyer. Une batterie qui surchauffe perd vite sa capacité.
+ p Réparation par un technicien formé : remplacer les modules faibles par des modules appairés et équilibrer, ou remplacer l'ensemble batterie.
+ p Après réparation, effacer les codes et rouler pour que le système réapprenne l'état de charge.
+ v Pas d'alerte hybride ; tensions des blocs équilibrées en charge ; température de batterie normale.
+ x Garder propre l'entrée d'air de refroidissement de la batterie (contrôler tous les 6 mois) ; ne pas la boucher avec des bagages.

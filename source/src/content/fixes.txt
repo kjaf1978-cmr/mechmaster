@@ -610,3 +610,173 @@ C heatercore
  p Refill and bleed the cooling system; dry the carpets fully to prevent mould and corroded wiring under them.
  v No coolant smell or misting, carpets dry, heater hot.
  x Correct coolant mix prevents internal corrosion of the thin heater core tubes.
+
+# ---------- ELECTRICAL ----------
+C alternator
+ ! Never disconnect the battery with the engine running (voltage spike destroys electronics). Keep hands away from the belt and fan.
+ k Multimeter, belt tension gauge or the manual's deflection value, new belt/tensioner, new alternator or regulator/brush pack.
+ p Measure at the battery: engine off 12.4–12.7 V; engine at 2 000 rpm with lights and fan on: 13.8–14.6 V. Below 13.5 V = not charging enough; above 15 V = regulator overcharging (boils the battery).
+ p Check the belt: cracked, glazed or squealing belts slip. Deflection on the longest run typically 5–10 mm under thumb pressure, or the automatic tensioner mark within range. Replace belt (and tensioner if it bounces).
+ p Voltage-drop test of the charging cable: meter between the alternator output terminal (B+) and battery +, engine at 2 000 rpm with loads on – more than 0.5 V = bad cable or connection. Do the same on the ground side (alternator body to battery –).
+ p If the belt and cables are fine, the alternator or its regulator/brushes are faulty: replace the brush pack/regulator if available, or the alternator. Check that the warning light wire (terminal L/D+) is connected – many alternators need it to start charging.
+ v 13.8–14.6 V at the battery with full electrical load; charge light off; belt silent.
+ x Replace the belt every 2–4 years or when cracked; keep the alternator free of oil and water (river crossings).
+
+C drain
+ ! Do not start the engine or crank with the ammeter connected in series – the starting current destroys the meter.
+ k Multimeter with a 10 A range (or a clamp meter that reads milliamps), fuse puller, wiring diagram.
+ p Fully charge the battery. Close all doors (trick the bonnet/door switches), remove the key, wait 20–40 minutes so all modules go to sleep.
+ p Connect the meter in series between the battery – post and the – cable (connect the meter first, then lift the cable, so modules do not wake). Typical acceptable drain: below 50 mA (0.05 A) for most cars; above 100 mA will flatten a battery in days.
+ p Pull fuses one at a time and watch the meter: when the reading drops, that circuit holds the drain. Look up which items are on that fuse.
+ p Common culprits: glove box/boot/bonnet lights staying on, aftermarket radios and alarms, trackers, a faulty module not sleeping, a sticking relay, a diode in the alternator (test by unplugging the alternator B+ cable).
+ p Repair the circuit: fix the switch, rewire or remove the aftermarket device correctly, replace the faulty module or relay.
+ v Drain below 50 mA after sleep mode; battery still above 12.4 V after 3 days parked.
+ x Have aftermarket equipment installed with fused, switched supplies.
+
+C shortcircuit
+ ! Replace a blown fuse only with the same rating. A bigger fuse or a wire bridge can burn the vehicle.
+ k Multimeter, test lamp or short-circuit finder, spare fuses, wiring diagram, solder and heat-shrink sleeving (or proper crimp connectors), harness tape, protective conduit.
+ p Identify the circuit from the fuse that blows. Disconnect the battery. Measure resistance from the fuse's load-side terminal to ground: near 0 ohms = short to ground still present.
+ p Unplug loads on that circuit one by one; if the short disappears, the last item unplugged is faulty. If not, the wire itself is shorted.
+ p Follow the harness and look at places where it rubs: edges of sheet metal, door hinges, under seats, near exhaust and engine mounts. Look for bare copper or melted insulation.
+ p Repair: cut out damaged wire, join new wire of the same cross-section by soldering with heat-shrink (or crimp properly), insulate and secure the harness away from sharp edges with conduit and clips.
+ v The circuit works, fuse stays intact, resistance to ground normal; check again after driving on rough roads.
+ x Use grommets where wires pass through metal; secure harnesses with clips after any repair.
+
+C badground
+ k Multimeter, wire brush, sandpaper, new ground straps (sufficient cross-section), star washers, contact grease.
+ p Voltage-drop test on grounds: one probe on battery –, the other on the engine block (crank the engine) or on the body / the device's ground (with the device working). More than about 0.2 V on a lighting ground or 0.5 V on the engine ground while cranking = bad ground.
+ p Find the ground points (wiring diagram): battery – body, engine – body, body – chassis, and ground points for lights and modules.
+ p Undo each, clean the eyelet and the body surface to bright metal, refit with a star washer, tighten, and protect with grease or paint over the joint.
+ p Replace corroded or frayed straps; add an extra ground strap from engine to chassis if dimming lights or erratic gauges persist.
+ v Voltage drop below the limits; lights steady, gauges stable, starter strong.
+ x Check grounds after body repairs and after wading.
+
+C bulb
+ ! Halogen bulbs: do not touch the glass with fingers (it burns out quickly); xenon (HID) lights carry very high voltage – disconnect them first and follow the manual.
+ k Correct bulb type (from the old bulb or manual, e.g. H4, H7, W21/5W), contact cleaner, small brush, dielectric grease, multimeter.
+ p Remove the bulb and inspect the filament: broken or blackened glass = replace with the same type and wattage.
+ p If the new bulb does not light, measure voltage at the holder with the light switched on: about 12 V should be present. No voltage = fuse, switch, relay or wiring. Voltage present = check the ground contact.
+ p Clean green corrosion from the holder contacts with a small brush and contact cleaner; bend contacts gently for firm pressure; apply a little dielectric grease.
+ p Check the lamp seal: water inside the lamp destroys bulbs and holders – replace the seal or the lamp unit.
+ v Light works with normal brightness; on headlights check the beam aim against a wall.
+ x Replace headlight bulbs in pairs for even brightness; keep lamp seals intact.
+
+C rodent
+ k Wiring repair kit (wire of the right size, solder, heat-shrink, crimp connectors), harness tape, rodent-resistant tape or metal mesh, engine bay cleaner.
+ p Disconnect the battery. Clean nests and droppings from the engine bay (wear gloves and a mask – droppings can carry diseases).
+ p Follow every harness and look for chewed insulation and cut wires; check under covers, around the air box and the firewall.
+ p Repair each wire individually: strip, join with solder and heat-shrink (or a proper crimp), stagger joints so they are not all at the same point, then wrap the harness.
+ p For sensor wires (shielded cables) and airbag wiring use the manufacturer's repair parts.
+ p Fit protection: rodent-resistant tape (with bitter additive), mesh over air intakes, and remove food sources near the parking place.
+ v All circuits work, no fault codes; recheck the bay after a week for new damage.
+ x Park away from food waste and grain; check the bay regularly in vehicles that stand for long periods.
+
+C canbus
+ ! Do not pierce CAN wires for testing – use back-probing at connectors. Wrong programming can disable modules.
+ k Scan tool that reads all modules, multimeter, wiring diagram, contact cleaner, possibly an oscilloscope.
+ p Read all modules: U-codes (e.g. U0100 lost communication with the engine ECU) show which module is missing. Check that module's fuses, power and ground first (most "CAN faults" are a dead module).
+ p With the battery disconnected, measure resistance between CAN-High and CAN-Low at the diagnostic connector (pins 6 and 14 on OBD-II): about 60 ohms = both terminating resistors present; about 120 ohms = one branch open; near 0 ohms = short between the wires.
+ p Inspect connectors for water and green corrosion (common under seats, in door hinges, in the boot); clean and dry them, replace damaged pins.
+ p If wiring and supply are good, the module itself is faulty: replace, then code/program it with the brand procedure.
+ v All modules communicate, no U-codes after clearing and a test drive.
+ x Keep the cabin dry (blocked drains and leaking seals flood connectors).
+
+C abssensor
+ ! Support the vehicle on axle stands before removing wheels.
+ k Multimeter, scan tool with live ABS data, new sensor, brake cleaner, wire brush, anti-seize (on the sensor body only if specified).
+ p Read ABS codes to identify the wheel. In live data, drive slowly: all four wheel speeds must rise together; one stuck at 0 or jumping = that sensor or its tone ring.
+ p Inspect the sensor wire for damage (often chafed at suspension movement points) and the connector for corrosion. Measure: passive sensors typically 800–2 000 ohms; active sensors need the supply checked as in the manual.
+ p Remove the sensor, clean rust and debris from the tip and the mounting bore (rust behind the sensor pushes it away from the ring).
+ p Inspect the tone ring (toothed ring on the hub or drive shaft): cracked, missing teeth or rust lumps = replace the ring or hub.
+ p Fit the new sensor; route and clip its wire as original so it cannot be pulled by suspension movement.
+ v ABS light goes off after a short drive; all wheel speeds equal in live data.
+ x Avoid pressure-washing directly at sensors; replace corroded tone rings early.
+
+C srs
+ ! Airbags can deploy and injure: disconnect the battery and wait at least the time in the manual (often 1–10 minutes) before working. Never measure an airbag with an ohmmeter. Store removed airbags face up.
+ k Scan tool with SRS functions, airbag connector shorting tools/dummy resistors as specified, new clock spring or seat connector, manufacturer repair instructions.
+ p Read SRS codes: they name the circuit (driver airbag, passenger, seat belt pretensioner, side airbag, sensor).
+ p Driver airbag circuit faults, often with horn not working: the clock spring (spiral cable behind the steering wheel) is broken. Centre the steering, remove the airbag and wheel, fit the new clock spring in its centred position.
+ p Seat airbag/pretensioner faults: check the yellow connectors under the seats – loose or corroded connections are common after seats are moved; clean, secure, or fit the repair connector.
+ p After repair, connect the battery with nobody in the vehicle, clear codes with the scan tool.
+ v SRS light goes out a few seconds after switch-on and stays off; no codes.
+ x Do not remove seats or steering wheels without disconnecting the battery; never fit second-hand airbags of unknown origin.
+
+C eps
+ ! The steering may become heavy suddenly: test at low speed in a safe place.
+ k Scan tool with EPS (electric power steering) functions, multimeter, battery tester; possibly a new column assembly or torque sensor.
+ p Check the battery and charging first (13.8–14.6 V running): EPS motors draw high current and switch off at low voltage.
+ p Read EPS codes. Check the EPS main fuse (high rating) and the motor power and ground connections for heat damage.
+ p After battery disconnection or alignment work, many systems need a steering angle/torque sensor calibration with the scan tool.
+ p If codes point to the torque sensor or motor and wiring is good, replace the column/rack assembly and calibrate.
+ v Steering light assistance at parking speed, no warning light, codes cleared.
+ x Keep battery and charging system healthy; avoid holding the steering at full lock for long (motor overheats).
+
+C gaugesender
+ ! Fuel vapour: work outdoors, no sparks, battery disconnected when removing the sender.
+ k Multimeter, wiring diagram, new sender unit (float and resistor) and tank seal, new fuel filter if the pump is in the same assembly.
+ p Note the symptom: gauge always empty, always full, or jumping. Disconnect the sender plug and use the wiring diagram to identify the signal wire.
+ p Test the gauge: with the sender unplugged, the gauge should read one extreme; bridging signal to ground (through the specified resistor if given) should move it to the other. If it does, the gauge is fine and the sender is faulty.
+ p Remove the sender (access cover or tank removal). Measure its resistance while moving the float from empty to full: it must change smoothly (e.g. from about 10 to 180 ohms, depending on make). Dead spots or open circuit = replace.
+ p Fit the new sender with a new seal; check the float moves freely in the tank.
+ v The gauge rises after filling and falls steadily while driving; reading matches litres added.
+ x Avoid fuel with water/dirt – it corrodes the sender track.
+
+C speedsensor
+ k Scan tool, multimeter, new speed sensor or cable, contact cleaner.
+ p Read codes (e.g. P0500 vehicle speed sensor). On a road test, watch the speedometer and the scan tool's vehicle speed value.
+ p Mechanical speedometer (cable): check the cable at the gearbox – broken inner cable or stripped drive gear. Replace the cable or gear.
+ p Electronic sensor: check connector, supply and ground; on many vehicles the speed signal comes from the ABS module – check ABS codes too.
+ p Replace the faulty sensor; if the speedometer still fails but the scan tool shows correct speed, the instrument cluster is faulty.
+ v Speedometer reading matches GPS speed within a few km/h; odometer counts.
+ x Keep the sensor connector sealed; repair cable kinks when routing.
+
+C wipermotor
+ ! The wiper linkage can move suddenly: switch off the ignition before working on the arms or linkage.
+ k Multimeter, test lamp, grease, new wiper motor, relay or switch, linkage bushes.
+ p Switch on the wipers and listen at the motor: humming but not moving = seized linkage or motor; silent = no power.
+ p No power: check the fuse, the relay/intermittent unit, then voltage at the motor connector on each speed. Voltage present and ground good = motor faulty.
+ p Seized or noisy linkage: remove the scuttle cover, disconnect the linkage from the motor and move it by hand. Stiff = clean and grease the pivots or replace worn bushes/linkage.
+ p Wipers not parking: check the motor's park contact (third wire); replace the motor if faulty.
+ v Wipers run at all speeds and park in the correct position.
+ x Lift the blades off the glass when parked in strong sun; clear leaves from the scuttle so the drain keeps the motor dry.
+
+C hornfault
+ ! Steering wheel horn work near the driver airbag: disconnect the battery and wait as specified before removing the airbag.
+ k Multimeter, fused jumper wire, new horn, relay or clock spring.
+ p Test the horn directly: fused jumper from battery + to the horn terminal (horn body grounded). No sound = horn faulty or its ground bad.
+ p Horn works directly: swap the horn relay, check the fuse.
+ p Relay and fuse fine: check the horn switch path – on most cars through the clock spring. If the airbag light is also on, the clock spring is the likely fault (see SRS).
+ p Replace the faulty part; clean the horn ground point.
+ v Horn sounds loudly every time the pad is pressed, at any steering position.
+ x Keep the horn's mounting point clean and dry; replace horns damaged by water.
+
+C clusterfault
+ ! Odometer readings must not be altered: replacement clusters must be coded with the correct mileage as the law requires.
+ k Multimeter, wiring diagram, scan tool, cluster repair service or new/used coded cluster.
+ p Check the cluster fuses and the supply and ground pins at the cluster connector (back-probe with the connector plugged in).
+ p Several gauges dead or flickering with good supply: dry solder joints on the cluster circuit board (common in hot climates) – a cluster repair specialist can resolder.
+ p One gauge only: check that gauge's sensor and signal first (fuel sender, temperature sensor, speed sensor).
+ p Replace the cluster if needed and code it with the vehicle (immobiliser, mileage) using the brand procedure.
+ v All gauges and warning lights work; bulb check at switch-on shows all lights.
+ x Park in shade; extreme dashboard heat damages solder joints.
+
+C rodentdamage
+ k Gloves and mask, cleaner, wiring repair kit, rodent-resistant tape, mesh, ultrasonic or other deterrent (optional).
+ p Disconnect the battery; remove nests, food stores and droppings (rodents mark places with urine that attracts others – clean thoroughly with detergent).
+ p Repair chewed wiring properly as in the rodent wiring cause; check fuel and vacuum hoses and insulation mats too.
+ p Close entry points: mesh over cabin air intakes and gaps; wrap exposed harnesses with rodent-resistant tape.
+ p Change the parking place or remove attractions nearby (food waste, grain stores); in long storage, open the bonnet in the daytime and check weekly.
+ v No new chewing after two weeks; all circuits work.
+ x Regular use and checks; rodents prefer vehicles that stand still.
+
+C hvbattery
+ ! High voltage (often 200–650 V) can kill. Only trained technicians with insulated tools and gloves (class 0, tested) may open the battery or orange cables. Remove the service plug and wait the specified time (often 10 minutes) before work.
+ k Scan tool with hybrid functions (block voltages, battery temperature), vacuum cleaner, new cooling fan filter; for repairs: insulated tools, insulation gloves, high-voltage multimeter (CAT III), replacement modules or battery.
+ p Read hybrid codes and block voltages in live data: blocks should be within about 0.3 V of each other. Larger differences = weak modules.
+ p Check the battery cooling: the intake grille (often beside the rear seat) and the fan filter clog with dust and pet hair – clean them. An overheating battery loses capacity quickly.
+ p Repair by a trained technician: replace weak modules with matched ones and balance, or replace the battery assembly.
+ p After repair, clear codes and drive to let the system relearn the state of charge.
+ v No hybrid warning; block voltages balanced under load; battery temperature normal.
+ x Keep the battery cooling intake clean (check every 6 months); do not block it with luggage.

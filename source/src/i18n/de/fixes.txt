@@ -608,3 +608,173 @@ C heatercore
  p Kühlsystem füllen und entlüften; Teppiche vollständig trocknen, um Schimmel und korrodierte Kabel darunter zu vermeiden.
  v Kein Kühlmittelgeruch oder Beschlagen mehr, Teppiche trocken, Heizung heiß.
  x Die richtige Kühlmittelmischung verhindert innere Korrosion der dünnen Rohre des Wärmetauschers.
+
+# ---------- ELEKTRIK ----------
+C alternator
+ ! Die Batterie nie bei laufendem Motor abklemmen (die Spannungsspitze zerstört Elektronik). Hände von Riemen und Lüfter fernhalten.
+ k Multimeter, Riemenspannungsmesser oder Durchbiegungswert aus dem Handbuch, neuer Riemen/Spanner, neue Lichtmaschine oder neuer Regler/Bürstenhalter.
+ p An der Batterie messen: Motor aus 12,4–12,7 V; Motor bei 2 000 1/min mit Licht und Gebläse an: 13,8–14,6 V. Unter 13,5 V = lädt zu wenig; über 15 V = Regler überlädt (kocht die Batterie).
+ p Riemen prüfen: rissige, verglaste oder quietschende Riemen rutschen. Durchbiegung am längsten Trum typisch 5–10 mm unter Daumendruck, oder Markierung des automatischen Spanners im Bereich. Riemen ersetzen (und Spanner, wenn er springt).
+ p Spannungsfalltest des Ladekabels: Multimeter zwischen Lichtmaschinen-Ausgang (B+) und Batterie-Plus, Motor bei 2 000 1/min mit Verbrauchern an – mehr als 0,5 V = schlechtes Kabel oder schlechte Verbindung. Dasselbe auf der Masseseite (Lichtmaschinengehäuse zu Batterie-Minus).
+ p Sind Riemen und Kabel in Ordnung, ist die Lichtmaschine oder ihr Regler/ihre Bürsten defekt: Bürstenhalter/Regler ersetzen, wenn erhältlich, oder die Lichtmaschine. Prüfen, ob das Ladekontrollkabel (Klemme L/D+) angeschlossen ist – viele Lichtmaschinen brauchen es, um mit dem Laden zu beginnen.
+ v 13,8–14,6 V an der Batterie bei voller elektrischer Last; Ladekontrollleuchte aus; Riemen leise.
+ x Den Riemen alle 2–4 Jahre oder bei Rissen ersetzen; Lichtmaschine frei von Öl und Wasser halten (Wasserdurchfahrten).
+
+C drain
+ ! Den Motor nicht starten oder anlassen, solange das Amperemeter in Reihe geschaltet ist – der Anlassstrom zerstört das Messgerät.
+ k Multimeter mit 10-A-Bereich (oder Stromzange, die Milliampere misst), Sicherungszieher, Schaltplan.
+ p Batterie vollständig laden. Alle Türen schließen (Motorhauben-/Türkontakte überlisten), Schlüssel abziehen, 20–40 Minuten warten, bis alle Steuergeräte schlafen.
+ p Das Messgerät in Reihe zwischen Batterie-Minuspol und Minuskabel schalten (erst das Messgerät anschließen, dann das Kabel abheben, damit die Steuergeräte nicht aufwachen). Typisch zulässiger Ruhestrom: unter 50 mA (0,05 A) bei den meisten Pkw; über 100 mA leert eine Batterie in wenigen Tagen.
+ p Sicherungen einzeln ziehen und das Messgerät beobachten: fällt der Wert, liegt der Verbraucher in diesem Stromkreis. Nachsehen, welche Verbraucher an dieser Sicherung hängen.
+ p Häufige Verursacher: Handschuhfach-/Kofferraum-/Motorraumleuchte bleibt an, nachgerüstete Radios und Alarmanlagen, Ortungsgeräte, ein defektes Steuergerät, das nicht einschläft, ein klebendes Relais, eine Diode in der Lichtmaschine (durch Abziehen des B+-Kabels der Lichtmaschine prüfen).
+ p Den Stromkreis reparieren: Schalter instand setzen, das Nachrüstgerät richtig neu verkabeln oder entfernen, das defekte Steuergerät oder Relais ersetzen.
+ v Ruhestrom nach dem Einschlafen unter 50 mA; Batterie nach 3 Tagen Standzeit noch über 12,4 V.
+ x Nachrüstgeräte mit abgesicherter, über die Zündung geschalteter Versorgung einbauen lassen.
+
+C shortcircuit
+ ! Eine durchgebrannte Sicherung nur durch eine mit gleichem Wert ersetzen. Eine stärkere Sicherung oder eine Drahtbrücke kann das Fahrzeug in Brand setzen.
+ k Multimeter, Prüflampe oder Kurzschlussfinder, Ersatzsicherungen, Schaltplan, Lötzinn und Schrumpfschlauch (oder passende Quetschverbinder), Kabelband, Schutzschlauch.
+ p Den Stromkreis anhand der durchbrennenden Sicherung bestimmen. Batterie abklemmen. Widerstand von der verbraucherseitigen Klemme der Sicherung zur Masse messen: nahe 0 Ohm = Masseschluss noch vorhanden.
+ p Die Verbraucher dieses Stromkreises einzeln abstecken; verschwindet der Kurzschluss, ist das zuletzt abgesteckte Teil defekt. Wenn nicht, hat das Kabel selbst den Schluss.
+ p Dem Kabelbaum folgen und die Stellen prüfen, an denen er scheuert: Blechkanten, Türscharniere, unter den Sitzen, nahe Auspuff und Motorlagern. Nach blankem Kupfer oder geschmolzener Isolierung suchen.
+ p Reparieren: beschädigtes Kabel herausschneiden, neues Kabel gleichen Querschnitts mit Lötverbindung und Schrumpfschlauch einsetzen (oder richtig quetschen), isolieren und den Kabelbaum mit Schutzschlauch und Clips von scharfen Kanten fernhalten.
+ v Der Stromkreis funktioniert, die Sicherung hält, Widerstand zur Masse normal; nach Fahrt auf schlechter Straße erneut prüfen.
+ x Wo Kabel durch Blech gehen, Tüllen verwenden; Kabelbäume nach jeder Reparatur mit Clips befestigen.
+
+C badground
+ k Multimeter, Drahtbürste, Schleifpapier, neue Massebänder (ausreichender Querschnitt), Zahnscheiben, Kontaktfett.
+ p Spannungsfalltest an Masseverbindungen: eine Messspitze an Batterie-Minus, die andere am Motorblock (beim Anlassen) oder an der Karosserie / der Masse des Geräts (bei laufendem Gerät). Mehr als etwa 0,2 V an einer Lichtmasse oder 0,5 V an der Motormasse beim Anlassen = schlechte Masse.
+ p Massepunkte finden (Schaltplan): Batterie – Karosserie, Motor – Karosserie, Karosserie – Rahmen sowie Massepunkte für Leuchten und Steuergeräte.
+ p Jede Verbindung lösen, Kabelöse und Karosseriefläche metallisch blank reinigen, mit Zahnscheibe wieder anbauen, festziehen und mit Fett oder Lack über der Verbindung schützen.
+ p Korrodierte oder ausgefranste Bänder ersetzen; ein zusätzliches Masseband vom Motor zum Rahmen anbringen, wenn flackerndes Licht oder unruhige Anzeigen bleiben.
+ v Spannungsfall unter den Grenzwerten; Licht ruhig, Anzeigen stabil, Anlasser kräftig.
+ x Masseverbindungen nach Karosseriereparaturen und Wasserdurchfahrten prüfen.
+
+C bulb
+ ! Halogenlampen: das Glas nicht mit den Fingern berühren (sie brennen schnell durch); Xenonlicht (HID) führt sehr hohe Spannung – zuerst abstecken und das Handbuch befolgen.
+ k Richtiger Lampentyp (von der alten Lampe oder aus dem Handbuch, z. B. H4, H7, W21/5W), Kontaktreiniger, kleine Bürste, Silikonfett, Multimeter.
+ p Lampe ausbauen und den Glühfaden prüfen: gerissen oder geschwärztes Glas = durch gleichen Typ und gleiche Leistung ersetzen.
+ p Leuchtet die neue Lampe nicht, bei eingeschaltetem Licht die Spannung an der Fassung messen: etwa 12 V müssen anliegen. Keine Spannung = Sicherung, Schalter, Relais oder Verkabelung. Spannung vorhanden = Massekontakt prüfen.
+ p Grüne Korrosion an den Fassungskontakten mit kleiner Bürste und Kontaktreiniger entfernen; Kontakte vorsichtig nachbiegen für festen Druck; etwas Silikonfett auftragen.
+ p Dichtung der Leuchte prüfen: Wasser in der Leuchte zerstört Lampen und Fassungen – Dichtung oder Leuchteneinheit ersetzen.
+ v Die Leuchte brennt mit normaler Helligkeit; bei Scheinwerfern die Einstellung an einer Wand prüfen.
+ x Scheinwerferlampen paarweise ersetzen für gleichmäßige Helligkeit; Leuchtendichtungen intakt halten.
+
+C rodent
+ k Kabel-Reparatursatz (Kabel im passenden Querschnitt, Lötzinn, Schrumpfschlauch, Quetschverbinder), Kabelband, Marderschutzband oder Metallgitter, Motorraumreiniger.
+ p Batterie abklemmen. Nester und Kot aus dem Motorraum entfernen (Handschuhe und Maske tragen – Kot kann Krankheiten übertragen).
+ p Jedem Kabelbaum folgen und nach angenagter Isolierung und durchtrennten Adern suchen; unter Abdeckungen, um den Luftfilterkasten und an der Spritzwand nachsehen.
+ p Jede Ader einzeln reparieren: abisolieren, mit Lötverbindung und Schrumpfschlauch (oder richtiger Quetschung) verbinden, Verbindungsstellen versetzen, damit nicht alle an derselben Stelle liegen, dann den Kabelbaum umwickeln.
+ p Für Sensorleitungen (geschirmte Kabel) und Airbag-Verkabelung die Reparaturteile des Herstellers verwenden.
+ p Schutz anbringen: Marderschutzband (mit Bitterstoff), Gitter vor Luftansaugöffnungen, Futterquellen nahe dem Parkplatz beseitigen.
+ v Alle Stromkreise funktionieren, keine Fehlercodes; den Motorraum nach einer Woche erneut auf neue Schäden prüfen.
+ x Fern von Essensresten und Getreide parken; den Motorraum bei lange stehenden Fahrzeugen regelmäßig prüfen.
+
+C canbus
+ ! CAN-Leitungen zum Messen nicht anstechen – an den Steckern von hinten abgreifen. Falsches Programmieren kann Steuergeräte außer Betrieb setzen.
+ k Diagnosegerät, das alle Steuergeräte liest, Multimeter, Schaltplan, Kontaktreiniger, eventuell ein Oszilloskop.
+ p Alle Steuergeräte auslesen: U-Codes (z. B. U0100 Kommunikation mit Motorsteuergerät verloren) zeigen, welches Steuergerät fehlt. Zuerst dessen Sicherungen, Versorgung und Masse prüfen (die meisten „CAN-Fehler“ sind ein stromloses Steuergerät).
+ p Bei abgeklemmter Batterie den Widerstand zwischen CAN-High und CAN-Low an der Diagnosebuchse messen (Pins 6 und 14 bei OBD-II): etwa 60 Ohm = beide Abschlusswiderstände vorhanden; etwa 120 Ohm = ein Zweig unterbrochen; nahe 0 Ohm = Kurzschluss zwischen den Leitungen.
+ p Stecker auf Wasser und grüne Korrosion prüfen (häufig unter den Sitzen, in Türscharnieren, im Kofferraum); reinigen und trocknen, beschädigte Pins ersetzen.
+ p Sind Verkabelung und Versorgung in Ordnung, ist das Steuergerät selbst defekt: ersetzen, dann mit dem Markenverfahren codieren/programmieren.
+ v Alle Steuergeräte kommunizieren, keine U-Codes nach dem Löschen und einer Probefahrt.
+ x Den Innenraum trocken halten (verstopfte Abläufe und undichte Dichtungen setzen Stecker unter Wasser).
+
+C abssensor
+ ! Das Fahrzeug vor dem Abnehmen der Räder auf Unterstellböcke stellen.
+ k Multimeter, Diagnosegerät mit ABS-Live-Daten, neuer Sensor, Bremsenreiniger, Drahtbürste, Montagepaste (nur am Sensorkörper, wenn vorgeschrieben).
+ p ABS-Codes lesen, um das Rad zu bestimmen. In den Live-Daten langsam fahren: alle vier Raddrehzahlen müssen gemeinsam steigen; eine, die bei 0 bleibt oder springt = dieser Sensor oder sein Impulsring.
+ p Sensorkabel auf Schäden prüfen (oft an Bewegungsstellen der Radaufhängung durchgescheuert) und den Stecker auf Korrosion. Messen: passive Sensoren typisch 800–2 000 Ohm; bei aktiven Sensoren die Versorgung laut Handbuch prüfen.
+ p Sensor ausbauen, Rost und Schmutz von der Spitze und der Aufnahmebohrung entfernen (Rost hinter dem Sensor drückt ihn vom Ring weg).
+ p Impulsring (Zahnring an der Nabe oder Antriebswelle) prüfen: gerissen, fehlende Zähne oder Rostbeulen = Ring oder Nabe ersetzen.
+ p Neuen Sensor einbauen; sein Kabel wie original verlegen und befestigen, damit es bei Federbewegungen nicht gezogen wird.
+ v Die ABS-Leuchte erlischt nach kurzer Fahrt; alle Raddrehzahlen in den Live-Daten gleich.
+ x Sensoren nicht direkt mit dem Hochdruckreiniger abspritzen; korrodierte Impulsringe früh ersetzen.
+
+C srs
+ ! Airbags können auslösen und verletzen: Batterie abklemmen und mindestens die im Handbuch genannte Zeit (oft 1–10 Minuten) warten. Einen Airbag nie mit dem Ohmmeter messen. Ausgebaute Airbags mit der Prallseite nach oben lagern.
+ k Diagnosegerät mit SRS-Funktionen (Airbags), Kurzschlussbrücken/Ersatzwiderstände wie vorgeschrieben, neue Wickelfeder („Clock Spring“) oder neuer Sitzstecker, Reparaturanleitung des Herstellers.
+ p SRS-Codes lesen: sie benennen den Kreis (Fahrerairbag, Beifahrer, Gurtstraffer, Seitenairbag, Sensor).
+ p Fehler im Fahrerairbagkreis, oft mit nicht funktionierender Hupe: die Wickelfeder (Spiralkabel hinter dem Lenkrad) ist gerissen. Lenkung geradeaus stellen, Airbag und Lenkrad abbauen, neue Wickelfeder in Mittelstellung einbauen.
+ p Fehler bei Sitzairbag/Gurtstraffer: die gelben Stecker unter den Sitzen prüfen – lockere oder korrodierte Verbindungen sind nach dem Verschieben der Sitze häufig; reinigen, sichern oder den Reparaturstecker einsetzen.
+ p Nach der Reparatur die Batterie anklemmen, ohne dass jemand im Fahrzeug sitzt, und die Codes mit dem Diagnosegerät löschen.
+ v Die SRS-Leuchte erlischt einige Sekunden nach dem Einschalten und bleibt aus; keine Codes.
+ x Sitze oder Lenkräder nie ohne abgeklemmte Batterie ausbauen; nie gebrauchte Airbags unbekannter Herkunft einbauen.
+
+C eps
+ ! Die Lenkung kann plötzlich schwergängig werden: bei niedriger Geschwindigkeit an einem sicheren Ort prüfen.
+ k Diagnosegerät mit EPS-Funktionen (elektrische Servolenkung), Multimeter, Batterietester; eventuell neue Lenksäule oder neuer Drehmomentsensor.
+ p Zuerst Batterie und Ladung prüfen (13,8–14,6 V bei laufendem Motor): EPS-Motoren ziehen hohen Strom und schalten bei niedriger Spannung ab.
+ p EPS-Codes lesen. Die EPS-Hauptsicherung (hoher Wert) und die Versorgungs- und Masseanschlüsse des Motors auf Hitzeschäden prüfen.
+ p Nach dem Abklemmen der Batterie oder einer Achsvermessung brauchen viele Systeme eine Kalibrierung des Lenkwinkel-/Drehmomentsensors mit dem Diagnosegerät.
+ p Weisen die Codes auf Drehmomentsensor oder Motor hin und ist die Verkabelung in Ordnung, Lenksäule/Lenkgetriebe ersetzen und kalibrieren.
+ v Leichte Unterstützung beim Rangieren, keine Warnleuchte, Codes gelöscht.
+ x Batterie und Ladesystem gesund halten; die Lenkung nicht lange am Anschlag halten (der Motor überhitzt).
+
+C gaugesender
+ ! Kraftstoffdämpfe: im Freien arbeiten, keine Funken, Batterie beim Ausbau des Gebers abgeklemmt.
+ k Multimeter, Schaltplan, neuer Tankgeber (Schwimmer und Widerstand) und Tankdichtung, neuer Kraftstofffilter, wenn die Pumpe in derselben Einheit sitzt.
+ p Das Symptom notieren: Anzeige immer leer, immer voll oder springend. Stecker des Gebers abziehen und mit dem Schaltplan die Signalleitung bestimmen.
+ p Anzeige prüfen: bei abgestecktem Geber sollte die Anzeige an einen Anschlag gehen; Signalleitung auf Masse legen (über den vorgeschriebenen Widerstand, falls angegeben) sollte sie an den anderen bringen. Wenn ja, ist die Anzeige in Ordnung und der Geber defekt.
+ p Geber ausbauen (Wartungsdeckel oder Tankausbau). Widerstand messen, während der Schwimmer von leer nach voll bewegt wird: er muss sich gleichmäßig ändern (z. B. von etwa 10 auf 180 Ohm, je nach Marke). Tote Stellen oder Unterbrechung = ersetzen.
+ p Neuen Geber mit neuer Dichtung einbauen; prüfen, dass sich der Schwimmer im Tank frei bewegt.
+ v Die Anzeige steigt nach dem Tanken und fällt beim Fahren gleichmäßig; der Wert passt zu den getankten Litern.
+ x Kraftstoff mit Wasser oder Schmutz vermeiden – er korrodiert die Widerstandsbahn des Gebers.
+
+C speedsensor
+ k Diagnosegerät, Multimeter, neuer Geschwindigkeitssensor oder neue Tachowelle, Kontaktreiniger.
+ p Codes lesen (z. B. P0500 Fahrzeuggeschwindigkeitssensor). Bei einer Probefahrt Tacho und Fahrzeuggeschwindigkeit im Diagnosegerät beobachten.
+ p Mechanischer Tacho (Tachowelle): die Welle am Getriebe prüfen – gebrochene Seele oder abgenutztes Antriebsrad. Welle oder Antriebsrad ersetzen.
+ p Elektronischer Sensor: Stecker, Versorgung und Masse prüfen; bei vielen Fahrzeugen kommt das Geschwindigkeitssignal vom ABS-Steuergerät – auch die ABS-Codes prüfen.
+ p Den defekten Sensor ersetzen; zeigt der Tacho weiterhin nichts, das Diagnosegerät aber die richtige Geschwindigkeit, ist das Kombiinstrument defekt.
+ v Die Tachoanzeige stimmt bis auf wenige km/h mit der GPS-Geschwindigkeit überein; der Kilometerzähler zählt.
+ x Den Sensorstecker dicht halten; die Tachowelle ohne enge Knicke verlegen.
+
+C wipermotor
+ ! Das Wischergestänge kann sich plötzlich bewegen: vor Arbeiten an Armen oder Gestänge die Zündung ausschalten.
+ k Multimeter, Prüflampe, Fett, neuer Wischermotor, neues Relais oder neuer Lenkstockschalter, Gestängebuchsen.
+ p Wischer einschalten und am Motor horchen: brummt, bewegt sich aber nicht = Gestänge oder Motor fest; still = keine Versorgung.
+ p Keine Versorgung: Sicherung, Relais/Intervallrelais, dann die Spannung am Motorstecker auf jeder Stufe prüfen. Spannung vorhanden und Masse gut = Motor defekt.
+ p Festes oder lautes Gestänge: Windlaufabdeckung abbauen, Gestänge vom Motor trennen und von Hand bewegen. Schwergängig = Lagerstellen reinigen und schmieren oder verschlissene Buchsen/Gestänge ersetzen.
+ p Wischer gehen nicht in die Parkstellung: den Parkkontakt des Motors (dritte Leitung) prüfen; Motor bei Defekt ersetzen.
+ v Die Wischer laufen auf allen Stufen und parken in der richtigen Stellung.
+ x Bei starker Sonne die Wischerblätter von der Scheibe abheben; Laub aus dem Windlauf entfernen, damit der Ablauf den Motor trocken hält.
+
+C hornfault
+ ! Arbeiten an der Hupe im Lenkrad nahe dem Fahrerairbag: Batterie abklemmen und die vorgeschriebene Zeit warten, bevor der Airbag ausgebaut wird.
+ k Multimeter, abgesichertes Überbrückungskabel, neue Hupe, neues Relais oder neue Wickelfeder.
+ p Hupe direkt prüfen: abgesichertes Kabel von Batterie-Plus an die Hupenklemme (Hupengehäuse an Masse). Kein Ton = Hupe defekt oder schlechte Masse.
+ p Hupe funktioniert direkt: Hupenrelais tauschen, Sicherung prüfen.
+ p Relais und Sicherung in Ordnung: den Weg über den Hupenknopf prüfen – bei den meisten Autos über die Wickelfeder. Leuchtet auch die Airbagleuchte, ist wahrscheinlich die Wickelfeder defekt (siehe SRS).
+ p Das defekte Teil ersetzen; den Massepunkt der Hupe reinigen.
+ v Die Hupe ertönt bei jedem Druck laut, in jeder Lenkradstellung.
+ x Die Befestigungsstelle der Hupe sauber und trocken halten; durch Wasser beschädigte Hupen ersetzen.
+
+C clusterfault
+ ! Der Kilometerstand darf nicht verändert werden: Ersatz-Kombiinstrumente müssen gesetzeskonform mit dem richtigen Kilometerstand codiert werden.
+ k Multimeter, Schaltplan, Diagnosegerät, Reparaturdienst für Kombiinstrumente oder neues/gebrauchtes codiertes Instrument.
+ p Sicherungen des Kombiinstruments sowie Versorgungs- und Massepins am Instrumentenstecker prüfen (bei gestecktem Stecker von hinten abgreifen).
+ p Mehrere Anzeigen tot oder flackernd bei guter Versorgung: kalte Lötstellen auf der Platine des Instruments (in heißem Klima häufig) – ein Spezialist für Kombiinstrumente kann sie nachlöten.
+ p Nur eine Anzeige: zuerst deren Geber und Signal prüfen (Tankgeber, Temperatursensor, Geschwindigkeitssensor).
+ p Das Instrument bei Bedarf ersetzen und mit dem Fahrzeug codieren (Wegfahrsperre, Kilometerstand) nach dem Markenverfahren.
+ v Alle Anzeigen und Warnleuchten funktionieren; beim Einschalten leuchten im Lampentest alle Leuchten.
+ x Im Schatten parken; extreme Hitze am Armaturenbrett schädigt Lötstellen.
+
+C rodentdamage
+ k Handschuhe und Maske, Reiniger, Kabel-Reparatursatz, Marderschutzband, Gitter, Ultraschall- oder andere Abwehr (optional).
+ p Batterie abklemmen; Nester, Vorräte und Kot entfernen (Nager markieren Orte mit Urin, der weitere anlockt – gründlich mit Reinigungsmittel säubern).
+ p Angenagte Verkabelung richtig reparieren wie bei der Ursache angenagte Kabel; auch Kraftstoff- und Unterdruckschläuche und Dämmmatten prüfen.
+ p Zugänge schließen: Gitter vor Innenraum-Luftansaugung und Öffnungen; freiliegende Kabelbäume mit Marderschutzband umwickeln.
+ p Den Parkplatz wechseln oder Anziehungspunkte in der Nähe beseitigen (Essensreste, Getreidelager); bei langer Standzeit tagsüber die Motorhaube öffnen und wöchentlich prüfen.
+ v Nach zwei Wochen keine neuen Bissspuren; alle Stromkreise funktionieren.
+ x Regelmäßig benutzen und prüfen; Nager bevorzugen stehende Fahrzeuge.
+
+C hvbattery
+ ! Hochspannung (oft 200–650 V) kann töten. Nur geschulte Fachkräfte mit isoliertem Werkzeug und Isolierhandschuhen (Klasse 0, geprüft) dürfen die Batterie öffnen oder an orangefarbenen Kabeln arbeiten. Servicestecker ziehen und die vorgeschriebene Zeit (oft 10 Minuten) warten.
+ k Diagnosegerät mit Hybridfunktionen (Blockspannungen, Batterietemperatur), Staubsauger, neuer Filter für den Kühllüfter; für Reparaturen: isoliertes Werkzeug, Isolierhandschuhe, Hochvolt-Multimeter (CAT III), Ersatzmodule oder Batterie.
+ p Hybridcodes und Blockspannungen in den Live-Daten lesen: die Blöcke sollten innerhalb von etwa 0,3 V zueinander liegen. Größere Unterschiede = schwache Module.
+ p Batteriekühlung prüfen: Ansauggitter (oft neben der Rücksitzbank) und Lüfterfilter verstopfen mit Staub und Tierhaaren – reinigen. Eine überhitzte Batterie verliert schnell Kapazität.
+ p Reparatur durch eine geschulte Fachkraft: schwache Module durch passende ersetzen und ausgleichen, oder die Batterieeinheit ersetzen.
+ p Nach der Reparatur Codes löschen und fahren, damit das System den Ladezustand neu lernt.
+ v Keine Hybridwarnung; Blockspannungen unter Last ausgeglichen; Batterietemperatur normal.
+ x Den Kühllufteinlass der Batterie sauber halten (alle 6 Monate prüfen); nicht mit Gepäck zustellen.
