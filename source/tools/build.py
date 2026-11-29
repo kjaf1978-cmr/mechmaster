@@ -2,7 +2,7 @@ import json, re, os, sys, shutil, html
 ROOT = "/home/claude"
 SRC = ROOT + "/src"
 DIST = ROOT + "/dist"
-VERSION = "1.15.0"
+VERSION = "1.16.0"
 
 def inline(s):
     s = html.escape(s, quote=False)
@@ -286,6 +286,11 @@ def main():
         assert k in cids, ("stats.json: unknown cause", k)
     for grp in [stats["age"]["m"], stats["season"]["rain"], stats["season"]["dry"]] + list(stats["road"]["m"].values()):
         for k in grp: assert k in catids, ("stats.json: unknown category", k)
+    for grp in ("fuel", "gear"):
+        for k, v in stats["fit"][grp].items():
+            assert k in cids, ("stats.json fit: unknown cause", k)
+            for x in v: assert x in stats["fit"][grp + "s"], ("stats.json fit: unknown value", k, x)
+    for k in stats["fit"]["noElectric"]: assert k in cids, ("stats.json fit: unknown cause", k)
     bids = {b["id"] for b in brands}
     assert set(stats["brands"]["share"]) == bids, ("stats.json: brand shares must cover every brand", bids ^ set(stats["brands"]["share"]))
     for b in brands:

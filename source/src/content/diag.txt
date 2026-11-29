@@ -230,7 +230,7 @@ S hy-start-machine | Machine engine cranks but won't start | excavator no start,
 # ================= CAUSES =================
 
 C battery | Weak or discharged battery | 3 | 1 | DIY | L2-07
- sym st-nocrank 2, st-slowcrank 3, st-rapidclick 3, el-flat 2, el-dim 1, wa-many 1
+ sym st-nocrank 2, st-slowcrank 3, st-rapidclick 3, el-flat 2, el-dim 1, wa-many 1, st-hardcold 2
  cond cold 2, startup 2
  test Measure rest voltage: 12.6 V = full, below 12.2 V = half discharged.
  test Cranking voltage test: should stay above about 9.6 V.
@@ -367,12 +367,12 @@ C maf | Dirty or faulty MAF / air flow sensor | 2 | 1 | Mechanic | L3-05
  test Compare MAF g/s at idle and wide-open with spec; inspect for dirt/oil.
  fix Clean with MAF cleaner (never touch the wire); replace if out of range; check air filter sealing.
 C throttle | Dirty throttle body / idle control fault | 2 | 0 | Mechanic | L3-05
- sym en-idle-unstable 3, en-stall 2
+ sym en-idle-unstable 3, en-stall 2, st-hardcold 1
  cond idle 3, decel 1
  test Inspect throttle plate for carbon; check idle learning values.
  fix Clean throttle body; perform idle relearn.
 C coil | Ignition coil or spark plug failure | 3 | 1 | Mechanic | L3-06
- sym en-misfire 3, wa-mil-flash 3, wa-mil 2, en-lowpower 1, en-hesitate 2
+ sym en-misfire 3, wa-mil-flash 3, wa-mil 2, en-lowpower 1, en-hesitate 2, st-hardcold 2
  cond load 2, rain 1, accel 1
  test Read misfire counters; swap coil with another cylinder – does misfire follow?
  test Inspect plugs: gap, wear, oil fouling, cracks.
@@ -928,7 +928,7 @@ C pumpseal | Injection pump seal leak (shaft, distributor head, cover) | 2 | 1 |
  test Clean pump, run engine, locate leak (shaft seal, head, cover O-rings).
  fix Fit seal kit or recondition pump at a diesel specialist; check fuel quality.
 C fuelpumpnoise | Failing electric fuel pump or blocked strainer | 2 | 1 | Mechanic | L3-05
- sym fu-hp-noise 3, fu-run-out 2, en-lowpower 1
+ sym fu-hp-noise 3, fu-run-out 2, en-lowpower 1, st-hardcold 2
  test Measure fuel pressure and volume; listen at tank; check current draw.
  fix Replace pump and in-tank strainer; clean tank.
 C autonodrive | Automatic gearbox: low fluid, failed pump/clutch, broken linkage or range sensor | 2 | 2 | Specialist | L3-02

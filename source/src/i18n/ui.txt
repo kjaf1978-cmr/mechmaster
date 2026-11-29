@@ -410,7 +410,6 @@ Ignition system or misfire || Allumage ou ratés || Zündsystem oder Aussetzer
 Auxiliary emission controls || Dépollution auxiliaire || Zusatz-Abgasregelung
 Vehicle speed, idle control and auxiliary inputs || Vitesse du véhicule, ralenti et entrées auxiliaires || Fahrzeuggeschwindigkeit, Leerlaufregelung und Zusatzeingänge
 Computer and output circuits || Calculateur et circuits de sortie || Steuergerät und Ausgangskreise
-Transmission || Transmission || Getriebe
 Hybrid propulsion || Propulsion hybride || Hybridantrieb
 This exact code is not in the offline list. Note it with the vehicle brand and model and check it in the manufacturer information. || Ce code exact n'est pas dans la liste hors ligne. Le noter avec la marque et le modèle du véhicule et le vérifier dans la documentation du constructeur. || Genau dieser Code ist nicht in der Offline-Liste. Mit Marke und Modell des Fahrzeugs notieren und in den Herstellerinformationen prüfen.
 Truck code (J1939) || Code camion (J1939) || Lkw-Code (J1939)
@@ -430,8 +429,6 @@ Mileage (km) || Kilométrage (km) || Kilometerstand (km)
 Date || Date || Datum
 Reference || Référence || Referenz
 1. Vehicle || 1. Véhicule || 1. Fahrzeug
-Brand || Marque || Marke
-Model || Modèle || Modell
 Engines || Moteurs || Motoren
 Vehicle class || Catégorie de véhicule || Fahrzeugklasse
 Not specified || Non précisé || Nicht angegeben
@@ -442,14 +439,12 @@ Not described || Non décrit || Nicht beschrieben
 Observed symptoms || Symptômes observés || Beobachtete Symptome
 None selected || Aucun sélectionné || Keine ausgewählt
 When it happens || Quand cela arrive || Wann es auftritt
-Fault code || Code défaut || Fehlercode
 3. Diagnosis – most likely causes || 3. Diagnostic – causes les plus probables || 3. Diagnose – wahrscheinlichste Ursachen
 relative likelihood || probabilité relative || relative Wahrscheinlichkeit
 No symptoms selected – the causes cannot be ranked. || Aucun symptôme sélectionné – les causes ne peuvent pas être classées. || Keine Symptome ausgewählt – die Ursachen können nicht eingestuft werden.
 4. Recommendations || 4. Recommandations || 4. Empfehlungen
 Do not drive until these are ruled out: || Ne pas rouler avant d'avoir écarté : || Nicht fahren, bis diese ausgeschlossen sind:
 Confirm before replacing parts, in this order: || Confirmer avant de remplacer des pièces, dans cet ordre : || Vor dem Teiletausch in dieser Reihenfolge bestätigen:
-Known issues for this model: || Problèmes connus de ce modèle : || Bekannte Probleme dieses Modells:
 Most likely systems for this vehicle: || Systèmes les plus probables pour ce véhicule : || Wahrscheinlichste Systeme für dieses Fahrzeug:
 statistics || statistiques || Statistik
 Training for the mechanic: || Formation pour le mécanicien : || Schulung für den Mechaniker:
@@ -469,3 +464,18 @@ Prefer genuine or known brands for brakes, steering and timing parts; beware of 
 For European shops that do not ship to Cameroon, use a forwarding service. || Pour les boutiques européennes qui ne livrent pas au Cameroun, utiliser un service de réexpédition. || Für europäische Shops, die nicht nach Kamerun liefern, einen Weiterleitungsdienst nutzen.
 Best for || Recommandé pour || Empfohlen für
 Where to find parts: || Où trouver les pièces : || Wo man Teile findet:
+Fuel / energy || Carburant / énergie || Kraftstoff / Energie
+Gearbox || Boîte de vitesses || Getriebe
+Petrol || Essence || Benzin
+Hybrid (petrol + electric) || Hybride (essence + électrique) || Hybrid (Benzin + elektrisch)
+Electric || Électrique || Elektrisch
+Manual || Manuelle || Schaltgetriebe
+Automatic (torque converter) || Automatique (convertisseur) || Automatik (Wandler)
+CVT (continuously variable) || CVT (variation continue) || CVT (stufenlos)
+Dual-clutch (DCT) || Double embrayage (DCT) || Doppelkupplung (DCT)
+Automated manual (AMT, AGS, Optidriver) || Manuelle robotisée (AMT, AGS, Optidriver) || Automatisiertes Schaltgetriebe (AMT, AGS, Optidriver)
+This model: || Ce modèle : || Dieses Modell:
+Causes that do not exist with this energy or gearbox are hidden. || Les causes qui n'existent pas avec cette énergie ou cette boîte sont masquées. || Ursachen, die es mit dieser Energieart oder diesem Getriebe nicht gibt, werden ausgeblendet.
+(diesel assumed for trucks and machines) || (diesel supposé pour les camions et engins) || (Diesel bei Lkw und Maschinen angenommen)
+Choose energy and gearbox to hide causes that do not apply (e.g. glow plugs on a petrol car, clutch on an automatic). || Choisissez l'énergie et la boîte pour masquer les causes qui ne s'appliquent pas (ex. bougies de préchauffage sur une essence, embrayage sur une automatique). || Energieart und Getriebe wählen, um nicht zutreffende Ursachen auszublenden (z. B. Glühkerzen beim Benziner, Kupplung bei Automatik).
+energy/gearbox || énergie/boîte || Energie/Getriebe

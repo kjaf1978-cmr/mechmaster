@@ -637,5 +637,177 @@
    "Changan",
    "Great Wall"
   ]
+ },
+ "fit": {
+  "note": "Causes that only exist with some energies or gearboxes. Empty choice = no filtering.",
+  "fuels": [
+   "petrol",
+   "diesel",
+   "hybrid",
+   "electric"
+  ],
+  "gears": [
+   "manual",
+   "automatic",
+   "cvt",
+   "dct",
+   "amt"
+  ],
+  "fuel": {
+   "dieselair": [
+    "diesel"
+   ],
+   "dieselwater": [
+    "diesel"
+   ],
+   "glowplugs": [
+    "diesel"
+   ],
+   "injwasher": [
+    "diesel"
+   ],
+   "scv": [
+    "diesel"
+   ],
+   "dpf": [
+    "diesel"
+   ],
+   "adblue": [
+    "diesel"
+   ],
+   "pumpseal": [
+    "diesel"
+   ],
+   "fuelcut": [
+    "diesel"
+   ],
+   "governor": [
+    "diesel"
+   ],
+   "egrcooler": [
+    "diesel"
+   ],
+   "coil": [
+    "petrol",
+    "hybrid"
+   ],
+   "o2": [
+    "petrol",
+    "hybrid"
+   ],
+   "catalyst": [
+    "petrol",
+    "hybrid"
+   ],
+   "knockfuel": [
+    "petrol",
+    "hybrid"
+   ],
+   "vacuumleak": [
+    "petrol",
+    "hybrid"
+   ],
+   "dieseling": [
+    "petrol",
+    "hybrid"
+   ],
+   "fuelpumpnoise": [
+    "petrol",
+    "hybrid"
+   ],
+   "hybrid12v": [
+    "hybrid",
+    "electric"
+   ],
+   "hvbattery": [
+    "hybrid",
+    "electric"
+   ]
+  },
+  "noElectricCats": [
+   "engine",
+   "fuel",
+   "smoke",
+   "lube",
+   "clutch",
+   "auto"
+  ],
+  "noElectric": [
+   "starter",
+   "ringgear",
+   "nofuel",
+   "glowplugs",
+   "timingbelt",
+   "fuelcut",
+   "starterstuck",
+   "headgasket",
+   "egrcooler",
+   "oilcooler",
+   "alternator",
+   "exhbrake",
+   "wrongfuel",
+   "crank-sensor"
+  ],
+  "gear": {
+   "clutchwear": [
+    "manual",
+    "dct",
+    "amt"
+   ],
+   "clutchhyd": [
+    "manual",
+    "dct",
+    "amt"
+   ],
+   "releasebearing": [
+    "manual",
+    "amt"
+   ],
+   "inputbearing": [
+    "manual",
+    "dct",
+    "amt"
+   ],
+   "dmf": [
+    "manual",
+    "dct",
+    "amt"
+   ],
+   "synchro": [
+    "manual",
+    "dct",
+    "amt"
+   ],
+   "atflow": [
+    "automatic",
+    "cvt",
+    "dct"
+   ],
+   "autointernal": [
+    "automatic",
+    "cvt",
+    "dct"
+   ],
+   "autonodrive": [
+    "automatic",
+    "cvt",
+    "dct"
+   ],
+   "converter": [
+    "automatic",
+    "cvt"
+   ],
+   "cvt": [
+    "cvt"
+   ],
+   "amtfault": [
+    "amt",
+    "dct"
+   ]
+  },
+  "classDefaultFuel": {
+   "truck": "diesel",
+   "machine": "diesel"
+  }
  }
 }

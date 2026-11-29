@@ -6,7 +6,7 @@ const fs=require('fs');let bad=0;
 for(const cx of [{brand:'toyota'},{brand:'toyota',model:D.brands[0].models[1],road:'dirt'},{brand:'man',model:D.brands.find(b=>b.id==='man').models[3]}]){
  const ctx=ST.context(cx), cm=ST.causeMult(ctx), prior=id=>ST.rankFactor(cm[id]);
  for(const [f] of sets){ if(!fs.existsSync(f)) continue; const Q=require('./'+f); let a3=0,b3=0,a1=0,b1=0;
-  for(const [q,exp] of Q){ const t0=E.search(q,{brand:'toyota'}).causes.map(x=>x.c.id), t1=E.search(q,{brand:'toyota',prior}).causes.map(x=>x.c.id);
+  for(const [q,exp] of Q){ if(exp.every(id=>!ST.fits(ctx,id))) continue; const t0=E.search(q,{brand:'toyota'}).causes.map(x=>x.c.id), t1=E.search(q,{brand:'toyota',prior}).causes.map(x=>x.c.id);
    a1+=exp.includes(t0[0]); b1+=exp.includes(t1[0]); a3+=t0.slice(0,3).some(x=>exp.includes(x)); b3+=t1.slice(0,3).some(x=>exp.includes(x));
    if(exp.includes(t0[0])&&!exp.includes(t1[0])) console.log('TOP1',ctx.cls,q,t0[0],'->',t1.slice(0,2));
    if(t0.slice(0,3).some(x=>exp.includes(x))&&!t1.slice(0,3).some(x=>exp.includes(x))) console.log('LOST',ctx.cls,q,t1.slice(0,3)); }

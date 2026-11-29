@@ -56,7 +56,11 @@
       const region = S.regions[o.region] ? o.region : 'coast';
       const rain = S.regions[region].rain[now.getMonth()];
       const road = S.road.m[o.road] ? o.road : S.road.default;
-      return { cls: o.cls || classOf(o.brand, o.model), year, age, band, region, month: now.getMonth(), rain, road, yearGuess: !o.year };
+      const cls = o.cls || classOf(o.brand, o.model);
+      const F = S.fit || {};
+      const fuel = (F.fuels || []).includes(o.fuel) ? o.fuel : ((F.classDefaultFuel || {})[cls] || '');
+      const gear = (F.gears || []).includes(o.gear) ? o.gear : '';
+      return { cls, year, age, band, region, month: now.getMonth(), rain, road, yearGuess: !o.year, fuel, gear, fuelGuess: fuel && fuel !== o.fuel };
     }
     // multiplier per category from age, season and road (before normalisation)
     function catMult(ctx, cat) {
@@ -65,6 +69,19 @@
       const se = 1 + (sr - 1) * ctx.rain + (sd - 1) * (1 - ctx.rain);
       const r = S.road.m[ctx.road][cat] || 1;
       return { a, se, r, all: a * se * r };
+    }
+    // does this cause exist with the chosen energy and gearbox? (empty choice = yes)
+    function fits(ctx, id) {
+      const F = S.fit; if (!F) return true;
+      if (ctx.fuel === 'electric' && (F.noElectric.includes(id) || F.noElectricCats.includes(CCAT[id]))) return false;
+      const fu = F.fuel[id]; if (ctx.fuel && fu && !fu.includes(ctx.fuel)) return false;
+      const ge = F.gear[id]; if (ctx.gear && ge && ctx.fuel !== 'electric' && !ge.includes(ctx.gear)) return false;
+      return true;
+    }
+    function catFit(ctx) {
+      const tot = {}, ok = {};
+      for (const c of D.diag.causes) { const k = CCAT[c.id]; tot[k] = (tot[k] || 0) + c.pr; if (fits(ctx, c.id)) ok[k] = (ok[k] || 0) + c.pr; }
+      const r = {}; for (const k of cats) r[k] = tot[k] ? (ok[k] || 0) / tot[k] : 1; return r;
     }
     function learnFrom(cases) {
       const L = { sys: {}, cause: {}, n: 0 };
@@ -79,7 +96,8 @@
     // system probabilities (sum 1) with an explanation per system
     function sysProbs(ctx, L) {
       const base = S.sys[ctx.cls].w;
-      const raw = cats.map(id => { const m = catMult(ctx, id); return { id, base: base[id] || 0, m, v: (base[id] || 0) * m.all }; });
+      const cf = catFit(ctx);
+      const raw = cats.map(id => { const m = catMult(ctx, id); m.fit = cf[id]; return { id, base: base[id] || 0, m, v: (base[id] || 0) * m.all * cf[id] }; });
       const tot = raw.reduce((a, x) => a + x.v, 0) || 1;
       raw.forEach(x => x.prior = x.v / tot);
       const cnt = (L && L.sys[ctx.cls]) || {}; const N = Object.values(cnt).reduce((a, b) => a + b, 0); const K = S.learn.k;
@@ -93,24 +111,24 @@
         const cm = S.cause.m[c.id] || 1;
         const k = catMult(ctx, CCAT[c.id]).all;
         const l = Math.min(S.learn.maxCause, 1 + 0.5 * (cnt[c.id] || 0));
-        out[c.id] = cm * Math.pow(k, 0.5) * l;
+        out[c.id] = fits(ctx, c.id) ? cm * Math.pow(k, 0.5) * l : 0;
       }
       return out;
     }
     // light factor for ranking: keeps symptom evidence dominant
-    const rankFactor = m => clamp(Math.pow(m, 0.5), 0.7, 1.5);
+    const rankFactor = m => m <= 0 ? 0 : clamp(Math.pow(m, 0.5), 0.7, 1.5);
     function causeProbs(ctx, L) {
       const sp = Object.fromEntries(sysProbs(ctx, L).map(x => [x.id, x.p]));
       const cm = causeMult(ctx, L);
       const within = {};
       for (const c of D.diag.causes) { const k = CCAT[c.id]; within[k] = (within[k] || 0) + c.pr * cm[c.id]; }
-      return D.diag.causes.map(c => ({ c, p: sp[CCAT[c.id]] * c.pr * cm[c.id] / within[CCAT[c.id]] })).sort((a, b) => b.p - a.p);
+      return D.diag.causes.map(c => ({ c, p: within[CCAT[c.id]] ? sp[CCAT[c.id]] * c.pr * cm[c.id] / within[CCAT[c.id]] : 0 })).filter(x => x.p > 0).sort((a, b) => b.p - a.p);
     }
     function symOrder(ctx, L, cat) {
       const cm = causeMult(ctx, L);
       const sc = {};
       for (const c of D.diag.causes) for (const [s, w] of Object.entries(c.s)) sc[s] = (sc[s] || 0) + w * c.pr * cm[c.id];
-      return D.diag.syms.filter(s => s.cat === cat).map((s, i) => ({ s, i, v: sc[s.id] || 0 })).sort((a, b) => b.v - a.v || a.i - b.i).map(x => x.s);
+      return D.diag.syms.filter(s => s.cat === cat).map((s, i) => ({ s, i, v: sc[s.id] || 0 })).filter(x => x.v > 0 || !(ctx.fuel || ctx.gear)).sort((a, b) => b.v - a.v || a.i - b.i).map(x => x.s);
     }
     function recLessons(ctx, L, isDone, n) {
       const seen = new Set(), out = [];
@@ -132,7 +150,7 @@
     function modelOrder(brand) {
       return brand.models.map((m, i) => ({ m, i, r: modelRank(brand.id, m._en || m.name) })).sort((a, b) => a.r - b.r || a.i - b.i);
     }
-    return { S, cats, CCAT, classOf, modelYear, context, catMult, learnFrom, sysProbs, causeMult, rankFactor, causeProbs, symOrder, recLessons, brandOrder, modelOrder, modelRank };
+    return { S, cats, CCAT, fits, catFit, classOf, modelYear, context, catMult, learnFrom, sysProbs, causeMult, rankFactor, causeProbs, symOrder, recLessons, brandOrder, modelOrder, modelRank };
   }
   G.MMStats = { make, validate };
   if (typeof module !== 'undefined') module.exports = G.MMStats;

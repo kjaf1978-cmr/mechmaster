@@ -167,7 +167,7 @@ const KEY = 'mechmaster.v1';
 let S;
 function load(){ try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ S = {}; } norm(); }
 function norm(){
-  S.brand ||= 'toyota'; S.done ||= {}; S.box ||= {}; S.exams ||= {}; S.prac ||= {}; S.cases ||= []; S.name ??= ''; S.streak ||= {last:'',n:0}; S.veh ||= {year:'',region:'coast',road:'mixed'}; }
+  S.brand ||= 'toyota'; S.done ||= {}; S.box ||= {}; S.exams ||= {}; S.prac ||= {}; S.cases ||= []; S.name ??= ''; S.streak ||= {last:'',n:0}; S.veh ||= {year:'',region:'coast',road:'mixed'}; S.veh.fuel ??= ''; S.veh.gear ??= ''; }
 function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} }
 load();
 const today = () => new Date().toISOString().slice(0,10);
@@ -376,8 +376,8 @@ const STCATS=D.diag.cats.map(c=>c.id);
 function statsData(){ try{ const o=JSON.parse(localStorage.getItem(STKEY)); if(o&&o.s&&!MMStats.validate(o.s,STCATS)&&o.s.version>=D.stats.version){ STINFO={src:'online',ver:o.s.version,at:o.at}; return o.s; } }catch(e){} STINFO={src:'built-in',ver:D.stats.version,at:''}; return D.stats; }
 const ST=()=> STE ||= MMStats.make(D, statsData());
 let _LC=null, _LN=-1; const learnData=()=>{ const n=S.cases.filter(k=>k.ok).length+':'+S.cases.length; if(_LN!==n){ _LC=ST().learnFrom(S.cases); _LN=n; } return _LC; };
-function vehCtx(){ const b=brandById(S.brand); const m=DX.model!==''?b.models[+DX.model]:null; return ST().context({brand:S.brand, model:m, year:+S.veh.year||0, region:S.veh.region, road:S.veh.road}); }
-const priorFn=()=>{ const cm=ST().causeMult(vehCtx(), learnData()); const f=ST().rankFactor; return id=>f(cm[id]||1); };
+function vehCtx(){ const b=brandById(S.brand); const m=DX.model!==''?b.models[+DX.model]:null; return ST().context({brand:S.brand, model:m, year:+S.veh.year||0, region:S.veh.region, road:S.veh.road, fuel:S.veh.fuel, gear:S.veh.gear}); }
+const priorFn=()=>{ const cm=ST().causeMult(vehCtx(), learnData()); const f=ST().rankFactor; return id=>f(cm[id]??1); };
 async function refreshStats(manual){
   if(!navigator.onLine){ if(manual) toast('Offline – using the built-in statistics'); return; }
   try{ const r=await fetch('stats.json?t='+Date.now(),{cache:'no-store'}); if(!r.ok) throw 0; const s=await r.json(); const bad=MMStats.validate(s,STCATS);
@@ -388,6 +388,8 @@ async function refreshStats(manual){
   }catch(e){ if(manual) toast('Could not download the statistics – using the stored ones'); } }
 const CATN=id=>esc(D.diag.cats.find(c=>c.id===id)?.name||id);
 const CLSN={car:'Car',pickup:'Pickup / SUV / van',truck:'Truck / bus',machine:'Construction machine'};
+const FUELN={'':'Not specified',petrol:'Petrol',diesel:'Diesel',hybrid:'Hybrid (petrol + electric)',electric:'Electric'};
+const GEARN={'':'Not specified',manual:'Manual',automatic:'Automatic (torque converter)',cvt:'CVT (continuously variable)',dct:'Dual-clutch (DCT)',amt:'Automated manual (AMT, AGS, Optidriver)'};
 const ROADN={paved:'Mostly paved roads',mixed:'Paved and dirt roads',dirt:'Mostly dirt roads'};
 const REGN={coast:'Coast (Littoral, South-West)',south:'Centre, South, East, West',north:'North (Adamawa, North, Far North)'};
 function srcLinks(ids){ const so=ST().S.sources; return [...new Set(ids)].filter(i=>so[i]).map(i=>`<li><a href="${esc(so[i].u)}" target="_blank" rel="noopener">${esc(so[i].t)}</a></li>`).join(''); }
@@ -395,12 +397,16 @@ function vehPicker(){ const ctx=vehCtx(); const y=new Date().getFullYear(); cons
   return `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));margin-top:10px">
   <label class="small"><b>Year of the vehicle</b><select data-pick="year"><option value="">Typical for this model</option>${yrs.map(v=>`<option value="${v}" ${String(v)===String(S.veh.year)?'selected':''}>${v}</option>`).join('')}</select></label>
   <label class="small"><b>Region</b><select data-pick="region">${Object.keys(REGN).map(k=>`<option value="${k}" ${k===S.veh.region?'selected':''}>${REGN[k]}</option>`).join('')}</select></label>
-  <label class="small"><b>Roads driven</b><select data-pick="road">${Object.keys(ROADN).map(k=>`<option value="${k}" ${k===S.veh.road?'selected':''}>${ROADN[k]}</option>`).join('')}</select></label></div>`; }
-function ctxLine(ctx){ return `<span>${CLSN[ctx.cls]}</span> · <span>${ctx.yearGuess?'about ':''}${ctx.age} years old</span> · <span>${ctx.rain>=0.5?'rainy season':'dry season'}</span> · <span>${ROADN[ctx.road]}</span>`; }
+  <label class="small"><b>Roads driven</b><select data-pick="road">${Object.keys(ROADN).map(k=>`<option value="${k}" ${k===S.veh.road?'selected':''}>${ROADN[k]}</option>`).join('')}</select></label>
+  <label class="small"><b>Fuel / energy</b><select data-pick="fuel">${Object.keys(FUELN).map(k=>`<option value="${k}" ${k===S.veh.fuel?'selected':''}>${FUELN[k]}</option>`).join('')}</select></label>
+  <label class="small"><b>Gearbox</b><select data-pick="gear">${Object.keys(GEARN).map(k=>`<option value="${k}" ${k===S.veh.gear?'selected':''}>${GEARN[k]}</option>`).join('')}</select></label></div>${vehHint(ctx)}`; }
+function vehHint(ctx){ const b=brandById(S.brand); const m=DX.model!==''?b.models[+DX.model]:null;
+  return `<p class="small muted" style="margin:6px 0 0">${m?`<span>This model:</span> ${esc(m.engines.join(', '))} · ${esc(m.drive)}<br>`:''}${ctx.fuel||ctx.gear?`<span>Causes that do not exist with this energy or gearbox are hidden.</span>${ctx.fuelGuess?' <span>(diesel assumed for trucks and machines)</span>':''}`:'<span>Choose energy and gearbox to hide causes that do not apply (e.g. glow plugs on a petrol car, clutch on an automatic).</span>'}</p>`; }
+function ctxLine(ctx){ return `<span>${CLSN[ctx.cls]}</span>${ctx.fuel?` · <span>${FUELN[ctx.fuel]}</span>`:''}${ctx.gear?` · <span>${GEARN[ctx.gear]}</span>`:''} · <span>${ctx.yearGuess?'about ':''}${ctx.age} years old</span> · <span>${ctx.rain>=0.5?'rainy season':'dry season'}</span> · <span>${ROADN[ctx.road]}</span>`; }
 function statsBox(sp,ctx){ const t=sp[0]; const S2=ST().S; const L=learnData(); const nL=L.sys[ctx.cls]?Object.values(L.sys[ctx.cls]).reduce((a,b)=>a+b,0):0;
   return `<div class="card flat small" style="margin:8px 0"><b><span>Pre-selected:</span> ${CATN(t.id)} (${Math.round(t.p*100)} %)</b><br><span class="muted">${ctxLine(ctx)}</span>
   <details><summary>Why this order?</summary><p>The systems are sorted by how often they cause problems for this kind of vehicle. Each % is the share of all faults expected for this system.</p>
-  <ol>${sp.slice(0,6).map(x=>`<li>${CATN(x.id)} – <b>${Math.round(x.p*100)} %</b> <span class="muted">(<span>base</span> ${Math.round(x.base)} · <span>age</span> ×${x.m.a.toFixed(2)} · <span>season</span> ×${x.m.se.toFixed(2)} · <span>roads</span> ×${x.m.r.toFixed(2)}${x.n?` · <span>your confirmed cases</span> ${x.n}`:''})</span></li>`).join('')}</ol>
+  <ol>${sp.slice(0,6).map(x=>`<li>${CATN(x.id)} – <b>${Math.round(x.p*100)} %</b> <span class="muted">(<span>base</span> ${Math.round(x.base)} · <span>age</span> ×${x.m.a.toFixed(2)} · <span>season</span> ×${x.m.se.toFixed(2)} · <span>roads</span> ×${x.m.r.toFixed(2)}${x.m.fit<1?` · <span>energy/gearbox</span> ×${x.m.fit.toFixed(2)}`:''}${x.n?` · <span>your confirmed cases</span> ${x.n}`:''})</span></li>`).join('')}</ol>
   <p>${S2.sys[ctx.cls].est?'<span>Estimate</span> – ':''}<span>base figures are breakdown statistics adapted by MechMaster to Cameroon (old fleet, heat, bad roads, fuel quality). Numbers marked as estimates are not measured in Cameroon.</span></p>
   ${nL?`<p><span>Learning on this phone:</span> ${nL}</p>`:''}
   <p><span>Statistics</span> ${esc(STINFO.ver)} · ${STINFO.src==='online'?`<span>downloaded</span> ${esc(STINFO.at)}`:'<span>built into the app</span>'}</p><p><b>Sources</b></p><ul>${srcLinks(['adac25','adacage','rac19','fleetnet','cmage','roads','climate','batheat'])}</ul></details></div>`; }
@@ -411,7 +417,7 @@ const EXAMPLES={en:['Black smoke and no power going uphill','Car does not start,
  de:['Schwarzer Rauch und keine Leistung am Berg','Auto springt nicht an, nur ein Klicken','Motor überhitzt im Stau','Schleifgeräusch beim Bremsen','Klicken beim Abbiegen','Öldruckleuchte an','Klimaanlage bläst warm','P0087','Hilux 1KD Injektor','Blattfeder gebrochen']}[LANG]||[];
 function snippet(t, q){ const words=t.split(/\s+/); const qs=new Set(q); let best=0,bi=0; for(let i=0;i<words.length;i++){ let sc=0; for(let k=i;k<Math.min(words.length,i+25);k++){ const w=engine().canon(words[k])[0]; if(w&&qs.has(w)) sc++; } if(sc>best){best=sc;bi=i;} } return (bi>0?'… ':'')+words.slice(bi,bi+30).join(' ')+(bi+30<words.length?' …':''); }
 function brandModelPicker(){ const b=brandById(S.brand); return `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))"><label class="small"><b>Brand</b><select data-pick="brand">${ST().brandOrder(D.brands).map(x=>`<option value="${x.id}" ${x.id===S.brand?'selected':''}>${esc(x.name)}</option>`).join('')}</select></label><label class="small"><b>Model</b><select data-pick="model"><option value="">Any ${esc(b.name)} model</option>${ST().modelOrder(b).map(({m,i})=>`<option value="${i}" ${DX.model===String(i)?'selected':''}>${esc(m.name)} (${esc(m.years)})</option>`).join('')}</select></label></div>`; }
-function bindPicker(){ document.querySelectorAll('[data-pick]').forEach(el=>el.addEventListener('change',()=>{ if(['year','region','road'].includes(el.dataset.pick)){ S.veh[el.dataset.pick]=el.value; save(); } else if(el.dataset.pick==='brand'){ S.brand=el.value; DX.model=''; save(); } else DX.model=el.value; if(SQ.text) SQ.res=engine().search(SQ.text,{brand:S.brand,prior:priorFn()}); render(); })); }
+function bindPicker(){ document.querySelectorAll('[data-pick]').forEach(el=>el.addEventListener('change',()=>{ if(['year','region','road','fuel','gear'].includes(el.dataset.pick)){ S.veh[el.dataset.pick]=el.value; save(); } else if(el.dataset.pick==='brand'){ S.brand=el.value; DX.model=''; save(); } else DX.model=el.value; if(SQ.text) SQ.res=engine().search(SQ.text,{brand:S.brand,prior:priorFn()}); render(); })); }
 function searchView(){
   const r=SQ.res; const b=brandById(S.brand); const model=DX.model!==''?b.models[+DX.model]:null;
   let h=`${stack.length>1?backBtn():''}<h1>Describe the situation</h1><p>Write what you see, hear, smell or feel, and when it happens – in English or French. You get the likely causes, the lessons that explain them, models with this known issue, and fault codes.</p>
@@ -479,7 +485,7 @@ function rank(){ const sel=[...DX.sel]; if(!sel.length) return []; const pf=prio
   const res=[]; for(const c of D.diag.causes){ let base=0, hit=0; for(const s of sel){ if(c.s[s]){ base+=c.s[s]; hit++; } } if(!hit) continue;
     let cond=0; for(const k of DX.cond) if(c.c[k]) cond+=c.c[k]*0.5;
     const cover=hit/sel.length; const score=(base+cond)*(0.55+0.45*cover)*(0.85+0.075*c.pr)*pf(c.id);
-    res.push({c,score,hit}); }
+    if(score<=0) continue; res.push({c,score,hit}); }
   res.sort((a,b)=>b.score-a.score); const top=res[0]?.score||1; res.forEach(r=>r.pct=Math.max(5,Math.round(r.score/top*100))); return res.slice(0,8); }
 
 // ---- fault code explanation (SAE J2012 structure, J1939 SPN/FMI for trucks) ----
@@ -561,7 +567,7 @@ function reportView(){ const b=brandById(S.brand); const m=DX.model!==''?b.model
    <div class="row" style="margin-bottom:12px"><button class="btn" data-act="print">Print / save as PDF</button></div></div>
   <div class="report">
    <div class="rp-head"><div><h1>Diagnostic report</h1><div class="rp-sm">MechMaster v${esc(D.v)}${R.shop?' · '+esc(R.shop):''}</div></div><div class="rp-meta"><div><span>Date</span>: ${esc(now.toLocaleDateString(document.documentElement.lang||'en'))} ${esc(now.toTimeString().slice(0,5))}</div><div><span>Reference</span>: ${esc(ref)}</div>${R.mech||S.name?`<div><span>Mechanic</span>: ${esc(R.mech||S.name)}</div>`:''}</div></div>
-   <h2>1. Vehicle</h2>${kv([['<span>Brand</span>',esc(b.name)],['<span>Model</span>',m?esc(m.name)+' ('+esc(m.years)+')':'<span>Not specified</span>'],['<span>Engines</span>',m?esc(m.engines.join(', ')):''],['<span>Vehicle class</span>',`<span>${CLSN[ctx.cls]}</span>`],['<span>Year of the vehicle</span>',ctx.yearGuess?`${ctx.year} (<span>typical for this model</span>)`:String(ctx.year)],['<span>Region</span>',`<span>${REGN[ctx.region]}</span>`],['<span>Roads driven</span>',`<span>${ROADN[ctx.road]}</span>`],['<span>Customer</span>',esc(C.name||'')],['<span>Registration plate</span>',esc(C.plate||'')],['<span>Mileage (km)</span>',esc(C.km||'')]])}
+   <h2>1. Vehicle</h2>${kv([['<span>Brand</span>',esc(b.name)],['<span>Model</span>',m?esc(m.name)+' ('+esc(m.years)+')':'<span>Not specified</span>'],['<span>Engines</span>',m?esc(m.engines.join(', ')):''],['<span>Vehicle class</span>',`<span>${CLSN[ctx.cls]}</span>`],['<span>Year of the vehicle</span>',ctx.yearGuess?`${ctx.year} (<span>typical for this model</span>)`:String(ctx.year)],['<span>Region</span>',`<span>${REGN[ctx.region]}</span>`],['<span>Roads driven</span>',`<span>${ROADN[ctx.road]}</span>`],['<span>Fuel / energy</span>',`<span>${FUELN[ctx.fuel]}</span>`],['<span>Gearbox</span>',`<span>${GEARN[ctx.gear]}</span>`],['<span>Customer</span>',esc(C.name||'')],['<span>Registration plate</span>',esc(C.plate||'')],['<span>Mileage (km)</span>',esc(C.km||'')]])}
    <h2>2. Problem reported</h2>${kv([['<span>Description</span>',DX.text?esc(DX.text):'<span>Not described</span>'],['<span>Observed symptoms</span>',DX.sel.size?'<ul>'+[...DX.sel].map(id=>`<li>${esc(SYM[id].t)}</li>`).join('')+'</ul>':'<span>None selected</span>'],['<span>When it happens</span>',DX.cond.size?CONDS.filter(c=>DX.cond.has(c[0])).map(c=>`<span>${esc(c[1])}</span>`).join(', '):''],['<span>Fault code</span>',DX.obd?esc(DX.obd.toUpperCase()):'']])}
    ${ox.length?ox.map(x=>`<div class="rp-cause u1"><b>${esc(x.c)}</b> – ${esc(x.d)}${obdExplain(x)}<div class="rp-sm"><span>Typical causes:</span> ${esc(x.x)}</div></div>`).join(''):''}${oj}
    <h2>3. Diagnosis – most likely causes</h2>
@@ -664,9 +670,9 @@ const ACT = {
   statsupd:()=>refreshStats(true),
   report:()=>push(reportView),
   parts:(v,t,e)=>{ if(e) e.preventDefault(); push(partsView); },
-  casereport:v=>{ const k=S.cases[+v]; if(!k||!k.st) return; S.brand=k.st.b; DX={catAuto:true,cat:null,sel:new Set(k.st.sel.filter(id=>SYM[id])),cond:new Set(k.st.cond),text:k.st.text||'',model:k.st.m||'',obd:k.st.obd||'',show:false}; push(reportView); },
+  casereport:v=>{ const k=S.cases[+v]; if(!k||!k.st) return; S.brand=k.st.b; if(k.st.fuel!==undefined){ S.veh.fuel=k.st.fuel; S.veh.gear=k.st.gear; } DX={catAuto:true,cat:null,sel:new Set(k.st.sel.filter(id=>SYM[id])),cond:new Set(k.st.cond),text:k.st.text||'',model:k.st.m||'',obd:k.st.obd||'',show:false}; push(reportView); },
   dclear:()=>{ DX={catAuto:true,cat:null,sel:new Set(),cond:new Set(),text:'',model:''}; render(); },
-  dsave:()=>{ const b=brandById(S.brand); const r=rank(); S.cases.push({date:today(),brand:b.name,model:DX.model!==''?b.models[+DX.model].name:'',syms:[...DX.sel].map(id=>SYM[id].t),top:r.slice(0,3).map(x=>x.c.n),tid:r.slice(0,3).map(x=>x.c.id),cls:vehCtx().cls,st:{b:S.brand,m:DX.model,sel:[...DX.sel],cond:[...DX.cond],text:DX.text,obd:DX.obd||''}}); S.cases=S.cases.slice(-50); save(); toast('Case saved in Progress'); },
+  dsave:()=>{ const b=brandById(S.brand); const r=rank(); S.cases.push({date:today(),brand:b.name,model:DX.model!==''?b.models[+DX.model].name:'',syms:[...DX.sel].map(id=>SYM[id].t),top:r.slice(0,3).map(x=>x.c.n),tid:r.slice(0,3).map(x=>x.c.id),cls:vehCtx().cls,st:{fuel:S.veh.fuel,gear:S.veh.gear,b:S.brand,m:DX.model,sel:[...DX.sel],cond:[...DX.cond],text:DX.text,obd:DX.obd||''}}); S.cases=S.cases.slice(-50); save(); toast('Case saved in Progress'); },
   logprac:v=>{ const note=$('#pn').value.trim(), by=$('#pb').value.trim(); if(!note) return toast('Describe what you did first'); S.prac[v]={date:today(),note,by}; save(); toast('Practical task logged'); render(); },
   cert:v=>push(certView(v)),
   opensearch:()=>openSearch(),
@@ -696,6 +702,7 @@ if(PACK){ let busy=false; new MutationObserver(ms=>{ if(busy) return; busy=true;
 const ls=$('#langsel'); ls.value=LANG; ls.addEventListener('change',()=>{ S.lang=ls.value; save(); location.reload(); });
 const h0=location.hash.slice(1); if(['learn','diag','brands','driver','progress'].includes(h0)) TAB=h0;
 render();
+window.MMT={rank:()=>rank().map(x=>x.c.id),veh:()=>S.veh,ctx:()=>vehCtx()};
 if(/^https?:/.test(location.protocol)){ setTimeout(()=>refreshStats(false),1500); window.addEventListener('online',()=>refreshStats(false)); }
 if('serviceWorker' in navigator && location.protocol==='https:' ){ try{ let had=!!navigator.serviceWorker.controller; navigator.serviceWorker.register('sw.js?v='+D.v).then(r=>{ try{ r.update(); }catch(e){} }).catch(()=>{}); navigator.serviceWorker.addEventListener('controllerchange',()=>{ if(had){ had=false; location.reload(); } }); }catch(e){} }
 }

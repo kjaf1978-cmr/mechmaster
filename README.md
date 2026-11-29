@@ -49,6 +49,9 @@ The OBD-II fault code lookup links each of its 63 codes to the matching causes a
 
 Procedures live in `source/src/content/fixes.txt` (English) and `source/src/i18n/{fr,de}/fixes.txt`. The build stops if any cause has no procedure, or if a translation has a different number of lines in any section.
 
+## Energy and gearbox (since v1.16.0)
+Diagnose → vehicle settings now include **Fuel / energy** (petrol, diesel, hybrid, electric) and **Gearbox** (manual, automatic with torque converter, CVT, dual-clutch, automated manual AMT/AGS/Optidriver). Causes that cannot exist with the choice are removed from the ranking, the search results, the symptom lists, the system pre-selection and the recommended lessons (e.g. glow plugs, diesel air, SCV, DPF and AdBlue only for diesel; coils, O2 sensor, catalyst and knock only for petrol/hybrid; clutch parts only for manual, DCT and AMT; torque converter only for automatic/CVT; engine, fuel and exhaust causes never for electric). Trucks and machines default to diesel. The rules are in `stats.json` → `fit`. The model's engines and drive types are shown as a hint. Settings are printed in the PDF report. Test: `tests/fit.js`.
+
 ## Spare parts & catalogues (since v1.15.0)
 Brands → "Parts & catalogues" (also in Diagnose): 26 checked links in 8 groups – genuine catalogues by VIN (PartSouq, Amayama, Megazip, 7zap), Asia (BE FORWARD Japan, Alibaba, Made-in-China, AliExpress), Europe (Autodoc, Mister Auto, Oscaro, kfzteile24, daparto), Americas (RockAuto, eBay), truck and machine networks (Cat parts, Renault Trucks Africa, Volvo/SMT Cameroon), Cameroon suppliers directory, forwarding services to Cameroon, VIN decoder and recall check. Links for the active brand are shown first. Every likely cause in Diagnose has "Find parts" search links (Google, eBay, Alibaba for Chinese trucks) and the PDF report lists where to find parts. Data: `source/src/content/links.json` (descriptions in EN/FR/DE).
 
