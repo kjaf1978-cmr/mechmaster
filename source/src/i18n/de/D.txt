@@ -1,0 +1,716 @@
+%LEVEL D | Fahrerkurs – Sich selbst helfen | Für jeden Fahrer: Warnzeichen verstehen, Grundprüfungen und Pannenhilfe am Straßenrand, fahrzeugschonend fahren und beurteilen, ob die Empfehlung eines Mechanikers sinnvoll ist.
+
+# D-01 | Fahrer | Warnleuchten im Armaturenbrett: was sie bedeuten und wie dringend sie sind
+Das Armaturenbrett ist das Auto, das mit Ihnen spricht. Die Farben folgen einer einfachen Regel, wie bei einer Ampel:
+- **Rot = so bald wie möglich sicher anhalten** (Gefahr oder schwerer Schaden).
+- **Orange/gelb = ein Fehler; bald prüfen lassen**; schonend fahren.
+- **Grün/blau = Information** (ein System ist eingeschaltet, z. B. Scheinwerfer, Tempomat).
+Beim Einschalten der Zündung leuchten die meisten Leuchten kurz zur **Lampenprüfung** auf und erlöschen nach dem Motorstart. Eine Leuchte, die an bleibt oder während der Fahrt angeht, ist eine Meldung.
+
+## Die roten Leuchten
+| Leuchte (Symbol) | Bedeutung | Was tun |
+|---|---|---|
+| Ölkanne (tropfend) | Öldruck zu niedrig | **Motor sofort abstellen.** Ölstand prüfen. Nicht weiterfahren, wenn die Leuchte bei richtigem Ölstand an bleibt – Mechaniker/Abschleppdienst rufen. |
+| Thermometer im Wasser / Temperaturanzeige hoch | Motor überhitzt | Sicher anhalten, abstellen, 30 min oder länger warten, den Kühlerdeckel nie heiß öffnen. Siehe D-05. |
+| Batterie | Keine Ladung | Nicht nötige Verbraucher abschalten (Klima, Radio), direkt zum Mechaniker fahren; das Auto bleibt stehen, wenn die Batterie leer ist (oft 20–60 min). Der Riemen kann gerissen sein – steigt auch die Temperatur, anhalten (derselbe Riemen kann die Wasserpumpe antreiben). |
+| (!) im Kreis / BRAKE | Bremsflüssigkeit niedrig, Handbremse angezogen oder Bremsanlagenfehler | Prüfen, ob die Handbremse gelöst ist. Bleibt sie an: Bremsflüssigkeitsstand prüfen; ist er niedrig oder fühlt sich das Pedal weich an – nicht fahren. |
+| Person mit Kreis (Airbag) / SRS | Airbag-Systemfehler | Die Airbags funktionieren bei einem Unfall eventuell nicht. Bald prüfen lassen. |
+| Sicherheitsgurt | Gurt nicht angelegt | Anlegen. |
+
+## Die orangen Leuchten
+| Leuchte | Bedeutung | Was tun |
+|---|---|---|
+| Motorumriss (Check Engine, MIL) – dauerhaft | Fehler in Motorsteuerung/Abgasreinigung | Schonend fahren, Code bald auslesen lassen. |
+| Motorumriss – **blinkend** | Schwere Zündaussetzer | Geschwindigkeit und Last verringern; bald Hilfe holen – der Katalysator kann zerstört werden. |
+| Spiralsymbol (Diesel) | Glühkerzen glühen vor | Vor dem Starten warten, bis sie erlischt (kalter Motor). Blinkt sie während der Fahrt: bei manchen Modellen Motorfehler. |
+| ABS | ABS außer Funktion; normale Bremsen funktionieren noch | Auf Schotter und nasser Straße vorsichtig bremsen; bald reparieren. |
+| Schleuderndes Auto (VSC/ESP/TRC) | Dauerhaft: Systemfehler; blinkend: System arbeitet auf rutschiger Straße | Vorsichtig fahren. |
+| Reifen mit ! (TPMS) | Reifendruck zu niedrig | Alle Reifen prüfen. |
+| Tropfen mit Kraftstoffsymbol / Wasser im Kraftstoff | Wasser im Dieselfilter | Wasserabscheider bald entleeren (D-07). |
+| Lenkrad mit ! (EPS) | Servolenkungsfehler | Die Lenkung kann schwergängig werden; vorsichtig zum Mechaniker fahren. |
+| DPF-Symbol | Partikelfilter füllt sich | 15–20 min mit gleichmäßiger Geschwindigkeit über ca. 60 km/h fahren oder die DPF-Taste nutzen, falls vorhanden (siehe Handbuch). |
+| AdBlue/DEF-Symbol | AdBlue niedrig oder Fehler | AdBlue nachfüllen; wird es ignoriert, verliert der Motor Leistung. |
+| Anzeige Allrad / Differenzialsperre blinkt | Schaltvorgang unvollständig | Langsam vor/zurück rollen oder dem Handbuch folgen. |
+| Schlüssel/Auto mit Schloss blinkt (abgeschlossen) | Normale Sicherheitsanzeige | – |
+
+?? Eine rote Warnleuchte bedeutet:
++ So bald wie möglich sicher anhalten – Gefahr oder schwerer Schaden
+- Nur eine Information
+- Das Radio ist an
+- Der Tank ist voll
+= Rot = anhalten; orange = bald prüfen; grün/blau = Information.
+?? Die Öldruckleuchte geht während der Fahrt an. Sie sollten:
++ Den Motor sofort abstellen und das Öl prüfen
+- Schneller zur nächsten Stadt fahren
+- Die Klimaanlage einschalten
+- Sie ignorieren, wenn der Motor normal klingt
+= Ohne Öldruck kann der Motor in Minuten zerstört werden.
+?? Die Motorkontrollleuchte blinkt. Das bedeutet:
++ Schwere Zündaussetzer – Last verringern und bald prüfen lassen
+- Der Motor ist einwandfrei
+- Zeit für die Autowäsche
+- Der Tank ist voll
+= Unverbrannter Kraftstoff überhitzt den Katalysator.
+?? Die Batterieleuchte geht während der Fahrt an. Beste Reaktion:
++ Unnötige Verbraucher abschalten und direkt Hilfe aufsuchen; anhalten, wenn auch die Temperatur steigt
+- Die Batterie während der Fahrt abklemmen
+- Schneller fahren, um sie zu laden
+- Nichts
+= Die Lichtmaschine lädt nicht; derselbe Riemen kann die Wasserpumpe antreiben.
+?? Die spiralförmige Leuchte beim kalten Diesel vor dem Starten bedeutet:
++ Die Glühkerzen glühen vor – warten, bis sie erlischt, dann starten
+- Der Motor ist kaputt
+- Ölstand niedrig
+- Tür offen
+= Startet man vor dem Erlöschen, wird der Kaltstart schwieriger.
+?? Nur die ABS-Leuchte ist an. Ihre Bremsen:
++ Funktionieren noch normal, aber ohne Blockierschutz – bald reparieren
+- Funktionieren überhaupt nicht
+- Sind stärker
+- Funktionieren nur im Rückwärtsgang
+= Ist auch die rote Bremsleuchte an, nicht fahren.
+?? Eine blinkende Leuchte mit schleuderndem Auto auf nasser Straße bedeutet:
++ Das Stabilitäts-/Traktionssystem greift aktiv ein – vorsichtig fahren
+- Das System ist defekt
+- Sie müssen sofort anhalten
+- Der Kraftstoff ist leer
+= Dauerlicht = Fehler; blinkend = aktiver Eingriff.
+?? Die meisten Warnleuchten leuchten beim Einschalten der Zündung kurz auf, weil:
++ Es eine Lampenprüfung ist; sie müssen nach dem Start erlöschen
+- Das Auto defekt ist
+- Die Batterie leer ist
+- Es Kraftstoff spart
+= Leuchtet eine Leuchte bei der Lampenprüfung gar nicht, hat vielleicht jemand die Lampe entfernt, um einen Fehler zu verbergen (beim Gebrauchtwagenkauf prüfen).
+
+# D-02 | Fahrer | Tägliche und wöchentliche Prüfungen, die jeder machen kann (10 Minuten)
+Merken Sie sich das Wort **F.L.O.W.E.R.S.** (englische Anfangsbuchstaben) für die wöchentlichen Prüfungen:
+- **F – Fuel (Kraftstoff)**: genug für die Fahrt; Warnleuchte für Wasser im Diesel aus.
+- **L – Lights (Licht)**: Scheinwerfer, Bremsleuchten (Spiegelung an einer Wand oder Helfer nutzen), Blinker, Warnblinker.
+- **O – Oil (Öl)**: Motor 5 min auf ebenem Boden abgestellt, Peilstab ziehen, abwischen, einstecken, ziehen: Stand zwischen MIN- und MAX-Markierung. Mit derselben Ölsorte in kleinen Mengen nachfüllen.
+- **W – Water (Kühlmittel) und Scheibenwaschanlage**: nur bei kaltem Motor. Kühlmittelstand zwischen MIN und MAX am Kunststoff-Ausgleichsbehälter. Waschwasser voll.
+- **E – Elektrik**: Hupe, Wischer, keine Warnleuchte nach dem Start.
+- **R – Rubber (Gummi)**: Reifen – Druck (kalt) laut Türaufkleber, Profiltiefe, Schnitte oder Beulen, Nägel; Wischerblätter; sichtbare Riemen.
+- **S – Sicherheit/selbst**: Gurte, Spiegel, Bremsen fühlen sich normal an, Verbandskasten, Warndreieck, Feuerlöscher, Ersatzrad und Wagenheber, Papiere.
+
+## Bremsflüssigkeit
+Suchen Sie den kleinen Behälter auf der Fahrerseite hinten im Motorraum, gekennzeichnet mit dem Bremssymbol. Der Stand sinkt langsam mit dem Belagverschleiß; ein plötzlicher Abfall bedeutet ein Leck – **nicht fahren**. Nie mit Öl oder Wasser nachfüllen – nur mit der auf dem Deckel angegebenen Bremsflüssigkeit (DOT 3/DOT 4).
+
+## Unter dem Auto
+Schauen Sie jeden Morgen auf den Boden, wo Sie parken. Ein paar Tropfen Wasser aus dem Ablauf der Klimaanlage (vorne, klar, geruchlos) sind normal. Andere Flüssigkeiten nicht (Farbleitfaden siehe D-05).
+
+## Vor einer langen Fahrt (zusätzlich)
+Druck des Ersatzrads, Radmuttern fest, Wagenheber und Radschlüssel funktionieren, Riemen und Schläuche optisch in Ordnung, Kühlerlamellen nicht von Staub/Insekten verstopft, Wasser aus dem Dieselfilter abgelassen (Diesel), Bargeld für Maut und Kraftstoff, Handyladegerät, Wasser.
+
+?? Wann sollten Sie den Motorölstand prüfen?
++ Motor einige Minuten abgestellt, Auto auf ebenem Boden
+- Bei laufendem Motor
+- Nur wenn die Leuchte angeht
+- Mit dem Auto am Hang
+= Das Öl muss für eine genaue Messung in die Ölwanne zurückfließen.
+?? Der Kühlmittelstand wird geprüft:
++ Bei kaltem Motor, am Ausgleichsbehälter zwischen MIN und MAX
+- Bei heißem Motor durch Öffnen des Kühlerdeckels
+- Nie
+- Nur an der Tankstelle bei laufendem Motor
+= Heißes Kühlmittel unter Druck kann Sie verbrühen.
+?? Ein plötzlicher Abfall des Bremsflüssigkeitsstands bedeutet:
++ Ein mögliches Leck – nicht fahren, bis es geprüft ist
+- Normalen Verschleiß
+- Das Auto braucht Kraftstoff
+- Die Klimaanlage arbeitet
+= Beläge verschleißen langsam; ein plötzlicher Abfall ist ein Leck.
+?? Wo finden Sie den richtigen Reifendruck?
++ Auf dem Aufkleber an der Türsäule oder im Handbuch
+- Der auf dem Reifen angegebene Höchstwert
+- Einen beliebigen Passanten fragen
+- Das spielt keine Rolle
+= Bei kalten Reifen messen.
+?? Klares, geruchloses Wasser, das nach Klimaanlagenbetrieb vorne unter dem Auto tropft, ist:
++ Normales Kondenswasser der Klimaanlage
+- Ein gefährliches Bremsleck
+- Motoröl
+- Kraftstoff
+= Es kommt aus dem Verdampferablauf.
+?? Womit darf Bremsflüssigkeit nachgefüllt werden?
++ Nur mit der auf dem Deckel angegebenen Bremsflüssigkeit (z. B. DOT 4)
+- Motoröl
+- Wasser
+- Irgendeine rote Flüssigkeit
+= Falsche Flüssigkeiten zerstören die Bremsdichtungen.
+?? Wofür steht das S in F.L.O.W.E.R.S.?
++ Sicherheitsausrüstung und Selbstkontrolle (Gurte, Spiegel, Dreieck, Ersatzrad)
+- Geschwindigkeit
+- Klang
+- Sonne
+= Für einen Notfall bereit sein.
+?? Vor einer langen Fahrt sollten Sie auch prüfen:
++ Den Druck des Ersatzrads und dass Wagenheber und Radschlüssel funktionieren
+- Nur das Radio
+- Nur den Lack
+- Nichts weiter
+= Ein plattes Ersatzrad nützt nichts.
+
+# D-03 | Fahrer | Rad wechseln und sicher mit Reifen umgehen
+## Rad wechseln – Schritt für Schritt
+1. Von der Straße auf ebenen, festen Boden fahren, weit weg vom Verkehr; Warnblinker an; Warndreieck 30–50 m dahinter (auf schnellen Straßen mehr); Mitfahrer an einen sicheren Ort abseits der Straße.
+2. Handbremse an, 1. Gang/Rückwärtsgang (Schaltgetriebe) oder P (Automatik). Das diagonal gegenüberliegende Rad mit einem Stein oder Keil sichern.
+3. Radkappe abnehmen; **die Radmuttern eine halbe Umdrehung lösen, solange das Rad noch auf dem Boden steht** (gegen den Uhrzeigersinn; sitzen sie fest, vorsichtig auf den Radschlüssel stellen – nie springen).
+4. Den Wagenheber am **richtigen Ansetzpunkt** ansetzen (siehe Handbuch: meist eine verstärkte Kerbe unter dem Schweller; bei Pick-ups unter Achse oder Rahmen). Anheben, bis der Reifen gerade vom Boden abhebt.
+5. **Nie einen Körperteil unter das Auto bringen.** Legen Sie das Ersatzrad als Schutz neben sich unter den Schweller.
+6. Muttern und Rad abnehmen; Ersatzrad montieren; Muttern von Hand mit der kegeligen Seite zum Rad eindrehen.
+7. Auto ablassen, dann die Muttern **über Kreuz** fest anziehen. Nach 50 km erneut prüfen und in einer Werkstatt mit dem richtigen Drehmoment anziehen lassen.
+8. So bald wie möglich den Druck des Ersatzrads prüfen. Den beschädigten Reifen schnell reparieren oder ersetzen – Sie haben kein Ersatzrad mehr.
+
+## Reifenwissen, das jeder Fahrer haben sollte
+- Druck monatlich und vor Fahrten im kalten Zustand prüfen. Zu niedriger Druck ist die Hauptursache für Reifenplatzer bei Hitze.
+- Reifen ersetzen, wenn das Profil die Verschleißanzeiger erreicht (1,6 mm), oder früher für Sicherheit bei Regen, oder wenn sie älter als etwa 6 Jahre, rissig oder verbeult sind.
+- Beim Reifenkauf: den Datumscode prüfen (DOT, letzte 4 Ziffern = Woche/Jahr). Jahrelang gelagerte „neue“ Reifen sind häufig; Reifen, die beim Kauf älter als etwa 2–3 Jahre sind, möglichst ablehnen.
+- Auf Sand kann man den Druck für mehr Traktion senken (z. B. auf etwa 1,2–1,5 bar) – langsam fahren und vor der Rückkehr auf Asphalt wieder aufpumpen.
+
+## Reifenplatzer während der Fahrt
+Lenkrad fest halten, **nicht stark bremsen**, Gas wegnehmen, das Auto ausrollen lassen, sanft zum Straßenrand lenken, dann sanft bremsen.
+
+?? Wann sollten Sie die Radmuttern lösen?
++ Leicht, vor dem Anheben, solange das Rad auf dem Boden steht
+- Nach dem Anheben
+- Nach dem Abnehmen des Rades
+- Nie
+= Der Boden verhindert, dass sich das Rad dreht.
+?? Wo darf sich Ihr Körper beim Radwechsel nie befinden?
++ Unter dem nur vom Wagenheber gestützten Fahrzeug
+- Neben dem Auto
+- Am Kofferraum
+- Auf dem Beifahrersitz
+= Wagenheber können abrutschen.
+?? Radmuttern werden angezogen:
++ Über Kreuz
+- Im Kreis im Uhrzeigersinn
+- In beliebiger Reihenfolge
+- Nur eine Mutter
+= So wird das Rad gleichmäßig zentriert.
+?? Bei einem Reifenplatzer sollten Sie:
++ Das Lenkrad fest halten, Gas wegnehmen, sanft verlangsamen, dann sanft bremsen
+- Sofort so stark wie möglich bremsen
+- Scharf zum Straßenrand lenken
+- Beschleunigen
+= Starkes Bremsen kann zum Kontrollverlust führen.
+?? Ein Reifen mit einer Beule an der Flanke muss:
++ Ersetzt werden – er kann jederzeit platzen
+- Gefahren werden, bis er platzt
+- Stärker aufgepumpt werden
+- Lackiert werden
+= Die inneren Karkassfäden sind gerissen.
+?? Wo sollte das Warndreieck aufgestellt werden?
++ 30–50 m (auf schnellen Straßen mehr) hinter dem Fahrzeug
+- Auf dem Dach
+- Im Auto
+- 1 m dahinter
+= Gibt anderen Fahrern Zeit zu reagieren.
+?? Wie prüfen Sie das Herstellungsdatum eines Reifens?
++ Die letzten 4 Ziffern des DOT-Codes lesen: Woche und Jahr
+- An der Farbe
+- Am Geruch
+- Das ist nicht möglich
+= Z. B. 3122 = Woche 31 von 2022.
+?? Nach dem Montieren des Ersatzrads sollten Sie:
++ Die Muttern nach etwa 50 km nachprüfen und den platten Reifen bald reparieren lassen
+- Nie wieder daran denken
+- Mit Höchstgeschwindigkeit fahren
+- Den Wagenheber für immer aus dem Auto nehmen
+= Räder können sich setzen und Sie haben kein Ersatzrad mehr.
+
+# D-04 | Fahrer | Batterie, Starthilfe, Sicherungen und Glühlampen
+## Anzeichen einer schwachen Batterie
+Langsames Anlassen am Morgen, Klicken, schwaches Licht beim Start, flackernde Warnleuchten, Batterie in heißem Klima älter als 2–3 Jahre, weißes/grünes Pulver an den Polen.
+## Pole reinigen
+Motor aus. Zuerst die **Minusklemme (–, schwarz)** abnehmen, dann Plus (+, rot). Mit einer Bürste und etwas Natron in Wasser reinigen, trocknen, **zuerst Plus, dann Minus** wieder anklemmen, festziehen, etwas Vaseline auftragen.
+## Starthilfe (nur 12-V-Auto an 12-V-Auto)
+1. Beide Motoren aus. Rotes Kabel: **+** der leeren Batterie → **+** der guten Batterie.
+2. Schwarzes Kabel: **–** der guten Batterie → ein blankes, unlackiertes Metallteil am Motor des liegengebliebenen Autos, entfernt von der Batterie.
+3. Das gute Auto starten, 2–3 Minuten warten, dann das liegengebliebene Auto starten.
+4. Kabel in umgekehrter Reihenfolge abnehmen. Mindestens 30 Minuten fahren oder die Batterie laden. Passiert es wieder: Batterie oder Ladesystem prüfen lassen.
+**Nie ein 12-V-Auto mit einem 24-V-Lkw starthelfen.**
+## Anschieben (nur Schaltgetriebe)
+Zündung an, 2. Gang, Kupplung getreten, auf Schrittgeschwindigkeit schieben, Kupplung schnell kommen lassen, nach dem Anspringen wieder treten. Nicht bei Automatik; bei Autos mit Katalysator nicht wiederholt empfohlen.
+## Sicherungen
+Fällt ein einzelner elektrischer Verbraucher aus (Radio, Zigarettenanzünder, Wischer): den Sicherungskasten suchen (unter dem Armaturenbrett und im Motorraum; Belegung auf dem Deckel oder im Handbuch). Die Sicherung mit der Kunststoffzange ziehen. Eine durchgebrannte Sicherung hat einen unterbrochenen Draht im Inneren. Durch **genau dieselbe Stromstärke** ersetzen (gleiche Farbe). Brennt sie sofort wieder durch: Kurzschluss – zum Mechaniker. Einen Satz Ersatzsicherungen im Auto haben.
+## Glühlampen
+Scheinwerferlampen (H4, H7 – siehe Handbuch) lassen sich oft von Hand von der Rückseite des Scheinwerfers wechseln. **Das Glas einer Halogenlampe nicht mit den Fingern berühren** (Hautfett verursacht heiße Stellen und frühen Ausfall). Schnell blinkende Blinker = eine Lampe auf dieser Seite ist durchgebrannt.
+
+?? Welchen Pol klemmen Sie beim Abklemmen einer Batterie zuerst ab?
++ Minus (–)
+- Plus (+)
+- Egal
+- Beide gleichzeitig mit einem Schlüssel
+= Minus zuerst vermeidet Kurzschlüsse, wenn der Schlüssel die Karosserie berührt.
+?? Bei der Starthilfe kommt die letzte schwarze Klemme an:
++ Blankes Metall am Motor des liegengebliebenen Autos, entfernt von der Batterie
+- Den Pluspol der leeren Batterie
+- Den Kraftstofftank
+- Den Reifen
+= Vermeidet Funken nahe dem Batteriegas.
+?? Eine Sicherung brennt sofort nach dem Ersetzen wieder durch. Sie sollten:
++ Den Kurzschluss vom Mechaniker suchen lassen – keine stärkere Sicherung einsetzen
+- Eine stärkere Sicherung einsetzen
+- Ein Stück Draht verwenden
+- Es ignorieren
+= Eine stärkere Sicherung kann einen Brand verursachen.
+?? Warum das Glas einer Halogenlampe nicht berühren?
++ Hautfett erzeugt heiße Stellen, die die Lebensdauer verkürzen
+- Es ist kalt
+- Es gibt einen Stromschlag
+- Es ändert die Farbe
+= Am Metallsockel oder mit einem sauberen Tuch halten.
+?? Kann man ein Automatikauto anschieben?
++ Nein
+- Ja, immer
+- Nur bei Regen
+- Nur bergauf
+= Automatikgetriebe haben ohne Öldruck des Motors keine direkte mechanische Verbindung.
+?? Ist es sicher, ein 12-V-Auto mit einem 24-V-Lkw starthelfen?
++ Nein – das kann die Elektronik des Autos zerstören
+- Ja
+- Nur nachts
+- Nur wenn es schnell geht
+= Immer gleiche Spannungen verwenden.
+?? Schnell blinkende Blinker bedeuten:
++ Eine Lampe auf dieser Seite ist ausgefallen oder hat schlechten Kontakt
+- Batterie voll geladen
+- Warnblinker an
+- Normaler Betrieb
+= Lampe ersetzen.
+?? Weißes/grünes Pulver an den Batteriepolen zeigt:
++ Korrosion, die für guten Kontakt gereinigt werden sollte
+- Eine neue Batterie
+- Normalen Glanz
+- Ein Kraftstoffleck
+= Korrosion erhöht den Widerstand und verursacht Startprobleme.
+
+# D-05 | Fahrer | Überhitzung und Lecks erkennen
+## Wenn die Temperaturanzeige steigt oder die rote Temperaturleuchte angeht
+1. Klimaanlage ausschalten. **Heizung auf maximal warm und Gebläse auf Maximum** stellen – das führt etwas Wärme vom Motor ab.
+2. Sobald es sicher möglich ist, anhalten und den Motor abstellen. (Ausnahme: manche Mechaniker raten, kurz im Leerlauf zu lassen, wenn der Lüfter läuft und kein Leck vorhanden ist – bei Dampf oder Kochen aber abstellen.)
+3. **Kühlerdeckel oder Deckel des Ausgleichsbehälters nicht heiß öffnen.** Mindestens 30 Minuten warten, bis der obere Schlauch kühl und weich ist.
+4. Suchen nach: gerissenem Riemen, undichtem Schlauch, Dampfquelle, stehendem Lüfter, verschmutzter Kühlerfront.
+5. Im kalten Zustand: Kühlmittel langsam nachfüllen (oder im Notfall sauberes Wasser – später durch richtiges Kühlmittel ersetzen), Motor mit offenem Deckel nur kalt starten und beobachten.
+6. Ist der Motor stark überhitzt (Zeiger minutenlang im Roten, Leistungsverlust, Klopfen), nicht weiterfahren – abschleppen lassen. Weiterfahren kann den Kopf verziehen oder den Motor festfressen lassen.
+
+## Farbleitfaden für Lecks
+| Farbe / Gefühl | Wahrscheinlich | Dringlichkeit |
+|---|---|---|
+| Klar wie Wasser, geruchlos, vorne auf der Beifahrerseite | Kondenswasser der Klimaanlage | Normal |
+| Grün, rosa, orange, blau; süßlicher Geruch; wässrig | Kühlmittel | Bald beheben; vor der Fahrt Stand prüfen |
+| Bernstein bis schwarz, rutschig | Motoröl | Stand prüfen; bald beheben |
+| Rot oder braun, rutschig, nahe der Fahrzeugmitte | Automatikgetriebeöl oder Servolenkungsöl | Prüfen und bald beheben |
+| Klar bis gelbbraun, rutschig, nahe einem Rad oder unter dem Bremsflüssigkeitsbehälter | **Bremsflüssigkeit** | **Nicht fahren** |
+| Dick, dunkel, starker Geruch, unter Getriebe/Achsen | Getriebeöl | Bald beheben |
+| Starker Kraftstoffgeruch, verdunstet | Benzin oder Diesel | **Nicht starten; Brandgefahr** |
+| Hellblau, wässrig | Scheibenwaschwasser | Geringe Priorität |
+Legen Sie über Nacht ein weißes Blatt Papier oder einen Karton unter das Auto, um Farbe und Lage zu sehen.
+
+?? Was sollten Sie bei überhitztem Motor nie tun?
++ Den Kühlerdeckel heiß öffnen
+- Die Heizung einschalten
+- Das Auto anhalten
+- Die Klimaanlage ausschalten
+= Kochendes Kühlmittel kann herausspritzen und Sie verbrühen.
+?? Die Heizung bei Überhitzung auf maximal warm zu stellen hilft, weil:
++ Der Heizungswärmetauscher dem Kühlmittel etwas Wärme entzieht
+- Es den Innenraum kühlt
+- Es Kühlmittel hinzufügt
+- Es die Batterie lädt
+= Unbequem, aber im Notfall nützlich.
+?? Ein rosafarbenes, süßlich riechendes, wässriges Leck ist sehr wahrscheinlich:
++ Kühlmittel
+- Bremsflüssigkeit
+- Motoröl
+- Benzin
+= Toyota-Kühlmittel ist rosa/rot.
+?? Eine klare bis gelbliche, rutschige Flüssigkeit nahe einem Rad ist wahrscheinlich:
++ Bremsflüssigkeit – nicht fahren
+- Klimaanlagenwasser
+- Scheibenwaschwasser
+- Kraftstoff
+= Ein Bremsleck ist gefährlich.
+?? Starker Kraftstoffgeruch unter dem Auto bedeutet:
++ Motor nicht starten; Brandgefahr – Hilfe holen
+- Normal
+- Schneller fahren
+- Öl nachfüllen
+= Kraftstoffdampf kann sich entzünden.
+?? Klares Wasser, das nach Klimaanlagenbetrieb vorne auf der Beifahrerseite tropft, ist:
++ Normales Kondenswasser
+- Ein Kühlmittelleck
+- Bremsflüssigkeit
+- Getriebeöl
+= Wasser aus dem Verdampferablauf.
+?? Hat der Motor bei Überhitzung geklopft und Leistung verloren, sollten Sie:
++ Nicht weiterfahren; zur Prüfung abschleppen lassen
+- Vorsichtig weiterfahren
+- Öl nachfüllen und weiterfahren
+- Kaltes Wasser über den Motorblock gießen
+= Es kann ein schwerer Schaden entstanden sein; Weiterfahren verschlimmert ihn.
+?? Eine einfache Methode, Farbe und Lage eines Lecks zu erkennen:
++ Über Nacht weißes Papier oder Karton unter das Auto legen
+- Davon kosten
+- Ein Streichholz anzünden
+- Einen Fremden fragen
+= Farbe und Position verraten die Flüssigkeit.
+
+# D-06 | Fahrer | Geräusche, Gerüche und Vibrationen: was sie bedeuten
+Beschreiben Sie Geräusche Ihrem Mechaniker genau: **wann** (kalt, beim Bremsen, beim Lenken, beim Beschleunigen, bei einer bestimmten Geschwindigkeit), **wo** (vorne links, unter Ihnen, Motor), **welche Art** (Quietschen, Schleifen, Klicken, Poltern, Brummen, Klopfen, Zischen, Klappern).
+| Symptom | Wahrscheinliche Ursache | Dringlichkeit |
+|---|---|---|
+| Hohes Quietschen beim Bremsen | Verschleißanzeiger der Bremsbeläge | Bald (diese Woche) |
+| Schleifen beim Bremsen | Beläge bis aufs Metall verschlissen | **Dringend – Bremsen beschädigt** |
+| Quietschen beim Start oder bei vollem Lenkeinschlag | Rutschender Riemen | Bald |
+| Klicken bei engen Kurven (Frontantrieb) | Gleichlaufgelenk (gerissene Manschette) | Bald |
+| Poltern über Bodenwellen | Fahrwerkslenker, Buchsen, Dämpferlager | Bald prüfen |
+| Brummen, das mit der Geschwindigkeit zunimmt, ändert sich beim Lenken links/rechts | Radlager | Bald |
+| Klopfen aus dem Motor, steigt mit der Drehzahl | Motorlager oder Ölmangel | **Anhalten – Öl prüfen** |
+| Metallisches Klingeln beim Beschleunigen (Benziner) | Klopfen: schlechter Kraftstoff, Überhitzung | Besseren Kraftstoff tanken; prüfen |
+| Zischen unter der Motorhaube | Unterdruck- oder Kühlmittelleck, Klimaanlage nach dem Abstellen (kurz normal) | Prüfen |
+| Pfeifen, das beim Beschleunigen zunimmt (Turbodiesel) | Ladeluftleck (gerissener Schlauch) oder Turbo | Bald prüfen |
+| Klappern unter dem Auto | Lockeres Hitzeschutzblech der Abgasanlage | Gering |
+| Geruch nach verbranntem Gummi | Rutschender Riemen, schleifender Reifen, rutschende Kupplung | Prüfen |
+| Geruch nach verbranntem Öl | Ölleck auf die Abgasanlage | Bald beheben (Brandgefahr) |
+| Süßlicher Geruch im Auto, beschlagene Scheiben | Kühlmittelleck am Heizungswärmetauscher | Bald beheben |
+| Geruch nach faulen Eiern | Katalysator überhitzt, fettes Gemisch | Prüfen |
+| Benzin-/Dieselgeruch | Kraftstoffleck | **Anhalten; Brandgefahr** |
+| Vibration bei 80–110 km/h | Radunwucht, verbogene Felge, Reifen | Bald |
+| Vibration beim Bremsen | Ungleichmäßige Bremsscheiben | Bald |
+| Vibration beim Beschleunigen (Allrad/Heckantrieb) | Kreuzgelenk der Kardanwelle | Bald |
+| Auto zieht zu einer Seite | Reifendruck, Achsgeometrie, festsitzende Bremse | Drücke prüfen; dann Mechaniker |
+
+?? Schleifgeräusch beim Bremsen bedeutet:
++ Die Beläge sind bis aufs Metall verschlissen – dringende Reparatur
+- Normal
+- Ölstand niedrig
+- Das Radio
+= Die Scheiben werden beschädigt und die Bremswirkung ist schwächer.
+?? Ein tiefes Klopfen aus dem Motor, das mit der Geschwindigkeit zunimmt, bedeutet:
++ Anhalten und Öl prüfen – möglicher Lagerschaden
+- Normal
+- Reifendruck niedrig
+- Schmutzige Windschutzscheibe
+= Weiterfahren kann den Motor zerstören.
+?? Ein Brummen, das mit der Geschwindigkeit zunimmt und sich beim Lenken nach links oder rechts ändert:
++ Radlager
+- Motoröl
+- Batterie
+- Radio
+= Die Laständerung am Lager verändert das Geräusch.
+?? Süßlicher Geruch im Innenraum und beschlagene Scheiben deuten auf:
++ Ein Kühlmittelleck am Heizungswärmetauscher
+- Normal
+- Ein Benzinleck
+- Neuwagengeruch
+= Kühlmitteldampf ist ungesund; bald reparieren.
+?? Das Auto zieht zu einer Seite. Was kann ein Fahrer zuerst prüfen?
++ Den Reifendruck
+- Das Motoröl
+- Die Batterie
+- Den Kraftstoff
+= Ungleicher Druck ist die am leichtesten zu behebende Ursache.
+?? Klicken bei engen Kurven an einem Fronttriebler kommt von:
++ Einem verschlissenen Gleichlaufgelenk
+- Der Hupe
+- Dem Kühler
+- Der Batterie
+= Gerissene Manschetten lassen Schmutz herein.
+?? Geruch nach verbranntem Öl nach der Fahrt kommt oft von:
++ Einem Ölleck, das auf die heiße Abgasanlage tropft
+- Neuen Reifen
+- Der Klimaanlage
+- Scheibenwaschwasser
+= Beheben, um einen Brand zu vermeiden.
+?? Ein Pfeifen, das beim Turbodiesel mit dem Beschleunigen ansteigt, deutet auf:
++ Ein Ladeluftleck oder ein Turboproblem
+- Die Bremsen
+- Die Wischer
+- Normal
+= Ansaug-/Ladeluftschläuche auf Risse prüfen.
+
+# D-07 | Fahrer | Kraftstoff, Wasser im Diesel und falscher Kraftstoff
+## Kraftstoff kaufen
+Kaufen Sie bei zuverlässigen Tankstellen, besonders für moderne Common-Rail-Diesel. Meiden Sie möglichst Kraftstoff, der am Straßenrand in Flaschen und Kanistern verkauft wird: Wasser, Schmutz und Mischungen sind häufig. Wenn es nicht anders geht, durch einen sauberen Trichter mit feinem Sieb oder ein Filtertuch filtern.
+## Wasser im Diesel
+Erscheint die **Warnleuchte für Wasser im Kraftstoff** (Tropfensymbol): den Dieselfilter suchen (Handbuch: oft am Rahmenlängsträger oder im Motorraum), einen Behälter darunter stellen, die Ablassschraube unten öffnen, bei Bedarf die Handpumpe betätigen, bis sauberer Diesel kommt, schließen. Neu entlüften, wenn der Motor stockt. Ohnehin bei jeder Inspektion machen.
+## Diesel leergefahren
+Ältere und viele moderne Diesel müssen nach dem Leerfahren **entlüftet** werden: mindestens 5–10 L tanken, die Handpumpe (am Filterkopf) 20–50 Mal betätigen, bis sie fest wird, dann in kurzen Intervallen anlassen (10 Sekunden, dann Pause).
+## Falscher Kraftstoff
+Benzin im Diesel (oder Diesel im Benziner): **Motor nicht starten, nicht einmal die Zündung einschalten** (die Kraftstoffpumpe kann anlaufen). Das Auto zur Seite schieben, einen Mechaniker rufen, um den Tank zu entleeren. Sind Sie schon gefahren und stottert der Motor: sofort anhalten.
+## Kraftstoff sparen
+Richtiger Reifendruck, sauberer Luftfilter, sanftes Beschleunigen, gleichmäßige Geschwindigkeit (der Verbrauch steigt über etwa 100 km/h stark an), keine unnötigen Dachlasten und maßvolle Nutzung der Klimaanlage. Langes Leerlaufen kostet Kraftstoff und verrußt Diesel.
+
+?? Die tropfenförmige Warnleuchte für Wasser im Kraftstoff bedeutet, Sie sollten:
++ Den Wasserabscheider unter dem Dieselfilter bald entleeren
+- Wasser nachfüllen
+- Sie ignorieren
+- Die Reifen wechseln
+= Wasser zerstört Teile der Dieseleinspritzung.
+?? Nach dem Leerfahren eines Diesels müssen Sie meist:
++ Tanken und die Handpumpe betätigen, bis sie fest ist, bevor Sie anlassen
+- 5 Minuten ununterbrochen anlassen
+- Benzin nachfüllen
+- Die Batterie ausbauen
+= Die Luft muss entfernt werden.
+?? Haben Sie Benzin in einen Diesel getankt, sollten Sie:
++ Den Motor nicht starten und die Zündung nicht einschalten; den Tank entleeren lassen
+- Normal fahren
+- Öl nachfüllen
+- Starten und hoch drehen
+= Das Einschalten der Zündung kann die Pumpe mit falschem Kraftstoff füllen.
+?? Der Kraftstoffverbrauch steigt stark an über etwa:
++ 100 km/h
+- 20 km/h
+- 40 km/h
+- Er ändert sich nie
+= Der Luftwiderstand steigt mit dem Quadrat der Geschwindigkeit.
+?? Warum möglichst keinen Flaschenkraftstoff vom Straßenrand kaufen?
++ Er enthält oft Wasser, Schmutz oder Mischungen, die Motoren schädigen
+- Er ist zu sauber
+- Er ist zu kalt
+- Er ist überall verboten
+= Wenn es nicht anders geht, filtern.
+?? Einen Diesel, der nicht anspringt, lässt man an:
++ In kurzen Intervallen (etwa 10 s) mit Pausen dazwischen
+- Minutenlang ununterbrochen
+- Nur mit voll durchgetretenem Gaspedal
+- Nie
+= Schont Anlasser und Batterie.
+?? Welche einfache Gewohnheit spart Kraftstoff?
++ Die Reifen auf dem richtigen Druck halten
+- Mit offenem Kofferraum fahren
+- Lange im Leerlauf laufen lassen
+- Bei hoher Geschwindigkeit niedrige Gänge nutzen
+= Zu wenig Luftdruck erhöht den Rollwiderstand.
+?? Den Wasserabscheider bei jeder Inspektion zu entleeren ist:
++ Gute Praxis, besonders bei unsicherer Kraftstoffqualität
+- Gefährlich
+- Nutzlos
+- Nur für Benziner
+= Vorbeugen ist billiger als Injektoren.
+
+# D-08 | Fahrer | Fahrzeugschonend fahren auf kamerunischen Straßen
+## Warmfahren und Abkühlen
+In den ersten Minuten schonend fahren (keine hohen Drehzahlen im kalten Zustand); langes Warmlaufen im Leerlauf ist nicht nötig. Nach langen, harten Fahrten mit Turbodieseln vor dem Abstellen 30–60 s im Leerlauf laufen lassen.
+## Schlechte Straßen und Schlaglöcher
+Vor Schlaglöchern und Bodenschwellen langsamer werden – **davor** bremsen, beim Überfahren die Bremse lösen (so kann die Federung arbeiten). Schlaglöcher nicht mit Tempo treffen: verbogene Felgen, gebrochene Stoßdämpfer, Spurstangen und Traggelenke sind typische Schäden. Auf Lateritstaub achten: in der Trockenzeit Luftfilter oft wechseln.
+## Überladung
+Überladung von Pick-ups, Hiace-Bussen und Lkw bricht Blattfedern, Rahmen, Achsen, Reifen und Bremsen und ist gefährlich (längerer Bremsweg, Überschlag). Halten Sie die im Handbuch oder auf dem Türschild angegebene Nutzlast ein.
+## Lange Gefälle (z. B. auf Bergstraßen der Regionen West und Nordwest)
+Einen niedrigeren Gang nutzen, damit der Motor bremst; kurz und kräftig bremsen statt dauernd auf der Bremse zu stehen; bei Lkw Motorbremse/Retarder nutzen. Geruch heißer Bremsen oder weiches Pedal = Bremsfading → anhalten und abkühlen lassen.
+## Wasser und Überschwemmungen
+Vor einer Wasserdurchfahrt: zu Fuß durchgehen oder andere beobachten, um die Tiefe zu kennen; die maximale Wattiefe steht im Handbuch (z. B. ~700 mm beim Hilux, mehr mit Schnorchel). Langsam und gleichmäßig in einem niedrigen Gang fahren, damit eine kleine Bugwelle entsteht; **nie in der Mitte anhalten oder schalten**. Wasser in der Luftansaugung zerstört den Motor sofort (Wasserschlag). Nach der Durchfahrt: Bremsen trocknen, indem man beim langsamen Fahren leicht bremst; Getriebe- und Achsöle auf Wasser prüfen lassen.
+## Allradnutzung
+Zuschaltbarer Allrad (Hilux, LC70): 4H nur auf losem/rutschigem Untergrund nutzen, nicht auf trockenem Asphalt. 4L für steiles, langsames, schwieriges Gelände. Differenzialsperren nur, wenn man feststeckt, im Schritttempo und geradeaus.
+## Parken
+Schatten schützt Batterie, Armaturenbrett und Lack. Nagetiere zernagen bei lange abgestellten Autos die Verkabelung – den Motorraum prüfen.
+
+?? Wie fahren Sie über eine Bodenschwelle?
++ Davor bremsen, beim langsamen Überfahren die Bremse lösen
+- Darauf stark bremsen
+- Darüber beschleunigen
+- Den Motor abstellen
+= Das Lösen lässt die Federung den Stoß aufnehmen.
+?? Bei einem langen, steilen Gefälle sollten Sie:
++ Einen niedrigeren Gang zur Motorbremse nutzen und kurz und kräftig bremsen
+- Dauernd auf der Bremse stehen
+- Im Leerlauf rollen
+- Den Motor abstellen
+= Verhindert Bremsfading.
+?? Bei einer Wasserdurchfahrt dürfen Sie nicht:
++ In der Mitte anhalten oder schalten
+- Langsam fahren
+- Einen niedrigen Gang nutzen
+- Die Tiefe kennen
+= Wasser kann in Auspuff/Ansaugung gelangen.
+?? Nach einer Wasserdurchfahrt sollten Sie:
++ Die Bremsen durch leichtes Bremsen bei langsamer Fahrt trocknen und die Öle prüfen lassen
+- Sofort schnell fahren
+- Nichts tun
+- Wasser in den Motor füllen
+= Nasse Bremsen sind schwach; Wasser kann in die Öle gelangen.
+?? Überladung eines Pick-ups verursacht:
++ Gebrochene Federn, Rahmen, Reifen, überhitzte Bremsen und Gefahr
+- Geringeren Verbrauch
+- Schnellere Beschleunigung
+- Keine Wirkung
+= Die Nutzlast einhalten.
+?? 4H bei zuschaltbarem Allrad nutzt man:
++ Auf losem oder rutschigem Untergrund, nicht auf trockenem Asphalt
+- Immer auf Schnellstraßen
+- Nur zum Parken
+- Nie
+= Trockener Asphalt verursacht Verspannungen im Antriebsstrang.
+?? Langes Warmlaufen eines modernen Motors im Leerlauf ist:
++ Unnötig – stattdessen schonend losfahren
+- 30 Minuten lang erforderlich
+- Gut für Diesel
+- Gesetzlich vorgeschrieben
+= Motoren werden unter leichter Last schneller warm.
+?? Warum den Motorraum eines lange abgestellten Autos prüfen?
++ Nagetiere können Kabel angenagt oder Nester gebaut haben
+- Um ihn zu bewundern
+- Wegen kochenden Kühlmittels
+- Nicht nötig
+= Nagerschäden verursachen Fehler und Brände.
+
+# D-09 | Fahrer | Reparaturen verstehen: die Empfehlung eines Mechanikers beurteilen
+Sie müssen kein Mechaniker sein, um gute Entscheidungen zu treffen. Sie brauchen die richtigen Fragen.
+## Zehn Fragen, die Sie stellen sollten
+1. **Was genau ist defekt, und wie haben Sie es festgestellt?** (Ein guter Techniker erklärt die Prüfung: „die Scheibe misst 23 mm, das Minimum ist 24 mm“.)
+2. **Können Sie es mir zeigen?** (Das verschlissene Teil, das Leck, die Messung, ein Foto, den Fehlercode.)
+3. **Was passiert, wenn ich warte?** Ist es sicherheitskritisch, verursacht es weiteren Schaden, oder ist es optional?
+4. **Was sagt der Wartungsplan des Herstellers?** (Ist der Zahnriemen bei diesem Kilometerstand/Alter fällig?)
+5. **Welche Teileoptionen und Preise gibt es** – Original, hochwertiger Nachbau, gebraucht? Welche Garantie?
+6. **Wie viele Arbeitsstunden, und zu welchem Stundensatz?**
+7. **Bekomme ich die Altteile zurück?**
+8. **Ist das die Ursache oder ein Symptom?** („Warum ist der Turbo ausgefallen?“)
+9. **Was haben Sie sonst noch geprüft?** (Eine vollständige Inspektion, nicht nur ein Teil.)
+10. **Kann ich das schriftlich haben** (Kostenvoranschlag mit Gesamtbetrag vor der Arbeit)?
+## Warnsignale
+- „Ihr Motor muss geöffnet werden“ ohne jede Messung (Kompressionstest, Druckverlusttest).
+- Viele Teile „zum Ausprobieren“ tauschen ohne Diagnose.
+- Empfehlung, Sicherheits- oder Abgassysteme auszubauen oder abzuschalten.
+- Weigerung, Altteile zu zeigen.
+- Druck, bei nicht sicherheitsrelevanten Punkten sofort zu entscheiden.
+- Verdächtig billige Teile (gefälschte Beläge, Filter und Lager sind gefährlich).
+## Gute Zeichen
+- Nutzt ein Diagnosegerät und erklärt Codes **und** Prüfungen.
+- Setzt Prioritäten: jetzt / bald / später.
+- Führt Aufzeichnungen und gibt eine schriftliche Rechnung mit Teilenummern.
+- Erklärt, wie man verhindert, dass das Problem wiederkommt.
+## Typische Intervalle (allgemeiner Richtwert – immer das eigene Handbuch prüfen)
+| Teil | Typisches Intervall (schwere/staubige Bedingungen) |
+|---|---|
+| Motoröl und Filter | 5 000 km (Diesel/Benzin, schwere Bedingungen) – bis 10 000 km normal |
+| Luftfilter | bei jeder Inspektion prüfen; ersetzen bei 10 000–20 000 km oder früher bei Staub |
+| Dieselfilter | 10 000–20 000 km (schlechter Kraftstoff: kürzer) |
+| Bremsflüssigkeit | alle 2 Jahre |
+| Kühlmittel (Langzeit) | 4–5 Jahre / 100 000–160 000 km (prüfen) |
+| Zahnriemen | laut Handbuch, oft 90 000–150 000 km oder 5–6 Jahre |
+| Zündkerzen (Iridium) | 60 000–100 000 km |
+| Getriebe-/Differenzialöl | 40 000–80 000 km (häufiger nach Wasserdurchfahrten) |
+| Bremsbeläge | nach Verschleiß (bei jeder Inspektion prüfen) |
+Empfiehlt ein Mechaniker etwas weit außerhalb dieser Werte, fragen Sie nach dem Grund – es kann einen guten Grund geben (z. B. eine bekannte Schwachstelle des Modells, festgestellte Verunreinigung), oder auch nicht.
+## Nutzen Sie diese App
+Geben Sie im Reiter **Diagnose** die Symptome ein, die Sie bemerken. Er zeigt die wahrscheinlichen Ursachen und welche Prüfungen sie bestätigen – vergleichen Sie das mit dem, was Ihr Mechaniker sagt.
+
+?? Ein Mechaniker sagt, Ihre Bremsscheiben müssen ersetzt werden. Die beste Frage ist:
++ „Wie dick ist die gemessene Scheibe und wie groß das vorgeschriebene Minimum?“
+- „Geht es billiger ohne Prüfung?“
+- „Welche Farbe haben sie?“
+- Keine; einfach zustimmen
+= Entscheidungen auf Basis von Messungen sind zuverlässig.
+?? Was ist ein Warnsignal?
++ Viele Teile „zum Ausprobieren“ tauschen, ohne zu prüfen
+- Ihnen die Altteile zeigen
+- Einen schriftlichen Kostenvoranschlag geben
+- Prioritäten erklären
+= Teiletauschen auf Verdacht verschwendet Geld.
+?? Warum fragen „Was passiert, wenn ich warte?“
++ Um sicherheitskritische Arbeiten von später planbaren zu unterscheiden
+- Um die Zahlung ewig hinauszuschieben
+- Um den Mechaniker zu ärgern
+- Das ist nicht nützlich
+= Hilft, verantwortungsvoll zu budgetieren.
+?? Eine Empfehlung, den DPF oder die Airbags dauerhaft zu entfernen, ist:
++ Ein Warnsignal – es schaltet Sicherheits-/Abgassysteme ab
+- Normale Wartung
+- Vorgeschrieben
+- Ein gutes Zeichen
+= Es kann illegal und gefährlich sein.
+?? Ein Turbo wird ersetzt. Die wichtige zusätzliche Frage ist:
++ „Warum ist er ausgefallen, und wie verhindern Sie, dass es wieder passiert?“
+- „Glänzt er?“
+- „Kann ich den Karton behalten?“
+- Keine
+= Ölversorgung, Ölqualität und Luftfilterung verursachen die meisten Turboschäden.
+?? Das typische Wechselintervall für Bremsflüssigkeit ist:
++ Alle 2 Jahre
+- Nie
+- Jede Woche
+- Nur alle 200 000 km
+= Sie nimmt mit der Zeit Wasser auf.
+?? Verdächtig billige Bremsbeläge können sein:
++ Gefälscht und gefährlich
+- Von besserer Qualität
+- Immer Originalteile
+- Leichter und sicherer
+= Bei seriösen Händlern kaufen.
+?? Ein guter Mechaniker gibt:
++ Prioritäten, Nachweise und eine schriftliche Rechnung mit Teilenummern
+- Nur einen mündlichen Preis
+- Keine Erklärung
+- Eine Weigerung, Teile zu zeigen
+= Transparenz schafft Vertrauen.
+
+# D-10 | Fahrer | Sicherheit bei Panne und Unfall, und Gebrauchtwagen vor dem Kauf prüfen
+@practical Die Gebrauchtwagen-Checkliste mit Erlaubnis des Verkäufers an einem echten Fahrzeug anwenden und die Befunde aufschreiben.
+## Panne
+Wenn möglich von der Straße fahren; Warnblinker; Dreieck 30–50 m dahinter; alle aus dem Fahrzeug auf die sichere Seite, weg vom Verkehr; nachts Taschenlampe und Warnweste nutzen. Auf Schnellstraßen nicht zwischen Fahrzeugen stehen. Hilfe rufen; den eigenen Standort kennen (Kilometerstein, Orientierungspunkt).
+## Unfall
+Unfallstelle sichern (Warnblinker, Dreieck, Motor aus – nicht rauchen). Rettungsdienst rufen. Verletzte nur bei Feuer oder anderer unmittelbarer Gefahr bewegen. Einem Motorradfahrer nicht den Helm abnehmen. Fotos und Angaben zu Fahrzeugen, Kennzeichen, Versicherung, Zeugen aufnehmen.
+## Verbandskasten und Feuerlöscher
+Beides im Fahrzeug haben und bedienen können (PASS für Feuerlöscher, englische Anfangsbuchstaben: Pull – Sicherungsstift ziehen, Aim – auf den Brandherd zielen, Squeeze – Griff drücken, Sweep – hin und her schwenken).
+## Gebrauchtwagen-Checkliste (importiert „venant“ oder lokal)
+**Papiere**: Zulassung stimmt mit der FIN am Auto überein (Windschutzscheibe, Türsäule, Rahmen prüfen), Zollpapiere, Wartungshistorie.
+**Kaltstart (auf kaltem Motor bestehen)**: auf Rasseln (Steuerkette), Klopfen hören; Rauch beobachten (blau = Öl, anhaltend weiß = Kühlmittel, schwarz = Kraftstoff-/Luftprobleme); alle Warnleuchten müssen bei Zündung an leuchten und nach dem Start erlöschen.
+**Motorraum**: Ölstand und Ölfarbe (milchig = schlecht), Kühlmittel sauber (kein Ölfilm), kein frischer Lack oder Dichtmasse am Zylinderkopf, Riemen, Lecks, Batteriedatum. Unterseite des Öldeckels: dicke weiße „Mayonnaise“ oder viel Ölschlamm sind schlechte Zeichen.
+**Unterboden**: Öllecks, Rost (Rahmen bei Pick-ups), beschädigte Abgasanlage, Gelenkmanschetten, undichte Stoßdämpfer, Schweißspuren am Rahmen.
+**Karosserie**: ungleichmäßige Spaltmaße und unterschiedliche Lacktöne (Unfallreparaturen), Blasen (Rost unter dem Lack), Wasserränder oder Schlamm unter den Teppichen (Flutauto), ungleichmäßig abgefahrene Reifen (Achsgeometrie oder verbogenes Fahrwerk).
+**Probefahrt**: geradeaus ohne Ziehen, Bremsen gerade und fest, keine Vibration, weiche Schaltvorgänge (Automatik: kein Rutschen, kein hartes Schalten), Allrad greift (auf losem Untergrund), Klimaanlage kalt, gesamte Elektrik funktioniert.
+**Auslesen**: Codes auslesen lassen (gelöschte Codes erkennt man an unvollständigen Bereitschaftstests).
+**Kilometerstand**: abgenutzte Pedale, Lenkrad und Sitz, die nicht zu einem niedrigen Kilometerstand passen, deuten auf Tachomanipulation hin (häufig bei Importen).
+Nutzen Sie die Markenmodule dieser App, um die bekannten Schwachstellen des konkreten Modells und Motors zu prüfen, den Sie kaufen.
+
+?? An einer Unfallstelle sollten Sie nicht:
++ Verletzte bewegen, außer bei unmittelbarer Gefahr wie Feuer
+- Den Rettungsdienst rufen
+- Den Warnblinker einschalten
+- Das Warndreieck aufstellen
+= Bewegen kann Wirbelsäulenverletzungen verschlimmern.
+?? PASS beim Feuerlöscher bedeutet:
++ Stift ziehen, auf den Brandherd zielen, Griff drücken, schwenken
+- Drücken, hoch zielen, stoppen, sprühen
+- An jemand anderen weitergeben
+- Pumpen, auftragen, ersticken, stoppen
+= Auf die Basis der Flammen zielen.
+?? Bei der Prüfung eines Gebrauchtwagens bestehen Sie darauf, dass der Motor:
++ Kalt ist, um Kaltstartprobleme zu hören und zu sehen
+- Von einer langen Fahrt heiß ist
+- Ausgebaut ist
+- Bei Ihrer Ankunft schon läuft
+= Manche Probleme verstecken sich im warmen Zustand.
+?? Unterschiedliche Lacktöne und ungleichmäßige Spaltmaße deuten auf:
++ Eine Unfallreparatur
+- Einen Neuwagen
+- Korrekte Werkslackierung
+- Gute Wartung
+= Struktur prüfen und nach der Historie fragen.
+?? Bereitschaftstests mit „unvollständig“ bei einem Gebrauchtwagen können bedeuten:
++ Fehlercodes wurden kürzlich gelöscht
+- Das Auto ist perfekt
+- Neue Reifen
+- Voller Tank
+= Nach dem Grund fragen; es kann Fehler verbergen.
+?? Schlamm unter den Teppichen und korrodierte Sitzschienen deuten auf:
++ Ein Fahrzeug mit Hochwasserschaden
+- Ein sauberes Auto
+- Kürzlichen Ölwechsel
+- Guten Lack
+= Flutautos bekommen Elektrikprobleme.
+?? Abgenutzte Pedale und Lenkrad bei einem Auto mit sehr niedrigem Kilometerstand können bedeuten:
++ Tachomanipulation
+- Sorgfältiger Besitzer
+- Neue Reifen
+- Nichts
+= Der Verschleiß sollte zum angegebenen Kilometerstand passen.
+?? Wo sollten Mitfahrer nach einer Panne auf einer Schnellstraße warten?
++ Außerhalb des Fahrzeugs, weg vom Verkehr, wenn möglich hinter einer Leitplanke
+- Im Auto auf der Fahrspur
+- Auf der Straße hinter dem Auto stehend
+- Unter dem Auto
+= Fahrzeuge können vom vorbeifahrenden Verkehr getroffen werden.

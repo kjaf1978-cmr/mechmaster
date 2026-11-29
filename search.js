@@ -2,8 +2,8 @@
 // Works in the browser (window.APPDATA) and in Node for automated tests.
 (function (G) {
 const STOP = new Set(('a an the and or of to in on at is are was were be been it its my our your this that these those with for from by as when while after before then than there here i we you he she they me him her them have has had do does did not no very too so just also can could would should will shall may might about into over under up down out off again more most some any all each other such only own same both few very really still yet much many lot lots one two three get gets got make makes made like seems seem car vehicle truck engine moteur voiture vehicule camion drive driving driv drives roule rouler roulant conduite conduire slowly goe goes go going ok okay fine keep keeps new never always toujours jamais gets get bien normal normally ' +
-  'le la les un une des du de d l et ou a au aux en dans sur sous par pour avec sans que qui quoi est sont etait etre ai as avons avez ont mon ma mes ton ta tes son sa ses notre nos votre vos leur leurs ce cet cette ces il elle ils elles je tu nous vous on se s y pas ne plus tres trop quand lorsque apres avant puis alors mais donc car tout tous toute toutes fait faire').split(' '));
-const norm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[’']/g, "'").replace(/[^a-z0-9'/+\- ]+/g, ' ').replace(/\s+/g, ' ').trim();
+  'der die das den dem des fahren fahrt fahre sich ein eine einer einen einem und oder ist sind war mein meine meinen mit bei beim von vom zu zum zur im in am an auf aus nach wenn dann aber auch sehr nicht kein keine es er sie ich wir ihr mir mich sich hat habe haben wird werden wurde nur noch schon immer wieder plus le la les un une des du de d l et ou a au aux en dans sur sous par pour avec sans que qui quoi est sont etait etre ai as avons avez ont mon ma mes ton ta tes son sa ses notre nos votre vos leur leurs ce cet cette ces il elle ils elles je tu nous vous on se s y pas ne plus tres trop quand lorsque apres avant puis alors mais donc car tout tous toute toutes fait faire').split(' '));
+const norm = s => String(s || '').toLowerCase().replace(/ß/g, 'ss').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[’']/g, "'").replace(/[^a-z0-9'/+\- ]+/g, ' ').replace(/\s+/g, ' ').trim();
 function lev(a, b, max) { if (Math.abs(a.length - b.length) > max) return max + 1; const d = Array(b.length + 1).fill(0).map((_, i) => i); for (let i = 1; i <= a.length; i++) { let prev = d[0]; d[0] = i; let best = d[0]; for (let j = 1; j <= b.length; j++) { const t = d[j]; d[j] = Math.min(d[j] + 1, d[j - 1] + 1, prev + (a[i - 1] === b[j - 1] ? 0 : 1)); prev = t; if (d[j] < best) best = d[j]; } if (best > max) return max + 1; } return d[b.length]; }
 const COND = { cold: 'cold', hot: 'hot', idle: 'idle', uphill: 'load', turning: 'turning', bumps: 'bumps', speed: 'highspeed', rain: 'rain', start: 'startup' };
 const CONDWORDS = { accel: ['accelerating', 'accelerate', 'acceleration', 'accelere', 'accelerer', 'acceleration', 'on throttle', 'pressing gas'], braking: ['when braking', 'while braking', 'au freinage', 'en freinant', 'when i brake', 'i brake', 'je freine'], decel: ['coasting', 'decelerating', 'releasing', 'deceleration', 'lever le pied', 'off throttle'], intermittent: ['sometimes', 'parfois', 'intermittent', 'comes and goes', 'de temps en temps', 'occasionally'], water: ['water crossing', 'river', 'riviere', 'traverse', 'gue', 'wading', 'flooded', 'inonde'] };
@@ -14,13 +14,16 @@ function build(D) {
   const addP = (p, c) => { const toks = norm(p).split(' ').filter(Boolean); if (!toks.length) return; (phr.get(toks[0]) || phr.set(toks[0], []).get(toks[0])).push({ toks, canon: c }); };
   for (const [c, vs] of D.syn) { addP(c.replace(/_/g, ' '), c); for (const v of vs) addP(v, c); }
   for (const arr of phr.values()) arr.sort((a, b) => b.toks.length - a.toks.length);
-  const stem = w => w.length > 4 && w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.length > 4 && /(ing|ed)$/.test(w) ? w.replace(/(ing|ed)$/, '') : w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w;
+  const DE = D.lang === 'de';
+  const stemDe = w => w.length > 6 && /(ungen|ern|en|er|es)$/.test(w) ? w.replace(/(ungen|ern|en|er|es)$/, m => m === 'ungen' ? 'ung' : '') : w.length > 5 && /[en]$/.test(w) && !/(ee|ie)$/.test(w) ? w.slice(0, -1) : w;
+  const stemEn = w => w.length > 4 && w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.length > 4 && /(ing|ed)$/.test(w) ? w.replace(/(ing|ed)$/, '') : w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w;
+  const stem = DE ? (w => stemDe(stemEn(w))) : stemEn;
   function canon(text) {
     const toks = norm(text).split(' ').filter(Boolean); const out = [];
     for (let i = 0; i < toks.length;) {
       let hit = null; const cands = phr.get(toks[i]) || phr.get(stem(toks[i]));
       if (cands) for (const c of cands) { if (c.toks.every((t, k) => toks[i + k] === t || (k === 0 && stem(toks[i]) === t) || stem(toks[i + k] || '') === t)) { hit = c; break; } }
-      if (hit) { out.push(hit.canon); i += hit.toks.length; continue; }
+      if (hit) { out.push(...hit.canon.split(' ')); i += hit.toks.length; continue; }
       const w = stem(toks[i]); if (!STOP.has(toks[i]) && !STOP.has(w) && w.length > 1) out.push(w); i++;
     }
     return out;
@@ -28,8 +31,8 @@ function build(D) {
   // documents
   const docs = [];
   const add = (type, ref, title, text, boost = 1) => docs.push({ type, ref, title, toks: canon(title + ' ' + text), ttoks: new Set(canon(title)), boost });
-  for (const s of D.diag.syms) add('sym', s.id, s.t, s.k, 1);
-  for (const c of D.diag.causes) add('cause', c.id, c.n, c.t.join(' ') + ' ' + c.f.join(' ') + ' ' + Object.values(c.b).join(' '), 1);
+  for (const s of D.diag.syms) add('sym', s.id, s.t + (s.t_en && s.t_en !== s.t ? ' ' + s.t_en : ''), s.k, 1);
+  for (const c of D.diag.causes) add('cause', c.id, c.n + (c.n_en && c.n_en !== c.n ? ' ' + c.n_en : ''), c.t.join(' ') + ' ' + c.f.join(' ') + ' ' + Object.values(c.b).join(' '), 1);
   for (const s of D.sections) add('sec', s.id, s.h, s.t, 1);
   for (const b of D.brands) b.models.forEach((m, i) => add('model', b.id + ':' + i, b.name + ' ' + m.name, [m.code, m.years, m.type, m.engines.join(' '), m.issues.join(' '), m.drive].join(' '), 1));
   for (const o of D.obd) add('obd', o.c, o.c + ' ' + o.d, o.x, 1);

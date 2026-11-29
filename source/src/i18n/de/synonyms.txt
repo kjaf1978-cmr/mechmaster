@@ -1,0 +1,91 @@
+# canonical | German variants (colloquial, inflected forms, compounds). Umlauts are fine – the app removes them; ß becomes ss.
+overheat | überhitzt, überhitzung, überhitzen, motorüberhitzung, wird heiß, zu heiß, kocht, kocht über, temperatur hoch, temperaturanzeige hoch, zeiger rot, nadel rot, heißgelaufen
+smoke | rauch, raucht, rauchen, qualm, qualmt, qualmen, abgasrauch, rauch aus dem auspuff
+black | schwarz, schwarzer, schwarze, schwarzen, ruß, rußig
+blue | blau, blauer, blaue, blauen, bläulich
+white | weiß, weißer, weiße, weißen, weißlich
+noise | geräusch, geräusche, lärm, laut, krach
+knock | klopfen, klopft, klopfgeräusch, hämmern, hämmert, schlägt, nageln, nagelt
+tick | ticken, tickt, tickern, klackern, klackert
+squeal | quietschen, quietscht, quietschgeräusch, kreischen, kreischt
+grind | schleifen, schleift, schleifgeräusch, mahlen, mahlt, kratzen, kratzt, metall auf metall
+whine | heulen, heult, pfeifen, pfeift, jaulen, jault, summen, summt, brummen, brummt, singen, singt, dröhnen, dröhnt
+clunk | poltern, poltert, rumpeln, rumpelt, schlag, schläge, dumpfer schlag, knall
+rattle | klappern, klappert, scheppern, scheppert, rasseln, rasselt
+click | klicken, klickt, knacken, knackt, klacken, klackt
+start | starten, startet, start, anlassen, anlasser, anspringen, springt an, zündung
+nostart | springt nicht an, startet nicht, geht nicht an, kein start, lässt sich nicht starten, will nicht anspringen
+stall | geht aus, stirbt ab, stirbt, motor geht aus, säuft ab, würgt ab, abwürgen
+power | leistung, keine leistung, leistungsverlust, verliert leistung, zieht nicht, zu schwach, kraftlos, keine kraft
+limp | notlauf, notlaufprogramm, leistungsreduzierung, leistung reduziert, gedrosselt
+misfire | aussetzer, zündaussetzer, stottert, stottern, ruckelt, ruckeln, läuft unrund, unrund, hustet, setzt aus
+idle | leerlauf, im leerlauf, im stand, standgas
+vibration | vibriert, vibrieren, vibration, vibrationen, zittert, zittern, schüttelt, schütteln, flattert, flattern, lenkrad vibriert
+leak | leck, undicht, tropft, tropfen, läuft aus, leckt, pfütze, fleck
+oil | öl, motoröl, ölstand, ölverlust
+coolant | kühlmittel, kühlwasser, frostschutz, kühlflüssigkeit, kühlerwasser
+fuel | kraftstoff, sprit, benzin, diesel, treibstoff, tank
+water | wasser, nass, feucht, überschwemmung, hochwasser, regen
+battery | batterie, akku, batterie leer, batterie tot, entladen
+light | leuchte, lampe, warnleuchte, kontrollleuchte, anzeige, symbol, leuchtet, geht an
+brake | bremse, bremsen, bremst, bremsung, beim bremsen
+pedal | pedal, bremspedal
+soft | weich, schwammig, fällt durch, geht durch, bis zum boden
+steering | lenkung, lenkrad, lenkt
+pull | zieht, zieht nach links, zieht nach rechts, zieht zur seite, verzieht, läuft schief
+tyre | reifen, rad, räder, felge, felgen, pneu
+clutch | kupplung, kuppeln, kupplungspedal
+slip | rutscht, rutschen, schleift durch, drehzahl steigt
+gear | gang, gänge, getriebe, schalten, schaltet, schaltgetriebe, gangwechsel
+automatic | automatik, automatikgetriebe
+ac | klima, klimaanlage, klimatisierung, kühlt nicht
+cold | kalt, kaltstart, morgens, am morgen, bei kälte
+hot | warm, heiß, betriebswarm, nach der fahrt
+uphill | bergauf, berg, steigung, am berg, beladen, last, schwere last, überladen
+turning | abbiegen, kurve, kurven, einlenken, lenken, rangieren, einparken
+bumps | bodenwelle, bodenwellen, schlagloch, schlaglöcher, holprig, schlechte straße, piste, schwelle
+speed | autobahn, schnell, hohe geschwindigkeit, schnellstraße
+electrical | elektrik, elektrisch, kabel, verkabelung, kurzschluss, strom
+fuse | sicherung, sicherungen
+headlight | scheinwerfer, licht, glühlampe, birne, lampe kaputt
+window | fenster, scheibe, fensterheber
+lock | schloss, verriegelung, zentralverriegelung, türschloss
+horn | hupe, hupt
+wiper | scheibenwischer, wischer
+smell | geruch, riecht, stinkt, gestank
+burning | verbrannt, brennt, verschmort, brandgeruch
+sweet | süß, süßlich
+egg | faule eier, faulen eiern, schwefel
+turbo | turbolader, lader, turbopfeifen
+injector | injektor, injektoren, einspritzdüse, einspritzdüsen, düse, düsen, einspritzung
+filter | filter
+glow | glühkerze, glühkerzen, vorglühen, glühen
+spark | zündkerze, zündkerzen
+belt | riemen, keilriemen, rippenriemen, keilrippenriemen
+exhaust | auspuff, abgasanlage, schalldämpfer, endrohr
+suspension | stoßdämpfer, dämpfer, federung, feder, federn, fahrwerk
+noise_front | vorne, vorderachse, vorderrad
+air | druckluft, luftdruck, luftbremse
+hydraulic | hydraulik, zylinder, bagger, radlader, planierraupe
+track | kette, ketten, laufwerk, kettenlaufwerk
+dpf | partikelfilter, rußpartikelfilter
+adblue | harnstoff
+abs | abs-leuchte
+airbag | airbagleuchte
+4wd | allrad, allradantrieb, vierradantrieb, verteilergetriebe
+check_engine | motorkontrollleuchte, motorleuchte, motorwarnleuchte, gelbe motorleuchte
+drift | sinkt ab, sackt ab, fällt von selbst, geht von selbst runter
+charging | ladekontrollleuchte, batterieleuchte, lädt nicht, lichtmaschine
+musty | muffig, modrig, schimmelgeruch, schimmel, riecht schlecht
+steam | dampf, dampft, qualmt aus der motorhaube
+bonnet | motorhaube, motorraum, unter der haube
+loss | verlust, verliert
+heater | heizung, heizt nicht
+increase | lauter, wird lauter, nimmt zu, steigt, stärker, schlimmer, wird schlimmer
+oil pressure light | öldruckleuchte, öldruckwarnleuchte, ölwarnleuchte, ölleuchte, ölkontrollleuchte
+oil pressure | öldruck
+traffic | stau, im stau, stop and go, stadtverkehr, kolonne
+window | fensterheber defekt
+wear | abgefahren, abgenutzt, verschlissen, nutzt sich ab, nutzen sich ab, abnutzung, verschleiß, einseitig abgefahren
+wear inside | innen abgefahren, innen ab, innenseite abgefahren, innen abgenutzt
+wear outside | außen abgefahren, außen ab, außenseite abgefahren

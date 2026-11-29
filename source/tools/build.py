@@ -2,7 +2,7 @@ import json, re, os, sys, shutil, html
 ROOT = "/home/claude"
 SRC = ROOT + "/src"
 DIST = ROOT + "/dist"
-VERSION = "1.5.0"
+VERSION = "1.6.0"
 
 def inline(s):
     s = html.escape(s, quote=False)
@@ -99,6 +99,91 @@ def parse_diag(path):
     if unused: print("WARNING symptoms without causes:", unused)
     return {"cats": cats, "syms": syms, "causes": causes}
 
+def lesson_sections(l, suffix=""):
+    out = []
+    parts = re.split(r"<h3>(.*?)</h3>", l["html"])
+    heads = [l["title"]] + parts[1::2]; bodies = [parts[0]] + parts[2::2]
+    for k, (hh, bb) in enumerate(zip(heads, bodies)):
+        txt = re.sub(r"<[^>]+>", " ", bb); txt = html.unescape(re.sub(r"\s+", " ", txt)).strip()
+        if txt: out.append({"id": f"{l['id']}~{k}{suffix}", "l": l["id"], "h": html.unescape(re.sub(r"<[^>]+>", "", hh)), "t": txt[:1500]})
+    return out
+
+LANGS = {"fr": 1, "de": 2}
+
+def build_lang(code, data, allless):
+    """Build window.APPLANG for one language; every part is checked against the English data so nothing silently mismatches."""
+    I = f"{SRC}/i18n"
+    col = LANGS[code]
+    exact, rx = {}, []
+    for ln in open(f"{I}/ui.txt", encoding="utf-8"):
+        ln = ln.rstrip("\n")
+        if not ln.strip() or ln.startswith("#"): continue
+        p = [x.strip() for x in ln.split("||")]
+        assert len(p) == 3, ("ui.txt needs 3 columns", ln)
+        if p[0].startswith("~"): rx.append([p[0][1:], p[col]]); re.compile(p[0][1:])
+        else: exact[p[0]] = p[col]
+    cats, syms = {}, {}
+    for ln in open(f"{I}/{code}/syms.txt", encoding="utf-8"):
+        if not ln.strip() or ln.startswith("#"): continue
+        if ln.startswith("CAT "):
+            k, v = ln[4:].split("|", 1); cats[k.strip()] = v.strip()
+        else:
+            k, v = ln.split("|", 1); syms[k.strip()] = v.strip()
+    en_s = {s["id"] for s in data["diag"]["syms"]}; en_c = {c["id"] for c in data["diag"]["cats"]}
+    assert set(syms) == en_s, (code, "symptoms differ", en_s ^ set(syms))
+    assert set(cats) == en_c, (code, "categories differ", en_c ^ set(cats))
+    sys.path.insert(0, ROOT + "/tools")
+    from i18n_causes import parse
+    causes = parse(f"{I}/{code}/causes.txt")
+    for c in data["diag"]["causes"]:
+        q = causes.get(c["id"]); assert q, (code, "missing cause", c["id"])
+        assert len(q["t"]) == len(c["t"]) and len(q["f"]) == len(c["f"]) and set(q["b"]) == set(c["b"]), (code, "cause mismatch", c["id"])
+    assert set(causes) == {c["id"] for c in data["diag"]["causes"]}
+    levels, lessons = {}, {}
+    for ln in open(f"{I}/{code}/titles.txt", encoding="utf-8"):
+        if not ln.strip(): continue
+        if ln.startswith("%"):
+            p = [x.strip() for x in ln[1:].split("|")]; levels[p[0]] = [p[1], p[2]]
+        else:
+            p = [x.strip() for x in ln.split("|")]; lessons[p[0]] = {"cat": p[1], "title": p[2]}
+    alllv = data["levels"] + [data["driver"]] + [b["level"] for b in data["brands"]]
+    assert set(levels) == {L["id"] for L in alllv}, (code, "level ids differ")
+    assert set(lessons) == {l["id"] for l in allless}, (code, "lesson ids differ", {l["id"] for l in allless} ^ set(lessons))
+    en_by_id = {l["id"]: l for l in allless}
+    sections = []
+    # full lesson translations: any i18n/<code>/<FILE>.txt that uses the lesson format
+    for fn in sorted(os.listdir(f"{I}/{code}")):
+        if fn in ("causes.txt", "syms.txt", "titles.txt", "synonyms.txt", "obd.txt") or not fn.endswith(".txt"): continue
+        lv = parse_lessons(f"{I}/{code}/{fn}")
+        for l in lv["lessons"]:
+            e = en_by_id[l["id"]]
+            assert len(l["q"]) == len(e["q"]), (code, l["id"], "question count", len(l["q"]), len(e["q"]))
+            for a, b in zip(l["q"], e["q"]):
+                assert a["a"] == b["a"], (code, l["id"], "correct answer position differs", a["q"])
+            assert bool(l["prac"]) == bool(e["prac"]), (code, l["id"], "practical")
+            lessons[l["id"]].update({"html": l["html"], "prac": l["prac"], "q": [{"q": q["q"], "o": q["o"], "e": q["e"]} for q in l["q"]]})
+            sections += lesson_sections(dict(l, title=lessons[l["id"]]["title"]), "~" + code)
+        levels[lv["id"]] = [lv["name"], lv["desc"]]
+    syn = []
+    sp = f"{I}/{code}/synonyms.txt"
+    if os.path.exists(sp):
+        for ln in open(sp, encoding="utf-8"):
+            if ln.strip() and not ln.startswith("#"):
+                c, v = ln.split("|", 1); c = c.strip()
+                assert re.fullmatch(r"[a-z0-9_ ]+", c), (code, "bad canonical", c)
+                syn.append([c, [x.strip() for x in v.split(",") if x.strip()]])
+    obd = {}
+    op = f"{I}/{code}/obd.txt"
+    if os.path.exists(op):
+        for ln in open(op, encoding="utf-8"):
+            if ln.strip():
+                c, d, x = ln.rstrip("\n").split("|"); obd[c] = [d, x]
+    pack = {"code": code, "ui": {"exact": exact, "rx": rx}, "cats": cats, "syms": syms, "causes": causes, "levels": levels, "lessons": lessons, "obd": obd, "syn": syn, "sections": sections}
+    with open(f"{DIST}/lang.{code}.js", "w", encoding="utf-8") as f:
+        f.write("window.APPLANG=" + json.dumps(pack, ensure_ascii=False, separators=(",", ":")) + ";")
+    full = sum(1 for v in lessons.values() if "html" in v)
+    print(f"lang {code}: ui={len(exact)}+{len(rx)} rx, syms={len(syms)}, causes={len(causes)}, titles={len(lessons)}, full lessons={full}, syn={len(syn)}, size={os.path.getsize(DIST + '/lang.' + code + '.js')}")
+
 def main():
     levels = [parse_lessons(f"{SRC}/content/{n}.txt") for n in ["L0", "L1", "L2", "L3", "L4", "L5"]]
     driver = parse_lessons(f"{SRC}/content/D.txt")
@@ -151,9 +236,10 @@ def main():
     open(DIST + "/index.html", "w", encoding="utf-8").write(app)
     for extra in ["sw.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"]:
         if os.path.exists(SRC + "/" + extra): shutil.copy(SRC + "/" + extra, DIST + "/" + extra)
+    for code in LANGS: build_lang(code, data, allless)
     sw = DIST + "/sw.js"
     if os.path.exists(sw):
-        files = ["./", "index.html", "data.js", "diagrams.js", "diagrams2.js", "diagrams3.js", "search.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"] + ["img/" + v["file"] for v in photos.values()]
+        files = ["./", "index.html", "data.js", "diagrams.js", "diagrams2.js", "diagrams3.js", "search.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"] + [f"lang.{c}.js" for c in LANGS] + ["img/" + v["file"] for v in photos.values()]
         s = open(sw).read().replace("__FILES__", json.dumps(files)).replace("__VER__", VERSION)
         open(sw, "w").write(s)
     print(f"levels={len(levels)} brands={len(brands)} lessons={lessons_n} questions={q_n} symptoms={len(diag['syms'])} causes={len(diag['causes'])} obd={len(obd)} photos={len(photos)}")

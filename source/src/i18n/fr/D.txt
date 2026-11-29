@@ -1,0 +1,716 @@
+%LEVEL D | Cours conducteur – Se débrouiller seul | Pour tout conducteur : comprendre les signaux d'alerte, faire les contrôles de base et les dépannages au bord de la route, conduire en ménageant son véhicule et juger si la recommandation d'un mécanicien est sensée.
+
+# D-01 | Conducteur | Voyants du tableau de bord : leur signification et leur urgence
+Le tableau de bord, c'est la voiture qui vous parle. Les couleurs suivent une règle simple, comme les feux de circulation :
+- **Rouge = s'arrêter en sécurité dès que possible** (danger ou dégât grave).
+- **Orange/ambre/jaune = un défaut ; à faire contrôler bientôt** ; conduire en douceur.
+- **Vert/bleu = information** (un système est en marche, p. ex. phares, régulateur de vitesse).
+Quand vous mettez le contact, la plupart des voyants s'allument brièvement pour un **test des ampoules**, puis s'éteignent après le démarrage. Un voyant qui reste allumé ou qui s'allume en roulant est un message.
+
+## Les voyants rouges
+| Voyant (symbole) | Signification | Que faire |
+|---|---|---|
+| Burette d'huile (qui goutte) | Pression d'huile basse | **Couper le moteur immédiatement.** Vérifier le niveau d'huile. Ne pas rouler si le voyant reste allumé avec un niveau correct – appeler un mécanicien/une dépanneuse. |
+| Thermomètre dans l'eau / aiguille de température haute | Surchauffe du moteur | S'arrêter en sécurité, couper le moteur, attendre 30 min ou plus, ne jamais ouvrir le bouchon du radiateur à chaud. Voir D-05. |
+| Batterie | Pas de charge | Couper les consommateurs non indispensables (clim, radio), aller directement chez un mécanicien ; la voiture s'arrêtera quand la batterie sera vide (souvent 20–60 min). La courroie est peut-être cassée – si la température monte aussi, s'arrêter (la même courroie peut entraîner la pompe à eau). |
+| (!) dans un cercle / BRAKE | Liquide de frein bas, frein à main serré ou défaut du freinage | Vérifier que le frein à main est desserré. S'il reste allumé : contrôler le niveau du liquide de frein ; s'il est bas ou si la pédale est molle – ne pas rouler. |
+| Personne avec un cercle (airbag) / SRS | Défaut du système d'airbag | Les airbags risquent de ne pas fonctionner en cas d'accident. À faire contrôler bientôt. |
+| Ceinture de sécurité | Ceinture non bouclée | La boucler. |
+
+## Les voyants orange
+| Voyant | Signification | Que faire |
+|---|---|---|
+| Silhouette de moteur (check engine, MIL) – fixe | Défaut de gestion moteur/dépollution | Conduire en douceur, faire lire le code bientôt. |
+| Silhouette de moteur – **clignotante** | Ratés d'allumage graves | Réduire vitesse et charge ; chercher de l'aide rapidement – le catalyseur peut être détruit. |
+| Symbole de spirale (diesel) | Préchauffage des bougies | Attendre qu'il s'éteigne avant de démarrer (moteur froid). S'il clignote en roulant : défaut moteur sur certains modèles. |
+| ABS | ABS hors service ; les freins normaux fonctionnent encore | Freiner doucement sur gravier et route mouillée ; réparer bientôt. |
+| Voiture qui dérape (VSC/ESP/TRC) | Fixe : défaut du système ; clignotant : le système agit sur route glissante | Conduire prudemment. |
+| Pneu avec ! (TPMS) | Pression de pneu basse | Contrôler tous les pneus. |
+| Goutte avec symbole carburant / eau dans le carburant | Eau dans le filtre à gasoil | Vidanger bientôt le décanteur (D-07). |
+| Volant avec ! (EPS) | Défaut de direction assistée | La direction peut devenir dure ; rouler prudemment jusqu'à un mécanicien. |
+| Symbole FAP | Filtre à particules qui se remplit | Rouler à vitesse constante au-dessus d'environ 60 km/h pendant 15–20 min ou utiliser le bouton FAP s'il existe (voir le manuel). |
+| Symbole AdBlue/DEF | AdBlue bas ou défaut | Refaire le plein d'AdBlue ; le moteur perdra de la puissance si on l'ignore. |
+| Témoin 4×4 / blocage de différentiel clignotant | Passage incomplet | Avancer/reculer lentement ou suivre le manuel. |
+| Clé/voiture avec cadenas clignotant (véhicule verrouillé) | Témoin de sécurité normal | – |
+
+?? Un voyant rouge signifie :
++ S'arrêter en sécurité dès que possible – risque de danger ou de dégât grave
+- Simple information
+- La radio est allumée
+- Le réservoir est plein
+= Rouge = arrêt ; orange = contrôler bientôt ; vert/bleu = information.
+?? Le voyant de pression d'huile s'allume en roulant. Vous devez :
++ Couper le moteur immédiatement et vérifier l'huile
+- Rouler plus vite jusqu'à la ville suivante
+- Allumer la clim
+- L'ignorer si le moteur sonne normalement
+= Sans pression d'huile, le moteur peut être détruit en quelques minutes.
+?? Le voyant moteur clignote. Cela signifie :
++ Des ratés graves – réduire la charge et faire contrôler bientôt
+- Le moteur est parfait
+- Il est temps de laver la voiture
+- Le réservoir est plein
+= Le carburant imbrûlé surchauffe le catalyseur.
+?? Le voyant de batterie s'allume en roulant. Meilleure réaction :
++ Couper les consommateurs inutiles et aller directement chercher de l'aide ; s'arrêter si la température monte aussi
+- Débrancher la batterie en roulant
+- Accélérer pour la recharger
+- Rien
+= L'alternateur ne charge pas ; la même courroie peut entraîner la pompe à eau.
+?? Le voyant en forme de spirale sur un diesel froid avant le démarrage signifie :
++ Les bougies préchauffent – attendre qu'il s'éteigne, puis démarrer
+- Le moteur est cassé
+- Huile basse
+- Porte ouverte
+= Démarrer avant qu'il s'éteigne rend les démarrages à froid plus difficiles.
+?? Seul le voyant ABS est allumé. Vos freins :
++ Fonctionnent encore normalement, mais sans antiblocage – réparer bientôt
+- Ne fonctionnent plus du tout
+- Sont plus puissants
+- Ne marchent qu'en marche arrière
+= Si le voyant rouge de frein est aussi allumé, ne pas rouler.
+?? Un voyant de voiture qui dérape clignotant en roulant sur route mouillée signifie :
++ Le système de stabilité/antipatinage agit – conduire prudemment
+- Le système est en panne
+- Il faut s'arrêter immédiatement
+- La voiture n'a plus de carburant
+= Voyant fixe = défaut ; clignotant = intervention active.
+?? La plupart des voyants s'allument brièvement à la mise du contact parce que :
++ C'est un test des ampoules, ils doivent s'éteindre après le démarrage
+- La voiture est en panne
+- La batterie est vide
+- Cela économise du carburant
+= Si un voyant ne s'allume pas du tout pendant le test, quelqu'un a peut-être retiré son ampoule pour cacher un défaut (à vérifier lors d'un achat d'occasion).
+
+# D-02 | Conducteur | Contrôles quotidiens et hebdomadaires à la portée de tous (10 minutes)
+Retenez le mot **F.L.O.W.E.R.S.** (initiales anglaises) pour les contrôles hebdomadaires :
+- **F – Fuel (carburant)** : assez pour le trajet ; voyant d'eau dans le gasoil éteint.
+- **L – Lights (éclairage)** : phares, feux stop (utiliser le reflet sur un mur ou un aide), clignotants, feux de détresse.
+- **O – Oil (huile)** : moteur arrêté sur sol plat depuis 5 min, sortir la jauge, l'essuyer, la remettre, la ressortir : niveau entre les repères MIN et MAX. Compléter avec la même huile, peu à la fois.
+- **W – Water (liquide de refroidissement) et lave-glace** : moteur froid uniquement. Niveau de liquide entre MIN et MAX sur le vase d'expansion en plastique. Lave-glace plein.
+- **E – Électricité** : klaxon, essuie-glaces, aucun voyant allumé après le démarrage.
+- **R – Rubber (caoutchouc)** : pneus – pression (à froid) selon l'étiquette de portière, profondeur des sculptures, coupures ou hernies, clous ; balais d'essuie-glace ; courroies visibles.
+- **S – Sécurité/soi-même** : ceintures, rétroviseurs, freins normaux au toucher, trousse de secours, triangle, extincteur, roue de secours et cric, papiers.
+
+## Liquide de frein
+Trouvez le petit réservoir côté conducteur, au fond du compartiment moteur, marqué du symbole de frein. Le niveau baisse lentement avec l'usure des plaquettes ; une baisse soudaine signifie une fuite – **ne pas rouler**. Ne jamais compléter avec de l'huile ou de l'eau – uniquement le type de liquide de frein inscrit sur le bouchon (DOT 3/DOT 4).
+
+## Sous la voiture
+Regardez le sol là où vous vous garez chaque matin. Quelques gouttes d'eau venant de l'évacuation de la climatisation (à l'avant, claires, sans odeur) sont normales. Les autres liquides ne le sont pas (voir D-05 pour le guide des couleurs).
+
+## Avant un long trajet (en plus)
+Pression de la roue de secours, écrous de roue serrés, cric et clé de roue en état, courroies et durites visuellement correctes, ailettes du radiateur non bouchées par la poussière/les insectes, eau du filtre à gasoil vidangée (diesel), argent pour péages et carburant, chargeur de téléphone, eau.
+
+?? Quand faut-il contrôler le niveau d'huile moteur ?
++ Moteur arrêté depuis quelques minutes, voiture sur sol plat
+- Moteur tournant
+- Seulement quand le voyant s'allume
+- Voiture en pente
+= L'huile doit redescendre dans le carter pour une mesure exacte.
+?? Le niveau de liquide de refroidissement se contrôle :
++ Moteur froid, sur le vase d'expansion entre MIN et MAX
+- Moteur chaud en ouvrant le bouchon du radiateur
+- Jamais
+- Seulement à la station-service moteur tournant
+= Le liquide chaud sous pression peut vous brûler.
+?? Une baisse soudaine du niveau de liquide de frein signifie :
++ Une fuite possible – ne pas rouler avant contrôle
+- Usure normale
+- La voiture a besoin de carburant
+- La clim fonctionne
+= Les plaquettes s'usent lentement ; une baisse soudaine est une fuite.
+?? Où trouve-t-on la bonne pression des pneus ?
++ Sur l'étiquette du montant de portière ou dans le manuel
+- La valeur maximale inscrite sur le pneu
+- En demandant à un passant
+- Cela n'a pas d'importance
+= Mesurer pneus froids.
+?? De l'eau claire et sans odeur qui goutte sous l'avant de la voiture après usage de la clim, c'est :
++ La condensation normale de la climatisation
+- Une dangereuse fuite de frein
+- De l'huile moteur
+- Du carburant
+= Elle vient de l'évacuation de l'évaporateur.
+?? Quel liquide peut servir à compléter le liquide de frein ?
++ Uniquement le type de liquide de frein inscrit sur le bouchon (p. ex. DOT 4)
+- De l'huile moteur
+- De l'eau
+- N'importe quel liquide rouge
+= Un mauvais liquide détruit les joints de frein.
+?? Que signifie le S de F.L.O.W.E.R.S. ?
++ Équipement de sécurité et contrôle de soi (ceintures, rétroviseurs, triangle, roue de secours)
+- Vitesse
+- Son
+- Soleil
+= Être prêt pour une urgence.
+?? Avant un long trajet, il faut aussi vérifier :
++ La pression de la roue de secours et que le cric et la clé de roue fonctionnent
+- Seulement la radio
+- Seulement la peinture
+- Rien de plus
+= Une roue de secours à plat ne sert à rien.
+
+# D-03 | Conducteur | Changer une roue et manipuler les pneus en sécurité
+## Changer une roue – étape par étape
+1. Sortir de la route sur un sol plat et ferme, loin de la circulation ; feux de détresse allumés ; triangle 30–50 m derrière (plus sur route rapide) ; passagers à l'abri, loin de la route.
+2. Frein à main serré, 1re/marche arrière engagée (boîte manuelle) ou P (automatique). Caler la roue diagonalement opposée avec une pierre ou une cale.
+3. Retirer l'enjoliveur ; **desserrer les écrous d'un demi-tour pendant que la roue touche encore le sol** (sens inverse des aiguilles d'une montre ; s'ils sont bloqués, appuyer prudemment du pied sur la clé – ne jamais sauter dessus).
+4. Placer le cric au **bon point de levage** (voir le manuel : en général une encoche renforcée sous le bas de caisse ; sur les pick-up sous le pont ou le châssis). Lever jusqu'à ce que le pneu décolle juste du sol.
+5. **Ne jamais mettre une partie du corps sous la voiture.** Posez la roue de secours sous le bas de caisse à côté de vous comme protection.
+6. Retirer les écrous et la roue ; monter la roue de secours ; visser les écrous à la main, côté conique vers la roue.
+7. Descendre la voiture, puis serrer fermement les écrous **en étoile (en croix)**. Revérifier après 50 km et faire appliquer le bon couple dans un atelier.
+8. Contrôler dès que possible la pression de la roue de secours. Réparer ou remplacer vite le pneu abîmé – vous n'avez plus de roue de secours.
+
+## Ce que tout conducteur doit savoir sur les pneus
+- Contrôler la pression chaque mois et avant les trajets, à froid. Le sous-gonflage est la première cause d'éclatement par la chaleur.
+- Remplacer les pneus quand les sculptures atteignent les témoins d'usure (1,6 mm), ou plus tôt pour la sécurité sous la pluie, ou s'ils ont plus d'environ 6 ans, sont craquelés ou présentent une hernie.
+- À l'achat : vérifier le code de date (DOT, 4 derniers chiffres = semaine/année). Les pneus « neufs » stockés depuis des années sont courants ; refuser si possible des pneus de plus de 2–3 ans à l'achat.
+- Dans le sable, on peut baisser la pression (p. ex. vers 1,2–1,5 bar) pour l'adhérence – rouler lentement et regonfler avant de revenir sur le goudron.
+
+## Éclatement en roulant
+Tenir fermement le volant, **ne pas freiner fort**, relâcher l'accélérateur, laisser la voiture ralentir, se diriger doucement vers le bord de la route, puis freiner doucement.
+
+?? Quand faut-il desserrer les écrous de roue ?
++ Légèrement, avant de lever, pendant que la roue touche le sol
+- Après avoir levé
+- Après avoir retiré la roue
+- Jamais
+= Le sol empêche la roue de tourner.
+?? Pendant un changement de roue, où votre corps ne doit-il jamais se trouver ?
++ Sous le véhicule soutenu uniquement par le cric
+- À côté de la voiture
+- Au coffre
+- Sur le siège passager
+= Un cric peut glisser.
+?? Les écrous de roue se serrent :
++ En étoile (en croix)
+- En cercle dans le sens des aiguilles d'une montre
+- Dans n'importe quel ordre
+- Un seul écrou suffit
+= Cela centre la roue de façon régulière.
+?? Lors d'un éclatement, il faut :
++ Tenir fermement le volant, relâcher l'accélérateur, ralentir doucement, puis freiner doucement
+- Freiner le plus fort possible immédiatement
+- Braquer brusquement vers le bord
+- Accélérer
+= Un freinage brutal peut faire perdre le contrôle.
+?? Un pneu avec une hernie sur le flanc doit être :
++ Remplacé – il peut éclater à tout moment
+- Utilisé jusqu'à ce qu'il éclate
+- Gonflé davantage
+- Peint
+= Les nappes internes sont cassées.
+?? Où placer le triangle de signalisation ?
++ 30–50 m (ou plus sur route rapide) derrière le véhicule
+- Sur le toit
+- Dans la voiture
+- 1 m derrière
+= Cela donne aux autres conducteurs le temps de réagir.
+?? Comment vérifier la date de fabrication d'un pneu ?
++ Lire les 4 derniers chiffres du code DOT : semaine et année
+- Par la couleur
+- Par l'odeur
+- Ce n'est pas possible
+= P. ex. 3122 = semaine 31 de 2022.
+?? Après avoir monté la roue de secours, il faut :
++ Revérifier les écrous après environ 50 km et faire réparer vite le pneu crevé
+- Ne plus jamais y penser
+- Rouler à vitesse maximale
+- Retirer définitivement le cric de la voiture
+= Les roues peuvent se tasser et vous n'avez plus de roue de secours.
+
+# D-04 | Conducteur | Batterie, démarrage avec câbles, fusibles et ampoules
+## Signes d'une batterie faible
+Démarrage lent le matin, cliquetis, éclairage faible au démarrage, voyants qui vacillent, batterie de plus de 2–3 ans en climat chaud, poudre blanche/verte sur les bornes.
+## Nettoyer les bornes
+Moteur arrêté. Retirer d'abord la cosse **négative (–, noire)**, puis la positive (+, rouge). Nettoyer avec une brosse et un peu de bicarbonate dans de l'eau, sécher, remonter **d'abord le positif, puis le négatif**, serrer, appliquer un peu de vaseline.
+## Démarrer avec des câbles (voiture 12 V sur voiture 12 V uniquement)
+1. Les deux moteurs arrêtés. Câble rouge : **+** de la batterie vide → **+** de la bonne batterie.
+2. Câble noir : **–** de la bonne batterie → une partie métallique nue, non peinte, du moteur de la voiture en panne, loin de la batterie.
+3. Démarrer la bonne voiture, attendre 2–3 minutes, puis démarrer la voiture en panne.
+4. Retirer les câbles dans l'ordre inverse. Rouler au moins 30 minutes ou recharger la batterie. Si cela se reproduit : faire tester la batterie ou la charge.
+**Ne jamais démarrer une voiture 12 V avec un camion 24 V.**
+## Démarrer en poussant (boîte manuelle uniquement)
+Contact mis, 2e vitesse, embrayage enfoncé, pousser jusqu'à l'allure du pas, relâcher vite l'embrayage, le réenfoncer une fois le moteur démarré. Pas pour les automatiques ; déconseillé de façon répétée sur les voitures à catalyseur.
+## Fusibles
+Si un seul équipement électrique cesse de fonctionner (radio, allume-cigare, essuie-glaces) : chercher la boîte à fusibles (sous le tableau de bord et dans le compartiment moteur ; plan sur le couvercle ou dans le manuel). Retirer le fusible avec la pince en plastique. Un fusible grillé a un fil cassé à l'intérieur. Le remplacer par **exactement le même ampérage** (même couleur). S'il grille à nouveau immédiatement : court-circuit – voir un mécanicien. Garder un jeu de fusibles de rechange dans la voiture.
+## Ampoules
+Les ampoules de phare (H4, H7 – voir le manuel) se changent souvent à la main par l'arrière du phare. **Ne pas toucher le verre d'une ampoule halogène avec les doigts** (le gras de la peau crée des points chauds et une panne précoce). Clignotants qui clignotent vite = une ampoule de ce côté est grillée.
+
+?? En débranchant une batterie, quelle borne retirer en premier ?
++ La négative (–)
+- La positive (+)
+- N'importe laquelle
+- Les deux en même temps avec une seule clé
+= Retirer d'abord le négatif évite un court-circuit si la clé touche la carrosserie.
+?? Lors d'un démarrage avec câbles, la dernière pince noire se branche sur :
++ Du métal nu sur le moteur de la voiture en panne, loin de la batterie
+- Le positif de la batterie vide
+- Le réservoir de carburant
+- Le pneu
+= Cela évite les étincelles près des gaz de la batterie.
+?? Un fusible grille à nouveau juste après son remplacement. Vous devez :
++ Faire trouver le court-circuit par un mécanicien – ne pas monter un fusible plus fort
+- Monter un fusible plus fort
+- Utiliser un bout de fil
+- L'ignorer
+= Un fusible plus fort peut provoquer un incendie.
+?? Pourquoi ne pas toucher le verre d'une ampoule halogène ?
++ Le gras de la peau crée des points chauds qui raccourcissent sa durée de vie
+- Il est froid
+- Il donne une décharge électrique
+- Il change de couleur
+= La tenir par le culot métallique ou avec un chiffon propre.
+?? Peut-on démarrer une voiture automatique en la poussant ?
++ Non
+- Oui, toujours
+- Seulement sous la pluie
+- Seulement en montée
+= Les automatiques n'ont pas de liaison mécanique directe sans pression d'huile du moteur.
+?? Est-il sûr de démarrer une voiture 12 V avec un camion 24 V ?
++ Non – cela peut détruire l'électronique de la voiture
+- Oui
+- Seulement la nuit
+- Seulement si c'est rapide
+= Toujours la même tension.
+?? Des clignotants qui clignotent vite signifient :
++ Une ampoule de ce côté est grillée ou fait mauvais contact
+- Batterie pleinement chargée
+- Feux de détresse allumés
+- Fonctionnement normal
+= Remplacer l'ampoule.
+?? De la poudre blanche/verte sur les bornes de batterie indique :
++ De la corrosion à nettoyer pour un bon contact
+- Une batterie neuve
+- Un éclat normal
+- Une fuite de carburant
+= La corrosion augmente la résistance et cause des problèmes de démarrage.
+
+# D-05 | Conducteur | Surchauffe et identification des fuites
+## Si l'aiguille de température monte ou si le voyant rouge de température s'allume
+1. Couper la clim. Mettre le **chauffage au maximum chaud et la ventilation au maximum** – cela évacue une partie de la chaleur du moteur.
+2. Dès que c'est possible en sécurité, s'arrêter et couper le moteur. (Exception : certains mécaniciens conseillent de laisser tourner brièvement au ralenti si le ventilateur tourne et qu'il n'y a pas de fuite – mais en cas de vapeur ou d'ébullition, couper.)
+3. **Ne pas ouvrir le bouchon du radiateur ou du vase d'expansion à chaud.** Attendre au moins 30 minutes que la durite supérieure soit froide et souple.
+4. Chercher : courroie cassée, durite qui fuit, origine de la vapeur, ventilateur qui ne tourne pas, avant du radiateur sale.
+5. À froid : compléter lentement le liquide (ou de l'eau propre en urgence – à remplacer plus tard par le bon liquide), démarrer bouchon ouvert seulement si le moteur est froid, et surveiller.
+6. Si le moteur a fortement surchauffé (aiguille dans le rouge pendant des minutes, perte de puissance, cognements), ne pas continuer – le faire remorquer. Continuer peut déformer la culasse ou gripper le moteur.
+
+## Guide des couleurs de fuite
+| Couleur / toucher | Probablement | Urgence |
+|---|---|---|
+| Clair comme de l'eau, sans odeur, près de l'avant côté passager | Condensation de la clim | Normal |
+| Vert, rose, orange, bleu ; odeur sucrée ; aqueux | Liquide de refroidissement | Réparer bientôt ; contrôler le niveau avant de rouler |
+| Ambre à noir, glissant | Huile moteur | Contrôler le niveau ; réparer bientôt |
+| Rouge ou brun, glissant, vers le milieu de la voiture | Huile de boîte automatique ou de direction assistée | Contrôler et réparer bientôt |
+| Clair à jaune-brun, glissant, près d'une roue ou sous le réservoir de frein | **Liquide de frein** | **Ne pas rouler** |
+| Épais, foncé, odeur forte, sous la boîte/les ponts | Huile de boîte/pont | Réparer bientôt |
+| Forte odeur de carburant, s'évapore | Essence ou gasoil | **Ne pas démarrer ; risque d'incendie** |
+| Bleu clair, aqueux | Lave-glace | Faible priorité |
+Placez une feuille de papier blanc ou un carton sous la voiture pendant la nuit pour voir la couleur et l'emplacement.
+
+?? Que ne faut-il jamais faire quand le moteur a surchauffé ?
++ Ouvrir le bouchon du radiateur à chaud
+- Allumer le chauffage
+- Arrêter la voiture
+- Couper la clim
+= Le liquide bouillant peut jaillir et vous brûler.
+?? Mettre le chauffage au maximum pendant une surchauffe aide parce que :
++ Le radiateur de chauffage évacue une partie de la chaleur du liquide moteur
+- Cela refroidit l'habitacle
+- Cela ajoute du liquide
+- Cela recharge la batterie
+= Inconfortable mais utile en urgence.
+?? Une fuite rose, aqueuse, à l'odeur sucrée est très probablement :
++ Du liquide de refroidissement
+- Du liquide de frein
+- De l'huile moteur
+- De l'essence
+= Le liquide de refroidissement Toyota est rose/rouge.
+?? Un liquide clair à jaunâtre et glissant près d'une roue est probablement :
++ Du liquide de frein – ne pas rouler
+- De l'eau de clim
+- Du lave-glace
+- Du carburant
+= Une fuite de frein est dangereuse.
+?? Une forte odeur de carburant sous la voiture signifie :
++ Ne pas démarrer le moteur ; risque d'incendie – chercher de l'aide
+- C'est normal
+- Rouler plus vite
+- Ajouter de l'huile
+= Les vapeurs de carburant peuvent s'enflammer.
+?? De l'eau claire qui goutte près de l'avant côté passager après usage de la clim, c'est :
++ De la condensation normale
+- Une fuite de liquide de refroidissement
+- Du liquide de frein
+- De l'huile de boîte
+= De l'eau de l'évacuation de l'évaporateur.
+?? Si le moteur a cogné et perdu de la puissance pendant une surchauffe, il faut :
++ Ne pas continuer ; le faire remorquer pour inspection
+- Continuer prudemment
+- Ajouter de l'huile et continuer
+- Verser de l'eau froide sur le bloc moteur
+= Des dégâts graves ont pu se produire ; continuer les aggrave.
+?? Un moyen simple d'identifier la couleur et l'emplacement d'une fuite :
++ Placer du papier blanc ou un carton sous la voiture pendant la nuit
+- Y goûter
+- Craquer une allumette
+- Demander à un inconnu
+= La couleur et la position identifient le liquide.
+
+# D-06 | Conducteur | Bruits, odeurs et vibrations : ce qu'ils signifient
+Décrivez les bruits précisément à votre mécanicien : **quand** (à froid, au freinage, en tournant, en accélérant, à une certaine vitesse), **où** (avant gauche, sous vous, moteur), **quel genre** (sifflement aigu, grincement, clic, claquement, bourdonnement, cognement, chuintement, cliquetis).
+| Symptôme | Cause probable | Urgence |
+|---|---|---|
+| Sifflement aigu au freinage | Témoin d'usure des plaquettes | Bientôt (cette semaine) |
+| Grincement au freinage | Plaquettes usées jusqu'au métal | **Urgent – freins endommagés** |
+| Sifflement au démarrage ou en braquant à fond | Courroie qui patine | Bientôt |
+| Clics en tournant serré (traction avant) | Cardan (soufflet déchiré) | Bientôt |
+| Claquement sur les bosses | Biellettes, silentblocs, fixations d'amortisseur | Contrôler bientôt |
+| Bourdonnement qui augmente avec la vitesse, change en braquant à gauche/droite | Roulement de roue | Bientôt |
+| Cognement du moteur qui monte avec le régime | Coussinets moteur ou manque d'huile | **S'arrêter – vérifier l'huile** |
+| Cliquetis métallique à l'accélération (essence) | Cliquetis : mauvais carburant, surchauffe | Prendre un meilleur carburant ; contrôler |
+| Chuintement sous le capot | Fuite de dépression ou de liquide, clim après arrêt (normal brièvement) | Contrôler |
+| Sifflement qui augmente à l'accélération (turbo diesel) | Fuite de suralimentation (durite fendue) ou turbo | Contrôler bientôt |
+| Cliquetis sous la voiture | Écran thermique d'échappement desserré | Faible |
+| Odeur de caoutchouc brûlé | Courroie qui patine, pneu qui frotte, embrayage qui patine | Contrôler |
+| Odeur d'huile brûlée | Fuite d'huile sur l'échappement | Réparer bientôt (risque d'incendie) |
+| Odeur sucrée dans la voiture, vitres embuées | Fuite de liquide au radiateur de chauffage | Réparer bientôt |
+| Odeur d'œuf pourri | Catalyseur qui surchauffe, mélange riche | Contrôler |
+| Odeur d'essence/de gasoil | Fuite de carburant | **S'arrêter ; risque d'incendie** |
+| Vibration à 80–110 km/h | Équilibrage, jante voilée, pneu | Bientôt |
+| Vibration au freinage | Disques de frein irréguliers | Bientôt |
+| Vibration à l'accélération (4×4/propulsion) | Croisillon d'arbre de transmission | Bientôt |
+| La voiture tire d'un côté | Pression des pneus, géométrie, frein qui colle | Vérifier les pressions ; puis mécanicien |
+
+?? Un grincement au freinage signifie :
++ Les plaquettes sont usées jusqu'au métal – réparation urgente
+- C'est normal
+- Huile basse
+- La radio
+= Les disques s'abîment et le freinage est plus faible.
+?? Un cognement sourd du moteur qui augmente avec la vitesse signifie :
++ S'arrêter et vérifier l'huile – coussinets peut-être endommagés
+- C'est normal
+- Pression des pneus basse
+- Pare-brise sale
+= Continuer peut détruire le moteur.
+?? Un bourdonnement qui augmente avec la vitesse et change quand on braque à gauche ou à droite :
++ Roulement de roue
+- Huile moteur
+- Batterie
+- Radio
+= Le changement de charge sur le roulement modifie le bruit.
+?? Une odeur sucrée dans l'habitacle et des vitres embuées indiquent :
++ Une fuite de liquide de refroidissement au radiateur de chauffage
+- C'est normal
+- Une fuite d'essence
+- L'odeur de voiture neuve
+= Les vapeurs de liquide sont malsaines ; réparer bientôt.
+?? La voiture tire d'un côté. Première chose qu'un conducteur peut vérifier :
++ La pression des pneus
+- L'huile moteur
+- La batterie
+- Le carburant
+= Une pression inégale est la cause la plus simple à corriger.
+?? Des clics en tournant serré sur une traction avant viennent :
++ D'un cardan usé
+- Du klaxon
+- Du radiateur
+- De la batterie
+= Un soufflet déchiré laisse entrer la saleté.
+?? Une odeur d'huile brûlée après avoir roulé vient souvent :
++ D'une fuite d'huile qui goutte sur l'échappement chaud
+- De pneus neufs
+- De la climatisation
+- Du lave-glace
+= La réparer pour éviter un incendie.
+?? Un sifflement qui monte à l'accélération sur un turbo diesel fait penser à :
++ Une fuite d'air de suralimentation ou un problème de turbo
+- Les freins
+- Les essuie-glaces
+- C'est normal
+= Contrôler les durites d'admission/d'échangeur.
+
+# D-07 | Conducteur | Carburant, eau dans le gasoil et erreur de carburant
+## Acheter du carburant
+Achetez dans des stations fiables, surtout pour les diesels common rail modernes. Évitez si possible le carburant vendu en bouteilles et en bidons au bord de la route : eau, saleté et mélanges sont fréquents. Si vous n'avez pas le choix, filtrez avec un entonnoir propre à tamis fin ou un tissu filtrant.
+## Eau dans le gasoil
+Si le **voyant d'eau dans le carburant** (symbole de goutte) apparaît : trouvez le filtre à gasoil (manuel : souvent sur le longeron du châssis ou dans le compartiment moteur), placez un récipient dessous, ouvrez la vis de purge en bas, actionnez la pompe d'amorçage si nécessaire jusqu'à ce que du gasoil propre sorte, refermez. Réamorcez si le moteur hésite. Faites-le de toute façon à chaque révision.
+## Panne sèche de gasoil
+Les anciens diesels et beaucoup de modernes doivent être **réamorcés** après une panne sèche : mettre au moins 5–10 L, actionner la pompe à main (sur la tête de filtre) 20–50 fois jusqu'à ce qu'elle soit ferme, puis lancer le moteur par courtes séquences (10 secondes, puis pause).
+## Erreur de carburant
+Essence dans un diesel (ou gasoil dans une voiture essence) : **ne pas démarrer, ne même pas mettre le contact** (la pompe à carburant peut se mettre en marche). Pousser la voiture sur le côté, appeler un mécanicien pour vidanger le réservoir. Si vous avez déjà roulé et que le moteur hoquette : arrêtez-vous immédiatement.
+## Économiser du carburant
+Bonne pression des pneus, filtre à air propre, accélérations douces, vitesse régulière (la consommation augmente fortement au-dessus d'environ 100 km/h), pas de charge inutile sur le toit, clim avec modération. Un long ralenti consomme du carburant et encrasse les diesels.
+
+?? Le voyant d'eau dans le carburant en forme de goutte signifie qu'il faut :
++ Vidanger bientôt le décanteur sous le filtre à gasoil
+- Ajouter de l'eau
+- L'ignorer
+- Changer les pneus
+= L'eau détruit les pièces d'injection diesel.
+?? Après une panne sèche de gasoil, il faut en général :
++ Refaire le plein et actionner la pompe à main jusqu'à ce qu'elle soit ferme avant de lancer le moteur
+- Lancer le moteur 5 minutes sans arrêt
+- Ajouter de l'essence
+- Retirer la batterie
+= Il faut évacuer l'air.
+?? Si vous avez mis de l'essence dans un diesel, il faut :
++ Ne pas démarrer ni mettre le contact ; faire vidanger le réservoir
+- Rouler normalement
+- Ajouter de l'huile
+- Démarrer et monter haut en régime
+= Mettre le contact peut amorcer la pompe avec le mauvais carburant.
+?? La consommation augmente fortement au-dessus d'environ :
++ 100 km/h
+- 20 km/h
+- 40 km/h
+- Elle ne change jamais
+= La résistance de l'air augmente avec le carré de la vitesse.
+?? Pourquoi éviter si possible le carburant en bouteille vendu au bord de la route ?
++ Il contient souvent de l'eau, de la saleté ou des mélanges qui abîment les moteurs
+- Il est trop propre
+- Il est trop froid
+- Il est interdit partout
+= Si on ne peut pas faire autrement, le filtrer.
+?? Un diesel qui ne démarre pas doit être lancé :
++ Par courtes séquences (environ 10 s) avec des pauses
+- En continu pendant des minutes
+- Uniquement accélérateur à fond
+- Jamais
+= Cela protège le démarreur et la batterie.
+?? Quelle habitude simple économise du carburant ?
++ Garder les pneus à la bonne pression
+- Rouler coffre ouvert
+- Laisser tourner longtemps au ralenti
+- Utiliser des petits rapports à grande vitesse
+= Des pneus sous-gonflés augmentent la résistance au roulement.
+?? Vidanger le décanteur à chaque révision est :
++ Une bonne pratique, surtout avec une qualité de carburant incertaine
+- Dangereux
+- Inutile
+- Seulement pour les voitures à essence
+= Prévenir coûte moins cher que des injecteurs.
+
+# D-08 | Conducteur | Conduire en protégeant son véhicule sur les routes camerounaises
+## Mise en température et refroidissement
+Conduire en douceur les premières minutes (pas de haut régime à froid) ; inutile de laisser tourner longtemps au ralenti. Après de longs trajets intenses avec un turbo diesel, laisser tourner 30–60 s au ralenti avant de couper.
+## Mauvaises routes et nids-de-poule
+Ralentir avant les nids-de-poule et les dos-d'âne – freiner **avant**, relâcher les freins en passant dessus (cela laisse travailler la suspension). Éviter de taper les trous à vitesse : jantes voilées, amortisseurs, rotules de direction et rotules de suspension cassés sont les dégâts typiques. Attention à la poussière de latérite : changer souvent les filtres à air en saison sèche.
+## Surcharge
+Surcharger les pick-up, les bus Hiace et les camions casse les ressorts à lames, les châssis, les ponts, les pneus et les freins, et c'est dangereux (distance de freinage plus longue, tonneaux). Respectez la charge utile indiquée dans le manuel ou sur la plaque de portière.
+## Longues descentes (p. ex. sur les routes de montagne des régions de l'Ouest et du Nord-Ouest)
+Utiliser un rapport inférieur pour que le moteur freine ; freiner fermement par courtes périodes plutôt que de garder le pied sur le frein en continu ; sur les camions, utiliser le frein moteur/ralentisseur. Odeur de freins chauds ou pédale molle = évanouissement des freins → s'arrêter et laisser refroidir.
+## Eau et inondations
+Avant de traverser de l'eau : la traverser à pied ou observer les autres pour connaître la profondeur ; la profondeur de passage à gué maximale est dans le manuel (p. ex. ~700 mm pour un Hilux, plus avec un snorkel). Rouler lentement et régulièrement en petite vitesse pour créer une petite vague d'étrave ; **ne jamais s'arrêter ni changer de vitesse au milieu**. De l'eau dans l'admission d'air détruit le moteur instantanément (coup d'eau). Après la traversée : sécher les freins en appuyant légèrement tout en roulant lentement ; faire contrôler la présence d'eau dans les huiles de boîte et de pont.
+## Utilisation du 4×4
+4×4 non permanent (Hilux, LC70) : utiliser le 4H uniquement sur sol meuble/glissant, pas sur goudron sec. Utiliser le 4L pour un terrain raide, lent et difficile. Utiliser les blocages de différentiel uniquement quand on est bloqué, à l'allure du pas, en ligne droite.
+## Stationnement
+L'ombre protège la batterie, le tableau de bord et la peinture. Les rongeurs rongent le câblage des voitures garées longtemps – contrôler le compartiment moteur.
+
+?? Comment passer un dos-d'âne ?
++ Freiner avant, relâcher les freins en le passant lentement
+- Freiner fort dessus
+- Accélérer dessus
+- Couper le moteur
+= Relâcher permet à la suspension d'absorber la bosse.
+?? Dans une longue descente raide, il faut :
++ Utiliser un rapport inférieur pour le frein moteur et freiner fermement par courtes périodes
+- Garder le pied sur le frein en continu
+- Descendre au point mort
+- Couper le moteur
+= Cela évite l'évanouissement des freins.
+?? En traversant de l'eau, il ne faut pas :
++ S'arrêter ou changer de vitesse au milieu
+- Rouler lentement
+- Utiliser une petite vitesse
+- Connaître la profondeur
+= L'eau peut entrer dans l'échappement/l'admission.
+?? Après une traversée de gué, il faut :
++ Sécher les freins en appuyant légèrement tout en roulant lentement, et faire contrôler les huiles
+- Rouler vite immédiatement
+- Ne rien faire
+- Ajouter de l'eau dans le moteur
+= Des freins mouillés sont faibles ; l'eau peut entrer dans les huiles.
+?? Surcharger un pick-up provoque :
++ Ressorts, châssis et pneus cassés, freins qui surchauffent et du danger
+- Une meilleure consommation
+- Une accélération plus rapide
+- Aucun effet
+= Respecter la charge utile.
+?? Le 4H d'un 4×4 non permanent s'utilise :
++ Sur sol meuble ou glissant, pas sur goudron sec
+- Toujours sur autoroute
+- Seulement pour se garer
+- Jamais
+= Le goudron sec provoque des contraintes dans la transmission.
+?? Laisser longtemps tourner au ralenti pour chauffer un moteur moderne est :
++ Inutile – conduire plutôt en douceur
+- Obligatoire pendant 30 minutes
+- Bon pour les diesels
+- Exigé par la loi
+= Le moteur chauffe plus vite sous charge légère.
+?? Pourquoi contrôler le compartiment moteur d'une voiture garée longtemps ?
++ Les rongeurs ont pu ronger le câblage ou faire des nids
+- Pour l'admirer
+- Pour l'ébullition du liquide
+- Inutile
+= Les dégâts de rongeurs causent des pannes et des incendies.
+
+# D-09 | Conducteur | Comprendre les réparations : juger la recommandation d'un mécanicien
+Pas besoin d'être mécanicien pour prendre de bonnes décisions. Il faut poser les bonnes questions.
+## Dix questions à poser
+1. **Qu'est-ce qui ne va pas exactement, et comment l'avez-vous trouvé ?** (Un bon technicien explique le test : « le disque mesure 23 mm, le minimum est 24 mm ».)
+2. **Pouvez-vous me montrer ?** (La pièce usée, la fuite, la mesure, une photo, le code défaut.)
+3. **Que se passe-t-il si j'attends ?** Est-ce critique pour la sécurité, cela causera-t-il plus de dégâts, ou est-ce facultatif ?
+4. **Que dit le plan d'entretien du constructeur ?** (La courroie de distribution est-elle due à ce kilométrage/cet âge ?)
+5. **Quelles options de pièces et quels prix** – d'origine, adaptable de qualité, d'occasion ? Quelle garantie ?
+6. **Combien d'heures de main-d'œuvre, et à quel taux ?**
+7. **Me rendrez-vous les anciennes pièces ?**
+8. **Est-ce la cause ou un symptôme ?** (« Pourquoi le turbo a-t-il lâché ? »)
+9. **Qu'avez-vous contrôlé d'autre ?** (Une inspection complète, pas une seule pièce.)
+10. **Pouvez-vous me le mettre par écrit** (devis avec le total avant les travaux) ?
+## Signaux d'alarme
+- « Il faut ouvrir votre moteur » sans aucune mesure (test de compression, test d'étanchéité).
+- Remplacer beaucoup de pièces « pour essayer » sans diagnostic.
+- Recommander de retirer ou désactiver des systèmes de sécurité ou de dépollution.
+- Refuser de montrer les anciennes pièces.
+- Pression pour décider tout de suite sur des points non liés à la sécurité.
+- Pièces étrangement bon marché (les plaquettes, filtres et roulements contrefaits sont dangereux).
+## Signes de confiance
+- Utilise une valise de diagnostic et explique les codes **et** les tests.
+- Donne des priorités : maintenant / bientôt / plus tard.
+- Garde un historique et donne une facture écrite avec les références des pièces.
+- Explique comment éviter que le problème revienne.
+## Intervalles typiques (repère général – vérifiez toujours votre propre manuel)
+| Élément | Intervalle typique (conditions sévères/poussiéreuses) |
+|---|---|
+| Huile moteur et filtre | 5 000 km (diesel/essence, conditions sévères) – jusqu'à 10 000 km en usage normal |
+| Filtre à air | inspecter à chaque révision ; remplacer à 10 000–20 000 km ou plus tôt dans la poussière |
+| Filtre à gasoil | 10 000–20 000 km (carburant médiocre : plus court) |
+| Liquide de frein | tous les 2 ans |
+| Liquide de refroidissement (longue durée) | 4–5 ans / 100 000–160 000 km (vérifier) |
+| Courroie de distribution | selon le manuel, souvent 90 000–150 000 km ou 5–6 ans |
+| Bougies (iridium) | 60 000–100 000 km |
+| Huile de boîte/de pont | 40 000–80 000 km (plus souvent après des passages à gué) |
+| Plaquettes de frein | selon l'usure (contrôler à chaque révision) |
+Si un mécanicien recommande quelque chose de très éloigné de ces valeurs, demandez pourquoi – il peut y avoir une bonne raison (p. ex. un point faible connu du modèle, une contamination constatée), ou non.
+## Utilisez cette application
+Utilisez l'onglet **Diagnostic** pour saisir les symptômes que vous remarquez. Il affiche les causes probables et les tests qui les confirment – comparez avec ce que vous dit votre mécanicien.
+
+?? Un mécanicien dit que vos disques de frein doivent être remplacés. La meilleure question est :
++ « Quelle est l'épaisseur mesurée et le minimum prescrit ? »
+- « Pouvez-vous le faire moins cher sans vérifier ? »
+- « De quelle couleur sont-ils ? »
+- Aucune ; accepter
+= Les décisions fondées sur des mesures sont fiables.
+?? Lequel est un signal d'alarme ?
++ Remplacer beaucoup de pièces « pour essayer » sans tester
+- Vous montrer les anciennes pièces
+- Donner un devis écrit
+- Expliquer les priorités
+= Changer des pièces au hasard gaspille de l'argent.
+?? Pourquoi demander « que se passe-t-il si j'attends ? »
++ Pour distinguer les travaux de sécurité urgents de ceux qu'on peut planifier plus tard
+- Pour retarder le paiement indéfiniment
+- Pour agacer le mécanicien
+- Ce n'est pas utile
+= Cela aide à gérer son budget de façon responsable.
+?? Une recommandation de supprimer définitivement le FAP ou les airbags est :
++ Un signal d'alarme – cela désactive des systèmes de sécurité/dépollution
+- De l'entretien normal
+- Obligatoire
+- Un signe de confiance
+= Cela peut être illégal et dangereux.
+?? On remplace un turbo. La question supplémentaire importante est :
++ « Pourquoi a-t-il lâché, et comment éviterez-vous que cela se reproduise ? »
+- « Est-il brillant ? »
+- « Puis-je garder la boîte ? »
+- Aucune
+= L'alimentation en huile, la qualité de l'huile et la filtration de l'air causent la plupart des pannes de turbo.
+?? L'intervalle typique de remplacement du liquide de frein est :
++ Tous les 2 ans
+- Jamais
+- Chaque semaine
+- Seulement tous les 200 000 km
+= Il absorbe l'eau avec le temps.
+?? Des plaquettes de frein étrangement bon marché peuvent être :
++ Contrefaites et dangereuses
+- De meilleure qualité
+- Toujours d'origine
+- Plus légères et plus sûres
+= Acheter chez des fournisseurs réputés.
+?? Un bon mécanicien donne :
++ Des priorités, des preuves et une facture écrite avec les références des pièces
+- Seulement un prix oral
+- Aucune explication
+- Un refus de montrer les pièces
+= La transparence crée la confiance.
+
+# D-10 | Conducteur | Sécurité en cas de panne ou d'accident, et contrôle d'une voiture d'occasion avant achat
+@practical Appliquer la liste de contrôle « voiture d'occasion » à un vrai véhicule avec l'accord du vendeur et noter ses constatations.
+## Panne
+Sortir de la route si possible ; feux de détresse ; triangle 30–50 m derrière ; tout le monde hors du véhicule, du côté sûr, loin de la circulation ; la nuit, utiliser une lampe et un gilet réfléchissant. Sur les grands axes, ne pas se tenir entre les véhicules. Appeler à l'aide ; connaître sa position (borne kilométrique, point de repère).
+## Accident
+Sécuriser les lieux (feux de détresse, triangle, couper le moteur – ne pas fumer). Appeler les secours. Ne pas déplacer les blessés sauf en cas d'incendie ou d'autre danger immédiat. Ne pas retirer le casque d'un motocycliste. Prendre des photos et les détails des véhicules, plaques, assurances, témoins.
+## Trousse de secours et extincteur
+Gardez les deux dans le véhicule et sachez les utiliser (PASS pour l'extincteur, initiales anglaises : Pull – tirer la goupille, Aim – viser la base, Squeeze – presser, Sweep – balayer).
+## Liste de contrôle d'une voiture d'occasion (importée « venant » ou locale)
+**Papiers** : la carte grise correspond au numéro VIN sur la voiture (vérifier pare-brise, montant de portière, châssis), papiers de douane, historique d'entretien.
+**Démarrage à froid (exiger un moteur froid)** : écouter les cliquetis (chaîne de distribution), les cognements ; observer la fumée (bleue = huile, blanche persistante = liquide de refroidissement, noire = problème de carburant/d'air) ; tous les voyants doivent s'allumer au contact et s'éteindre après le démarrage.
+**Compartiment moteur** : niveau et couleur de l'huile (laiteuse = mauvais), liquide de refroidissement propre (pas de film d'huile), pas de peinture fraîche ni de pâte à joint sur la culasse, courroies, fuites, date de la batterie. Sous le bouchon d'huile : une épaisse mayonnaise blanche ou beaucoup de boues sont de mauvais signes.
+**Dessous** : fuites d'huile, rouille (châssis des pick-up), échappement abîmé, soufflets de cardan, amortisseurs qui fuient, traces de soudure sur le châssis.
+**Carrosserie** : jeux entre éléments irréguliers et teintes de peinture différentes (réparations d'accident), cloques (rouille sous la peinture), traces d'eau ou limon sous les moquettes (voiture inondée), pneus usés de façon irrégulière (géométrie ou suspension tordue).
+**Essai routier** : ligne droite sans tirer, freinage droit et ferme, pas de vibration, passages de vitesses doux (automatique : pas de patinage ni de passage brutal), le 4×4 s'engage (sur sol meuble), clim froide, toute l'électricité fonctionne.
+**Lecture des codes** : faire lire les codes (des codes effacés se détectent par des moniteurs de disponibilité incomplets).
+**Kilométrage** : pédales, volant et siège usés incompatibles avec un faible kilométrage font penser à un compteur trafiqué (fréquent sur les importations).
+Utilisez les modules de marque de cette application pour vérifier les points faibles connus du modèle et du moteur précis que vous achetez.
+
+?? Sur les lieux d'un accident, il ne faut pas :
++ Déplacer les blessés sauf danger immédiat comme un incendie
+- Appeler les secours
+- Allumer les feux de détresse
+- Placer le triangle
+= Les déplacer peut aggraver des lésions de la colonne vertébrale.
+?? PASS pour un extincteur signifie :
++ Tirer la goupille, viser la base, presser, balayer
+- Pousser, viser haut, s'arrêter, pulvériser
+- Le passer à quelqu'un d'autre
+- Pomper, appliquer, étouffer, s'arrêter
+= Viser la base des flammes.
+?? En contrôlant une voiture d'occasion, exigez que le moteur soit :
++ Froid, pour entendre et voir les problèmes de démarrage à froid
+- Chaud après un long trajet
+- Déposé
+- Déjà en marche à votre arrivée
+= Certains problèmes se cachent à chaud.
+?? Des teintes de peinture différentes et des jeux irréguliers entre éléments font penser à :
++ Une réparation après accident
+- Une voiture neuve
+- Une finition d'usine correcte
+- Un bon entretien
+= Inspecter la structure et demander l'historique.
+?? Des moniteurs de disponibilité « incomplets » sur une voiture d'occasion peuvent indiquer :
++ Que des codes défaut ont été effacés récemment
+- Que la voiture est parfaite
+- Des pneus neufs
+- Un réservoir plein
+= Demander pourquoi ; cela peut cacher des défauts.
+?? Du limon sous les moquettes et des glissières de siège corrodées font penser à :
++ Un véhicule endommagé par une inondation
+- Une voiture propre
+- Une vidange récente
+- Une bonne peinture
+= Les voitures inondées développent des problèmes électriques.
+?? Des pédales et un volant usés sur une voiture affichant un très faible kilométrage peuvent indiquer :
++ Un compteur trafiqué
+- Un propriétaire soigneux
+- Des pneus neufs
+- Rien
+= L'usure doit correspondre au kilométrage annoncé.
+?? Où les passagers doivent-ils attendre après une panne sur un grand axe ?
++ Hors du véhicule, loin de la circulation, derrière une glissière si possible
+- Dans la voiture sur la voie de circulation
+- Debout sur la route derrière la voiture
+- Sous la voiture
+= Les véhicules peuvent être percutés par la circulation.

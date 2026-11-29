@@ -1,0 +1,200 @@
+CAT start | Pas de démarrage / problèmes de démarrage
+CAT engine | Moteur : mécanique et fonctionnement
+CAT smoke | Fumées et odeurs d'échappement
+CAT cooling | Refroidissement et surchauffe
+CAT lube | Lubrification et huile
+CAT fuel | Alimentation carburant et air
+CAT elec | Électricité : batterie, charge, éclairage
+CAT warn | Voyants et électronique
+CAT clutch | Embrayage et boîte manuelle
+CAT auto | Boîte automatique / CVT
+CAT drive | Transmission, ponts et 4×4
+CAT brakes | Freins
+CAT susp | Suspension
+CAT steer | Direction et géométrie
+CAT tyre | Pneus et roues
+CAT hvac | Climatisation et chauffage
+CAT body | Carrosserie, vitrage et intérieur
+CAT truck | Camions et freins pneumatiques
+CAT hyd | Hydraulique d'engins (Caterpillar etc.)
+st-nocrank | Le moteur ne tourne pas (rien ou un clic en tournant la clé)
+st-slowcrank | Le démarreur tourne lentement
+st-crank-nostart | Le moteur tourne normalement mais ne démarre pas
+st-startdie | Le moteur démarre puis cale après 1–3 secondes
+st-hardcold | Démarrage difficile à froid
+st-hardhot | Démarrage difficile à chaud
+st-rapidclick | Cliquetis rapide en essayant de démarrer
+st-grind | Grincement au démarrage
+st-nostop | Le moteur diesel ne s'arrête pas quand on coupe le contact
+st-security | Voyant antidémarrage / clé clignote et la voiture ne démarre pas
+en-knock | Cognement sourd du moteur qui augmente avec le régime
+en-tick | Léger tic-tac en haut du moteur
+en-rattle-cold | Claquement quelques secondes au démarrage à froid
+en-misfire | Le moteur tourne mal / tremble / a des ratés
+en-idle-unstable | Ralenti instable ou qui pompe
+en-stall | Le moteur cale au ralenti ou à l'arrêt
+en-lowpower | Manque de puissance / mauvaises accélérations
+en-limp | Perte de puissance soudaine / mode dégradé
+en-hesitate | Hésitation ou à-coups à l'accélération
+en-ping | Cliquetis métallique à l'accélération (essence)
+en-oilconsume | Le moteur consomme beaucoup d'huile
+en-fuelhigh | Consommation de carburant élevée
+en-vibration-idle | Fortes vibrations au ralenti (ressenties dans l'habitacle)
+en-blowby | Fumée/pression au bouchon de remplissage d'huile ou à la jauge
+en-whistle | Sifflement qui augmente avec la pression turbo
+en-hiss | Sifflement d'air dans le compartiment moteur
+en-fuelhigh2 | Consommation soudain beaucoup plus élevée qu'avant
+en-runon | Moteur essence qui continue de tourner après coupure du contact
+en-hunting | Le régime du moteur diesel monte et descend tout seul
+sm-black | Fumée noire à l'échappement
+sm-blue | Fumée bleue/grise (huile brûlée)
+sm-white-hot | Fumée blanche épaisse à odeur sucrée, moteur chaud
+sm-white-cold | Fumée blanche/grise sur diesel froid qui disparaît à chaud
+sm-egg | Odeur d'œuf pourri à l'échappement
+sm-fuel | Odeur de carburant autour du véhicule
+sm-burnoil | Odeur d'huile brûlée après avoir roulé
+sm-sweet-cabin | Odeur sucrée dans l'habitacle / vitres embuées
+sm-exhleak | Échappement plus bruyant / tic-tac au démarrage à froid
+co-overheat | Température élevée / surchauffe
+co-overheat-traffic | Chauffe dans les embouteillages, normal en roulant
+co-overheat-load | Chauffe en côte ou en charge
+co-coolantloss | Le niveau de liquide de refroidissement baisse sans cesse
+co-coolant-leak | Fuite visible de liquide de refroidissement (vert/rose/orange)
+co-bubbles | Bulles dans le vase d'expansion / durites sous pression
+co-cold | Le moteur reste froid / aiguille basse / chauffage faible
+co-oil-in-coolant | Film d'huile dans le liquide de refroidissement
+co-steam | Vapeur sortant du compartiment moteur
+lu-oillight | Voyant de pression d'huile allumé
+lu-milky | Huile laiteuse (mayonnaise) sur la jauge ou le bouchon
+lu-leak | Fuite d'huile sous le moteur
+lu-fuel-in-oil | Niveau d'huile qui monte / huile qui sent le carburant
+lu-metal | Particules métalliques dans l'huile
+fu-water-light | Voyant « eau dans le gasoil »
+fu-airbubbles | Désamorçage / air dans les conduites diesel
+fu-run-out | Cale puis redémarre après un repos
+fu-ranout | Panne sèche et ne redémarre plus (diesel)
+fu-wrongfuel | Mauvais carburant mis dans le réservoir
+fu-dpf-light | Voyant FAP (filtre à particules)
+fu-adblue | Alerte AdBlue / puissance réduite
+fu-pump-leak | Fuite de gasoil à la pompe d'injection
+fu-hp-noise | Fort tic-tac/sifflement côté pompe à carburant
+el-batlight | Voyant de batterie/charge allumé
+el-flat | La batterie se décharge pendant la nuit / à l'arrêt
+el-dim | Éclairage faible ou qui vacille
+el-bulbs | Les ampoules grillent souvent
+el-lamp-out | Une lampe ne fonctionne pas (phare, feu stop, clignotant, feu arrière)
+el-fuse | Un fusible saute sans cesse
+el-dead-item | Un équipement électrique ne marche plus (radio, vitre, essuie-glace)
+el-fastflash | Le clignotant clignote vite
+el-whine | Sifflement dans la radio/les haut-parleurs qui suit le régime
+el-burnsmell | Odeur de brûlé électrique
+el-gauge | Jauge de carburant fausse ou bloquée
+el-speedo | Compteur de vitesse / kilométrique en panne
+el-wiper | Essuie-glaces en panne ou lents
+el-horn | Klaxon en panne
+el-cluster | Tableau de bord éteint ou voyants qui vacillent
+el-starter-runs | Le démarreur continue de tourner après le démarrage
+wa-mil | Voyant moteur allumé (fixe)
+wa-mil-flash | Voyant moteur qui clignote
+wa-abs | Voyant ABS
+wa-srs | Voyant airbag / SRS
+wa-glow-flash | Voyant de préchauffage qui clignote en roulant (diesel)
+wa-4wd-flash | Voyant 4×4 qui clignote
+wa-eps | Voyant de direction assistée
+wa-many | Plusieurs voyants à la fois / pas de communication
+wa-ready | L'hybride ne passe pas en READY ou alerte système hybride
+wa-immo-key | Clé télécommande non détectée / voyant clé intelligente
+cl-slip | L'embrayage patine (le régime monte, pas la vitesse)
+cl-judder | Broutement au démarrage
+cl-hardshift | Vitesses difficiles à passer / craque en marche arrière
+cl-pedal-noise | Bruit quand on appuie sur la pédale d'embrayage
+cl-noise-released | Bruit au point mort qui disparaît pédale enfoncée
+cl-jumpout | La vitesse saute
+cl-grind-shift | Craquement en passant vite les vitesses
+cl-pedal-floor | Pédale d'embrayage molle / va au plancher
+cl-gearwhine | Sifflement sur un rapport précis
+au-slip | La boîte auto patine / le régime s'envole entre les rapports
+au-harsh | Engagement ou passages brutaux ou retardés
+au-noshift | Bloquée sur un rapport / mode dégradé
+au-shudder | Tremblement en accélération légère à 50–80 km/h
+au-cvt-whine | Sifflement ou broutement de la CVT
+au-leak | Fuite de liquide rouge sous le milieu du véhicule
+au-noreverse | Pas de marche arrière ou pas de marche avant (automatique)
+au-amt | Boîte robotisée (TipMatic/PowerShift/AMT) : défaut, affiche N ou n'engage pas
+dr-click-turn | Claquement en virage en accélérant
+dr-clunk | Choc en passant marche avant/arrière ou au démarrage
+dr-vib-accel | Vibration à l'accélération qui augmente avec la vitesse
+dr-hum-speed | Ronronnement qui augmente avec la vitesse
+dr-whine-diff | Sifflement du pont arrière en accélération ou décélération
+dr-4wd-noengage | Le 4×4 ne s'enclenche pas
+dr-bind | Direction dure / pneus qui frottent en virage en 4×4
+dr-milky-diff | Huile laiteuse dans le pont/la boîte après de l'eau
+br-squeal | Grincement au freinage
+br-grind | Bruit métallique au freinage
+br-pull | Le véhicule tire d'un côté au freinage
+br-pulse | Pédale qui pulse / volant qui tremble au freinage
+br-spongy | Pédale de frein molle/spongieuse
+br-sink | La pédale s'enfonce lentement jusqu'au plancher
+br-hard | Pédale très dure, peu de freinage
+br-drag | Les freins frottent / une roue très chaude
+br-fade | Les freins faiblissent dans les longues descentes
+br-fluidlow | Niveau de liquide de frein bas
+br-handbrake | Frein à main faible
+br-noise-rear | Freins arrière qui couinent et course de frein à main longue
+su-clunk | Choc sur les bosses
+su-rattle | Claquements sur mauvaise route
+su-bouncy | Véhicule qui rebondit, flotte
+su-sag | Véhicule affaissé d'un coin / à l'arrière
+su-leak | Huile sur un amortisseur
+su-noise-turn | Craquement ou choc en braquant à l'arrêt
+stg-pull | Le véhicule tire d'un côté en roulant
+stg-wander | Le véhicule flotte / jeu dans la direction
+stg-shimmy | Le volant tremble à une certaine vitesse
+stg-wobble | Shimmy violent après une bosse (4×4 à essieu rigide)
+stg-heavy | Direction dure
+stg-whine | Sifflement en tournant le volant
+stg-offcentre | Volant de travers
+stg-noise-straight | Cognement dans la direction en ligne droite sur mauvaise route
+ty-shoulder | Pneu usé sur les deux bords
+ty-centre | Pneu usé au centre
+ty-onesided | Pneu usé sur un seul bord
+ty-feather | Usure en dents de scie
+ty-cupped | Usure en plaques (en creux)
+ty-bulge | Hernie sur le flanc du pneu
+ty-lowpressure | Le pneu perd lentement de la pression
+ty-vib | Vibrations à 80–110 km/h
+ac-warm | La clim souffle de l'air chaud
+ac-weak-air | Faible débit d'air aux aérateurs
+ac-blower-max | La ventilation ne marche qu'en vitesse maximale
+ac-smell | Odeur de moisi aux aérateurs
+ac-noise | Bruit à l'enclenchement de la clim
+ac-water-floor | Eau sur le plancher côté passager
+ac-intermittent | Clim froide puis chaude, par cycles
+ac-fog | Vitres embuées à l'intérieur
+bo-water-in | Infiltration d'eau dans l'habitacle sous la pluie ou au lavage
+bo-rust | Cloques de rouille / trous dans la caisse ou le châssis
+bo-wind | Bruit de vent à vitesse élevée
+bo-rattle | Bruits de tableau de bord ou de portes
+bo-door | Porte dure à fermer / mal alignée
+bo-lock | Verrouillage central en panne sur une porte
+bo-window | Vitre électrique lente ou en panne
+bo-gaps | Jeux de carrosserie irréguliers / teintes différentes
+bo-crack | Fissures du châssis / de la caisse (pick-up ou camion)
+bo-paint | Peinture décolorée, qui pèle ou cloque
+bo-glass | Pare-brise fissuré ou qui fuit
+bo-rodent | Fils rongés, nids ou crottes dans le compartiment moteur
+tr-airslow | La pression d'air monte lentement
+tr-airleak | Fuite d'air audible / la pression baisse à l'arrêt
+tr-water-tanks | Eau/huile dans les réservoirs d'air
+tr-springbrake | Les freins de parc à ressort ne se desserrent pas
+tr-weakbrake | Freinage du camion faible / distances longues
+tr-retarder | Frein moteur/ralentisseur inopérant
+tr-overheat-climb | Le camion chauffe dans les longues montées
+hy-slow | Toutes les fonctions hydrauliques sont lentes
+hy-onefunction | Une fonction faible ou lente
+hy-drift | Un vérin descend tout seul moteur arrêté
+hy-hot | L'huile hydraulique surchauffe
+hy-noise | Sifflement/cavitation de la pompe
+hy-jerky | Mouvements saccadés / mousse dans l'huile
+hy-track | La chenille déjante / usure excessive des chenilles
+hy-start-machine | Le moteur de l'engin tourne mais ne démarre pas

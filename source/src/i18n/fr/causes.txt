@@ -1,0 +1,524 @@
+C battery | Batterie faible ou déchargée
+ t Mesurer la tension au repos : 12,6 V = pleine, moins de 12,2 V = à moitié déchargée.
+ t Test de tension au démarrage : doit rester au-dessus d'environ 9,6 V.
+ t Vérifier l'âge de la batterie (2–3 ans en climat chaud) et la corrosion des bornes.
+ f Recharger ou remplacer la batterie ; nettoyer et serrer les bornes.
+ f Si elle se décharge encore, tester la charge et la consommation de fuite.
+C terminals | Bornes de batterie / tresse de masse corrodées ou desserrées
+ t Test de chute de tension sur chaque câble pendant le démarrage (plus de ~0,5 V = mauvais).
+ t Rechercher corrosion blanche/verte, cosses desserrées, tresse moteur–caisse effilochée.
+ f Nettoyer, serrer, remplacer cosses ou câbles corrodés ; poser une bonne tresse de masse moteur.
+C starter | Défaut du démarreur ou du solénoïde
+ t Batterie bonne : mesurer la tension à la borne 50 (S) du démarreur pendant le lancement – présente mais rien ne tourne = démarreur défectueux.
+ t Écouter : un seul clic avec éclairage normal = contacts du solénoïde ou moteur.
+ f Réparer contacts/charbons ou remplacer le démarreur ; vérifier les dents de la couronne du volant.
+ n toyota: Les démarreurs diesel Toyota (Hilux, Land Cruiser, Hiace) lâchent souvent par usure des contacts du solénoïde – un kit de contacts est une réparation bon marché.
+C ringgear | Dents de la couronne du volant moteur abîmées
+ t Inspecter la couronne par la trappe de visite ou démarreur déposé.
+ f Remplacer la couronne ou le volant ; contrôler le pignon du démarreur.
+C immobiliser | L'antidémarrage ne reconnaît pas la clé
+ t Essayer la clé de secours. Lire les codes antidémarrage au valise.
+ t Observer le voyant de sécurité (clignotement) selon le manuel.
+ f Réparer/remplacer le transpondeur, la bague d'antenne ou reprogrammer clés/calculateur selon la procédure constructeur.
+C nofuel | Pas d'arrivée de carburant (réservoir vide, pompe, relais, filtre bouché)
+ t Essence : écouter la pompe tourner 2 s au contact ; mesurer la pression (3–4 bar en injection indirecte).
+ t Contrôler fusible et relais de pompe ; vérifier la jauge (ajouter du carburant).
+ t Diesel : vérifier le carburant en sortie de filtre et à la pompe d'injection ; filtre bouché ?
+ f Remplacer pompe, relais ou filtre selon le défaut ; nettoyer le réservoir s'il y a des dépôts.
+C dieselair | Entrée d'air dans le circuit gasoil
+ t Monter un tronçon de tuyau transparent avant la pompe et observer les bulles moteur tournant.
+ t Contrôler pompe d'amorçage, joints du porte-filtre, durites et colliers, retours d'injecteurs.
+ f Remplacer durites/joints/pompe d'amorçage qui fuient ; purger avec la pompe à main.
+C dieselwater | Eau ou saletés dans le gasoil
+ t Vidanger le décanteur dans un bocal transparent : eau, saleté, aspect trouble ?
+ t Vérifier l'origine du carburant (gasoil de bord de route ?).
+ f Vidanger, remplacer les filtres, nettoyer le réservoir si contaminé ; poser un préfiltre ; contrôler l'injection si l'eau a atteint la pompe.
+ n toyota: Les moteurs common rail KD/GD sont très sensibles ; les codes SCV (P1229) suivent souvent un carburant contaminé.
+C wrongfuel | Mauvais carburant (essence dans un diesel ou inversement)
+ t Odeur et couleur du carburant vidangé du réservoir.
+ f Ne pas démarrer. Vidanger réservoir et conduites, remplacer les filtres, rincer ; si le moteur a tourné, contrôler pompe/injecteurs.
+C glowplugs | Bougies de préchauffage ou boîtier de préchauffage défectueux
+ t Mesurer la résistance de chaque bougie (en général moins de 1–2 Ω ; OL = coupée).
+ t Contrôler le relais/boîtier de préchauffage et la tension pendant le préchauffage.
+ f Remplacer les bougies défectueuses (graisse anti-grippage, bon couple – elles cassent facilement) ; réparer le boîtier.
+C injectorwear | Injecteurs usés ou qui fuient
+ t Diesel CR : valeurs de correction des injecteurs au valise ; test de débit de retour.
+ t Mécanique : tarage des injecteurs au banc (pression d'ouverture, jet, gouttes).
+ t Essence : test d'équilibrage, résistance, forme du jet.
+ f Nettoyer/reconditionner ou remplacer ; coder les nouveaux injecteurs CR dans le calculateur ; corriger la qualité du carburant.
+ n toyota: Les injecteurs 1KD/2KD sont un point faible connu ; toujours remplacer les rondelles cuivre.
+ n mitsubishi: Les injecteurs CR 4D56 DI-D et 4M41 sont des points faibles connus avec un carburant médiocre.
+ n nissan: Les injecteurs common rail YD25DDTi et ZD30 souffrent d'un carburant contaminé.
+ n man: Les injecteurs common rail D2066/D2676 sont détruits par l'eau dans le gasoil – ajouter des séparateurs.
+C injwasher | Rondelle d'étanchéité d'injecteur qui fuit (« chuffing »)
+ t Rechercher des dépôts noirs goudronneux et des bulles autour des injecteurs moteur tournant.
+ t Écouter un bruit de souffle près des injecteurs.
+ f Déposer les injecteurs, nettoyer puits et sièges, poser rondelles et vis de bride neuves, serrer au couple.
+ n toyota: Défaut classique des 1KD-FTV / 2KD-FTV – réparer tôt pour éviter d'endommager les pistons.
+ n mitsubishi: Fréquent sur 4M41 CR et 4D56 DI-D.
+C scv | Défaut de régulation de pression rail (SCV/régulateur) ou pompe HP faible
+ t Lire les codes (P0087, P0088, P0093, Toyota P1229) et comparer pression rail consigne/réelle.
+ t Contrôler d'abord filtre et basse pression ; puis courant/résistance de la SCV.
+ f Nettoyer ou remplacer la SCV, remplacer la pompe HP si usée ; éliminer la contamination du carburant.
+C airfilter | Filtre à air colmaté ou admission obstruée
+ t Inspecter le filtre ; vérifier l'indicateur de colmatage (camions/engins).
+ f Remplacer le filtre ; vérifier qu'aucune poussière ne contourne le filtre (durite fendue après le filtre).
+C dusting | Poussière non filtrée entrant dans le moteur (durite fendue / joint de filtre)
+ t Inspecter conduits et colliers après le filtre ; traces de poussière dans l'admission/le turbo ?
+ t L'analyse d'huile montre beaucoup de silicium.
+ f Remplacer durites/joints endommagés ; évaluer l'usure moteur (test de compression).
+C boostleak | Fuite de suralimentation (durite d'échangeur fendue, collier desserré)
+ t Mettre l'admission en pression (fumée ou ~1 bar d'air) ; chercher huile et fentes sur les durites.
+ t Comparer pression turbo consigne/réelle au valise.
+ f Remplacer durite/collier ; chercher pourquoi les durites sont huileuses (joints turbo, reniflard).
+C turbo | Turbo défectueux ou ailettes VGT grippées
+ t Contrôler le jeu de l'arbre (moteur froid), les ailettes, l'huile côté admission et échappement.
+ t VGT : mouvement de l'actionneur et codes de régulation de pression.
+ f Réparer/remplacer le turbo ET corriger la cause : alimentation et qualité d'huile, filtre à air, corps étrangers.
+ n toyota: 1KD récents, 1GD et 2KD : grippage VGT par la suie fréquent.
+ n mitsubishi: 4D56 HP (haute puissance) : grippage VGT fréquent.
+ n nissan: YD25/ZD30 récents : les ailettes VNT se grippent par la suie.
+C egr | Vanne EGR / admission encrassée
+ t Lire les codes EGR et faire le test d'actionneur ; déposer la vanne et inspecter le calaminage de l'admission.
+ f Nettoyer vanne EGR et collecteur d'admission ; remplacer si grippée ; traiter reniflard et injecteurs.
+ n toyota: Calaminage de l'admission très fréquent sur 1KD/2KD/1GD.
+ n mitsubishi: Encrassement EGR fréquent sur 4N15 et 4D56 DI-D.
+C dpf | Filtre à particules (FAP) colmaté
+ t Lire la charge de suie et la valeur du capteur de pression différentielle.
+ t Chercher les causes : trajets courts, injecteurs, capteurs, huile riche en cendres, mauvais carburant.
+ f Régénération en roulant ou forcée ; nettoyer/remplacer le FAP s'il est chargé de cendres ; corriger les causes.
+C adblue | Défaut AdBlue / SCR
+ t Contrôler niveau et qualité AdBlue (réfractomètre ~32,5 %), cristaux sur le doseur, capteurs NOx.
+ f Remplir/rincer avec le bon liquide, nettoyer le doseur, remplacer capteur/pompe défectueux.
+ n man: TGS/TGX Euro 4/5 : doseur cristallisé et capteurs NOx défectueux provoquent la réduction de puissance.
+C vacuumleak | Prise d'air / air non mesuré (essence)
+ t Correction long terme très positive au ralenti, proche de zéro à 2 500 tr/min.
+ t Test fumigène de l'admission ; contrôler durites de reniflard, de servofrein, joints d'admission.
+ f Remplacer la durite/le joint qui fuit ; effacer les codes et recontrôler les corrections.
+C maf | Débitmètre d'air sale ou défectueux
+ t Comparer les g/s au ralenti et pleine charge avec la valeur constructeur ; saleté/huile ?
+ f Nettoyer avec un produit pour débitmètre (ne jamais toucher le fil) ; remplacer si hors tolérance ; vérifier l'étanchéité du filtre.
+C throttle | Boîtier papillon encrassé / défaut de régulation du ralenti
+ t Inspecter la calamine sur le papillon ; vérifier les valeurs d'apprentissage du ralenti.
+ f Nettoyer le boîtier papillon ; refaire l'apprentissage du ralenti.
+C coil | Bobine d'allumage ou bougie défectueuse
+ t Lire les compteurs de ratés ; permuter la bobine avec un autre cylindre – le raté suit-il ?
+ t Inspecter les bougies : écartement, usure, encrassement d'huile, fissures.
+ f Remplacer bobine/bougies défectueuses par le bon type, au bon couple.
+C crank-sensor | Capteur de position vilebrequin ou arbre à cames défectueux
+ t Lire le régime au valise pendant le lancement (0 tr/min = pas de signal PMH).
+ t Visualiser le signal à l'oscilloscope ; contrôler câblage et connecteur.
+ f Remplacer le capteur ; réparer le câblage ; vérifier la cible.
+C ect | Sonde de température d'eau défectueuse
+ t Comparer la température lue au valise avec la réelle (thermomètre infrarouge) ; mesurer la résistance selon la table.
+ f Remplacer la sonde ; purger le circuit de refroidissement.
+C o2 | Sonde lambda défectueuse
+ t Lire les données : oscillation 0,1–0,9 V (sonde binaire) ou rapport A/F ; codes de chauffage de sonde.
+ f Remplacer la sonde ; corriger les fuites d'échappement en amont.
+C catalyst | Catalyseur défectueux ou bouché
+ t Chute de dépression à haut régime, test de contre-pression, sonde aval qui copie l'amont (P0420).
+ f Remplacer le catalyseur ET corriger la cause (ratés, huile brûlée, liquide de refroidissement).
+C knockfuel | Carburant à faible indice d'octane, calamine ou avance excessive (cliquetis essence)
+ t Essayer un carburant connu bon ; vérifier données du capteur de cliquetis et avance.
+ f Utiliser le bon indice d'octane ; décalaminer ; réparer capteur de cliquetis ou refroidissement.
+C bearings | Coussinets de vilebrequin / de bielle usés
+ t Vérifier niveau et pression d'huile au manomètre mécanique ; test de coupure par cylindre.
+ t Chercher du métal dans le filtre à huile ; déposer le carter si nécessaire.
+ f Ne plus rouler. Réviser le moteur (coussinets, rectification) et trouver la cause du manque d'huile.
+C lowoil | Niveau d'huile bas ou mauvaise huile
+ t Contrôler la jauge ; vérifier grade et âge de l'huile.
+ f Compléter/vidanger avec la bonne huile ; trouver fuites ou cause de consommation.
+C oilpump | Pompe/crépine bouchée ou mano-contact défectueux
+ t Test au manomètre mécanique comparé à la valeur constructeur.
+ t Si la pression est bonne, c'est le mano-contact qui est défectueux.
+ f Remplacer le mano-contact, ou nettoyer la crépine/réparer la pompe ; chercher les boues.
+C valveclear | Jeu aux soupapes incorrect ou poussoirs usés
+ t Mesurer le jeu aux cales (à froid) et comparer avec la valeur constructeur.
+ f Régler les vis ou changer les pastilles ; remplacer les poussoirs hydrauliques usés.
+ n mitsubishi: Le 4D56 a un jeu aux soupapes réglable – contrôler aux révisions.
+C timingchain | Chaîne de distribution, tendeur ou patins usés
+ t Contrôler la corrélation vilebrequin/arbre à cames ; écouter au stéthoscope sur le carter de chaîne.
+ f Remplacer le kit chaîne (chaîne, patins, tendeur, pignons si nécessaire).
+ n toyota: Le claquement du déphaseur VVT au démarrage sur moteurs ZR/AR/GR est un point connu lié.
+ n nissan: L'usure chaîne/tendeur du YD25DDTi est un point faible connu – agir dès un claquement à froid.
+C timingbelt | Courroie de distribution usée/hors intervalle ou ayant sauté des dents
+ t Vérifier carnet et âge de la courroie ; l'inspecter ; contrôler les repères de calage.
+ f Remplacer courroie avec tendeur/galets (et pompe à eau si entraînée) ; sur 4D56 aussi la courroie d'équilibrage.
+ n toyota: Les familles KD, KZ, L, HZ, HD ont une courroie – ne jamais dépasser l'intervalle.
+ n mitsubishi: 4D56 et 4G6x/6G7x : remplacer ensemble courroies de distribution et d'équilibrage.
+C rings | Segments / cylindres usés
+ t Test de compression à sec/humide ; test d'étanchéité ; mesure des gaz de carter.
+ f Révision moteur (segments, pistons, rodage/réalésage) et trouver la cause (poussière, surchauffe).
+ n toyota: Les segments racleurs du 1ZZ-FE ancien se collent – remplacer pistons/segments par des pièces modifiées.
+C stemseals | Joints de queue de soupape / guides usés
+ t Fumée bleue surtout au démarrage après arrêt ou après un long ralenti, puis elle disparaît.
+ f Remplacer les joints de queue de soupape (culasse en place ou déposée selon moteur) ; contrôler les guides.
+C turboseal | Fuite d'huile par les joints du turbo
+ t Huile dans les durites d'échangeur et côté échappement ; contrôler le retour d'huile du turbo et la pression carter.
+ f Corriger retour d'huile/pression carter ; réparer ou remplacer le turbo.
+C headgasket | Joint de culasse claqué / culasse fissurée
+ t Test de gaz de combustion (liquide bleu qui jaunit) ; mise en pression du circuit ; compression/étanchéité.
+ t Contrôler la planéité et faire un ressuage de la culasse déposée.
+ f Remplacer le joint ; surfacer/remplacer la culasse ; trouver la cause de la surchauffe ; rincer le circuit et vidanger l'huile.
+ n toyota: Les culasses 1KZ-TE, 2L/3L/5L et 1HZ se fissurent après surchauffe.
+ n mitsubishi: Les culasses 4D56 à injection indirecte et 4M40 se fissurent souvent après surchauffe.
+ n nissan: Le ZD30DDTi est connu pour des dégâts culasse et pistons après surchauffe ; les culasses TD27/QD32 se fissurent en cas de surchauffe.
+C egrcooler | Refroidisseur EGR qui fuit (diesel)
+ t Mettre le circuit en pression ; chercher du liquide dans l'EGR/l'admission ; isoler et tester le refroidisseur EGR.
+ f Remplacer le refroidisseur EGR ; vérifier les dégâts de liquide dans les cylindres.
+C thermostat | Thermostat bloqué fermé ou ouvert
+ t Toucher la durite supérieure : froide alors que le moteur est chaud = bloqué fermé ; moteur jamais à 80 °C = bloqué ouvert.
+ t Tester le thermostat dans l'eau chaude avec un thermomètre.
+ f Remplacer thermostat et joint ; purger le circuit.
+C radiator | Radiateur bouché (saleté extérieure ou tartre intérieur)
+ t Inspecter les ailettes (poussière, boue, insectes) ; zones froides au toucher (tubes bouchés) ; test de débit.
+ f Nettoyer les ailettes côté moteur à l'eau basse pression ; rincer ou remplacer le radiateur.
+ n man: Les faisceaux radiateur/échangeur bouchés sur pistes poussiéreuses sont la première cause de surchauffe des TGS/TGA en côte.
+C fan | Ventilateur / visco-coupleur / relais de ventilateur défectueux
+ t Ventilateur électrique : tourne-t-il moteur chaud ou clim en marche ? Tester relais, fusible et thermocontact.
+ t Visco-coupleur : moteur chaud et arrêté, le ventilateur doit résister à la rotation (avec un chiffon, jamais moteur tournant).
+ f Remplacer moteur de ventilateur, relais, thermocontact ou visco-coupleur.
+ n man: Vérifier l'enclenchement du visco-coupleur sur TGA/TGS en cas de surchauffe à basse vitesse.
+C waterpump | Pompe à eau qui fuit ou défaillante
+ t Chercher fuite/croûte au trou de contrôle ; jeu et bruit du roulement.
+ f Remplacer la pompe à eau (avec la courroie de distribution si elle l'entraîne).
+ n toyota: Moteurs ZR : fuites de pompe à eau fréquentes.
+C coolanthose | Durite, collier ou radiateur qui fuit / bouchon défectueux
+ t Mettre le circuit en pression (à froid) ; inspecter les durites ; tester le bouchon de radiateur.
+ f Remplacer durite/collier/bouchon ; remplir avec le bon liquide et purger.
+C airlock | Air emprisonné dans le circuit de refroidissement
+ t Le chauffage souffle froid alors que le moteur est chaud ; gargouillis.
+ f Purger par les vis de purge ou selon la procédure constructeur.
+C oilcooler | Refroidisseur d'huile qui fuit (huile dans l'eau ou inversement)
+ t Tester le refroidisseur d'huile en pression ; tests de joint de culasse négatifs.
+ f Remplacer le refroidisseur ; rincer le circuit ; vidanger l'huile.
+C oilleak | Fuite d'huile externe (joints, bagues, carter)
+ t Nettoyer le moteur, ajouter un traceur UV, faire tourner et localiser à la lampe UV.
+ f Remplacer joint/bague ; contrôler le reniflard (une surpression pousse l'huile dehors).
+C fuelleak | Fuite de carburant (conduite, joint d'injecteur, réservoir, filtre)
+ t Inspecter conduites, porte-filtres, injecteurs, réservoir ; test en pression.
+ f Ne pas rouler. Remplacer les pièces qui fuient ; nettoyer le carburant répandu.
+C manifold | Collecteur d'échappement fissuré / joint qui fuit
+ t Écouter au démarrage à froid ; chercher des traces de suie aux jointures.
+ f Remplacer joint/goujons ou réparer/remplacer le collecteur fissuré.
+C heatercore | Radiateur de chauffage qui fuit
+ t Odeur et buée ; moquette mouillée de liquide (collante, sucrée) ; test en pression.
+ f Remplacer le radiateur de chauffage (dépose du tableau de bord).
+C alternator | Alternateur / régulateur défectueux ou courroie qui patine
+ t Tension de charge 13,8–14,7 V (camions 24 V : 27,5–28,8 V) consommateurs allumés ; ondulation AC inférieure à ~0,5 V.
+ t Vérifier tension et état de la courroie.
+ f Remplacer courroie/tendeur, régulateur ou alternateur ; contrôler câbles et masses.
+C drain | Consommation de fuite (décharge à l'arrêt)
+ t Mesurer le courant tout éteint après la mise en veille des calculateurs (cible sous ~50 mA) ; retirer les fusibles un par un.
+ f Réparer le circuit (éclairage resté allumé, calculateur défectueux, câblage d'alarme/radio ajoutée).
+C shortcircuit | Court-circuit ou câblage frotté
+ t Utiliser le schéma ; débrancher les consommateurs ; tester la continuité à la masse ; inspecter le faisceau aux arêtes métalliques.
+ f Réparer le câblage dans les règles ; protéger le faisceau ; remettre un fusible de la bonne valeur uniquement.
+C badground | Mauvaise masse / connexion résistante
+ t Test de chute de tension côté masse circuit en fonctionnement.
+ f Nettoyer et serrer les masses ; ajouter des tresses de masse.
+C bulb | Ampoule grillée ou douille corrodée
+ t Inspecter le filament ; corrosion de la douille ; tension à la douille.
+ f Remplacer l'ampoule par le bon type ; nettoyer la douille.
+C rodent | Câblage endommagé par des rongeurs
+ t Inspecter le compartiment moteur : nids, crottes, isolant rongé.
+ f Réparer correctement le câblage ; protéger contre les rongeurs ; nettoyer.
+C canbus | Défaut de bus CAN / d'alimentation d'un calculateur
+ t Contrôler alimentations/masses des calculateurs ; mesurer la résistance CAN-H/CAN-L (≈60 Ω) et les tensions ; débrancher les calculateurs un par un.
+ f Réparer câblage/connecteurs (entrée d'eau), remplacer le calculateur défectueux.
+ n man: Contrôler les connecteurs derrière la cabine et le faisceau à la charnière de basculement (défauts FFR, EBS, TipMatic).
+C abssensor | Capteur de vitesse de roue ABS ou cible défectueux
+ t Lire les codes ABS ; comparer les vitesses de roues au valise ; inspecter câblage et cible.
+ f Nettoyer/remplacer le capteur ; réparer le câblage ; remplacer la cible fissurée.
+C srs | Défaut du système airbag (ressort spiral, connecteur de siège, calculateur)
+ t Lire les codes SRS ; contrôler les connecteurs sous les sièges et le ressort spiral.
+ f Réparer selon la procédure de sécurité SRS ; remplacer ressort spiral ou composants.
+C eps | Défaut de direction assistée électrique / tension faible
+ t Lire les codes EPS ; vérifier tension batterie et charge ; étalonnage du capteur de couple.
+ f Réparer câblage/alimentation, réétalonner, remplacer colonne/moteur de crémaillère si nécessaire.
+C clutchwear | Disque d'embrayage usé ou souillé d'huile
+ t Essai routier : rapport haut, basse vitesse, accélérer fort – le régime monte sans vitesse = patinage.
+ t Vérifier la garde à la pédale ; chercher une fuite d'huile au carter d'embrayage.
+ f Remplacer le kit (disque, mécanisme, butée), contrôler le volant, réparer la fuite (joint de vilebrequin).
+C clutchhyd | Défaut hydraulique d'embrayage (émetteur/récepteur, air)
+ t Contrôler le niveau, les fuites au récepteur, purger.
+ f Remplacer émetteur/récepteur ; purger avec le bon liquide.
+C releasebearing | Butée d'embrayage usée
+ t Le bruit n'apparaît que pédale enfoncée.
+ f Remplacer avec le kit d'embrayage à la prochaine occasion.
+C inputbearing | Roulement d'arbre primaire / intermédiaire de boîte
+ t Bruit au point mort embrayage relâché, disparaît pédale enfoncée.
+ f Révision de la boîte avec roulements neufs.
+C dmf | Volant moteur bimasse usé
+ t Contrôler jeu et basculement du bimasse selon les limites constructeur, boîte déposée.
+ f Remplacer le bimasse (ne se rectifie pas) avec le kit d'embrayage.
+C synchro | Synchros / commande de boîte usés
+ t Vérifier type et niveau d'huile de boîte ; essai en passant vite les rapports.
+ f Bonne huile ; révision de boîte avec synchros, fourchettes, verrouillages.
+C gearmount | Supports moteur/boîte usés
+ t Chercher des fissures ; observer le mouvement du moteur en passant D/R frein serré.
+ f Remplacer les supports.
+C atflow | Huile de boîte auto (ATF) basse ou dégradée
+ t Contrôler le niveau d'ATF selon la méthode constructeur (température !) ; couleur/odeur.
+ f Réparer les fuites ; compléter ou vidanger avec exactement l'huile prescrite.
+ n nissan: Pathfinder R51 : un refroidisseur de boîte qui fuit dans le radiateur peut mélanger du liquide de refroidissement à l'ATF (rose, laiteux).
+C autointernal | Usure interne / électrovanne / bloc hydraulique de boîte auto
+ t Lire les codes TCM ; test de pression ; résistance des électrovannes ; test de calage si autorisé.
+ f Remplacer électrovannes/bloc hydraulique ou réviser ; refaire les adaptations.
+C converter | Broutement de l'embrayage de pontage du convertisseur
+ t Tremblement en accélération légère à 50–80 km/h au pontage ; les données montrent un glissement.
+ f Vidange ATF avec la bonne huile ; remplacer le convertisseur si cela persiste.
+C cvt | Usure courroie/poulies CVT ou huile dégradée
+ t Lire la température d'huile CVT et le compteur de dégradation ; lire les codes.
+ f Vidanger l'huile CVT (type prescrit) ; réparer/remplacer la CVT.
+ n nissan: CVT Jatco Xtronic (X-Trail, Qashqai, Sentra, Note) : lire le compteur de dégradation avec Consult ; NS-2/NS-3 uniquement.
+C cvjoint | Cardan (joint homocinétique) usé / soufflet déchiré
+ t Inspecter les soufflets (déchirures, graisse projetée) ; rouler en cercles serrés en accélérant.
+ f Remplacer le joint ou la transmission ; changer tôt un soufflet déchiré.
+C ujoint | Croisillon / coulisseau / palier central d'arbre de transmission usé
+ t Contrôler le jeu à la main véhicule levé ; vérifier le caoutchouc du palier central.
+ f Remplacer croisillons/palier ; graisser régulièrement ; respecter les repères d'alignement.
+C wheelbearing | Roulement de roue usé
+ t Le bruit change en zigzaguant ; secouer la roue à 12 h et 6 h ; tourner à la main pour sentir la rugosité.
+ f Remplacer ou régler le roulement (précharge des roulements coniques).
+C differential | Usure du différentiel ou perte de précharge
+ t Essai en traction/retenue/roue libre ; niveau et métal dans l'huile ; jeu à la bride de pignon.
+ f Révision : réglage hauteur de pignon, précharge, jeu et portée.
+C axlewater | Eau dans l'huile de boîte / pont / boîte de transfert
+ t Huile vidangée d'aspect laiteux ?
+ f Vidanger les huiles, vérifier les reniflards (rallonges), contrôler les roulements.
+C hubactuator | Défaut d'engagement 4×4 (actionneur ADD, roue libre, dépression, moyeux, contacteur)
+ t Contrôler dépression/électrovannes ou moteur d'actionneur ; moyeux débrayables ; lire les codes 4×4.
+ t Avancer/reculer légèrement pour aligner les cannelures.
+ f Remplacer durites/électrovanne/actionneur/contacteur ; entretenir les moyeux.
+ n toyota: Défauts d'actionneur ADD fréquents sur Hilux.
+ n mitsubishi: Défauts du système à dépression de la roue libre fréquents sur L200/Pajero.
+C windup | Contraintes de transmission (4×4 non permanent utilisé sur sol dur)
+ t Le 4H était-il engagé sur le goudron ? Cela disparaît-il en repassant en 2H et en reculant un peu ?
+ f Rouler en 2H sur sol dur (ou Super Select 4H avec différentiel central libre).
+C pads | Plaquettes usées (témoin d'usure ou métal)
+ t Mesurer l'épaisseur des plaquettes ; inspecter les disques (rayures).
+ f Remplacer les plaquettes (et les disques s'ils sont sous la cote ou rayés) ; entretenir les coulisseaux.
+C squealpads | Grincement de frein par vibration (plaquettes glacées, cales manquantes)
+ t Inspecter cales, surface et chanfreins des plaquettes ; coulisseaux.
+ f Poser cales/pâte anti-bruit au dos des plaquettes, bien roder, remplacer les plaquettes de mauvaise qualité.
+C disc | Variation d'épaisseur des disques (« voilés »)
+ t Mesurer voile et variation d'épaisseur au comparateur et au micromètre.
+ f Rectifier ou remplacer les disques ; serrer les roues en étoile à la clé dynamométrique.
+C caliper | Piston ou coulisseaux d'étrier grippés
+ t Toucher la température des roues après essai ; comparer l'usure des plaquettes ; coulisseaux libres ?
+ f Réviser ou remplacer l'étrier ; remplacer axes/soufflets ; remplacer le flexible s'il est écrasé.
+C brakeair | Air dans le circuit / liquide ancien chargé d'eau
+ t Couleur du liquide et testeur de point d'ébullition/teneur en eau ; chercher des fuites.
+ f Purger ou remplacer le liquide (tous les 2 ans) ; trouver toute fuite.
+C brakeleak | Fuite de liquide de frein (étrier, cylindre de roue, tuyau, flexible)
+ t Inspecter chaque roue, tuyaux, flexibles et maître-cylindre (traces humides).
+ f Ne pas rouler. Remplacer la pièce qui fuit ; purger.
+C mastercyl | Fuite interne du maître-cylindre
+ t Pression constante sur la pédale : elle s'enfonce lentement sans fuite externe.
+ f Remplacer le maître-cylindre ; purger.
+C booster | Servofrein / pompe à vide défectueux
+ t Test : moteur arrêté pomper la pédale, maintenir, démarrer – la pédale doit descendre légèrement.
+ t Contrôler la durite de dépression et le débit de la pompe à vide diesel.
+ f Remplacer servofrein, clapet, durite ou pompe à vide.
+C brakefade | Évanouissement des freins par surchauffe en descente
+ t Arrive dans les longues descentes ; odeur de freins chauds.
+ f S'arrêter et laisser refroidir ; utiliser rapports inférieurs/frein moteur ; contrôler plaquettes, liquide et tambours.
+C handbrake | Câble de frein à main détendu/grippé ou mâchoires usées
+ t Compter les crans ; vérifier le mouvement du câble et les mâchoires arrière/tambour intégré.
+ f Régler, dégripper ou remplacer les câbles ; remplacer les mâchoires.
+C shocks | Amortisseurs usés
+ t Test de rebond ; chercher fuites d'huile et fixations cassées.
+ f Remplacer par paire sur l'essieu.
+C swaylinks | Biellettes ou silentblocs de barre stabilisatrice usés
+ t Faire levier sur les biellettes ; caoutchouc fendu, rotules desserrées ?
+ f Remplacer biellettes/silentblocs.
+C balljoint | Rotules ou silentblocs de triangle usés
+ t Roue levée, faire levier haut/bas et intérieur/extérieur ; inspecter les silentblocs.
+ f Remplacer rotules/silentblocs ; géométrie.
+ n toyota: Rotules inférieures et silentblocs avant du Hilux : pièces d'usure courantes.
+C springs | Ressort / lame cassé ou affaissé / brides desserrées
+ t Mesurer la hauteur gauche/droite ; chercher les lames fissurées ; vérifier le couple des brides.
+ f Remplacer ressort/paquet de lames, serrer les brides ; respecter la charge utile.
+ n man: Les lames des bennes BB surchargées cassent ; vérifier le couple des brides.
+C strutmount | Coupelle / roulement de jambe de force usé
+ t Main sur le ressort en tournant le volant – sentir points durs/clics.
+ f Remplacer coupelle et roulement ; géométrie.
+C tierod | Rotules de direction / biellettes / bras de renvoi usés
+ t Secouer la roue à 3 h et 9 h ; observer le jeu des rotules.
+ f Remplacer les rotules ; géométrie.
+C alignment | Géométrie hors tolérances
+ t Mesurer parallélisme, carrossage, chasse sur banc de géométrie.
+ f Régler la géométrie ; remplacer les pièces tordues.
+C tyrepressure | Pressions de pneus incorrectes ou inégales
+ t Mesurer tous les pneus à froid ; comparer à l'étiquette de portière.
+ f Régler les bonnes pressions ; réparer les crevaisons lentes.
+C imbalance | Roue déséquilibrée / jante voilée / pneu défectueux
+ t Équilibrer ; contrôler le voile de jante ; chercher hernies ou bande décollée.
+ f Équilibrer, redresser ou remplacer la jante, remplacer le pneu défectueux.
+C tyredamage | Pneu endommagé (hernie, coupure, crevaison)
+ t Inspecter le pneu dedans et dehors ; test à l'eau savonneuse.
+ f Remplacer le pneu si le flanc est touché ; réparer la bande de roulement par mèche-champignon.
+C steerbox | Boîtier de direction ou pompe usé / niveau de direction assistée bas
+ t Niveau et état du liquide ; fuites ; mesurer le jeu au boîtier.
+ f Compléter/réparer les fuites ; régler ou réviser le boîtier ; remplacer la pompe.
+C deathwobble | Amortisseur de direction, barre Panhard ou rotules usés/desserrés (essieu rigide)
+ t Inspecter silentblocs de barre Panhard, rotules de barre d'accouplement, amortisseur de direction, précharge des pivots, roulements.
+ f Remplacer les pièces usées, régler la précharge des pivots, géométrie.
+ n toyota: Essieux avant rigides des Land Cruiser 70/80/105.
+C acleak | Fuite de fluide frigorigène (sous-charge)
+ t Pressions basses des deux côtés ; traceur UV ou détecteur électronique ; condenseur abîmé par des cailloux ?
+ f Réparer la fuite, remplacer le déshydrateur si ouvert, tirer au vide et recharger au poids.
+C accompressor | Compresseur de clim ou embrayage défectueux
+ t L'embrayage colle-t-il ? Mesurer entrefer et bobine ; pressions égalisées = ne pompe pas.
+ f Réparer l'embrayage ou remplacer le compresseur ; rincer le circuit, remplacer déshydrateur/détendeur.
+C condenser | Condenseur bouché ou ventilateur de condenseur défectueux
+ t Haute pression trop haute ; inspecter les ailettes ; le ventilateur tourne-t-il clim en marche ?
+ f Nettoyer le condenseur ; réparer le ventilateur.
+C cabinfilter | Filtre d'habitacle colmaté / évaporateur / moisissures
+ t Déposer le filtre d'habitacle derrière la boîte à gants et l'inspecter.
+ f Remplacer le filtre ; nettoyer l'évaporateur à la mousse ; déboucher l'évacuation.
+C blowerres | Résistance ou moteur de pulseur défectueux
+ t Pulseur seulement en vitesse maxi = résistance ; connecteur brûlé ?
+ f Remplacer la résistance (et le moteur s'il consomme trop).
+C acdrain | Évacuation de l'évaporateur bouchée
+ t Eau claire côté passager (non sucrée) ; l'évacuation sous la voiture ne goutte pas clim en marche.
+ f Déboucher le tuyau d'évacuation ; sécher la moquette.
+C seals | Joints de portes/pare-brise ou évacuations de caisse bouchées
+ t Test au jet d'eau zone par zone ; évacuations de toit ouvrant, films de portes, collage du pare-brise.
+ f Remplacer les joints, recoller le pare-brise, déboucher les évacuations, refaire les films.
+C corrosion | Corrosion de la caisse/du châssis
+ t Inspecter bas de caisse, plancher, longerons, passages de roue ; tapoter au tournevis pour trouver le métal faible.
+ f Découper et souder du métal neuf, apprêt époxy, cire de corps creux ; réparation du châssis selon le constructeur.
+C accident | Ancien dommage d'accident / mauvaise réparation
+ t Mesurer les jeux et l'épaisseur de peinture ; mesure de caisse/châssis selon les données constructeur.
+ f Redresser au marbre, remplacer les éléments, aligner.
+C frameoverload | Fissures de châssis par surcharge/fatigue
+ t Inspecter le châssis derrière la cabine et aux mains de ressort ; ressuage.
+ f Réparation/renfort de châssis approuvé par le constructeur ; respecter la charge utile.
+ n nissan: Navara D40 anciens : inspecter le châssis derrière la cabine et aux mains de ressort (fissures/corrosion).
+ n man: Bennes BB : contrôler les mains de ressort et le châssis près du tandem arrière.
+C trim | Garnitures, agrafes de tableau de bord ou panneaux de porte desserrés
+ t Localiser en appuyant sur les panneaux en roulant (un passager aide).
+ f Reposer les agrafes, ajouter feutre et mousse.
+C doorlock | Actionneur de serrure ou faisceau de charnière défectueux
+ t Écouter l'actionneur ; mesurer la tension à l'actionneur ; plier le faisceau de charnière pendant le test.
+ f Remplacer l'actionneur ou réparer les fils du faisceau.
+C windowreg | Mécanisme / moteur de lève-vitre ou coulisses sales
+ t Contrôler interrupteur, tension au moteur, câbles du mécanisme ; lubrifier les coulisses.
+ f Remplacer mécanisme/moteur ; nettoyer et lubrifier les coulisses.
+C aircompressor | Compresseur d'air / régulateur / dessiccateur de camion défectueux
+ t Chronométrer la montée de 5 à 7 bar ; vérifier la coupure du régulateur ; cartouche de dessiccateur ; passage d'huile.
+ f Remplacer cartouche, régulateur ou compresseur ; purger les réservoirs.
+ n man: L'eau dans le circuit d'air provoque des défauts d'actionneurs TipMatic – changer la cartouche du dessiccateur à temps.
+C airleak | Fuite d'air dans le freinage du camion
+ t Moteur arrêté, freins desserrés puis serrés : chute de pression par minute selon les limites ; eau savonneuse sur les raccords.
+ f Remplacer raccords, conduites, valves, vases qui fuient.
+ n man: Les fuites causent aussi des défauts de passage TipMatic (l'actionneur fonctionne à l'air).
+C springchamber | Vase à ressort ou valve de frein de parc défectueux
+ t Vérifier la pression d'alimentation du vase à ressort ; contrôler valve de parc et valve relais.
+ f Remplacer la valve ou le vase complet (ne jamais démonter un vase à ressort).
+C slackadjust | Réglage / levier de réglage / garnitures usées (camion)
+ t Mesurer la course de la tige de poussée ; inspecter garnitures et tambours.
+ f Régler/remplacer les leviers de réglage, remplacer garnitures/tambours.
+ n man: Freins à disque TGS/TGX : contrôler l'usure des plaquettes via les données EBS et les coulisseaux d'étriers.
+C exhbrake | Défaut de commande du frein moteur / ralentisseur
+ t Vérifier l'alimentation en air ou électrique du volet d'échappement ; codes du ralentisseur.
+ f Réparer actionneur, valve ou commande.
+C hydpump | Pompe hydraulique usée / niveau bas / aspiration bouchée
+ t Niveau d'huile et indicateur de filtre ; test de débit et de pression ; écouter la cavitation.
+ f Remplacer les filtres, corriger le niveau, réparer/remplacer la pompe ; supprimer les prises d'air à l'aspiration.
+C hydcontam | Huile hydraulique contaminée ou inadaptée / air dans l'huile
+ t Échantillon d'huile (comptage de particules, eau) ; mousse ; prises d'air à l'aspiration.
+ f Rincer, filtrer, bonne huile, supprimer la prise d'air.
+C hydseal | Joints de vérin usés / fuite au tiroir du distributeur
+ t Test de dérive du vérin selon le manuel ; distinguer fuite vérin/distributeur.
+ f Refaire l'étanchéité du vérin ; réparer l'élément du distributeur ; régler le limiteur.
+C hydcooler | Refroidisseur d'huile hydraulique bouché
+ t Inspecter les ailettes ; entraînement du ventilateur ; mesurer la baisse de température à travers le refroidisseur.
+ f Nettoyer le refroidisseur ; réparer le ventilateur.
+C tracktension | Tension de chenille incorrecte / train de roulement usé
+ t Mesurer la flèche de la chenille selon le manuel ; inspecter barbotin, roue folle, galets, axes et bagues.
+ f Régler la tension au vérin à graisse (prudemment) ; remplacer les pièces usées.
+C fuelcut | Électrovanne d'arrêt diesel bloquée ouverte, ou emballement sur l'huile
+ t Mesurer la tension à l'électrovanne contact coupé (doit être 0 V) ; écouter son clic à l'allumage/la coupure.
+ t Si le régime monte seul avec fumée bleue, suspecter un emballement sur l'huile moteur (joint de turbo, carter trop plein) – urgence.
+ f Caler un véhicule manuel : rapport haut, freins serrés, lâcher l'embrayage ; ou obturer l'admission avec une planche (jamais la main) – puis réparer électrovanne/câblage ou la cause turbo/huile.
+C gaugesender | Jauge à flotteur ou indicateur de carburant défectueux
+ t Mesurer la résistance de la jauge vide/plein selon la valeur constructeur ; connecteur au réservoir et masse.
+ f Remplacer la jauge ou réparer le câblage ; contrôler le combiné d'instruments.
+C speedsensor | Capteur de vitesse véhicule ou combiné défectueux
+ t Lire la vitesse VSS / des roues ABS ; câblage du capteur ; sur anciens véhicules, câble de compteur.
+ f Remplacer capteur, câble ou réparer le combiné.
+C wipermotor | Moteur, relais, commodo d'essuie-glace ou tringlerie grippée
+ t Fusible et relais, tension au moteur à chaque vitesse ; dégripper les pivots de la tringlerie.
+ f Remplacer moteur/commodo, lubrifier ou remplacer la tringlerie.
+C hornfault | Klaxon, relais de klaxon ou ressort spiral défectueux
+ t Appliquer 12 V directement au klaxon ; tester le relais ; ressort spiral si les boutons du volant ne marchent plus non plus.
+ f Remplacer klaxon, relais ou ressort spiral.
+C clusterfault | Alimentation/masse du combiné ou combiné défectueux
+ t Contrôler fusibles, broches d'alimentation et de masse du combiné ; communication CAN.
+ f Réparer alimentation/masse, réparer ou remplacer le combiné (le kilométrage doit être codé légalement).
+C starterstuck | Solénoïde du démarreur collé ou contacteur d'allumage défectueux
+ t Le démarreur continue après relâchement de la clé : débrancher immédiatement la batterie ; tester relais et contacteur.
+ f Remplacer démarreur/solénoïde, relais ou contacteur ; inspecter la couronne.
+C fueleconomy | Causes combinées de surconsommation (pneus, filtre à air, injecteurs, capteurs, freins qui frottent, conduite)
+ t Contrôler pressions des pneus, filtre à air, freins qui frottent (température des roues), fuites, codes, données lambda/débitmètre, corrections d'injecteurs.
+ t Comparer la consommation sur un trajet fixe avec une charge connue.
+ f Corriger les défauts trouvés ; sur diesel contrôler injecteurs et turbo/EGR ; conduire en souplesse.
+C dieseling | Calamine / surchauffe / régulation de ralenti causant l'auto-allumage
+ t Contrôler température moteur, régime de ralenti, indice d'octane, calamine (endoscope).
+ f Décalaminer, corriger ralenti et refroidissement ; utiliser le bon carburant.
+C governor | Régulateur de pompe / air dans le gasoil causant le pompage
+ t Chercher d'abord de l'air dans le gasoil (tuyau transparent) ; vérifier ralenti et tringlerie du régulateur ; lire les codes des pompes électroniques.
+ f Supprimer la prise d'air, régler ou réviser le régulateur, remplacer l'actionneur de pompe électronique.
+C pumpseal | Fuite aux joints de la pompe d'injection (arbre, tête hydraulique, couvercle)
+ t Nettoyer la pompe, faire tourner, localiser la fuite (joint d'arbre, tête, joints toriques du couvercle).
+ f Poser un kit de joints ou faire reconditionner la pompe chez un spécialiste diesel ; vérifier la qualité du carburant.
+C fuelpumpnoise | Pompe à essence électrique défaillante ou crépine bouchée
+ t Mesurer pression et débit ; écouter au réservoir ; mesurer le courant consommé.
+ f Remplacer pompe et crépine ; nettoyer le réservoir.
+C autonodrive | Boîte auto : huile basse, pompe/embrayage défectueux, tringlerie cassée ou contacteur de position
+ t Niveau/état de l'ATF ; tringlerie du sélecteur/contacteur de position ; codes TCM ; test de pression de ligne.
+ f Corriger huile/tringlerie ; réparer le bloc hydraulique ou réviser la boîte.
+C amtfault | Défaut de boîte robotisée (TipMatic/PowerShift/AMT) : air, actionneur, apprentissage d'embrayage
+ t Vérifier pression d'air et eau dans les réservoirs ; lire les codes de boîte ; valeur d'usure d'embrayage ; faire l'apprentissage.
+ f Assécher le circuit d'air (cartouche), remplacer les valves d'actionneur, étalonner l'embrayage.
+ n man: Les défauts TipMatic suivent très souvent de l'eau dans le circuit d'air.
+ n mercedes: Telligent/PowerShift : contrôler la qualité de l'air et l'étalonnage de l'embrayage.
+C rearbrakes | Mâchoires de tambour arrière usées / rattrapage automatique grippé
+ t Déposer les tambours ; mesurer garnitures et diamètre de tambour ; dégripper le rattrapage.
+ f Remplacer mâchoires/tambours, entretenir rattrapage et câbles.
+C steercoupling | Arbre intermédiaire / cardan de colonne usé ou boîtier de direction desserré
+ t Observer l'arbre de direction pendant qu'un aide secoue le volant ; vérifier les vis de fixation du boîtier.
+ f Remplacer arbre intermédiaire/cardan, serrer les fixations du boîtier.
+ n toyota: Le claquement d'arbre intermédiaire RAV4/Corolla fait l'objet d'une note technique connue.
+C paintfail | Vernis dégradé par les UV ou mauvaise peinture antérieure
+ t Mesurer l'épaisseur de peinture et l'état du vernis ; chercher des bords de raccord.
+ f Polir si c'est superficiel ; sinon poncer et repeindre l'élément (base + vernis).
+C glassdamage | Fissure par impact de caillou ou collage de pare-brise défaillant
+ t Inspecter longueur et position de la fissure (champ de vision du conducteur) ; test à l'eau du collage.
+ f Réparer les petits impacts par injection de résine ; remplacer le pare-brise avec le bon primaire et le bon temps de séchage.
+C rodentdamage | Rongeurs qui rongent le câblage et nichent
+ t Inspecter faisceaux, admission et filtre d'habitacle (nids, morsures).
+ f Réparer correctement le câblage, nettoyer, poser des répulsifs ; stationner loin des sources de nourriture.
+C hybrid12v | Batterie auxiliaire 12 V faible (hybride)
+ t Mesurer la tension de la batterie auxiliaire 12 V et faire un test de charge.
+ f Recharger/remplacer la batterie 12 V (bon type AGM).
+C hvbattery | Dégradation de la batterie haute tension hybride / ventilateur bouché
+ t Lire les tensions des blocs et les codes HV au valise ; inspecter le filtre du ventilateur de batterie.
+ f Nettoyer le filtre du ventilateur ; reconditionner ou remplacer la batterie HV (techniciens formés uniquement).
+C keybattery | Pile de clé faible ou clé non programmée
+ t Essayer la clé de secours ; remplacer la pile bouton de la clé.
+ f Remplacer la pile ou programmer la clé selon la procédure de la marque.
+C fogging | Humidité dans l'habitacle : évacuations bouchées, recyclage bloqué, moquettes mouillées, radiateur de chauffage qui fuit
+ t Utiliser la clim en air extérieur ; chercher moquettes mouillées et évacuations bouchées ; odeur sucrée = radiateur de chauffage.
+ f Sécher l'habitacle, déboucher les évacuations, remplacer le filtre d'habitacle, réparer les fuites.
+C truckcooling | Bloc de refroidissement de camion bouché / visco-coupleur / surcharge en côte
+ t Inspecter l'empilement radiateur/échangeur/condenseur (poussière, insectes) ; enclenchement du ventilateur et niveau de liquide.
+ f Nettoyer les faisceaux côté moteur ; réparer le visco-coupleur ; rapport inférieur et ralentisseur ; respecter les charges.
+ n man: L'encrassement des TGS/TGA sur pistes poussiéreuses est la cause principale.
+ n mercedes: Actros/Axor : contrôler ventilateur et empilement des faisceaux.
+C machinenostart | Engin qui ne démarre pas : carburant/air, sécurités, batteries (24 V), codes ECM
+ t Contrôler tension des batteries 24 V, sécurités neutre/siège/verrouillage hydraulique, carburant et décanteur ; lire les codes avec Cat ET.
+ f Recharger/remplacer les batteries, réparer la sécurité, purger le gasoil, réparer selon les codes.

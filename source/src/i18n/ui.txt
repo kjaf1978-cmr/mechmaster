@@ -1,0 +1,337 @@
+# English || Français || Deutsch      (lines starting with ~ are regular expressions; $1 $2 … are captured values)
+Learn || Apprendre || Lernen
+Diagnose || Diagnostic || Diagnose
+Brands || Marques || Marken
+Driver || Conducteur || Fahrer
+Progress || Progrès || Fortschritt
+Search: describe the situation || Recherche : décrire la situation || Suche: Situation beschreiben
+Change active brand || Changer de marque || Marke wechseln
+🔍 Describe a problem or search all lessons || 🔍 Décrire un problème ou chercher dans les leçons || 🔍 Problem beschreiben oder alle Lektionen durchsuchen
+English or French · causes, lessons, models, fault codes || Français, anglais ou allemand · causes, leçons, modèles, codes défaut || Deutsch, Englisch oder Französisch · Ursachen, Lektionen, Modelle, Fehlercodes
+Mechanic training: from zero to Meister || Formation de mécanicien : de zéro au Meister || Mechaniker-Ausbildung: von null bis zum Meister
+Review queue || File de révision || Wiederholungsliste
+Review now || Réviser maintenant || Jetzt wiederholen
+Photo drill || Exercice photo || Foto-Training
+Start drill || Commencer l'exercice || Training starten
+locked || verrouillé || gesperrt
+Locked || Verrouillé || Gesperrt
+graduated || diplômé || bestanden
+Meister graduation || Diplôme de Meister || Meisterabschluss
+Meister exam || Examen de Meister || Meisterprüfung
+Final exam (85 %), all 6 levels graduated and practical portfolio documented || Examen final (85 %), les 6 niveaux réussis et portfolio pratique documenté || Abschlussprüfung (85 %), alle 6 Stufen bestanden und Praxis-Portfolio dokumentiert
+goal || objectif || Ziel
+Meister || Meister || Meister
+All lessons can be read at any time. A level's exam unlocks when all its lesson quizzes are passed; the next level unlocks when the exam is passed. || Toutes les leçons peuvent être lues à tout moment. L'examen d'un niveau se débloque quand tous ses quiz sont réussis ; le niveau suivant se débloque quand l'examen est réussi. || Alle Lektionen sind jederzeit lesbar. Die Stufenprüfung wird frei, wenn alle Lektions-Quiz bestanden sind; die nächste Stufe wird frei, wenn die Prüfung bestanden ist.
+Diagnose a problem || Diagnostiquer un problème || Ein Problem diagnostizieren
+Describe or pick what you || Décrivez ou choisissez ce que vous || Beschreiben oder wählen Sie, was Sie
+observe || observez || beobachten
+(noises, smells, lights, behaviour). The app ranks the most likely root causes, shows how to confirm each one and how to fix it. || (bruits, odeurs, voyants, comportement). L'application classe les causes les plus probables, montre comment confirmer chacune et comment réparer. || (Geräusche, Gerüche, Warnleuchten, Verhalten). Die App ordnet die wahrscheinlichsten Ursachen, zeigt, wie man jede bestätigt und wie man sie behebt.
+Describe the problem in your own words || Décrivez le problème avec vos propres mots || Beschreiben Sie das Problem mit eigenen Worten
+(English or French) || (français, anglais ou allemand) || (Deutsch, Englisch oder Französisch)
+Brand || Marque || Marke
+Model || Modèle || Modell
+Pick by system || Choisir par système || Nach System wählen
+When does it happen? || Quand cela se produit-il ? || Wann tritt es auf?
+When engine is cold || Moteur froid || Bei kaltem Motor
+When engine is hot || Moteur chaud || Bei warmem Motor
+At start-up || Au démarrage || Beim Starten
+At idle || Au ralenti || Im Leerlauf
+When accelerating || En accélérant || Beim Beschleunigen
+When slowing / coasting || En décélérant / roue libre || Beim Verzögern / Rollen
+At steady speed || À vitesse constante || Bei konstanter Geschwindigkeit
+At high speed || À grande vitesse || Bei hoher Geschwindigkeit
+When braking || Au freinage || Beim Bremsen
+When turning || En virage || Beim Lenken / in Kurven
+Over bumps || Sur les bosses || Über Unebenheiten
+Loaded / uphill || Chargé / en côte || Beladen / bergauf
+After rain / washing || Après pluie / lavage || Nach Regen / Waschen
+After water crossing || Après passage dans l'eau || Nach Wasserdurchfahrt
+Comes and goes || Intermittent || Kommt und geht
+Clear || Effacer || Löschen
+Select at least one symptom to see likely causes. || Choisissez au moins un symptôme pour voir les causes probables. || Wählen Sie mindestens ein Symptom, um wahrscheinliche Ursachen zu sehen.
+Fault code lookup (OBD-II) || Recherche de code défaut (OBD-II) || Fehlercode-Suche (OBD-II)
+Enter a code || Entrez un code || Code eingeben
+Selected symptoms || Symptômes choisis || Gewählte Symptome
+Save this case || Enregistrer ce cas || Diesen Fall speichern
+Most likely causes || Causes les plus probables || Wahrscheinlichste Ursachen
+Stop / do not drive until checked || Arrêt / ne pas rouler avant contrôle || Stopp / nicht fahren bis geprüft
+Repair soon – drive gently || Réparer bientôt – conduire en douceur || Bald reparieren – vorsichtig fahren
+Usually safe to drive carefully – plan repair || En général on peut rouler prudemment – planifier la réparation || Meist vorsichtig fahrbar – Reparatur planen
+Mechanic job || Travail de mécanicien || Werkstattarbeit
+Driver can check || Le conducteur peut vérifier || Fahrer kann prüfen
+Specialist / special tools || Spécialiste / outils spéciaux || Spezialist / Spezialwerkzeug
+How to confirm (tests) || Comment confirmer (tests) || So bestätigen (Prüfungen)
+How to confirm || Comment confirmer || So bestätigen
+How to fix || Comment réparer || So beheben
+Known issues for this model: || Problèmes connus de ce modèle : || Bekannte Probleme dieses Modells:
+Ranking is a guide based on typical cause–symptom links. Always confirm with the listed tests before replacing parts. If a red "stop" item is possible, do not drive until it is ruled out. || Le classement est un guide basé sur les liens typiques cause–symptôme. Confirmez toujours avec les tests indiqués avant de remplacer des pièces. Si un point rouge « arrêt » est possible, ne roulez pas avant de l'avoir exclu. || Die Reihenfolge ist eine Orientierung anhand typischer Ursache-Symptom-Zusammenhänge. Immer mit den genannten Prüfungen bestätigen, bevor Teile getauscht werden. Ist ein roter „Stopp“-Punkt möglich, nicht fahren, bis er ausgeschlossen ist.
+Recognised symptoms – tap to add, or add all: || Symptômes reconnus – touchez pour ajouter, ou tout ajouter : || Erkannte Symptome – antippen zum Hinzufügen oder alle hinzufügen:
+Add all || Tout ajouter || Alle hinzufügen
+Add all + conditions || Tout ajouter + conditions || Alle + Bedingungen hinzufügen
+Study one brand at a time. The active brand adds model-specific notes in Diagnose. || Étudiez une marque à la fois. La marque active ajoute des notes spécifiques dans Diagnostic. || Lernen Sie eine Marke nach der anderen. Die aktive Marke ergänzt modellspezifische Hinweise in der Diagnose.
+Years, model codes, engines, drive and known issues (Cameroon 1995–2025) || Années, codes modèle, moteurs, transmission et problèmes connus (Cameroun 1995–2025) || Baujahre, Modellcodes, Motoren, Antrieb und bekannte Probleme (Kamerun 1995–2025)
+open || ouvrir || öffnen
+new || nouveau || neu
+Start brand exam || Commencer l'examen de marque || Markenprüfung starten
+Pass each lesson quiz first. || Réussissez d'abord chaque quiz. || Zuerst jedes Lektions-Quiz bestehen.
+Driver course: help yourself || Cours conducteur : se débrouiller seul || Fahrerkurs: sich selbst helfen
+Something wrong with your vehicle right now? || Un problème avec votre véhicule maintenant ? || Gerade ein Problem mit dem Fahrzeug?
+Use Diagnose to see likely causes, urgency and what to ask your mechanic. || Utilisez Diagnostic pour voir les causes probables, l'urgence et quoi demander au mécanicien. || Mit der Diagnose wahrscheinliche Ursachen, Dringlichkeit und Fragen an die Werkstatt sehen.
+Driver certificate || Certificat conducteur || Fahrer-Zertifikat
+20 questions from the whole driver course · pass mark 80 %. || 20 questions de tout le cours conducteur · note de réussite 80 %. || 20 Fragen aus dem ganzen Fahrerkurs · Bestehensgrenze 80 %.
+Start driver exam || Commencer l'examen conducteur || Fahrerprüfung starten
+Your progress || Votre progression || Ihr Fortschritt
+Your name || Votre nom || Ihr Name
+(printed on certificates) || (imprimé sur les certificats) || (steht auf den Zertifikaten)
+Full name || Nom complet || Vollständiger Name
+Lessons mastered || Leçons maîtrisées || Gemeisterte Lektionen
+Long-term mastery || Maîtrise à long terme || Langfristige Beherrschung
+Questions climb 5 review boxes (1, 3, 7, 16, 35 days) || Les questions montent 5 boîtes de révision (1, 3, 7, 16, 35 jours) || Fragen steigen durch 5 Wiederholungsfächer (1, 3, 7, 16, 35 Tage)
+Practical tasks logged || Tâches pratiques enregistrées || Erfasste Praxisaufgaben
+Your documented portfolio || Votre portfolio documenté || Ihr dokumentiertes Portfolio
+Certificates || Certificats || Zertifikate
+No certificates yet – pass a level, brand or driver exam. || Pas encore de certificat – réussissez un examen de niveau, de marque ou conducteur. || Noch keine Zertifikate – bestehen Sie eine Stufen-, Marken- oder Fahrerprüfung.
+Portfolio || Portfolio || Portfolio
+Log practical tasks at the end of each lesson. || Enregistrez les tâches pratiques à la fin de chaque leçon. || Praxisaufgaben am Ende jeder Lektion erfassen.
+Saved diagnoses || Diagnostics enregistrés || Gespeicherte Diagnosen
+Save a case from the Diagnose tab to keep a record. || Enregistrez un cas depuis l'onglet Diagnostic pour en garder une trace. || Fall im Diagnose-Tab speichern, um ihn festzuhalten.
+Real photos || Vraies photos || Echte Fotos
+Download photos || Télécharger les photos || Fotos herunterladen
+Backup || Sauvegarde || Sicherung
+Your progress is stored on this device only. Copy the backup code to keep it safe or move it to another phone. || Votre progression est stockée uniquement sur cet appareil. Copiez le code de sauvegarde pour la garder ou la transférer sur un autre téléphone. || Ihr Fortschritt ist nur auf diesem Gerät gespeichert. Kopieren Sie den Sicherungscode, um ihn zu sichern oder auf ein anderes Handy zu übertragen.
+Copy backup code || Copier le code de sauvegarde || Sicherungscode kopieren
+Restore from code || Restaurer depuis un code || Aus Code wiederherstellen
+Reset progress || Réinitialiser la progression || Fortschritt zurücksetzen
+Tap again to confirm reset || Touchez encore pour confirmer || Zum Bestätigen erneut tippen
+Paste backup code || Collez le code de sauvegarde || Sicherungscode einfügen
+Restore || Restaurer || Wiederherstellen
+Copy this code: || Copiez ce code : || Diesen Code kopieren:
+Level exam || Examen de niveau || Stufenprüfung
+20 questions drawn from the whole level · pass mark 80 %. || 20 questions tirées de tout le niveau · note de réussite 80 %. || 20 Fragen aus der ganzen Stufe · Bestehensgrenze 80 %.
+Start level exam || Commencer l'examen de niveau || Stufenprüfung starten
+Pass every lesson quiz in this level first. || Réussissez d'abord tous les quiz de ce niveau. || Zuerst alle Quiz dieser Stufe bestehen.
+Pass the previous level exam to unlock quizzes here. You can still read the lessons. || Réussissez l'examen du niveau précédent pour débloquer les quiz. Vous pouvez quand même lire les leçons. || Bestehen Sie die vorige Stufenprüfung, um die Quiz freizuschalten. Lesen können Sie die Lektionen trotzdem.
+Real-world photos || Photos réelles || Fotos aus der Praxis
+Openly licensed photos from Wikimedia Commons (credited), loaded on your phone and kept for offline use. Hide any photo that does not clearly show the part. || Photos sous licence libre de Wikimedia Commons (créditées), chargées sur votre téléphone et gardées hors ligne. Masquez toute photo qui ne montre pas clairement la pièce. || Frei lizenzierte Fotos von Wikimedia Commons (mit Nachweis), auf dem Handy geladen und offline gespeichert. Blenden Sie Fotos aus, die das Teil nicht klar zeigen.
+Photo service busy – try again later. || Service photo occupé – réessayez plus tard. || Fotodienst ausgelastet – später erneut versuchen.
+Photos load when the phone is online, then stay available offline. || Les photos se chargent quand le téléphone est en ligne, puis restent disponibles hors ligne. || Fotos laden, wenn das Handy online ist, und bleiben dann offline verfügbar.
+No openly licensed photo found – use the links below. || Aucune photo libre trouvée – utilisez les liens ci-dessous. || Kein frei lizenziertes Foto gefunden – nutzen Sie die Links unten.
+Loading photos… || Chargement des photos… || Fotos werden geladen…
+More real photos ↗ || Plus de vraies photos ↗ || Mehr echte Fotos ↗
+Forum threads ↗ || Discussions de forum ↗ || Forumsbeiträge ↗
+Repair videos ↗ || Vidéos de réparation ↗ || Reparaturvideos ↗
+✕ Wrong or unclear photo – hide || ✕ Photo fausse ou floue – masquer || ✕ Falsches oder unklares Foto – ausblenden
+My own photos || Mes propres photos || Meine eigenen Fotos
+Photograph real parts and faults in the workshop. They are stored only on this phone. || Photographiez de vraies pièces et pannes à l'atelier. Elles restent uniquement sur ce téléphone. || Fotografieren Sie echte Teile und Fehler in der Werkstatt. Sie bleiben nur auf diesem Handy.
+No own photos yet. || Pas encore de photos personnelles. || Noch keine eigenen Fotos.
++ Add photo || + Ajouter une photo || + Foto hinzufügen
+Delete || Supprimer || Löschen
+Practical task (for your portfolio) || Tâche pratique (pour votre portfolio) || Praxisaufgabe (für Ihr Portfolio)
+What did you do? (date, vehicle, result) || Qu'avez-vous fait ? (date, véhicule, résultat) || Was haben Sie gemacht? (Datum, Fahrzeug, Ergebnis)
+Supervisor / instructor (optional) || Superviseur / formateur (facultatif) || Ausbilder / Betreuer (optional)
+Log practical task || Enregistrer la tâche pratique || Praxisaufgabe erfassen
+Update log || Mettre à jour || Eintrag aktualisieren
+Check your understanding || Vérifiez votre compréhension || Prüfen Sie Ihr Verständnis
+Start quiz || Commencer le quiz || Quiz starten
+Next lesson › || Leçon suivante › || Nächste Lektion ›
+Note (e.g. worn pad, Hilux KUN26, 2 mm left) || Note (ex. plaquette usée, Hilux KUN26, reste 2 mm) || Notiz (z. B. Belag verschlissen, Hilux KUN26, 2 mm Rest)
+e.g. Hilux KUN26, replaced front pads, discs 23.5 mm (min 22 mm) || ex. Hilux KUN26, plaquettes avant remplacées, disques 23,5 mm (min 22 mm) || z. B. Hilux KUN26, Beläge vorne getauscht, Scheiben 23,5 mm (min. 22 mm)
+Name of the trainer who checked your work || Nom du formateur qui a contrôlé votre travail || Name des Ausbilders, der Ihre Arbeit geprüft hat
+Not quite. || Pas tout à fait. || Nicht ganz.
+Correct. || Correct. || Richtig.
+Next question || Question suivante || Nächste Frage
+See result || Voir le résultat || Ergebnis ansehen
+Not yet || Pas encore || Noch nicht
+Passed || Réussi || Bestanden
+Continue || Continuer || Weiter
+Leave quiz || Quitter le quiz || Quiz verlassen
+Back || Retour || Zurück
+The Meister certificate documents theory and practical mastery across the whole field: engines, drivetrain, chassis, electrics and electronics, body, heavy vehicles, machines, management and training of apprentices. || Le certificat de Meister atteste la maîtrise théorique et pratique de tout le domaine : moteurs, transmission, châssis, électricité et électronique, carrosserie, poids lourds, engins, gestion et formation des apprentis. || Das Meisterzertifikat belegt theoretische und praktische Beherrschung des ganzen Fachs: Motoren, Antriebsstrang, Fahrwerk, Elektrik und Elektronik, Karosserie, Nutzfahrzeuge, Maschinen, Betriebsführung und Ausbildung von Lehrlingen.
+Requirements || Conditions || Voraussetzungen
+Start Meister final exam || Commencer l'examen final de Meister || Meister-Abschlussprüfung starten
+Portfolio checklist (from L5-06) || Liste du portfolio (selon L5-06) || Portfolio-Checkliste (aus L5-06)
+20 services on cars/light trucks and 5 on trucks or machines · 10 brake jobs and 2 air-brake inspections · 5 suspension/steering repairs with alignment · 10 electrical diagnoses incl. one CAN fault · 10 engine-management diagnoses with reports · 3 diesel injection diagnoses · 1 engine overhaul with measurement sheet · 1 gearbox or differential overhaul · 2 A/C services · 2 body repairs · 1 fleet maintenance plan and 3 root-cause analyses · 1 training session delivered. Record them in the practical task boxes of the matching lessons. || 20 entretiens sur voitures/utilitaires et 5 sur camions ou engins · 10 travaux de freins et 2 contrôles de freins pneumatiques · 5 réparations suspension/direction avec géométrie · 10 diagnostics électriques dont un défaut CAN · 10 diagnostics de gestion moteur avec rapports · 3 diagnostics d'injection diesel · 1 révision moteur avec fiche de mesures · 1 révision de boîte ou de pont · 2 entretiens de climatisation · 2 réparations de carrosserie · 1 plan de maintenance de flotte et 3 analyses de cause racine · 1 séance de formation donnée. Enregistrez-les dans les tâches pratiques des leçons correspondantes. || 20 Wartungen an Pkw/Transportern und 5 an Lkw oder Maschinen · 10 Bremsenarbeiten und 2 Druckluftbremsen-Prüfungen · 5 Fahrwerks-/Lenkungsreparaturen mit Achsvermessung · 10 Elektrik-Diagnosen inkl. eines CAN-Fehlers · 10 Motormanagement-Diagnosen mit Bericht · 3 Diesel-Einspritz-Diagnosen · 1 Motorinstandsetzung mit Messprotokoll · 1 Getriebe- oder Differenzialinstandsetzung · 2 Klimaservices · 2 Karosseriereparaturen · 1 Flottenwartungsplan und 3 Ursachenanalysen · 1 durchgeführte Unterweisung. Tragen Sie sie in die Praxisaufgaben der passenden Lektionen ein.
+Search model, engine or fault (e.g. 1KD, Hilux, injector) || Chercher modèle, moteur ou panne (ex. 1KD, Hilux, injecteur) || Modell, Motor oder Fehler suchen (z. B. 1KD, Hilux, Injektor)
+Engines: || Moteurs : || Motoren:
+Drive: || Transmission : || Antrieb:
+Known issues to check first: || Problèmes connus à vérifier d'abord : || Zuerst zu prüfende bekannte Probleme:
+No match. || Aucun résultat. || Kein Treffer.
+Describe the situation || Décrire la situation || Situation beschreiben
+Write what you see, hear, smell or feel, and when it happens – in English or French. You get the likely causes, the lessons that explain them, models with this known issue, and fault codes. || Écrivez ce que vous voyez, entendez, sentez ou ressentez, et quand cela arrive – en français, anglais ou allemand. Vous obtenez les causes probables, les leçons qui les expliquent, les modèles concernés et les codes défaut. || Schreiben Sie, was Sie sehen, hören, riechen oder spüren und wann es auftritt – auf Deutsch, Englisch oder Französisch. Sie erhalten wahrscheinliche Ursachen, erklärende Lektionen, betroffene Modelle und Fehlercodes.
+Your description || Votre description || Ihre Beschreibung
+Search || Chercher || Suchen
+Examples: || Exemples : || Beispiele:
+Understood as || Compris comme || Verstanden als
+Refine in Diagnose › || Affiner dans Diagnostic › || In der Diagnose verfeinern ›
+Fault code || Code défaut || Fehlercode
+Lessons that explain it || Leçons qui l'expliquent || Erklärende Lektionen
+Vehicles where this is a known topic || Véhicules où c'est un problème connu || Fahrzeuge, bei denen das bekannt ist
+Please describe a bit more (at least one symptom, part or situation). || Décrivez un peu plus (au moins un symptôme, une pièce ou une situation). || Bitte etwas genauer beschreiben (mindestens ein Symptom, Teil oder eine Situation).
+No match yet. Try other words, e.g. what you hear (noise), see (smoke, leak, warning light), feel (vibration) and when it happens. || Pas encore de résultat. Essayez d'autres mots : ce que vous entendez (bruit), voyez (fumée, fuite, voyant), ressentez (vibration) et quand. || Noch kein Treffer. Versuchen Sie andere Worte: was Sie hören (Geräusch), sehen (Rauch, Leck, Warnleuchte), spüren (Vibration) und wann.
+e.g. My Hilux gives black smoke and loses power uphill since I bought fuel at a roadside seller || ex. Ma Hilux fait de la fumée noire et perd de la puissance en côte depuis que j'ai acheté du gasoil au bord de la route || z. B. Mein Hilux raucht schwarz und verliert bergauf Leistung, seit ich Diesel am Straßenrand gekauft habe
+e.g. black smoke and no power uphill / voyant huile allumé || ex. fumée noire et pas de puissance en côte || z. B. schwarzer Rauch und keine Leistung bergauf
+Black smoke and no power going uphill || Fumée noire et pas de puissance en côte || Schwarzer Rauch und keine Leistung bergauf
+Engine overheats in traffic || Le moteur chauffe dans les embouteillages || Motor überhitzt im Stau
+Grinding noise when braking || Bruit métallique au freinage || Schleifgeräusch beim Bremsen
+Clicking when turning || Claquement en virage || Klicken beim Lenken
+AC blows warm air || La clim souffle de l'air chaud || Klimaanlage bläst warme Luft
+Leaf spring broken || Lame de ressort cassée || Blattfeder gebrochen
+Typical causes: || Causes typiques : || Typische Ursachen:
+Documented competencies: || Compétences documentées : || Dokumentierte Kompetenzen:
+has successfully completed || a réussi || hat erfolgreich abgeschlossen
+MechMaster Cameroon · Certificate || MechMaster Cameroun · Certificat || MechMaster Kamerun · Zertifikat
+Print / save as PDF || Imprimer / enregistrer en PDF || Drucken / als PDF speichern
+Graduated. || Diplômé. || Bestanden.
+Your certificate is in the Progress tab. || Votre certificat est dans l'onglet Progrès. || Ihr Zertifikat finden Sie im Tab Fortschritt.
+Congratulations, Meister. || Félicitations, Meister. || Herzlichen Glückwunsch, Meister.
+Your certificate is in Progress. || Votre certificat est dans Progrès. || Ihr Zertifikat finden Sie unter Fortschritt.
+What does this photo show? || Que montre cette photo ? || Was zeigt dieses Foto?
+Another round || Encore un tour || Noch eine Runde
+Next photo || Photo suivante || Nächstes Foto
+Leave drill || Quitter l'exercice || Training verlassen
+Recognising real parts quickly is a core workshop skill. Repeat until you are above 90 %. || Reconnaître vite les vraies pièces est une compétence d'atelier essentielle. Répétez jusqu'à dépasser 90 %. || Echte Teile schnell zu erkennen ist eine Kernfähigkeit in der Werkstatt. Wiederholen bis über 90 %.
+Language || Langue || Sprache
+This lesson is not yet translated – English text shown. || Cette leçon n'est pas encore traduite – texte anglais affiché. || Diese Lektion ist noch nicht übersetzt – englischer Text wird angezeigt.
+Name saved || Nom enregistré || Name gespeichert
+Case saved in Progress || Cas enregistré dans Progrès || Fall unter Fortschritt gespeichert
+Practical task logged || Tâche pratique enregistrée || Praxisaufgabe erfasst
+Describe what you did first || Décrivez d'abord ce que vous avez fait || Beschreiben Sie zuerst, was Sie gemacht haben
+Backup code copied || Code de sauvegarde copié || Sicherungscode kopiert
+Progress restored || Progression restaurée || Fortschritt wiederhergestellt
+That code is not valid || Ce code n'est pas valide || Dieser Code ist ungültig
+Progress reset || Progression réinitialisée || Fortschritt zurückgesetzt
+Photo saved on this phone || Photo enregistrée sur ce téléphone || Foto auf diesem Handy gespeichert
+Could not save the photo here || Impossible d'enregistrer la photo ici || Foto konnte hier nicht gespeichert werden
+Photo hidden || Photo masquée || Foto ausgeblendet
+Deleted || Supprimé || Gelöscht
+Nothing due right now || Rien à réviser pour l'instant || Gerade nichts fällig
+Load photos first: Progress → Download photos (needs internet) || Chargez d'abord les photos : Progrès → Télécharger les photos (internet nécessaire) || Zuerst Fotos laden: Fortschritt → Fotos herunterladen (Internet nötig)
+Printing is not available here – use the installed app || Impression impossible ici – utilisez l'application installée || Drucken hier nicht möglich – installierte App verwenden
+All photos downloaded || Toutes les photos téléchargées || Alle Fotos heruntergeladen
+Self-study certificate issued by the MechMaster app || Certificat d'autoformation délivré par l'application MechMaster || Selbstlern-Zertifikat der App MechMaster
+Practical competencies should be confirmed by a qualified instructor. || Les compétences pratiques doivent être confirmées par un formateur qualifié. || Praktische Kompetenzen sollten von einem qualifizierten Ausbilder bestätigt werden.
+Master Technician (Meister) – Automotive, Heavy Vehicle and Machine Maintenance || Technicien Meister – Maintenance automobile, poids lourds et engins || Kfz-Meister – Instandhaltung von Pkw, Nutzfahrzeugen und Maschinen
+Safety || Sécurité || Sicherheit
+Tools || Outils || Werkzeuge
+Fundamentals || Bases || Grundlagen
+Engine || Moteur || Motor
+Lubrication || Lubrification || Schmierung
+Cooling || Refroidissement || Kühlung
+Air intake || Admission d'air || Luftansaugung
+Fuel || Carburant || Kraftstoff
+Maintenance || Entretien || Wartung
+Exhaust || Échappement || Abgasanlage
+Brakes || Freins || Bremsen
+Suspension || Suspension || Fahrwerk
+Steering || Direction || Lenkung
+Tyres || Pneus || Reifen
+Electrical || Électricité || Elektrik
+Transmission || Transmission || Getriebe
+Driveline || Transmission / ponts || Antriebsstrang
+Fuel & ignition || Injection & allumage || Einspritzung & Zündung
+Diesel || Diesel || Diesel
+Diagnostics || Diagnostic || Diagnose
+Electronics || Électronique || Elektronik
+Emissions || Émissions || Abgasreinigung
+HVAC || Climatisation || Klima
+Body || Carrosserie || Karosserie
+Heavy vehicles || Poids lourds || Nutzfahrzeuge
+Hybrid || Hybride || Hybrid
+Management || Gestion || Betriebsführung
+Mastery || Maîtrise || Meisterschaft
+Pickup || Pick-up || Pick-up
+SUV || SUV || SUV
+Sedan || Berline || Limousine
+Bus || Bus || Bus
+Light truck || Camion léger || Leicht-Lkw
+Van / minibus || Fourgon / minibus || Transporter / Kleinbus
+~^(\d+) of (\d+) lessons mastered · (\d+) of 6 levels graduated$ || $1 sur $2 leçons maîtrisées · $3 sur 6 niveaux réussis || $1 von $2 Lektionen gemeistert · $3 von 6 Stufen bestanden
+~^(\d+) of (\d+) lessons mastered · (\d+) of 6 levels graduated · (\d+)-day streak$ || $1 sur $2 leçons maîtrisées · $3 sur 6 niveaux réussis · série de $4 jours || $1 von $2 Lektionen gemeistert · $3 von 6 Stufen bestanden · $4 Tage in Folge
+~^Continue: (.+)$ || Continuer : $1 || Weiter: $1
+~^Take (.+) exam$ || Passer l'examen $1 || Prüfung $1 ablegen
+~^(\d+) questions? due for spaced repetition$ || $1 question(s) à réviser || $1 Frage(n) zur Wiederholung fällig
+~^Identify real parts and vehicles from photos \((\d+) photos available offline\)$ || Reconnaître les vraies pièces et véhicules sur photo ($1 photos hors ligne) || Echte Teile und Fahrzeuge auf Fotos erkennen ($1 Fotos offline)
+~^Any (.+) model$ || Tout modèle $1 || Jedes $1-Modell
+~^Model database – (\d+) models$ || Base de modèles – $1 modèles || Modelldatenbank – $1 Modelle
+~^(.+) lessons$ || Leçons $1 || $1-Lektionen
+~^(.+) specialist exam$ || Examen spécialiste $1 || $1-Fachprüfung
+~^20 questions from all (.+) lessons · pass mark 80 %\.$ || 20 questions de toutes les leçons $1 · réussite 80 %. || 20 Fragen aus allen $1-Lektionen · Bestehensgrenze 80 %.
+~^(.+) · (\d+) questions$ || §1 · $2 questions || §1 · $2 Fragen
+~^Download the licensed photos for all (\d+) topics now \(Wi-Fi recommended\), so lessons and the photo drill work offline\. (\d+) topics already loaded\.$ || Téléchargez maintenant les photos libres des $1 sujets (Wi-Fi conseillé) pour utiliser les leçons et l'exercice photo hors ligne. $2 sujets déjà chargés. || Laden Sie jetzt die frei lizenzierten Fotos aller $1 Themen herunter (WLAN empfohlen), damit Lektionen und Foto-Training offline funktionieren. $2 Themen bereits geladen.
+~^MechMaster v([\d.]+) · content: (\d+) lessons, (\d+) questions, (\d+) symptoms, (\d+) root causes, (\d+) brands\. Photos from Wikimedia Commons under their stated licences\. Always confirm specifications in the manufacturer's workshop manual\.$ || MechMaster v$1 · contenu : $2 leçons, $3 questions, $4 symptômes, $5 causes, $6 marques. Photos de Wikimedia Commons sous leurs licences. Vérifiez toujours les valeurs dans le manuel d'atelier du constructeur. || MechMaster v$1 · Inhalt: $2 Lektionen, $3 Fragen, $4 Symptome, $5 Ursachen, $6 Marken. Fotos von Wikimedia Commons unter ihren Lizenzen. Werte immer im Werkstatthandbuch des Herstellers prüfen.
+~^‹ (.+)$ || ‹ §1 || ‹ §1
+~^(\d+) questions · pass mark 80 %\. Wrong answers come back in your review queue until you master them\.$ || $1 questions · réussite 80 %. Les mauvaises réponses reviennent dans votre file de révision jusqu'à maîtrise. || $1 Fragen · Bestehensgrenze 80 %. Falsche Antworten kommen in Ihre Wiederholungsliste, bis Sie sie beherrschen.
+~^(\d+) of (\d+) correct\. Read the lesson again, then retry\. Missed questions are in your review queue\.$ || $1 sur $2 justes. Relisez la leçon, puis réessayez. Les questions manquées sont dans votre file de révision. || $1 von $2 richtig. Lektion erneut lesen und wiederholen. Verpasste Fragen sind in Ihrer Wiederholungsliste.
+~^(\d+) of (\d+) correct\. Well done – keep reviewing to lock it in\.$ || $1 sur $2 justes. Bravo – continuez à réviser pour ancrer. || $1 von $2 richtig. Gut gemacht – weiter wiederholen, um es zu festigen.
+~^(.+) quiz · question (\d+) of (\d+)$ || Quiz $1 · question $2 sur $3 || Quiz $1 · Frage $2 von $3
+~^(.+) – result$ || §1 – résultat || §1 – Ergebnis
+~^(.+) quiz$ || Quiz $1 || Quiz $1
+~^Review · question (\d+) of (\d+)$ || Révision · question $1 sur $2 || Wiederholung · Frage $1 von $2
+~^Photo drill · (\d+) of (\d+)$ || Exercice photo · $1 sur $2 || Foto-Training · $1 von $2
+~^(\d+) of (\d+) correct$ || $1 sur $2 justes || $1 von $2 richtig
+~^([⬜✅]) All 6 level exams passed \((\d+)/6\)$ || $1 Les 6 examens de niveau réussis ($2/6) || $1 Alle 6 Stufenprüfungen bestanden ($2/6)
+~^([⬜✅]) Practical portfolio: at least (\d+) of (\d+) practical tasks logged \((\d+) logged\)$ || $1 Portfolio pratique : au moins $2 des $3 tâches enregistrées ($4 enregistrées) || $1 Praxis-Portfolio: mindestens $2 von $3 Aufgaben erfasst ($4 erfasst)
+~^([⬜✅]) Final exam: 50 questions from all levels, pass mark 85 %$ || $1 Examen final : 50 questions de tous les niveaux, réussite 85 % || $1 Abschlussprüfung: 50 Fragen aus allen Stufen, Bestehensgrenze 85 %
+~^(.+) · (\d{4}.*) · code (.+)$ || §1 · $2 · code $3 || §1 · $2 · Code $3
+~^relative match · explains (\d+) of (\d+) symptoms?$ || correspondance relative · explique $1 sur $2 symptôme(s) || relative Übereinstimmung · erklärt $1 von $2 Symptom(en)
+~^relative match$ || correspondance relative || relative Übereinstimmung
+~^Learn the principle: (\S+) (.+)$ || Comprendre le principe : $1 $2 || Prinzip lernen: $1 $2
+~^Learn: (.+)$ || Apprendre : $1 || Lernen: $1
+~^(.+) note:$ || Note $1 : || Hinweis $1:
+~^Passed (\d+) % on (.+)$ || Réussi $1 % le $2 || Bestanden mit $1 % am $2
+~^Passed (\d+) %$ || Réussi $1 % || Bestanden mit $1 %
+~^Final examination score$ || Note de l'examen final || Ergebnis der Abschlussprüfung
+~^on (\d{4}-\d\d-\d\d)$ || le $1 || am $1
+~^Logged (.+)$ || Enregistré le $1 || Erfasst am $1
+~^supervised by (.+)$ || supervisé par $1 || betreut von $1
+~^Downloading… (\d+)/(\d+)$ || Téléchargement… $1/$2 || Wird geladen… $1/$2
+~^Done – (\d+) topics busy, tap again later$ || Terminé – $1 sujets occupés, réessayez plus tard || Fertig – $1 Themen ausgelastet, später erneut tippen
+~^Self-study certificate issued by the MechMaster app v([\d.]+)\. Practical competencies should be confirmed by a qualified instructor\.$ || Certificat d'autoformation délivré par l'application MechMaster v$1. Les compétences pratiques doivent être confirmées par un formateur qualifié. || Selbstlern-Zertifikat der App MechMaster v$1. Praktische Kompetenzen sollten von einem qualifizierten Ausbilder bestätigt werden.
+~^This is: (.+)\.(.*)$ || C'est : $1.$2 || Das ist: $1.$2
+~^Learn more in (.+)\.$ || En savoir plus : $1. || Mehr dazu in $1.
+~^(\d+) common generic and brand codes\. A code tells you what the computer detected, not which part failed – test before replacing\.$ || $1 codes courants génériques et de marque. Un code indique ce que le calculateur a détecté, pas quelle pièce est défectueuse – testez avant de remplacer. || $1 gängige generische und Hersteller-Codes. Ein Code sagt, was das Steuergerät erkannt hat, nicht welches Teil defekt ist – vor dem Tausch prüfen.
+Utility || Utilitaire || Nutzfahrzeug
+pickup || pick-up || Pick-up
+station wagon || break || Kombi
+SUV (Hilux-based) || SUV (base Hilux) || SUV (Hilux-Basis)
+Van || Fourgon || Transporter
+minibus || minibus || Kleinbus
+hatchback || berline compacte || Schrägheck
+wagon || break || Kombi
+Cross || Cross || Cross
+Compact SUV || SUV compact || Kompakt-SUV
+Small car || Petite voiture || Kleinwagen
+SUV (L200-based) || SUV (base L200) || SUV (L200-Basis)
+estate || break || Kombi
+Off-roader || Tout-terrain || Geländewagen
+Light || Léger || Leicht
+medium truck || camion moyen || mittelschwerer Lkw
+Medium || Moyen || Mittelschwer
+heavy truck || camion lourd || schwerer Lkw
+Heavy truck || Camion lourd || Schwerer Lkw
+Trucks || Camions || Lkw
+Hatchback || Berline compacte || Schrägheck
+sedan || berline || Limousine
+MPV || Monospace || Van
+pickup (US imports) || pick-up (importations US) || Pick-up (US-Importe)
+Small sedan || Petite berline || Kleine Limousine
+4×4 SUV || SUV 4×4 || 4×4-SUV
+touring || touring || Touring
+coupé || coupé || Coupé
+tipper || benne || Kipper
+Long-haul tractor || Tracteur grand routier || Fernverkehrs-Sattelzugmaschine
+Medium truck || Camion moyen || Mittelschwerer Lkw
+Truck for emerging markets || Camion pour marchés émergents || Lkw für Schwellenmärkte
+coach || autocar || Reisebus
+Excavator 20–25 t || Pelle 20–25 t || Bagger 20–25 t
+Excavator 30–36 t || Pelle 30–36 t || Bagger 30–36 t
+Backhoe loader || Tractopelle || Baggerlader
+Wheel loader || Chargeuse sur pneus || Radlader
+Track-type tractor || Bouteur sur chenilles || Kettendozer
+Grader || Niveleuse || Grader
+Soil compactor || Compacteur de sol || Bodenverdichter
+Generator set || Groupe électrogène || Stromerzeuger
+code || code || Code
+~^(.+) models$ || Modèles §1 || $1-Modelle
+Diagram: || Schéma : || Schaubild:
+swipe sideways to see all of it || faire glisser latéralement pour tout voir || seitlich wischen, um alles zu sehen

@@ -1,0 +1,524 @@
+C battery | Batterie schwach oder entladen
+ t Ruhespannung messen: 12,6 V = voll, unter 12,2 V = halb entladen.
+ t Spannung beim Anlassen prüfen: muss über ca. 9,6 V bleiben.
+ t Batteriealter (2–3 Jahre in heißem Klima) und Korrosion an den Polen prüfen.
+ f Batterie laden oder ersetzen; Pole reinigen und festziehen.
+ f Entlädt sie sich wieder, Ladung und Ruhestromverbrauch prüfen.
+C terminals | Batteriepole / Masseband korrodiert oder locker
+ t Spannungsfall an jedem Kabel beim Anlassen messen (über ca. 0,5 V = schlecht).
+ t Auf weiße/grüne Korrosion, lockere Klemmen, ausgefranstes Masseband Motor–Karosserie achten.
+ f Reinigen, festziehen, korrodierte Klemmen oder Kabel ersetzen; gutes Motormasseband montieren.
+C starter | Anlasser oder Magnetschalter defekt
+ t Batterie gut: Spannung an Klemme 50 (S) des Anlassers beim Starten messen – vorhanden, aber nichts dreht = Anlasser defekt.
+ t Hören: ein einzelnes Klicken bei normaler Beleuchtung = Kontakte des Magnetschalters oder Motor.
+ f Kontakte/Kohlen instand setzen oder Anlasser ersetzen; Zähne des Schwungrad-Zahnkranzes prüfen.
+ n toyota: Toyota-Dieselanlasser (Hilux, Land Cruiser, Hiace) fallen oft durch verschlissene Magnetschalterkontakte aus – ein Kontaktsatz ist eine günstige Reparatur.
+C ringgear | Zähne des Schwungrad-Zahnkranzes beschädigt
+ t Zahnkranz durch die Prüföffnung oder bei ausgebautem Anlasser prüfen.
+ f Zahnkranz oder Schwungrad ersetzen; Anlasserritzel prüfen.
+C immobiliser | Wegfahrsperre erkennt den Schlüssel nicht
+ t Zweitschlüssel probieren. Wegfahrsperren-Codes mit dem Diagnosegerät lesen.
+ t Sicherheitsleuchte (Blinken) laut Handbuch beobachten.
+ f Transponder, Antennenring instand setzen/ersetzen oder Schlüssel/Steuergerät nach Herstellerverfahren neu anlernen.
+C nofuel | Keine Kraftstoffzufuhr (Tank leer, Pumpe, Relais, Filter verstopft)
+ t Benziner: Pumpe bei Zündung ein 2 s laufen hören; Druck messen (3–4 bar bei Saugrohreinspritzung).
+ t Sicherung und Relais der Pumpe prüfen; Tankanzeige prüfen (Kraftstoff nachfüllen).
+ t Diesel: Kraftstoff am Filterausgang und an der Einspritzpumpe prüfen; Filter verstopft?
+ f Pumpe, Relais oder Filter je nach Fehler ersetzen; Tank reinigen, wenn Ablagerungen vorhanden.
+C dieselair | Luft im Dieselkraftstoffsystem
+ t Ein Stück durchsichtigen Schlauch vor der Pumpe einsetzen und bei laufendem Motor auf Blasen achten.
+ t Handpumpe, Dichtungen des Filtergehäuses, Schläuche und Schellen, Leckleitungen der Injektoren prüfen.
+ f Undichte Schläuche/Dichtungen/Handpumpe ersetzen; mit der Handpumpe entlüften.
+C dieselwater | Wasser oder Schmutz im Diesel
+ t Wasserabscheider in ein durchsichtiges Glas ablassen: Wasser, Schmutz, trüb?
+ t Herkunft des Kraftstoffs prüfen (Straßenrand-Diesel?).
+ f Ablassen, Filter ersetzen, Tank bei Verunreinigung reinigen; Vorfilter einbauen; Einspritzsystem prüfen, wenn Wasser die Pumpe erreicht hat.
+ n toyota: Common-Rail-Motoren KD/GD sind sehr empfindlich; SCV-Codes (P1229) folgen oft auf verunreinigten Kraftstoff.
+C wrongfuel | Falscher Kraftstoff (Benzin im Diesel oder umgekehrt)
+ t Geruch und Farbe des aus dem Tank abgelassenen Kraftstoffs.
+ f Nicht starten. Tank und Leitungen entleeren, Filter ersetzen, spülen; ist der Motor gelaufen, Pumpe/Injektoren prüfen.
+C glowplugs | Glühkerzen oder Glühzeitsteuergerät defekt
+ t Widerstand jeder Glühkerze messen (meist unter 1–2 Ω; OL = unterbrochen).
+ t Glührelais/-steuergerät und Spannung während des Vorglühens prüfen.
+ f Defekte Glühkerzen ersetzen (Montagepaste, richtiges Drehmoment – sie brechen leicht); Steuergerät instand setzen.
+C injectorwear | Injektoren verschlissen oder undicht
+ t Diesel-CR: Korrekturwerte der Injektoren mit dem Diagnosegerät; Rücklaufmengentest.
+ t Mechanisch: Injektoren am Prüfstand abdrücken (Öffnungsdruck, Strahlbild, Nachtropfen).
+ t Benziner: Abgleichtest, Widerstand, Strahlbild.
+ f Reinigen/überholen oder ersetzen; neue CR-Injektoren im Steuergerät codieren; Kraftstoffqualität verbessern.
+ n toyota: Die Injektoren der 1KD/2KD sind eine bekannte Schwachstelle; Kupferscheiben immer erneuern.
+ n mitsubishi: CR-Injektoren von 4D56 DI-D und 4M41 sind bekannte Schwachstellen bei schlechtem Kraftstoff.
+ n nissan: Common-Rail-Injektoren von YD25DDTi und ZD30 leiden unter verunreinigtem Kraftstoff.
+ n man: Common-Rail-Injektoren der D2066/D2676 werden durch Wasser im Diesel zerstört – Wasserabscheider nachrüsten.
+C injwasher | Undichte Dichtscheibe am Injektor („Chuffing“)
+ t Auf schwarze, teerartige Ablagerungen und Blasen um die Injektoren bei laufendem Motor achten.
+ t Auf ein Blasgeräusch nahe den Injektoren hören.
+ f Injektoren ausbauen, Schächte und Sitze reinigen, neue Scheiben und Spannpratzen-Schrauben einsetzen, mit Drehmoment anziehen.
+ n toyota: Klassischer Fehler der 1KD-FTV / 2KD-FTV – früh reparieren, um Kolbenschäden zu vermeiden.
+ n mitsubishi: Häufig bei 4M41 CR und 4D56 DI-D.
+C scv | Fehler der Raildruckregelung (SCV/Regler) oder schwache Hochdruckpumpe
+ t Codes lesen (P0087, P0088, P0093, Toyota P1229) und Raildruck Soll/Ist vergleichen.
+ t Zuerst Filter und Niederdruck prüfen; dann Strom/Widerstand des SCV.
+ f SCV reinigen oder ersetzen, Hochdruckpumpe bei Verschleiß ersetzen; Kraftstoffverunreinigung beseitigen.
+C airfilter | Luftfilter zugesetzt oder Ansaugung verstopft
+ t Filter prüfen; Wartungsanzeige prüfen (Lkw/Baumaschinen).
+ f Filter ersetzen; sicherstellen, dass kein Staub am Filter vorbeigeht (gerissener Schlauch nach dem Filter).
+C dusting | Ungefilterter Staub gelangt in den Motor (gerissener Schlauch / Filterdichtung)
+ t Kanäle und Schellen nach dem Filter prüfen; Staubspuren in Ansaugung/Turbo?
+ t Ölanalyse zeigt viel Silizium.
+ f Beschädigte Schläuche/Dichtungen ersetzen; Motorverschleiß beurteilen (Kompressionstest).
+C boostleak | Ladeluftleck (gerissener Ladeluftschlauch, lockere Schelle)
+ t Ansaugung unter Druck setzen (Rauch oder ca. 1 bar Luft); auf Öl und Risse an den Schläuchen achten.
+ t Ladedruck Soll/Ist mit dem Diagnosegerät vergleichen.
+ f Schlauch/Schelle ersetzen; klären, warum die Schläuche ölig sind (Turbodichtungen, Kurbelgehäuseentlüftung).
+C turbo | Turbolader defekt oder VGT-Schaufeln festgesetzt
+ t Wellenspiel (kalter Motor), Schaufeln, Öl auf Ansaug- und Abgasseite prüfen.
+ t VGT: Bewegung des Stellers und Codes der Ladedruckregelung.
+ f Turbo instand setzen/ersetzen UND Ursache beheben: Ölversorgung und -qualität, Luftfilter, Fremdkörper.
+ n toyota: Neuere 1KD, 1GD und 2KD: VGT-Festsetzen durch Ruß häufig.
+ n mitsubishi: 4D56 HP (Hochleistung): VGT-Festsetzen häufig.
+ n nissan: Neuere YD25/ZD30: VNT-Schaufeln setzen sich durch Ruß fest.
+C egr | AGR-Ventil / Ansaugtrakt verkokt
+ t AGR-Codes lesen und Stellgliedtest durchführen; Ventil ausbauen und Verkokung der Ansaugung prüfen.
+ f AGR-Ventil und Ansaugkrümmer reinigen; ersetzen, wenn festgesetzt; Entlüftung und Injektoren behandeln.
+ n toyota: Verkokung der Ansaugung bei 1KD/2KD/1GD sehr häufig.
+ n mitsubishi: AGR-Verschmutzung bei 4N15 und 4D56 DI-D häufig.
+C dpf | Dieselpartikelfilter (DPF) zugesetzt
+ t Rußbeladung und Wert des Differenzdrucksensors lesen.
+ t Ursachen suchen: Kurzstrecken, Injektoren, Sensoren, aschereiches Öl, schlechter Kraftstoff.
+ f Regeneration während der Fahrt oder erzwungen; DPF bei Aschebeladung reinigen/ersetzen; Ursachen beheben.
+C adblue | AdBlue- / SCR-Fehler
+ t AdBlue-Füllstand und -Qualität prüfen (Refraktometer ca. 32,5 %), Kristalle am Dosierventil, NOx-Sensoren.
+ f Mit richtiger Flüssigkeit füllen/spülen, Dosierventil reinigen, defekten Sensor/Pumpe ersetzen.
+ n man: TGS/TGX Euro 4/5: kristallisiertes Dosierventil und defekte NOx-Sensoren verursachen Leistungsreduzierung.
+C vacuumleak | Falschluft / ungemessene Luft (Benziner)
+ t Langzeitkorrektur im Leerlauf stark positiv, bei 2.500/min nahe null.
+ t Rauchtest der Ansaugung; Entlüftungsschläuche, Bremskraftverstärker-Schlauch, Ansaugdichtungen prüfen.
+ f Undichten Schlauch/Dichtung ersetzen; Codes löschen und Korrekturwerte erneut prüfen.
+C maf | Luftmassenmesser verschmutzt oder defekt
+ t g/s im Leerlauf und bei Volllast mit dem Herstellerwert vergleichen; Schmutz/Öl?
+ f Mit LMM-Reiniger reinigen (Draht nie berühren); bei Abweichung ersetzen; Dichtheit des Filters prüfen.
+C throttle | Drosselklappe verschmutzt / Leerlaufregelung fehlerhaft
+ t Ölkohle an der Drosselklappe prüfen; Lernwerte des Leerlaufs prüfen.
+ f Drosselklappe reinigen; Leerlauf neu anlernen.
+C coil | Zündspule oder Zündkerze defekt
+ t Zündaussetzerzähler lesen; Spule mit einem anderen Zylinder tauschen – wandert der Aussetzer mit?
+ t Zündkerzen prüfen: Elektrodenabstand, Verschleiß, Ölverschmutzung, Risse.
+ f Defekte Spule/Kerzen durch den richtigen Typ ersetzen, mit richtigem Drehmoment.
+C crank-sensor | Kurbelwellen- oder Nockenwellensensor defekt
+ t Drehzahl mit dem Diagnosegerät beim Anlassen lesen (0/min = kein OT-Signal).
+ t Signal mit dem Oszilloskop darstellen; Kabel und Stecker prüfen.
+ f Sensor ersetzen; Verkabelung instand setzen; Geberrad prüfen.
+C ect | Kühlmitteltemperatursensor defekt
+ t Vom Diagnosegerät gelesene Temperatur mit der tatsächlichen vergleichen (Infrarotthermometer); Widerstand laut Tabelle messen.
+ f Sensor ersetzen; Kühlsystem entlüften.
+C o2 | Lambdasonde defekt
+ t Daten lesen: Schwingung 0,1–0,9 V (Sprungsonde) oder Luftverhältnis; Codes der Sondenheizung.
+ f Sonde ersetzen; Abgaslecks davor beheben.
+C catalyst | Katalysator defekt oder verstopft
+ t Unterdruckabfall bei hoher Drehzahl, Abgasgegendruckprüfung, hintere Sonde kopiert die vordere (P0420).
+ f Katalysator ersetzen UND Ursache beheben (Aussetzer, Ölverbrennung, Kühlmittel).
+C knockfuel | Kraftstoff mit niedriger Oktanzahl, Ölkohle oder zu viel Frühzündung (Klopfen beim Benziner)
+ t Bekannt guten Kraftstoff probieren; Daten des Klopfsensors und Zündzeitpunkt prüfen.
+ f Richtige Oktanzahl tanken; Ölkohle entfernen; Klopfsensor oder Kühlung instand setzen.
+C bearings | Haupt-/Pleuellager verschlissen
+ t Ölstand und Öldruck mit mechanischem Manometer prüfen; Zylinderabschalttest.
+ t Ölfilter auf Metall prüfen; Ölwanne bei Bedarf abbauen.
+ f Nicht mehr fahren. Motor überholen (Lager, Kurbelwelle schleifen) und Ursache des Ölmangels finden.
+C lowoil | Ölstand zu niedrig oder falsches Öl
+ t Peilstab prüfen; Ölsorte und Ölalter prüfen.
+ f Mit richtigem Öl auffüllen/wechseln; Lecks oder Ursache des Verbrauchs finden.
+C oilpump | Pumpe/Ansaugsieb verstopft oder Öldruckschalter defekt
+ t Test mit mechanischem Manometer im Vergleich zum Herstellerwert.
+ t Ist der Druck gut, ist der Öldruckschalter defekt.
+ f Öldruckschalter ersetzen oder Sieb reinigen/Pumpe instand setzen; nach Ölschlamm suchen.
+C valveclear | Ventilspiel falsch oder Stößel verschlissen
+ t Spiel mit Fühlerlehre (kalt) messen und mit dem Herstellerwert vergleichen.
+ f Einstellschrauben einstellen oder Plättchen tauschen; verschlissene Hydrostößel ersetzen.
+ n mitsubishi: Der 4D56 hat einstellbares Ventilspiel – bei Inspektionen prüfen.
+C timingchain | Steuerkette, Spanner oder Gleitschienen verschlissen
+ t Zuordnung Kurbelwelle/Nockenwelle prüfen; mit dem Stethoskop am Kettengehäuse abhören.
+ f Kettensatz ersetzen (Kette, Gleitschienen, Spanner, Räder bei Bedarf).
+ n toyota: Das Klappern des VVT-Verstellers beim Start bei ZR/AR/GR-Motoren ist ein bekanntes verwandtes Problem.
+ n nissan: Ketten-/Spannerverschleiß beim YD25DDTi ist eine bekannte Schwachstelle – bei Kaltstartrasseln handeln.
+C timingbelt | Zahnriemen verschlissen/überfällig oder übergesprungen
+ t Serviceheft und Riemenalter prüfen; Riemen prüfen; Steuermarken prüfen.
+ f Riemen mit Spanner/Rollen (und Wasserpumpe, falls angetrieben) ersetzen; beim 4D56 auch den Ausgleichswellenriemen.
+ n toyota: Die Familien KD, KZ, L, HZ, HD haben einen Riemen – das Intervall nie überschreiten.
+ n mitsubishi: 4D56 und 4G6x/6G7x: Zahnriemen und Ausgleichswellenriemen gemeinsam ersetzen.
+C rings | Kolbenringe / Zylinder verschlissen
+ t Kompressionstest trocken/nass; Druckverlusttest; Messung der Kurbelgehäusegase.
+ f Motorüberholung (Ringe, Kolben, Honen/Aufbohren) und Ursache finden (Staub, Überhitzung).
+ n toyota: Ölabstreifringe des älteren 1ZZ-FE verkleben – Kolben/Ringe durch geänderte Teile ersetzen.
+C stemseals | Ventilschaftdichtungen / Führungen verschlissen
+ t Blauer Rauch vor allem beim Start nach Standzeit oder nach langem Leerlauf, der dann verschwindet.
+ f Ventilschaftdichtungen ersetzen (Kopf montiert oder demontiert je nach Motor); Führungen prüfen.
+C turboseal | Ölleck über die Turboladerdichtungen
+ t Öl in den Ladeluftschläuchen und auf der Abgasseite; Ölrücklauf des Turbos und Kurbelgehäusedruck prüfen.
+ f Ölrücklauf/Kurbelgehäusedruck beheben; Turbo instand setzen oder ersetzen.
+C headgasket | Zylinderkopfdichtung defekt / Zylinderkopf gerissen
+ t CO₂-Test im Kühlmittel (blaue Flüssigkeit wird gelb); Kühlsystem-Druckprüfung; Kompression/Druckverlust.
+ t Ebenheit prüfen und Rissprüfung des ausgebauten Kopfes.
+ f Dichtung ersetzen; Kopf planen/ersetzen; Ursache der Überhitzung finden; Kühlsystem spülen und Öl wechseln.
+ n toyota: Die Köpfe von 1KZ-TE, 2L/3L/5L und 1HZ reißen nach Überhitzung.
+ n mitsubishi: Die Köpfe des 4D56 mit Wirbelkammer und des 4M40 reißen oft nach Überhitzung.
+ n nissan: Der ZD30DDTi ist bekannt für Kopf- und Kolbenschäden nach Überhitzung; TD27/QD32-Köpfe reißen bei Überhitzung.
+C egrcooler | AGR-Kühler undicht (Diesel)
+ t Kühlsystem unter Druck setzen; Kühlmittel im AGR/Ansaugtrakt suchen; AGR-Kühler isolieren und prüfen.
+ f AGR-Kühler ersetzen; Kühlmittelschäden in den Zylindern prüfen.
+C thermostat | Thermostat klemmt geschlossen oder offen
+ t Oberen Schlauch anfassen: kalt bei warmem Motor = klemmt geschlossen; Motor erreicht nie 80 °C = klemmt offen.
+ t Thermostat in heißem Wasser mit einem Thermometer prüfen.
+ f Thermostat und Dichtung ersetzen; Kühlsystem entlüften.
+C radiator | Kühler verstopft (Schmutz außen oder Kalk innen)
+ t Lamellen prüfen (Staub, Schlamm, Insekten); kalte Stellen beim Anfassen (verstopfte Rohre); Durchflusstest.
+ f Lamellen von der Motorseite mit Niederdruckwasser reinigen; Kühler spülen oder ersetzen.
+ n man: Verstopfte Kühler-/Ladeluftkühlerpakete auf staubigen Pisten sind die Hauptursache für Überhitzung von TGS/TGA am Berg.
+C fan | Lüfter / Visco-Kupplung / Lüfterrelais defekt
+ t E-Lüfter: läuft er bei warmem Motor oder eingeschalteter Klimaanlage? Relais, Sicherung und Thermoschalter prüfen.
+ t Visco-Kupplung: bei warmem, abgestelltem Motor muss der Lüfter der Drehung Widerstand leisten (mit einem Lappen, nie bei laufendem Motor).
+ f Lüftermotor, Relais, Thermoschalter oder Visco-Kupplung ersetzen.
+ n man: Bei Überhitzung bei niedriger Geschwindigkeit das Einkuppeln der Visco-Kupplung an TGA/TGS prüfen.
+C waterpump | Wasserpumpe undicht oder defekt
+ t Auf Leck/Kruste an der Kontrollbohrung achten; Spiel und Geräusch des Lagers.
+ f Wasserpumpe ersetzen (mit dem Zahnriemen, wenn er sie antreibt).
+ n toyota: ZR-Motoren: Wasserpumpenlecks häufig.
+C coolanthose | Schlauch, Schelle oder Kühler undicht / Deckel defekt
+ t Kühlsystem unter Druck setzen (kalt); Schläuche prüfen; Kühlerdeckel prüfen.
+ f Schlauch/Schelle/Deckel ersetzen; mit richtigem Kühlmittel füllen und entlüften.
+C airlock | Luft im Kühlsystem eingeschlossen
+ t Heizung bläst kalt bei warmem Motor; Gluckern.
+ f Über die Entlüftungsschrauben oder nach Herstellerverfahren entlüften.
+C oilcooler | Ölkühler undicht (Öl im Wasser oder umgekehrt)
+ t Ölkühler unter Druck prüfen; Tests der Kopfdichtung negativ.
+ f Ölkühler ersetzen; Kühlsystem spülen; Öl wechseln.
+C oilleak | Äußeres Ölleck (Dichtungen, Wellendichtringe, Ölwanne)
+ t Motor reinigen, UV-Kontrastmittel zugeben, laufen lassen und mit UV-Lampe orten.
+ f Dichtung/Wellendichtring ersetzen; Kurbelgehäuseentlüftung prüfen (Überdruck drückt Öl heraus).
+C fuelleak | Kraftstoffleck (Leitung, Injektordichtung, Tank, Filter)
+ t Leitungen, Filtergehäuse, Injektoren, Tank prüfen; Druckprüfung.
+ f Nicht fahren. Undichte Teile ersetzen; ausgelaufenen Kraftstoff entfernen.
+C manifold | Abgaskrümmer gerissen / Dichtung undicht
+ t Beim Kaltstart abhören; Rußspuren an den Verbindungen suchen.
+ f Dichtung/Stehbolzen ersetzen oder gerissenen Krümmer instand setzen/ersetzen.
+C heatercore | Heizungswärmetauscher undicht
+ t Geruch und Beschlag; Teppich nass von Kühlmittel (klebrig, süßlich); Druckprüfung.
+ f Heizungswärmetauscher ersetzen (Ausbau der Armaturentafel).
+C alternator | Lichtmaschine / Regler defekt oder Riemen rutscht
+ t Ladespannung 13,8–14,7 V (24-V-Lkw: 27,5–28,8 V) mit eingeschalteten Verbrauchern; AC-Welligkeit unter ca. 0,5 V.
+ t Riemenspannung und -zustand prüfen.
+ f Riemen/Spanner, Regler oder Lichtmaschine ersetzen; Kabel und Masse prüfen.
+C drain | Ruhestromverbrauch (Entladung im Stand)
+ t Strom bei allem ausgeschaltet nach Einschlafen der Steuergeräte messen (Ziel unter ca. 50 mA); Sicherungen einzeln ziehen.
+ f Stromkreis instand setzen (Beleuchtung bleibt an, defektes Steuergerät, Verkabelung nachgerüsteter Alarmanlage/Radio).
+C shortcircuit | Kurzschluss oder durchgescheuerte Verkabelung
+ t Schaltplan verwenden; Verbraucher abklemmen; Durchgang gegen Masse prüfen; Kabelbaum an Metallkanten prüfen.
+ f Verkabelung fachgerecht instand setzen; Kabelbaum schützen; nur Sicherung mit richtigem Wert einsetzen.
+C badground | Schlechte Masse / Übergangswiderstand
+ t Spannungsfall auf der Masseseite bei laufendem Stromkreis messen.
+ f Masseverbindungen reinigen und festziehen; Massebänder ergänzen.
+C bulb | Glühlampe durchgebrannt oder Fassung korrodiert
+ t Glühfaden prüfen; Korrosion der Fassung; Spannung an der Fassung.
+ f Lampe durch den richtigen Typ ersetzen; Fassung reinigen.
+C rodent | Verkabelung durch Nagetiere beschädigt
+ t Motorraum prüfen: Nester, Kot, angenagte Isolierung.
+ f Verkabelung fachgerecht instand setzen; vor Nagern schützen; reinigen.
+C canbus | CAN-Bus-Fehler / Spannungsversorgung eines Steuergeräts
+ t Versorgung/Masse der Steuergeräte prüfen; Widerstand CAN-H/CAN-L (≈60 Ω) und Spannungen messen; Steuergeräte einzeln abklemmen.
+ f Verkabelung/Stecker instand setzen (Wassereintritt), defektes Steuergerät ersetzen.
+ n man: Stecker hinter dem Fahrerhaus und Kabelbaum am Kippscharnier prüfen (Fehler FFR, EBS, TipMatic).
+C abssensor | ABS-Raddrehzahlsensor oder Geberring defekt
+ t ABS-Codes lesen; Raddrehzahlen mit dem Diagnosegerät vergleichen; Verkabelung und Geberring prüfen.
+ f Sensor reinigen/ersetzen; Verkabelung instand setzen; gerissenen Geberring ersetzen.
+C srs | Airbag-Systemfehler (Wickelfeder, Sitzstecker, Steuergerät)
+ t SRS-Codes lesen; Stecker unter den Sitzen und Wickelfeder prüfen.
+ f Nach SRS-Sicherheitsverfahren instand setzen; Wickelfeder oder Komponenten ersetzen.
+C eps | Fehler der elektrischen Servolenkung / Unterspannung
+ t EPS-Codes lesen; Batteriespannung und Ladung prüfen; Kalibrierung des Drehmomentsensors.
+ f Verkabelung/Versorgung instand setzen, neu kalibrieren, Lenksäule/Lenkgetriebemotor bei Bedarf ersetzen.
+C clutchwear | Kupplungsscheibe verschlissen oder verölt
+ t Probefahrt: hoher Gang, niedrige Geschwindigkeit, stark beschleunigen – Drehzahl steigt ohne Tempo = Rutschen.
+ t Pedalspiel prüfen; Ölleck an der Kupplungsglocke suchen.
+ f Kupplungssatz ersetzen (Scheibe, Druckplatte, Ausrücklager), Schwungrad prüfen, Leck beheben (Kurbelwellendichtring).
+C clutchhyd | Kupplungshydraulik defekt (Geber-/Nehmerzylinder, Luft)
+ t Füllstand, Lecks am Nehmerzylinder prüfen, entlüften.
+ f Geber-/Nehmerzylinder ersetzen; mit der richtigen Flüssigkeit entlüften.
+C releasebearing | Ausrücklager verschlissen
+ t Das Geräusch tritt nur bei getretenem Pedal auf.
+ f Bei nächster Gelegenheit mit dem Kupplungssatz ersetzen.
+C inputbearing | Lager der Getriebeeingangs-/Vorgelegewelle
+ t Geräusch im Leerlauf bei losgelassener Kupplung, verschwindet bei getretenem Pedal.
+ f Getriebeüberholung mit neuen Lagern.
+C dmf | Zweimassenschwungrad verschlissen
+ t Spiel und Kippen des ZMS nach Herstellergrenzen bei ausgebautem Getriebe prüfen.
+ f ZMS ersetzen (kann nicht überdreht werden) mit dem Kupplungssatz.
+C synchro | Synchronringe / Schaltung verschlissen
+ t Typ und Füllstand des Getriebeöls prüfen; Probefahrt mit schnellem Schalten.
+ f Richtiges Öl; Getriebeüberholung mit Synchronringen, Schaltgabeln, Verriegelungen.
+C gearmount | Motor-/Getriebelager verschlissen
+ t Auf Risse prüfen; Motorbewegung beim Einlegen D/R mit angezogener Bremse beobachten.
+ f Lager ersetzen.
+C atflow | Automatikgetriebeöl (ATF) niedrig oder gealtert
+ t ATF-Stand nach Herstellermethode prüfen (Temperatur!); Farbe/Geruch.
+ f Lecks beheben; mit genau vorgeschriebenem Öl auffüllen oder wechseln.
+ n nissan: Pathfinder R51: ein undichter Getriebeölkühler im Kühler kann Kühlmittel ins ATF mischen (rosa, milchig).
+C autointernal | Innerer Verschleiß / Magnetventil / Hydraulikblock des Automatikgetriebes
+ t TCM-Codes lesen; Druckprüfung; Widerstand der Magnetventile; Stall-Test, falls zulässig.
+ f Magnetventile/Hydraulikblock ersetzen oder überholen; Anpassungen neu durchführen.
+C converter | Rupfen der Wandlerüberbrückungskupplung
+ t Zittern bei leichtem Beschleunigen bei 50–80 km/h beim Überbrücken; Daten zeigen Schlupf.
+ f ATF-Wechsel mit richtigem Öl; Wandler ersetzen, wenn es anhält.
+C cvt | Verschleiß von CVT-Band/Scheiben oder gealtertes Öl
+ t CVT-Öltemperatur und Alterungszähler lesen; Codes lesen.
+ f CVT-Öl wechseln (vorgeschriebener Typ); CVT instand setzen/ersetzen.
+ n nissan: Jatco-Xtronic-CVT (X-Trail, Qashqai, Sentra, Note): Alterungszähler mit Consult lesen; nur NS-2/NS-3.
+C cvjoint | Gleichlaufgelenk verschlissen / Manschette gerissen
+ t Manschetten prüfen (Risse, herausgeschleudertes Fett); enge Kreise mit Gas fahren.
+ f Gelenk oder Antriebswelle ersetzen; gerissene Manschette früh tauschen.
+C ujoint | Kreuzgelenk / Schiebestück / Mittellager der Kardanwelle verschlissen
+ t Spiel von Hand am angehobenen Fahrzeug prüfen; Gummi des Mittellagers prüfen.
+ f Kreuzgelenke/Lager ersetzen; regelmäßig abschmieren; Ausrichtmarken beachten.
+C wheelbearing | Radlager verschlissen
+ t Geräusch ändert sich bei Schlangenlinien; Rad bei 12 und 6 Uhr rütteln; von Hand drehen und Rauheit fühlen.
+ f Lager ersetzen oder einstellen (Vorspannung bei Kegelrollenlagern).
+C differential | Differenzialverschleiß oder Verlust der Vorspannung
+ t Probefahrt unter Zug/Schub/Rollen; Füllstand und Metall im Öl; Spiel am Ritzelflansch.
+ f Überholung: Einstellung Ritzelhöhe, Vorspannung, Flankenspiel und Tragbild.
+C axlewater | Wasser im Getriebe-/Achs-/Verteilergetriebeöl
+ t Abgelassenes Öl milchig?
+ f Öle wechseln, Entlüftungen prüfen (Verlängerungen), Lager prüfen.
+C hubactuator | Fehler beim 4×4-Zuschalten (ADD-Steller, Freilauf, Unterdruck, Naben, Schalter)
+ t Unterdruck/Magnetventile oder Stellmotor prüfen; Freilaufnaben; 4×4-Codes lesen.
+ t Leicht vor-/zurückrollen, um die Verzahnung auszurichten.
+ f Schläuche/Magnetventil/Steller/Schalter ersetzen; Naben warten.
+ n toyota: Fehler am ADD-Steller beim Hilux häufig.
+ n mitsubishi: Fehler im Unterdrucksystem des Freilaufs bei L200/Pajero häufig.
+C windup | Verspannung im Antriebsstrang (zuschaltbarer 4×4 auf festem Untergrund)
+ t War 4H auf Asphalt eingelegt? Verschwindet es nach Zurückschalten auf 2H und kurzem Rückwärtsfahren?
+ f Auf festem Untergrund in 2H fahren (oder Super Select 4H mit offenem Mitteldifferenzial).
+C pads | Bremsbeläge verschlissen (Verschleißanzeiger oder Metall)
+ t Belagstärke messen; Scheiben prüfen (Riefen).
+ f Beläge ersetzen (und Scheiben, wenn unter Mindestmaß oder riefig); Führungen warten.
+C squealpads | Bremsquietschen durch Vibration (verglaste Beläge, fehlende Dämpfungsbleche)
+ t Dämpfungsbleche, Oberfläche und Fasen der Beläge prüfen; Führungen.
+ f Dämpfungsbleche/Anti-Quietsch-Paste auf Belagrücken, richtig einbremsen, minderwertige Beläge ersetzen.
+C disc | Dickenschwankung der Bremsscheiben („verzogen“)
+ t Schlag und Dickenschwankung mit Messuhr und Mikrometer messen.
+ f Scheiben abdrehen oder ersetzen; Räder über Kreuz mit Drehmomentschlüssel anziehen.
+C caliper | Bremskolben oder Führungen festgesetzt
+ t Radtemperatur nach Probefahrt fühlen; Belagverschleiß vergleichen; Führungen frei?
+ f Bremssattel überholen oder ersetzen; Bolzen/Manschetten ersetzen; gequetschten Schlauch ersetzen.
+C brakeair | Luft im System / alte, wasserhaltige Bremsflüssigkeit
+ t Farbe der Flüssigkeit und Prüfgerät für Siedepunkt/Wassergehalt; Lecks suchen.
+ f Entlüften oder Flüssigkeit wechseln (alle 2 Jahre); jedes Leck finden.
+C brakeleak | Bremsflüssigkeitsleck (Sattel, Radzylinder, Leitung, Schlauch)
+ t Jedes Rad, Leitungen, Schläuche und Hauptzylinder prüfen (feuchte Spuren).
+ f Nicht fahren. Undichtes Teil ersetzen; entlüften.
+C mastercyl | Innere Undichtigkeit des Hauptbremszylinders
+ t Gleichmäßiger Druck auf das Pedal: es sinkt langsam ohne äußeres Leck.
+ f Hauptbremszylinder ersetzen; entlüften.
+C booster | Bremskraftverstärker / Vakuumpumpe defekt
+ t Test: Motor aus, Pedal pumpen, halten, starten – das Pedal muss leicht nachgeben.
+ t Unterdruckschlauch und Förderleistung der Diesel-Vakuumpumpe prüfen.
+ f Bremskraftverstärker, Rückschlagventil, Schlauch oder Vakuumpumpe ersetzen.
+C brakefade | Bremsfading durch Überhitzung bei Bergabfahrt
+ t Tritt bei langen Gefällen auf; Geruch heißer Bremsen.
+ f Anhalten und abkühlen lassen; niedrigere Gänge/Motorbremse nutzen; Beläge, Flüssigkeit und Trommeln prüfen.
+C handbrake | Handbremsseil ausgeleiert/festgesetzt oder Backen verschlissen
+ t Rasten zählen; Bewegung des Seils und hintere Backen/Trommel in der Scheibe prüfen.
+ f Seile einstellen, gängig machen oder ersetzen; Backen ersetzen.
+C shocks | Stoßdämpfer verschlissen
+ t Nachschwingtest; auf Ölaustritt und gebrochene Befestigungen achten.
+ f Achsweise paarweise ersetzen.
+C swaylinks | Koppelstangen oder Stabilisatorlager verschlissen
+ t An den Koppelstangen hebeln; Gummi gerissen, Gelenke locker?
+ f Koppelstangen/Lager ersetzen.
+C balljoint | Traggelenke oder Querlenkerbuchsen verschlissen
+ t Rad angehoben, oben/unten und innen/außen hebeln; Buchsen prüfen.
+ f Traggelenke/Buchsen ersetzen; Achsvermessung.
+ n toyota: Untere Traggelenke und vordere Buchsen des Hilux: übliche Verschleißteile.
+C springs | Feder / Blattfeder gebrochen oder abgesackt / Federbügel locker
+ t Höhe links/rechts messen; gerissene Blätter suchen; Drehmoment der Federbügel prüfen.
+ f Feder/Federpaket ersetzen, Federbügel festziehen; Nutzlast einhalten.
+ n man: Blätter überladener BB-Kipper brechen; Drehmoment der Federbügel prüfen.
+C strutmount | Domlager / Federbeinlager verschlissen
+ t Hand auf die Feder beim Lenken – Hakeln/Klicken fühlen.
+ f Domlager und Lager ersetzen; Achsvermessung.
+C tierod | Spurstangenköpfe / Spurstangen / Lenkzwischenhebel verschlissen
+ t Rad bei 3 und 9 Uhr rütteln; Spiel der Gelenke beobachten.
+ f Gelenke ersetzen; Achsvermessung.
+C alignment | Achsgeometrie außerhalb der Toleranz
+ t Spur, Sturz, Nachlauf am Achsmessstand messen.
+ f Achsgeometrie einstellen; verbogene Teile ersetzen.
+C tyrepressure | Reifendruck falsch oder ungleich
+ t Alle Reifen kalt messen; mit dem Aufkleber an der Tür vergleichen.
+ f Richtige Drücke einstellen; schleichende Platten reparieren.
+C imbalance | Rad unwuchtig / Felge verzogen / Reifen defekt
+ t Auswuchten; Schlag der Felge prüfen; Beulen oder abgelöste Lauffläche suchen.
+ f Auswuchten, Felge richten oder ersetzen, defekten Reifen ersetzen.
+C tyredamage | Reifen beschädigt (Beule, Schnitt, Loch)
+ t Reifen innen und außen prüfen; Seifenwassertest.
+ f Reifen ersetzen, wenn die Flanke betroffen ist; Lauffläche mit Pilz-Reparaturstopfen reparieren.
+C steerbox | Lenkgetriebe oder Pumpe verschlissen / Servoöl niedrig
+ t Füllstand und Zustand des Öls; Lecks; Spiel am Lenkgetriebe messen.
+ f Auffüllen/Lecks beheben; Lenkgetriebe einstellen oder überholen; Pumpe ersetzen.
+C deathwobble | Lenkungsdämpfer, Panhardstab oder Gelenke verschlissen/locker (Starrachse)
+ t Buchsen des Panhardstabs, Spurstangengelenke, Lenkungsdämpfer, Achsschenkel-Vorspannung, Lager prüfen.
+ f Verschlissene Teile ersetzen, Achsschenkel-Vorspannung einstellen, Achsvermessung.
+ n toyota: Vordere Starrachsen der Land Cruiser 70/80/105.
+C acleak | Kältemittelleck (Unterfüllung)
+ t Niedrige Drücke auf beiden Seiten; UV-Kontrastmittel oder elektronischer Lecksucher; Kondensator durch Steinschlag beschädigt?
+ f Leck beheben, Trockner bei geöffnetem System ersetzen, evakuieren und nach Gewicht befüllen.
+C accompressor | Klimakompressor oder Magnetkupplung defekt
+ t Zieht die Kupplung an? Luftspalt und Spule messen; Drücke ausgeglichen = pumpt nicht.
+ f Kupplung instand setzen oder Kompressor ersetzen; System spülen, Trockner/Expansionsventil ersetzen.
+C condenser | Kondensator verstopft oder Kondensatorlüfter defekt
+ t Hochdruck zu hoch; Lamellen prüfen; läuft der Lüfter bei eingeschalteter Klimaanlage?
+ f Kondensator reinigen; Lüfter instand setzen.
+C cabinfilter | Innenraumfilter zugesetzt / Verdampfer / Schimmel
+ t Innenraumfilter hinter dem Handschuhfach ausbauen und prüfen.
+ f Filter ersetzen; Verdampfer mit Schaum reinigen; Ablauf freimachen.
+C blowerres | Gebläsewiderstand oder Gebläsemotor defekt
+ t Gebläse nur auf höchster Stufe = Widerstand; Stecker verschmort?
+ f Widerstand ersetzen (und Motor, wenn er zu viel Strom zieht).
+C acdrain | Verdampferablauf verstopft
+ t Klares Wasser auf der Beifahrerseite (nicht süßlich); der Ablauf unter dem Auto tropft bei laufender Klimaanlage nicht.
+ f Ablaufschlauch freimachen; Teppich trocknen.
+C seals | Tür-/Scheibendichtungen oder Karosserieabläufe verstopft
+ t Wasserschlauchtest zonenweise; Schiebedachabläufe, Türfolien, Scheibenverklebung.
+ f Dichtungen ersetzen, Scheibe neu einkleben, Abläufe freimachen, Folien erneuern.
+C corrosion | Korrosion an Karosserie/Rahmen
+ t Schweller, Boden, Längsträger, Radhäuser prüfen; mit einem Schraubendreher abklopfen, um schwaches Metall zu finden.
+ f Herausschneiden und neues Blech einschweißen, Epoxidgrundierung, Hohlraumkonservierung; Rahmenreparatur nach Herstellervorgabe.
+C accident | Alter Unfallschaden / schlechte Reparatur
+ t Spaltmaße und Lackschichtdicke messen; Karosserie-/Rahmenvermessung nach Herstellerdaten.
+ f Auf der Richtbank richten, Teile ersetzen, ausrichten.
+C frameoverload | Rahmenrisse durch Überladung/Ermüdung
+ t Rahmen hinter dem Fahrerhaus und an den Federböcken prüfen; Rissprüfung.
+ f Vom Hersteller freigegebene Rahmenreparatur/-verstärkung; Nutzlast einhalten.
+ n nissan: Ältere Navara D40: Rahmen hinter dem Fahrerhaus und an den Federböcken prüfen (Risse/Korrosion).
+ n man: BB-Kipper: Federböcke und Rahmen nahe der hinteren Tandemachse prüfen.
+C trim | Verkleidungen, Armaturenbrett-Clips oder Türverkleidungen locker
+ t Während der Fahrt auf Verkleidungen drücken und orten (ein Beifahrer hilft).
+ f Clips neu setzen, Filz und Schaumstoff ergänzen.
+C doorlock | Türschlossstellmotor oder Scharnierkabelbaum defekt
+ t Stellmotor abhören; Spannung am Stellmotor messen; Scharnierkabelbaum während des Tests biegen.
+ f Stellmotor ersetzen oder Drähte im Kabelbaum instand setzen.
+C windowreg | Fensterheber-Mechanik / -Motor oder verschmutzte Führungen
+ t Schalter, Spannung am Motor, Seile der Mechanik prüfen; Führungen schmieren.
+ f Mechanik/Motor ersetzen; Führungen reinigen und schmieren.
+C aircompressor | Lkw-Luftpresser / Druckregler / Lufttrockner defekt
+ t Zeit für den Anstieg von 5 auf 7 bar stoppen; Abschaltung des Reglers prüfen; Trocknerpatrone; Ölübertritt.
+ f Patrone, Regler oder Kompressor ersetzen; Behälter entwässern.
+ n man: Wasser im Luftsystem verursacht TipMatic-Stellerfehler – Trocknerpatrone rechtzeitig wechseln.
+C airleak | Luftleck in der Lkw-Bremsanlage
+ t Motor aus, Bremsen gelöst, dann betätigt: Druckabfall pro Minute nach Grenzwerten; Seifenwasser an Verbindungen.
+ f Undichte Verbindungen, Leitungen, Ventile, Zylinder ersetzen.
+ n man: Lecks verursachen auch TipMatic-Schaltfehler (der Steller arbeitet mit Luft).
+C springchamber | Federspeicherzylinder oder Feststellbremsventil defekt
+ t Versorgungsdruck des Federspeichers prüfen; Feststell- und Relaisventil prüfen.
+ f Ventil oder kompletten Zylinder ersetzen (Federspeicher nie zerlegen).
+C slackadjust | Gestängesteller / Bremsbeläge verschlissen (Lkw)
+ t Hub der Kolbenstange messen; Beläge und Trommeln prüfen.
+ f Gestängesteller einstellen/ersetzen, Beläge/Trommeln ersetzen.
+ n man: Scheibenbremsen TGS/TGX: Belagverschleiß über EBS-Daten und Sattelführungen prüfen.
+C exhbrake | Ansteuerungsfehler der Motorbremse / des Retarders
+ t Luft- oder elektrische Versorgung der Auspuffklappe prüfen; Retarder-Codes.
+ f Steller, Ventil oder Ansteuerung instand setzen.
+C hydpump | Hydraulikpumpe verschlissen / Ölstand niedrig / Ansaugung verstopft
+ t Ölstand und Filteranzeige; Förder- und Druckprüfung; auf Kavitation hören.
+ f Filter ersetzen, Ölstand korrigieren, Pumpe instand setzen/ersetzen; Falschluft an der Ansaugung beseitigen.
+C hydcontam | Hydrauliköl verunreinigt oder ungeeignet / Luft im Öl
+ t Ölprobe (Partikelzählung, Wasser); Schaum; Falschluft an der Ansaugung.
+ f Spülen, filtern, richtiges Öl, Falschluft beseitigen.
+C hydseal | Zylinderdichtungen verschlissen / Leck am Steuerventilschieber
+ t Driftprüfung des Zylinders nach Handbuch; Leck Zylinder/Steuerblock unterscheiden.
+ f Zylinder neu abdichten; Element des Steuerblocks instand setzen; Druckbegrenzungsventil einstellen.
+C hydcooler | Hydraulikölkühler verstopft
+ t Lamellen prüfen; Lüfterantrieb; Temperaturabfall über den Kühler messen.
+ f Kühler reinigen; Lüfter instand setzen.
+C tracktension | Kettenspannung falsch / Fahrwerk verschlissen
+ t Kettendurchhang nach Handbuch messen; Turas, Leitrad, Laufrollen, Bolzen und Buchsen prüfen.
+ f Spannung am Fettspanner einstellen (vorsichtig); verschlissene Teile ersetzen.
+C fuelcut | Diesel-Abstellmagnet klemmt offen oder Durchgehen auf Motoröl
+ t Spannung am Abstellmagnet bei Zündung aus messen (muss 0 V sein); auf sein Klicken beim Ein-/Ausschalten hören.
+ t Steigt die Drehzahl von selbst mit blauem Rauch, Durchgehen auf Motoröl vermuten (Turbodichtung, überfülltes Kurbelgehäuse) – Notfall.
+ f Schaltwagen abwürgen: hoher Gang, Bremsen fest, Kupplung kommen lassen; oder Ansaugung mit einem Brett verschließen (nie mit der Hand) – dann Abstellmagnet/Verkabelung oder Ursache Turbo/Öl beheben.
+C gaugesender | Tankgeber oder Kraftstoffanzeige defekt
+ t Widerstand des Gebers leer/voll nach Herstellerwert messen; Stecker am Tank und Masse.
+ f Geber ersetzen oder Verkabelung instand setzen; Kombiinstrument prüfen.
+C speedsensor | Geschwindigkeitssensor oder Kombiinstrument defekt
+ t VSS- / ABS-Raddrehzahl lesen; Sensorverkabelung; bei älteren Fahrzeugen Tachowelle.
+ f Sensor, Welle ersetzen oder Kombiinstrument instand setzen.
+C wipermotor | Wischermotor, Relais, Wischerschalter oder festgesetztes Gestänge
+ t Sicherung und Relais, Spannung am Motor in jeder Stufe; Gelenke des Gestänges gängig machen.
+ f Motor/Schalter ersetzen, Gestänge schmieren oder ersetzen.
+C hornfault | Hupe, Hupenrelais oder Wickelfeder defekt
+ t 12 V direkt an die Hupe legen; Relais prüfen; Wickelfeder, wenn auch die Lenkradtasten ausfallen.
+ f Hupe, Relais oder Wickelfeder ersetzen.
+C clusterfault | Versorgung/Masse des Kombiinstruments oder Instrument defekt
+ t Sicherungen, Versorgungs- und Massepins des Instruments prüfen; CAN-Kommunikation.
+ f Versorgung/Masse instand setzen, Instrument instand setzen oder ersetzen (Kilometerstand muss legal übertragen werden).
+C starterstuck | Magnetschalter des Anlassers klebt oder Zündschloss defekt
+ t Der Anlasser dreht nach Loslassen des Schlüssels weiter: Batterie sofort abklemmen; Relais und Zündschloss prüfen.
+ f Anlasser/Magnetschalter, Relais oder Zündschloss ersetzen; Zahnkranz prüfen.
+C fueleconomy | Kombinierte Ursachen für Mehrverbrauch (Reifen, Luftfilter, Injektoren, Sensoren, schleifende Bremsen, Fahrweise)
+ t Reifendruck, Luftfilter, schleifende Bremsen (Radtemperatur), Lecks, Codes, Lambda-/LMM-Daten, Injektorkorrekturen prüfen.
+ t Verbrauch auf fester Strecke mit bekannter Zuladung vergleichen.
+ f Gefundene Fehler beheben; beim Diesel Injektoren und Turbo/AGR prüfen; gleichmäßig fahren.
+C dieseling | Ölkohle / Überhitzung / Leerlaufregelung verursachen Nachlaufen (Selbstzündung)
+ t Motortemperatur, Leerlaufdrehzahl, Oktanzahl, Ölkohle (Endoskop) prüfen.
+ f Ölkohle entfernen, Leerlauf und Kühlung korrigieren; richtigen Kraftstoff tanken.
+C governor | Pumpenregler / Luft im Diesel verursachen Drehzahlpendeln
+ t Zuerst Luft im Diesel suchen (durchsichtiger Schlauch); Leerlauf und Reglergestänge prüfen; Codes elektronischer Pumpen lesen.
+ f Falschluft beseitigen, Regler einstellen oder überholen, Stellglied der elektronischen Pumpe ersetzen.
+C pumpseal | Leck an den Dichtungen der Einspritzpumpe (Welle, Hydraulikkopf, Deckel)
+ t Pumpe reinigen, laufen lassen, Leck orten (Wellendichtring, Kopf, O-Ringe des Deckels).
+ f Dichtsatz einbauen oder Pumpe beim Dieselspezialisten überholen lassen; Kraftstoffqualität prüfen.
+C fuelpumpnoise | Elektrische Kraftstoffpumpe defekt oder Ansaugsieb verstopft
+ t Druck und Fördermenge messen; am Tank abhören; Stromaufnahme messen.
+ f Pumpe und Sieb ersetzen; Tank reinigen.
+C autonodrive | Automatik: Öl niedrig, Pumpe/Kupplung defekt, Gestänge gebrochen oder Wählhebelschalter
+ t ATF-Stand/-Zustand; Wählhebelgestänge/Positionsschalter; TCM-Codes; Hauptdruckprüfung.
+ f Öl/Gestänge korrigieren; Hydraulikblock instand setzen oder Getriebe überholen.
+C amtfault | Fehler des automatisierten Schaltgetriebes (TipMatic/PowerShift/AMT): Luft, Steller, Kupplungsanlernen
+ t Luftdruck und Wasser in den Behältern prüfen; Getriebecodes lesen; Kupplungsverschleißwert; Anlernen durchführen.
+ f Luftsystem trocknen (Patrone), Stellerventile ersetzen, Kupplung kalibrieren.
+ n man: TipMatic-Fehler folgen sehr oft auf Wasser im Luftsystem.
+ n mercedes: Telligent/PowerShift: Luftqualität und Kupplungskalibrierung prüfen.
+C rearbrakes | Hintere Trommelbremsbacken verschlissen / Nachsteller festgesetzt
+ t Trommeln abbauen; Beläge und Trommeldurchmesser messen; Nachsteller gängig machen.
+ f Backen/Trommeln ersetzen, Nachsteller und Seile warten.
+C steercoupling | Lenkzwischenwelle / Kreuzgelenk der Säule verschlissen oder Lenkgetriebe locker
+ t Lenkwelle beobachten, während ein Helfer am Lenkrad rüttelt; Befestigungsschrauben des Lenkgetriebes prüfen.
+ f Zwischenwelle/Kreuzgelenk ersetzen, Befestigung des Lenkgetriebes festziehen.
+ n toyota: Das Klappern der Zwischenwelle bei RAV4/Corolla ist Gegenstand einer bekannten technischen Mitteilung.
+C paintfail | Klarlack durch UV zerstört oder schlechte Vorlackierung
+ t Lackschichtdicke und Zustand des Klarlacks messen; Kanten von Beilackierungen suchen.
+ f Polieren, wenn oberflächlich; sonst schleifen und Teil neu lackieren (Basis + Klarlack).
+C glassdamage | Riss durch Steinschlag oder versagende Scheibenverklebung
+ t Länge und Lage des Risses prüfen (Sichtfeld des Fahrers); Wassertest der Verklebung.
+ f Kleine Einschläge durch Harzinjektion reparieren; Scheibe mit richtigem Primer und richtiger Aushärtezeit ersetzen.
+C rodentdamage | Nagetiere zernagen Verkabelung und nisten
+ t Kabelbäume, Ansaugung und Innenraumfilter prüfen (Nester, Bisse).
+ f Verkabelung fachgerecht instand setzen, reinigen, Abwehrmittel anbringen; fern von Futterquellen parken.
+C hybrid12v | 12-V-Hilfsbatterie schwach (Hybrid)
+ t Spannung der 12-V-Hilfsbatterie messen und Belastungstest durchführen.
+ f 12-V-Batterie laden/ersetzen (richtiger AGM-Typ).
+C hvbattery | Alterung der Hybrid-Hochvoltbatterie / Lüfter verstopft
+ t Blockspannungen und HV-Codes mit dem Diagnosegerät lesen; Filter des Batterielüfters prüfen.
+ f Lüfterfilter reinigen; HV-Batterie aufbereiten oder ersetzen (nur geschulte Techniker).
+C keybattery | Schlüsselbatterie schwach oder Schlüssel nicht angelernt
+ t Zweitschlüssel probieren; Knopfzelle des Schlüssels ersetzen.
+ f Batterie ersetzen oder Schlüssel nach Markenverfahren anlernen.
+C fogging | Feuchtigkeit im Innenraum: verstopfte Abläufe, Umluft hängt, nasse Teppiche, undichter Heizungswärmetauscher
+ t Klimaanlage mit Außenluft nutzen; nasse Teppiche und verstopfte Abläufe suchen; süßlicher Geruch = Heizungswärmetauscher.
+ f Innenraum trocknen, Abläufe freimachen, Innenraumfilter ersetzen, Lecks beheben.
+C truckcooling | Lkw-Kühlpaket verstopft / Visco-Kupplung / Überlastung am Berg
+ t Paket aus Kühler/Ladeluftkühler/Kondensator prüfen (Staub, Insekten); Lüfterzuschaltung und Kühlmittelstand.
+ f Pakete von der Motorseite reinigen; Visco-Kupplung instand setzen; niedrigerer Gang und Retarder; Lasten einhalten.
+ n man: Verschmutzung von TGS/TGA auf staubigen Pisten ist die Hauptursache.
+ n mercedes: Actros/Axor: Lüfter und Kühlerpaket prüfen.
+C machinenostart | Baumaschine springt nicht an: Kraftstoff/Luft, Sicherheitsschalter, Batterien (24 V), ECM-Codes
+ t Spannung der 24-V-Batterien, Sicherheitsschalter Neutral/Sitz/Hydrauliksperre, Kraftstoff und Wasserabscheider prüfen; Codes mit Cat ET lesen.
+ f Batterien laden/ersetzen, Sicherheitsschalter instand setzen, Diesel entlüften, nach Codes instand setzen.

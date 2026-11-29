@@ -1,0 +1,200 @@
+CAT start | Startet nicht / Startprobleme
+CAT engine | Motor: Mechanik und Lauf
+CAT smoke | Abgasrauch und Gerüche
+CAT cooling | Kühlung und Überhitzung
+CAT lube | Schmierung und Öl
+CAT fuel | Kraftstoff- und Luftversorgung
+CAT elec | Elektrik: Batterie, Laden, Licht
+CAT warn | Warnleuchten und Elektronik
+CAT clutch | Kupplung und Schaltgetriebe
+CAT auto | Automatik- / CVT-Getriebe
+CAT drive | Antriebsstrang, Achsen und Allrad
+CAT brakes | Bremsen
+CAT susp | Federung / Fahrwerk
+CAT steer | Lenkung und Achsvermessung
+CAT tyre | Reifen und Räder
+CAT hvac | Klimaanlage und Heizung
+CAT body | Karosserie, Scheiben und Innenraum
+CAT truck | Lkw und Druckluftbremsen
+CAT hyd | Maschinenhydraulik (Caterpillar usw.)
+st-nocrank | Motor dreht nicht (nichts oder nur ein Klick beim Schlüsseldrehen)
+st-slowcrank | Anlasser dreht langsam
+st-crank-nostart | Motor dreht normal, springt aber nicht an
+st-startdie | Motor springt an und geht nach 1–3 Sekunden aus
+st-hardcold | Schlechtes Anspringen bei kaltem Motor
+st-hardhot | Schlechtes Anspringen bei warmem Motor
+st-rapidclick | Schnelles Klicken beim Startversuch
+st-grind | Schleifgeräusch beim Starten
+st-nostop | Dieselmotor geht beim Ausschalten nicht aus
+st-security | Wegfahrsperre/Schlüsselleuchte blinkt, Auto startet nicht
+en-knock | Dumpfes Klopfen aus dem Motor, steigt mit der Drehzahl
+en-tick | Leichtes Tickern oben am Motor
+en-rattle-cold | Rasseln einige Sekunden beim Kaltstart
+en-misfire | Motor läuft unrund / schüttelt / Fehlzündungen
+en-idle-unstable | Unruhiger oder pendelnder Leerlauf
+en-stall | Motor geht im Leerlauf oder beim Anhalten aus
+en-lowpower | Leistungsmangel / schlechte Beschleunigung
+en-limp | Plötzlicher Leistungsverlust / Notlauf
+en-hesitate | Zögern oder Ruckeln beim Beschleunigen
+en-ping | Metallisches Klingeln beim Beschleunigen (Benziner)
+en-oilconsume | Motor verbraucht viel Öl
+en-fuelhigh | Hoher Kraftstoffverbrauch
+en-vibration-idle | Starke Vibration im Leerlauf (im Innenraum spürbar)
+en-blowby | Rauch/Druck am Öleinfülldeckel oder Ölmessstab
+en-whistle | Pfeifen/Sirenengeräusch, das mit dem Ladedruck steigt (Turbo)
+en-hiss | Zischen im Motorraum
+en-fuelhigh2 | Verbrauch plötzlich viel höher als früher
+en-runon | Benzinmotor läuft nach dem Ausschalten nach
+en-hunting | Drehzahl des Dieselmotors steigt und fällt von selbst
+sm-black | Schwarzer Rauch aus dem Auspuff
+sm-blue | Blauer/grauer Rauch (Öl verbrennt)
+sm-white-hot | Dicker weißer, süßlich riechender Rauch bei warmem Motor
+sm-white-cold | Weißgrauer Rauch beim kalten Diesel, verschwindet warm
+sm-egg | Geruch nach faulen Eiern aus dem Auspuff
+sm-fuel | Kraftstoffgeruch am Fahrzeug
+sm-burnoil | Geruch nach verbranntem Öl nach der Fahrt
+sm-sweet-cabin | Süßlicher Geruch im Innenraum / beschlagene Scheiben
+sm-exhleak | Auspuff lauter / Tickern beim Kaltstart
+co-overheat | Temperaturanzeige hoch / Überhitzung
+co-overheat-traffic | Überhitzt im Stau, bei Fahrt normal
+co-overheat-load | Überhitzt bergauf oder unter Last
+co-coolantloss | Kühlmittelstand sinkt immer wieder
+co-coolant-leak | Sichtbares Kühlmittelleck (grün/rosa/orange)
+co-bubbles | Blasen im Ausgleichsbehälter / Druck in den Schläuchen
+co-cold | Motor bleibt kalt / Anzeige niedrig / schwache Heizung
+co-oil-in-coolant | Ölfilm im Kühlmittel
+co-steam | Dampf aus dem Motorraum
+lu-oillight | Öldruck-Warnleuchte an
+lu-milky | Milchiges Öl (Mayonnaise) am Messstab oder Deckel
+lu-leak | Ölleck unter dem Motor
+lu-fuel-in-oil | Ölstand steigt / Öl riecht nach Kraftstoff
+lu-metal | Metallpartikel im Öl
+fu-water-light | Warnleuchte „Wasser im Diesel“
+fu-airbubbles | Kraftstoffsystem zieht Luft / Luft in den Dieselleitungen
+fu-run-out | Geht aus und springt nach einer Pause wieder an
+fu-ranout | Tank leergefahren und springt nicht mehr an (Diesel)
+fu-wrongfuel | Falschen Kraftstoff getankt
+fu-dpf-light | DPF-Warnleuchte (Partikelfilter)
+fu-adblue | AdBlue-Warnung / Leistung reduziert
+fu-pump-leak | Diesel tritt an der Einspritzpumpe aus
+fu-hp-noise | Lautes Tickern/Heulen im Bereich der Kraftstoffpumpe
+el-batlight | Batterie-/Ladekontrollleuchte an
+el-flat | Batterie ist über Nacht / nach Standzeit leer
+el-dim | Schwaches oder flackerndes Licht
+el-bulbs | Glühlampen brennen häufig durch
+el-lamp-out | Eine Lampe funktioniert nicht (Scheinwerfer, Bremslicht, Blinker, Rücklicht)
+el-fuse | Sicherung brennt immer wieder durch
+el-dead-item | Ein elektrischer Verbraucher geht nicht (Radio, Fenster, Wischer)
+el-fastflash | Blinker blinkt schnell
+el-whine | Pfeifen im Radio/Lautsprecher, das der Drehzahl folgt
+el-burnsmell | Elektrischer Brandgeruch
+el-gauge | Tankanzeige falsch oder bewegt sich nicht
+el-speedo | Tacho / Kilometerzähler ausgefallen
+el-wiper | Scheibenwischer gehen nicht oder langsam
+el-horn | Hupe geht nicht
+el-cluster | Kombiinstrument dunkel oder Leuchten flackern
+el-starter-runs | Anlasser dreht nach dem Anspringen weiter
+wa-mil | Motorkontrollleuchte an (dauernd)
+wa-mil-flash | Motorkontrollleuchte blinkt
+wa-abs | ABS-Warnleuchte
+wa-srs | Airbag-/SRS-Leuchte
+wa-glow-flash | Vorglühleuchte blinkt während der Fahrt (Diesel)
+wa-4wd-flash | Allrad-Anzeige blinkt
+wa-eps | Warnleuchte Servolenkung
+wa-many | Mehrere Warnleuchten gleichzeitig / keine Kommunikation
+wa-ready | Hybrid geht nicht in READY oder Hybrid-Warnung
+wa-immo-key | Funkschlüssel nicht erkannt / Schlüsselleuchte
+cl-slip | Kupplung rutscht (Drehzahl steigt, Geschwindigkeit nicht)
+cl-judder | Rupfen beim Anfahren
+cl-hardshift | Gänge schwer einzulegen / kracht beim Rückwärtsgang
+cl-pedal-noise | Geräusch bei getretenem Kupplungspedal
+cl-noise-released | Geräusch im Leerlauf, weg bei getretener Kupplung
+cl-jumpout | Gang springt heraus
+cl-grind-shift | Kratzen beim schnellen Schalten
+cl-pedal-floor | Kupplungspedal weich / fällt durch
+cl-gearwhine | Heulen in einem bestimmten Gang
+au-slip | Automatik rutscht / Drehzahl schießt zwischen den Gängen hoch
+au-harsh | Hartes oder verzögertes Einlegen / Schalten
+au-noshift | Bleibt in einem Gang / Notlauf
+au-shudder | Ruckeln bei leichtem Gasgeben bei 50–80 km/h
+au-cvt-whine | CVT heult oder rupft
+au-leak | Rote Flüssigkeit tropft unter der Fahrzeugmitte
+au-noreverse | Kein Rückwärts- oder Vorwärtsgang (Automatik)
+au-amt | Automatisiertes Getriebe (TipMatic/PowerShift/AMT): Fehler, zeigt N oder legt nicht ein
+dr-click-turn | Klicken beim Lenken unter Last
+dr-clunk | Schlag beim Wechsel vorwärts/rückwärts oder beim Anfahren
+dr-vib-accel | Vibration beim Beschleunigen, steigt mit dem Tempo
+dr-hum-speed | Brummen, das mit der Geschwindigkeit zunimmt
+dr-whine-diff | Heulen der Hinterachse beim Beschleunigen oder Rollen
+dr-4wd-noengage | Allrad lässt sich nicht zuschalten
+dr-bind | Lenkung schwer / Reifen radieren in Kurven mit Allrad
+dr-milky-diff | Milchiges Öl in Achse/Getriebe nach Wasserdurchfahrt
+br-squeal | Quietschen beim Bremsen
+br-grind | Schleifgeräusch beim Bremsen
+br-pull | Fahrzeug zieht beim Bremsen zu einer Seite
+br-pulse | Pedal pulsiert / Lenkrad zittert beim Bremsen
+br-spongy | Weiches/schwammiges Bremspedal
+br-sink | Pedal sinkt langsam bis zum Boden
+br-hard | Sehr hartes Pedal, kaum Bremswirkung
+br-drag | Bremse schleift / ein Rad heiß
+br-fade | Bremsen lassen bei langen Gefällen nach
+br-fluidlow | Bremsflüssigkeitsstand niedrig
+br-handbrake | Handbremse schwach
+br-noise-rear | Hinterradbremsen quietschen, Handbremsweg lang
+su-clunk | Poltern über Unebenheiten
+su-rattle | Klappern auf schlechter Straße
+su-bouncy | Fahrzeug schaukelt nach, schwimmt
+su-sag | Fahrzeug hängt an einer Ecke / hinten tief
+su-leak | Öl am Stoßdämpfer
+su-noise-turn | Knarzen oder Klacken beim Lenken im Stand
+stg-pull | Fahrzeug zieht während der Fahrt zu einer Seite
+stg-wander | Fahrzeug schwimmt / Spiel in der Lenkung
+stg-shimmy | Lenkrad zittert bei einer bestimmten Geschwindigkeit
+stg-wobble | Heftiges Lenkungsflattern nach einer Bodenwelle (Starrachse 4×4)
+stg-heavy | Schwergängige Lenkung
+stg-whine | Heulen beim Lenken
+stg-offcentre | Lenkrad steht schief
+stg-noise-straight | Klopfen in der Lenkung bei Geradeausfahrt auf schlechter Straße
+ty-shoulder | Reifen an beiden Schultern abgefahren
+ty-centre | Reifen in der Mitte abgefahren
+ty-onesided | Reifen an einer Kante abgefahren
+ty-feather | Sägezahnförmiger Verschleiß
+ty-cupped | Auswaschungen (Mulden) im Profil
+ty-bulge | Beule an der Reifenflanke
+ty-lowpressure | Reifen verliert langsam Luft
+ty-vib | Vibration bei 80–110 km/h
+ac-warm | Klimaanlage bläst warme Luft
+ac-weak-air | Schwacher Luftstrom aus den Düsen
+ac-blower-max | Gebläse geht nur auf höchster Stufe
+ac-smell | Muffiger Geruch aus den Düsen
+ac-noise | Geräusch beim Einschalten der Klimaanlage
+ac-water-floor | Wasser im Beifahrerfußraum
+ac-intermittent | Klima erst kalt, dann warm, im Wechsel
+ac-fog | Scheiben beschlagen innen
+bo-water-in | Wasser im Innenraum bei Regen oder Wäsche
+bo-rust | Rostblasen / Löcher in Karosserie oder Rahmen
+bo-wind | Windgeräusche bei Tempo
+bo-rattle | Klappern aus Armaturenbrett oder Türen
+bo-door | Tür schließt schwer / schief
+bo-lock | Zentralverriegelung an einer Tür ohne Funktion
+bo-window | Elektrisches Fenster langsam oder ohne Funktion
+bo-gaps | Ungleiche Spaltmaße / Farbunterschiede
+bo-crack | Risse im Rahmen / in der Karosserie (Pick-up oder Lkw)
+bo-paint | Lack verblasst, blättert ab oder wirft Blasen
+bo-glass | Windschutzscheibe gerissen oder undicht
+bo-rodent | Angenagte Kabel, Nester oder Kot im Motorraum
+tr-airslow | Luftdruck baut sich langsam auf
+tr-airleak | Hörbares Luftleck / Druck fällt im Stand
+tr-water-tanks | Wasser/Öl in den Luftbehältern
+tr-springbrake | Federspeicherbremse löst nicht
+tr-weakbrake | Lkw-Bremse schwach / langer Bremsweg
+tr-retarder | Motorbremse/Retarder ohne Funktion
+tr-overheat-climb | Lkw überhitzt bei langen Steigungen
+hy-slow | Alle Hydraulikfunktionen langsam
+hy-onefunction | Eine Funktion schwach oder langsam
+hy-drift | Zylinder sinkt bei abgestelltem Motor ab
+hy-hot | Hydrauliköl überhitzt
+hy-noise | Pumpe heult/Kavitationsgeräusch
+hy-jerky | Ruckartige Bewegungen / Schaum im Öl
+hy-track | Kette springt ab / starker Kettenverschleiß
+hy-start-machine | Motor der Maschine dreht, springt aber nicht an

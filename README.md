@@ -3,13 +3,13 @@
 Offline app (installable on Android) for vehicle diagnosis and auto-mechanic training, from zero to Meister level.
 Covers vehicles sold in Cameroon from 1995 to 2025.
 
-**Version:** 1.5.0
+**Version:** 1.6.0
 
 ## What it contains
 - **Mechanic course:** Level 0 (Discovery) to Level 5 (Master Technician / Meister), 47 lessons. Each lesson has a practical task and a multiple-choice quiz. Spaced-repetition review (questions return after 1, 3, 7, 16 and 35 days). Level exams (pass mark 80 %) and a Meister final exam (pass mark 85 %), plus a practical portfolio.
 - **Driver course:** 10 lessons and a driver certificate.
 - **Brand modules:** Toyota, Mitsubishi, Mercedes-Benz, Honda, Volkswagen, Hyundai, BMW, Nissan, MAN and Caterpillar. Each has lessons, a specialist exam and a model database (173 models).
-- **Search – describe the situation** (magnifier in the header, on every screen): write what you see, hear, smell or feel, in English or French. The app recognises the symptoms and conditions and returns likely causes (with urgency, tests and fixes), the lesson sections that explain them, models with that known issue, and fault codes.
+- **Search – describe the situation** (magnifier in the header, on every screen): write what you see, hear, smell or feel, in English, French or German. The app recognises the symptoms and conditions and returns likely causes (with urgency, tests and fixes), the lesson sections that explain them, models with that known issue, and fault codes.
 - **Diagnose:** pick or describe symptoms; brand and model picker; 149 root causes from 180 symptoms with urgency, confirming tests and fixes; OBD-II code lookup.
 - **Progress:** your progress, certificates, portfolio, saved diagnosis cases, and a backup code.
 
@@ -36,3 +36,19 @@ All 30 diagrams are now detailed, labelled figures with numbered callouts, legen
 
 ## Search accuracy (v1.5.0)
 Tested on 89 realistic descriptions (English and French). The expected root cause is among the top 3 results in 89 of 89 cases and ranked first in 79 cases. Test sets and runner: `tests/` (`node tests/searchtest.js` after building).
+
+## Languages (since v1.6.0)
+English, French and German. The phone's language is picked automatically on first start; change it with the EN / FR / DE selector in the header (the app reloads in the new language and keeps your progress).
+
+Translated in this version:
+- All screens, buttons, messages, certificates and model types.
+- The complete diagnosis knowledge base: 181 symptoms and 149 causes, with every test, fix and brand note.
+- All level and lesson titles (87 lessons).
+- The driver course in full: 10 lessons, 80 quiz questions with explanations.
+- Search vocabulary for German and French descriptions (compound words such as "Öldruckleuchte" are understood).
+
+Not yet translated (shown in English, with a notice in the lesson): the text and quizzes of the mechanic course (Levels 0–5) and the brand modules, the model database texts, and the labels inside the diagrams.
+
+Translations live in `source/src/i18n/` (`ui.txt` for the interface, then one folder per language). The build checks every translation against the English data (same symptoms, causes, number of tests and fixes, same correct-answer position in each quiz question) and stops if anything does not match.
+
+Search accuracy in French and German (v1.6.0): 35 German and 25 French test descriptions, all with the expected cause in the top 3 (German 34 ranked first, French 22). On 24 fresh descriptions written after tuning, the expected cause was in the top 3 for 24 of 24 after adding one missing symptom ("one lamp not working"). Runners: `node tests/langsearch.js`, `node tests/langhold.js`; interface check: `node tests/i18n_ui.js`.

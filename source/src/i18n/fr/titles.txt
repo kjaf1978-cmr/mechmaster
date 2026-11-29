@@ -1,0 +1,104 @@
+%L0 | Niveau 0 – Découverte | Partir de zéro : sécurité, outils, mesures et organisation d'un véhicule. Aucune connaissance préalable nécessaire.
+L0-01 | Sécurité | Sécurité à l'atelier : se protéger et protéger les autres
+L0-02 | Outils | Outils à main, instruments de mesure et leur utilisation
+L0-03 | Fondamentaux | Unités, nombres et physique de base pour mécaniciens
+L0-04 | Fondamentaux | Organisation d'un véhicule : les systèmes principaux
+L0-05 | Fondamentaux | Lire la documentation technique et poser les bonnes questions
+L0-06 | Fondamentaux | Fluides, filtres et plan d'entretien
+%L1 | Niveau 1 – Apprenti I | Le moteur et l'entretien courant : fonctionnement du moteur, lubrification, refroidissement, air, carburant, courroies et révision périodique.
+L1-01 | Moteur | Le cycle à quatre temps : essence et diesel
+L1-02 | Moteur | Pièces mécaniques du moteur : bloc, culasse, soupapes, distribution
+L1-03 | Lubrification | Lubrification du moteur et vidange
+L1-04 | Refroidissement | Le circuit de refroidissement
+L1-05 | Admission d'air | Admission d'air, filtres et turbocompresseurs
+L1-06 | Carburant | Bases du carburant, qualité du carburant et séparation de l'eau
+L1-07 | Entretien | Courroies, durites et révision périodique complète
+L1-08 | Échappement | Échappement et couleurs de fumée
+%L2 | Niveau 2 – Apprenti II | Bases du châssis et de l'électricité : freins, suspension, direction, pneus, électricité, batterie, démarrage et charge.
+L2-01 | Freins | Fonctionnement des freins hydrauliques : disques et tambours
+L2-02 | Freins | Entretien des freins, pannes et bases de l'ABS
+L2-03 | Suspension | Systèmes de suspension
+L2-04 | Direction | Systèmes de direction et géométrie des trains
+L2-05 | Pneus | Pneus et roues
+L2-06 | Électricité | Bases de l'électricité et utilisation du multimètre
+L2-07 | Électricité | Batterie et système de démarrage
+L2-08 | Électricité | Charge, éclairage, fusibles, relais et réparation du câblage
+%L3 | Niveau 3 – Technicien | Les systèmes de transmission en profondeur : embrayage, boîtes de vitesses, transmission, 4×4, injection et allumage essence, injection diesel et tests moteur.
+L3-01 | Transmission | Embrayage et boîte manuelle
+L3-02 | Transmission | Boîtes automatiques et CVT
+L3-03 | Transmission aux roues | Arbres de transmission, cardans, différentiels et ponts
+L3-04 | Transmission aux roues | Systèmes 4×4 et boîtes de transfert
+L3-05 | Carburant et allumage | Injection essence et capteurs moteur
+L3-06 | Carburant et allumage | Systèmes d'allumage et bougies
+L3-07 | Diesel | Pompes d'injection rotatives et en ligne, mécaniques et électroniques
+L3-08 | Diesel | Injection diesel common rail
+L3-09 | Moteur | Tests moteur : compression, étanchéité, dépression et équilibrage des cylindres
+%L4 | Niveau 4 – Technicien confirmé | Diagnostic électronique, réseaux, émissions, climatisation, carrosserie et peinture, électronique de sécurité, poids lourds, engins de chantier et hybrides.
+L4-01 | Diagnostic | OBD-II, valises de diagnostic et stratégie de diagnostic professionnelle
+L4-02 | Électronique | Test des capteurs, oscilloscope et réseaux CAN
+L4-03 | Émissions | EGR, FAP, SCR/AdBlue et catalyseurs
+L4-04 | Climatisation | Climatisation et chauffage
+L4-05 | Carrosserie | Carrosserie : construction, réparation des éléments et mesure de structure
+L4-06 | Carrosserie | Peinture, protection anticorrosion et remise en peinture
+L4-07 | Électronique | Électronique de sécurité et de carrosserie : airbags, antidémarrage, clés, modules de carrosserie
+L4-08 | Poids lourds | Camions : freinage pneumatique, ralentisseurs et châssis lourds (MAN, Mercedes, autres)
+L4-09 | Poids lourds | Engins de chantier : hydraulique et train de roulement (Caterpillar et autres)
+L4-10 | Hybride | Véhicules hybrides et électrifiés – sensibilisation à la sécurité
+%L5 | Niveau 5 – Maître technicien (Meister) | Maîtrise : diagnostic avancé, révisions aux tolérances, analyse de défaillances, gestion de flotte et d'atelier, formation des apprentis, qualité et examen de Meister.
+L5-01 | Diagnostic | Diagnostic avancé : pannes intermittentes et études de cas
+L5-02 | Moteur | Révision moteur : mesure, usinage et montage aux tolérances
+L5-03 | Transmission | Révision et réglage de boîte de vitesses et de différentiel
+L5-04 | Gestion | Analyse de défaillances et gestion de la maintenance de flotte
+L5-05 | Gestion | Gestion d'atelier, devis, éthique et communication client
+L5-06 | Maîtrise | Formation des apprentis, assurance qualité et examen de Meister
+%D | Cours conducteur – Se débrouiller seul | Pour tout conducteur : comprendre les signaux d'alerte, faire les contrôles de base et les dépannages au bord de la route, conduire en ménageant son véhicule et juger si la recommandation d'un mécanicien est sensée.
+D-01 | Conducteur | Voyants du tableau de bord : leur signification et leur urgence
+D-02 | Conducteur | Contrôles quotidiens et hebdomadaires à la portée de tous (10 minutes)
+D-03 | Conducteur | Changer une roue et manipuler les pneus en sécurité
+D-04 | Conducteur | Batterie, démarrage avec câbles, fusibles et ampoules
+D-05 | Conducteur | Surchauffe et identification des fuites
+D-06 | Conducteur | Bruits, odeurs et vibrations : ce qu'ils signifient
+D-07 | Conducteur | Carburant, eau dans le gasoil et erreur de carburant
+D-08 | Conducteur | Conduire en protégeant son véhicule sur les routes camerounaises
+D-09 | Conducteur | Comprendre les réparations : juger la recommandation d'un mécanicien
+D-10 | Conducteur | Sécurité en cas de panne ou d'accident, et contrôle d'une voiture d'occasion avant achat
+%TOY | Module spécialiste Toyota | Véhicules Toyota vendus au Cameroun de 1995 à 2025 : identification, moteurs, transmission, entretien et pannes connues. Terminer d'abord les niveaux 0–2 pour de meilleurs résultats.
+TOY-01 | Toyota | Toyota au Cameroun et comment identifier n'importe quelle Toyota
+TOY-02 | Toyota | Moteurs diesel Toyota : L, KZ, HZ, PZ, HD, KD, GD, VD
+TOY-03 | Toyota | Moteurs essence Toyota : A, S, ZZ, NZ, ZR, AZ, AR, TR, RZ, GR, MZ, UZ/UR, FZ
+TOY-04 | Toyota | 4×4, châssis et technologies de sécurité Toyota
+TOY-05 | Toyota | Plans d'entretien, réinitialisations et diagnostic Toyota
+TOY-06 | Toyota | Pannes connues par modèle : Hilux, Land Cruiser, Prado, Fortuner, Hiace, Coaster, Corolla, Camry, RAV4, Yaris
+%MIT | Module spécialiste Mitsubishi | Véhicules Mitsubishi et Mitsubishi Fuso vendus au Cameroun de 1995 à 2025 : identification, moteurs, systèmes 4×4, entretien et pannes connues. Terminer d'abord les niveaux 0–2 pour de meilleurs résultats.
+MIT-01 | Mitsubishi | Mitsubishi au Cameroun et identification du véhicule et du moteur
+MIT-02 | Mitsubishi | Moteurs diesel Mitsubishi : 4D56, 4M40, 4M41, 4N15 et moteurs Fuso
+MIT-03 | Mitsubishi | Moteurs essence et voitures Mitsubishi : familles 4G, 6G, 4B, 4A
+MIT-04 | Mitsubishi | Systèmes 4×4 Mitsubishi : Easy Select, Super Select, AWC et transmissions Fuso
+MIT-05 | Mitsubishi | Plans d'entretien Mitsubishi et pannes connues par modèle
+%MB | Module spécialiste Mercedes-Benz | Voitures, fourgons et camions Mercedes-Benz au Cameroun de 1995 à 2025 : identification, moteurs, électronique, systèmes camion et pannes connues.
+MB-01 | Mercedes-Benz | Identifier les véhicules et moteurs Mercedes-Benz ; diagnostic
+MB-02 | Mercedes-Benz | Moteurs et boîtes des voitures et fourgons Mercedes ; pannes connues
+MB-03 | Mercedes-Benz | Camions Mercedes : Actros, Axor, Atego – systèmes, pannes et entretien
+%HON | Module spécialiste Honda | Voitures et SUV Honda au Cameroun de 1995 à 2025 : identification, moteurs i-VTEC, boîtes, hybrides et pannes connues.
+HON-01 | Honda | Identifier les véhicules et moteurs Honda ; le VTEC expliqué
+HON-02 | Honda | Boîtes Honda, transmission intégrale et pannes connues par modèle
+HON-03 | Honda | Hybrides et électronique Honda
+%VW | Module spécialiste Volkswagen | Voitures, SUV et fourgons Volkswagen au Cameroun de 1995 à 2025 : identification, moteurs TDI/TSI, boîtes DSG et pannes connues.
+VW-01 | Volkswagen | Identifier les véhicules Volkswagen ; moteurs TDI et TSI
+VW-02 | Volkswagen | Boîtes DSG, 4MOTION, électronique et pannes connues
+%HYU | Module spécialiste Hyundai | Voitures, SUV, fourgons et camions légers Hyundai au Cameroun de 1995 à 2025 : identification, moteurs CRDi et essence, boîtes et pannes connues.
+HYU-01 | Hyundai | Identifier les véhicules et moteurs Hyundai
+HYU-02 | Hyundai | Pannes connues, boîtes et entretien Hyundai
+%BMW | Module spécialiste BMW | Voitures et SUV BMW au Cameroun de 1995 à 2025 : identification, moteurs, refroidissement, électronique et pannes connues.
+BMW-01 | BMW | Identifier les véhicules et moteurs BMW
+BMW-02 | BMW | Refroidissement, électronique, xDrive et pannes connues BMW
+%NIS | Module spécialiste Nissan | Voitures, pick-up, SUV et fourgons Nissan au Cameroun de 1995 à 2025 : identification, moteurs (TD, ZD, YD, QD, QR, HR, VQ), CVT et 4×4, entretien et pannes connues.
+NIS-01 | Nissan | Identifier les véhicules et moteurs Nissan
+NIS-02 | Nissan | Moteurs diesel Nissan : TD, QD, ZD, YD – entretien et pannes connues
+NIS-03 | Nissan | CVT, systèmes 4×4 Nissan et pannes connues par modèle
+%MAN | Module spécialiste MAN Truck & Bus | Camions et bus MAN au Cameroun de 1995 à 2025 : identification, moteurs D08/D20/D26, TipMatic, EBS, circuit d'air, AdBlue et pannes connues. Terminer d'abord L4-08 (camions et freinage pneumatique).
+MAN-01 | MAN | Identifier les camions et moteurs MAN ; diagnostic
+MAN-02 | MAN | Systèmes MAN : TipMatic, EBS, suspension pneumatique, ralentisseurs et pannes connues
+%CAT | Module spécialiste Caterpillar | Engins, moteurs et groupes électrogènes Caterpillar au Cameroun : identification, familles de moteurs, hydraulique, train de roulement, électronique et entretien par heures. Terminer d'abord L4-09.
+CAT-01 | Caterpillar | Identifier les engins et moteurs Caterpillar et le système d'entretien
+CAT-02 | Caterpillar | Systèmes des engins Cat : hydraulique, transmission, train de roulement et électronique

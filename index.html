@@ -31,6 +31,7 @@ header.top{position:sticky;top:0;z-index:20;background:var(--red);color:#fff;dis
 header.top .logo{font:700 22px "Barlow Condensed",Arial,sans-serif;letter-spacing:.3px}
 header.top .ver{font-size:13px;opacity:.9;background:rgba(255,255,255,.18);padding:2px 8px;border-radius:20px}
 header.top .hsearch{margin-left:auto;background:rgba(255,255,255,.18);color:#fff;border:0;border-radius:20px;min-width:44px;min-height:40px;display:flex;align-items:center;justify-content:center;cursor:pointer}
+header.top #langsel{width:auto;min-height:40px;padding:4px 8px;border-radius:20px;border:0;background:rgba(255,255,255,.18);color:#fff;font:700 14px Barlow,Arial,sans-serif}header.top #langsel option{color:#000}
 header.top .brandchip{font-size:14px;background:#fff;color:#c8102e;border:0;border-radius:20px;padding:6px 12px;font-weight:700;min-height:36px}
 main{max-width:860px;margin:0 auto;padding:16px max(4vw,14px)}
 nav.tabs{position:fixed;bottom:0;left:0;right:0;z-index:20;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
@@ -97,7 +98,7 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.5.0</span><button class="hsearch" id="hsearch" aria-label="Search: describe the situation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
+<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.6.0</span><button class="hsearch" id="hsearch" aria-label="Search: describe the situation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button><select id="langsel" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="de">DE</option></select><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
 <main id="app"><p>Loading…</p></main>
 <nav class="tabs" id="tabs">
 <button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l9-4 9 4-9 4z"/><path d="M7 8v5c0 2 10 2 10 0V8"/></svg>Learn</button>
@@ -106,14 +107,41 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <button data-tab="driver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M3.5 10h17M12 14v7"/></svg>Driver</button>
 <button data-tab="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Progress</button>
 </nav>
-<script src="diagrams.js?v=1.5.0"></script>
-<script src="diagrams2.js?v=1.5.0"></script>
-<script src="diagrams3.js?v=1.5.0"></script>
-<script src="data.js?v=1.5.0"></script>
-<script src="search.js?v=1.5.0"></script>
+<script src="diagrams.js?v=1.6.0"></script>
+<script src="diagrams2.js?v=1.6.0"></script>
+<script src="diagrams3.js?v=1.6.0"></script>
+<script src="data.js?v=1.6.0"></script>
+<script src="search.js?v=1.6.0"></script>
+<script>(function(){var L;try{L=(JSON.parse(localStorage.getItem('mechmaster.v1'))||{}).lang;}catch(e){}if(!L){var n=(navigator.language||'en').slice(0,2).toLowerCase();L=(n==='fr'||n==='de')?n:'en';}window.APPLANGCODE=L;document.documentElement.lang=L;if(L!=='en')document.write('<script src="lang.'+L+'.js?v=1.6.0"><\/script>');})();</script>
 <script>
 {
 const D = window.APPDATA;
+const LANG = window.APPLANGCODE || 'en';
+const PACK = (LANG !== 'en' && window.APPLANG) ? window.APPLANG : null;
+(function mergePack(){
+  if(!PACK) return;
+  for(const s of D.diag.syms){ s.t_en=s.t; if(PACK.syms?.[s.id]) s.t=PACK.syms[s.id]; }
+  for(const c of D.diag.cats){ if(PACK.cats?.[c.id]) c.name=PACK.cats[c.id]; }
+  for(const c of D.diag.causes){ const p=PACK.causes?.[c.id]; c.n_en=c.n; if(!p) continue; c.n=p.n||c.n; if(p.t?.length===c.t.length) c.t=p.t; if(p.f?.length===c.f.length) c.f=p.f; for(const [k,v] of Object.entries(p.b||{})) if(c.b[k]) c.b[k]=v; }
+  const lv=[...D.levels, D.driver, ...D.brands.map(b=>b.level)];
+  for(const L of lv){ const p=PACK.levels?.[L.id]; if(p){ L.name=p[0]; L.desc=p[1]; }
+    for(const l of L.lessons){ const q=PACK.lessons?.[l.id]; l.translated=false; if(!q) continue; if(q.title) l.title=q.title; if(q.cat) l.cat=q.cat;
+      if(q.html){ l.html=q.html; l.translated=true; } if(q.prac) l.prac=q.prac;
+      if(q.q && q.q.length===l.q.length) l.q.forEach((x,i)=>{ const y=q.q[i]; if(y && y.o.length===4){ x.q=y.q; x.o=y.o; x.e=y.e; } }); } }
+  for(const o of D.obd){ const p=PACK.obd?.[o.c]; if(p){ o.d=p[0]; o.x=p[1]; } }
+  for(const [k,v] of Object.entries(PACK.ptopics||{})) if(D.ptopics[k]) D.ptopics[k].n=v;
+  D.lang=LANG;
+  if(PACK.sections){ const tr=new Set(PACK.sections.map(x=>x.l)); D.sections=D.sections.filter(x=>!tr.has(x.l)).concat(PACK.sections); }
+  if(PACK.syn) D.syn=D.syn.concat(PACK.syn);
+})();
+const UIX = PACK?.ui?.exact || {}, UIR = (PACK?.ui?.rx || []).map(([p,r])=>[new RegExp(p),r]);
+function t(s){ if(!PACK||s==null) return s; const k=String(s).trim(); if(UIX[k]!=null) return String(s).replace(k,UIX[k]);
+  for(const [re,rep] of UIR){ const m=k.match(re); if(m){ return String(s).replace(k, rep.replace(/([$§])(\d)/g,(_,ty,n)=>{ const g=m[+n]??''; return ty==='§'?(UIX[g.trim()]??g):g; })); } } return s; }
+function trDom(root){ if(!PACK) return; const tw=document.createTreeWalker(root,NodeFilter.SHOW_TEXT); let n; const list=[];
+  while(n=tw.nextNode()){ if(n.parentElement.closest('article,svg,script,style,textarea,[data-notr]')) continue; list.push(n); }
+  for(const n of list){ const v=n.nodeValue; if(!v.trim()) continue; const r=t(v); if(r!==v) n.nodeValue=r; }
+  root.querySelectorAll('[placeholder],[aria-label]').forEach(e=>{ if(e.placeholder) e.placeholder=t(e.placeholder); const a=e.getAttribute('aria-label'); if(a) e.setAttribute('aria-label',t(a)); }); }
+
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const PASS = 0.8, MEISTER_PASS = 0.85;
@@ -127,7 +155,7 @@ function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){
 load();
 const today = () => new Date().toISOString().slice(0,10);
 const now = () => Date.now();
-function toast(t){ const d=document.createElement('div'); d.className='toast'; d.textContent=t; document.body.appendChild(d); setTimeout(()=>d.remove(),2200); }
+function toast(msg){ const d=document.createElement('div'); d.className='toast'; d.textContent=t(msg); document.body.appendChild(d); setTimeout(()=>d.remove(),2200); }
 function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]];} return a; }
 
 // ---------- indexes
@@ -165,7 +193,7 @@ function render(){
   $('#brandchip').textContent = brandById(S.brand)?.name || 'Brand';
   const view = stack.length ? stack[stack.length-1]() : ({learn:vLearn,diag:vDiag,brands:vBrands,driver:vDriver,progress:vProgress}[TAB])();
   $('#app').innerHTML = `<div class="fade">${view}</div>`;
-  after && after(); after=null;
+  after && after(); after=null; trDom(document.body);
 }
 let after=null;
 document.addEventListener('click', e=>{
@@ -187,7 +215,7 @@ function lessonItem(l, extra=''){
 }
 function figure(l){
   let h='';
-  for(const id of l.dg){ if(DG[id]) h += `<figure>${DG[id]}<figcaption>Diagram: ${esc(DG[id].match(/<title>(.*?)<\/title>/)?.[1]||id)}<span class="swipe"> · swipe sideways to see all of it</span></figcaption></figure>`; }
+  for(const id of l.dg){ if(DG[id]) h += `<figure>${DG[id]}<figcaption>${t('Diagram:')} ${esc(DG[id].match(/<title>(.*?)<\/title>/)?.[1]||id)}<span class="swipe"> · ${t('swipe sideways to see all of it')}</span></figcaption></figure>`; }
   for(const id of l.ph){ const p=D.photos[id]; if(!p) continue;
     h += `<figure><img src="img/${esc(p.file)}" alt="${esc(p.title.replace(/^File:/,'').replace(/\.\w+$/,''))}" loading="lazy"><figcaption>Photo: ${esc(p.title.replace(/^File:/,''))} – ${esc(p.artist||'unknown')}, ${esc(p.license)} – <a href="${esc(p.source)}" target="_blank" rel="noopener">source (Wikimedia Commons)</a></figcaption></figure>`; }
   return h;
@@ -200,7 +228,7 @@ function lessonView(id){ return ()=>{
   const pos = html.indexOf('<h3>'); const body = pos>0 ? html.slice(0,pos)+figs+html.slice(pos) : figs+html;
   return `${backBtn(lv.name)}
   <p class="muted small">${esc(lv.name)} · ${esc(l.cat)}</p><h1>${esc(l.title)}</h1>
-  <article class="lesson">${body}</article>
+  ${PACK && !l.translated ? `<div class="card flat small">${esc(t('This lesson is not yet translated – English text shown.'))}</div>` : ''}<article class="lesson">${body}</article>
   ${photoSection(l)}
   ${l.prac?`<div class="prac"><h4>Practical task (for your portfolio)</h4><p>${esc(l.prac)}</p>
    ${pr?`<p class="small"><b>Logged ${esc(pr.date)}</b>${pr.note?': '+esc(pr.note):''}${pr.by?' · supervised by '+esc(pr.by):''}</p>`:''}
@@ -311,7 +339,9 @@ async function downloadAllPhotos(btn){
 // ---------- SEARCH ("describe the situation")
 let SE=null; const engine=()=> SE ||= MMSearch.build(D);
 let SQ={text:'', res:null};
-const EXAMPLES=['Black smoke and no power going uphill','La voiture ne démarre pas, juste un clic','Engine overheats in traffic','Grinding noise when braking','Clicking when turning','Voyant huile allumé','AC blows warm air','P0087','Hilux 1KD injector','Leaf spring broken'];
+const EXAMPLES={en:['Black smoke and no power going uphill','Car does not start, only a click','Engine overheats in traffic','Grinding noise when braking','Clicking when turning','Oil light on','AC blows warm air','P0087','Hilux 1KD injector','Leaf spring broken'],
+ fr:['Fumée noire et pas de puissance en montée','La voiture ne démarre pas, juste un clic','Le moteur chauffe dans les bouchons','Grincement au freinage','Clic en tournant','Voyant huile allumé','La clim souffle chaud','P0087','Injecteur Hilux 1KD','Lame de ressort cassée'],
+ de:['Schwarzer Rauch und keine Leistung am Berg','Auto springt nicht an, nur ein Klicken','Motor überhitzt im Stau','Schleifgeräusch beim Bremsen','Klicken beim Abbiegen','Öldruckleuchte an','Klimaanlage bläst warm','P0087','Hilux 1KD Injektor','Blattfeder gebrochen']}[LANG]||[];
 function snippet(t, q){ const words=t.split(/\s+/); const qs=new Set(q); let best=0,bi=0; for(let i=0;i<words.length;i++){ let sc=0; for(let k=i;k<Math.min(words.length,i+25);k++){ const w=engine().canon(words[k])[0]; if(w&&qs.has(w)) sc++; } if(sc>best){best=sc;bi=i;} } return (bi>0?'… ':'')+words.slice(bi,bi+30).join(' ')+(bi+30<words.length?' …':''); }
 function brandModelPicker(){ const b=brandById(S.brand); return `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))"><label class="small"><b>Brand</b><select data-pick="brand">${D.brands.map(x=>`<option value="${x.id}" ${x.id===S.brand?'selected':''}>${esc(x.name)}</option>`).join('')}</select></label><label class="small"><b>Model</b><select data-pick="model"><option value="">Any ${esc(b.name)} model</option>${b.models.map((m,i)=>`<option value="${i}" ${DX.model===String(i)?'selected':''}>${esc(m.name)} (${esc(m.years)})</option>`).join('')}</select></label></div>`; }
 function bindPicker(){ document.querySelectorAll('[data-pick]').forEach(el=>el.addEventListener('change',()=>{ if(el.dataset.pick==='brand'){ S.brand=el.value; DX.model=''; save(); } else DX.model=el.value; if(SQ.text) SQ.res=engine().search(SQ.text,{brand:S.brand}); render(); })); }
@@ -431,7 +461,7 @@ function vBrands(){ const b=brandById(S.brand);
 function modelsView(){ const b=brandById(S.brand);
   return `${backBtn(b.name)}<h1>${esc(b.name)} models</h1><input id="msearch" type="search" placeholder="Search model, engine or fault (e.g. 1KD, Hilux, injector)"><div id="mlist"></div><p class="small muted">${esc(b.note)}</p>`; }
 function modelCards(q){ const b=brandById(S.brand); q=(q||'').toLowerCase();
-  return b.models.filter(m=>!q||JSON.stringify(m).toLowerCase().includes(q)).map(m=>`<div class="card"><h3 style="margin-top:0">${esc(m.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(m.type)} · ${esc(m.years)} · code ${esc(m.code)}</p><p style="margin:.2em 0"><b>Engines:</b> ${esc(m.engines.join(' · '))}</p><p style="margin:.2em 0"><b>Drive:</b> ${esc(m.drive)}</p><p style="margin:.4em 0 .2em"><b>Known issues to check first:</b></p><ul style="margin:0">${m.issues.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('') || '<p class="muted">No match.</p>'; }
+  return b.models.filter(m=>!q||JSON.stringify(m).toLowerCase().includes(q)).map(m=>`<div class="card"><h3 style="margin-top:0">${esc(m.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(m.type.split(/\s*\/\s*/).map(x=>t(x)).join(' / '))} · ${esc(m.years)} · ${t('code')} ${esc(m.code)}</p><p style="margin:.2em 0"><b>Engines:</b> ${esc(m.engines.join(' · '))}</p><p style="margin:.2em 0"><b>Drive:</b> ${esc(m.drive)}</p><p style="margin:.4em 0 .2em"><b>Known issues to check first:</b></p><ul style="margin:0">${m.issues.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('') || '<p class="muted">No match.</p>'; }
 
 // ---------- DRIVER tab
 function vDriver(){ const lv=D.driver; const n=levelLessonsPassed(lv); const all=lv.lessons.every(l=>lessonPassed(l.id));
@@ -507,6 +537,8 @@ const ACT = {
   reset:(v,t)=>{ if(t.dataset.sure){ localStorage.removeItem(KEY); load(); render(); toast('Progress reset'); } else { t.dataset.sure='1'; t.textContent='Tap again to confirm reset'; } },
 };
 // start
+if(PACK){ let busy=false; new MutationObserver(ms=>{ if(busy) return; busy=true; for(const m of ms) for(const nd of m.addedNodes) if(nd.nodeType===1) trDom(nd); else if(nd.nodeType===3 && nd.parentElement) trDom(nd.parentElement); busy=false; }).observe($('#app'),{childList:true,subtree:true}); }
+const ls=$('#langsel'); ls.value=LANG; ls.addEventListener('change',()=>{ S.lang=ls.value; save(); location.reload(); });
 const h0=location.hash.slice(1); if(['learn','diag','brands','driver','progress'].includes(h0)) TAB=h0;
 render();
 if('serviceWorker' in navigator && location.protocol==='https:' ){ try{ let had=!!navigator.serviceWorker.controller; navigator.serviceWorker.register('sw.js?v='+D.v).then(r=>{ try{ r.update(); }catch(e){} }).catch(()=>{}); navigator.serviceWorker.addEventListener('controllerchange',()=>{ if(had){ had=false; location.reload(); } }); }catch(e){} }

@@ -1,0 +1,11 @@
+# canonical | French variants not in the main list (colloquial, inflected forms). Accents are fine – the app removes them.
+traffic | bouchon, bouchons, embouteillage, embouteillages, circulation dense, en ville
+whine | bourdonnement, bourdonne, bourdonnent
+oil pressure light | voyant d'huile, voyant huile, voyant de pression d'huile
+grind | ca grince, grincement metallique
+pull | tire d'un cote, la voiture tire
+smoke | fume, fument
+power | n'a pas de puissance, pas de puissance, ne tire pas, ne tire plus
+nostart | ne veut pas demarrer, demarre plus, ne demarre plus
+window | leve vitre, leve-vitre, vitre electrique
+increase | augmente avec

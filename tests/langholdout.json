@@ -1,0 +1,30 @@
+{
+"de": [
+["Beim Anlassen dreht der Motor ganz langsam", ["battery","terminals","starter"]],
+["Der Wagen verliert Öl, große Flecken unter dem Motor", ["oilleak"]],
+["Es riecht nach Benzin im Auto", ["fuelleak"]],
+["Hupe funktioniert nicht", ["hornfault"]],
+["Scheibenwischer bewegen sich nicht", ["wipermotor"]],
+["Klopfen aus dem Motor das mit der Drehzahl schneller wird", ["bearings","lowoil"]],
+["Der Gang springt raus und das Schalten kratzt", ["synchro"]],
+["Allrad lässt sich nicht zuschalten", ["hubactuator"]],
+["Auto schwimmt und wippt nach Bodenwellen lange nach", ["shocks"]],
+["Kette vom Bagger ist locker", ["tracktension"]],
+["Klimaanlage stinkt nach Schimmel", ["cabinfilter"]],
+["Scheinwerfer geht nicht", ["bulb","badground"]]
+],
+"fr": [
+["le démarreur tourne très lentement le matin", ["battery","terminals","starter"]],
+["grosse tache d'huile sous le moteur", ["oilleak"]],
+["odeur d'essence dans la voiture", ["fuelleak"]],
+["le klaxon ne marche pas", ["hornfault"]],
+["les essuie-glaces ne bougent plus", ["wipermotor"]],
+["le moteur cogne de plus en plus fort", ["bearings","lowoil"]],
+["la vitesse saute et ça craque au passage", ["synchro"]],
+["le 4x4 ne s'engage pas", ["hubactuator"]],
+["la voiture rebondit beaucoup après les nids de poule", ["shocks"]],
+["la chenille de la pelleteuse est détendue", ["tracktension"]],
+["la clim sent le moisi", ["cabinfilter"]],
+["un phare ne s'allume plus", ["bulb","badground"]]
+]
+}

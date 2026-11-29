@@ -86,6 +86,7 @@ S el-batlight | Battery/charging warning light on | battery light, voyant batter
 S el-flat | Battery goes flat overnight / after standing | battery drain, batterie à plat, se décharge
 S el-dim | Dim or flickering lights | dim lights, lumière faible, flicker
 S el-bulbs | Bulbs blow often | bulbs blow, ampoules grillent
+S el-lamp-out | One lamp not working (headlight, brake light, indicator, tail light) | headlight not working, lamp out, light not working, brake light out, one light, phare ne marche pas, phare ne s'allume pas, feu stop, ampoule grillee, scheinwerfer geht nicht, lampe kaputt, bremslicht geht nicht
 S el-fuse | Fuse keeps blowing | fuse blows, fusible saute
 S el-dead-item | One electrical item not working (radio, window, wipers) | not working, ne marche pas, window, wiper, vitre
 S el-fastflash | Indicator flashes fast | fast flash, clignotant rapide
@@ -176,7 +177,7 @@ S stg-noise-straight | Knock in steering when driving straight on rough roads | 
 CAT tyre | Tyres & wheels | Pneus & roues
 S ty-shoulder | Tyre worn on both shoulders | shoulder wear, usure bords
 S ty-centre | Tyre worn in the centre | centre wear, usure centre
-S ty-onesided | Tyre worn on one edge | one side wear, usure un côté
+S ty-onesided | Tyre worn on one edge | one side wear, usure un côté, inner edge, outer edge, inside edge, worn inside, worn outside, usure interieure, usure exterieure, use a l'interieur, innen abgefahren, aussen abgefahren
 S ty-feather | Feathered (saw-tooth) wear | feathered, dents de scie
 S ty-cupped | Cupped/scalloped patches | cupping, usure en plaques
 S ty-bulge | Bulge on tyre sidewall | bulge, hernie pneu
@@ -200,7 +201,7 @@ S bo-wind | Wind noise at speed | wind noise, bruit de vent
 S bo-rattle | Rattles from dashboard or doors | dashboard rattle, bruits de tableau de bord
 S bo-door | Door hard to close / misaligned | door misaligned, porte ferme mal
 S bo-lock | Central locking not working on one door | central locking, verrouillage
-S bo-window | Electric window slow or not working | window slow, lève-vitre
+S bo-window | Electric window slow or not working | window slow, lève-vitre, window not working, window does not work, window stuck, power window, vitre ne marche pas, vitre bloquee, fensterheber defekt, fenster geht nicht
 S bo-gaps | Uneven panel gaps / paint differences | panel gaps, écarts carrosserie, accident
 S bo-crack | Cracks in chassis frame / body (pickup or truck) | frame crack, châssis fissuré
 S bo-paint | Paint fading, peeling or bubbling | paint peeling, peinture qui pele, vernis, decoloration, faded paint
@@ -534,17 +535,17 @@ C drain | Parasitic electrical drain | 2 | 0 | Mechanic | L2-07
  test Measure current draw with everything off after modules sleep (target below ~50 mA); pull fuses one at a time.
  fix Repair the circuit (lights left on, faulty module, aftermarket alarm/radio wiring).
 C shortcircuit | Short circuit or chafed wiring | 2 | 1 | Mechanic | L2-08
- sym el-fuse 3, el-burnsmell 3, el-dead-item 2
+ sym el-fuse 3, el-burnsmell 3, el-dead-item 2, el-lamp-out 1
  cond bumps 1, rain 1, intermittent 2
  test Use wiring diagram; disconnect loads; test for continuity to ground; inspect harness at metal edges.
  fix Repair wiring per standard; protect harness; replace fuse with correct rating only.
 C badground | Poor ground / high resistance connection | 3 | 1 | Mechanic | L2-06
- sym el-dim 3, el-dead-item 2, wa-many 2, el-fastflash 1, st-slowcrank 1
+ sym el-dim 3, el-dead-item 2, wa-many 2, el-fastflash 1, st-slowcrank 1, el-lamp-out 1
  cond rain 1, intermittent 2
  test Voltage drop test on ground side while circuit operates.
  fix Clean and tighten grounds; add ground straps.
 C bulb | Blown bulb or corroded bulb holder | 3 | 0 | DIY | L2-08
- sym el-fastflash 3, el-dead-item 1
+ sym el-fastflash 3, el-lamp-out 3, el-dead-item 1
  test Inspect bulb filament; check holder corrosion; test voltage at holder.
  fix Replace bulb with correct type; clean holder.
 C rodent | Rodent-damaged wiring | 1 | 1 | Mechanic | L2-08

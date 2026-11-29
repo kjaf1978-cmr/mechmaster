@@ -1,0 +1,104 @@
+%L0 | Stufe 0 – Entdeckung | Bei null beginnen: Sicherheit, Werkzeuge, Messen und wie ein Fahrzeug aufgebaut ist. Keine Vorkenntnisse nötig.
+L0-01 | Sicherheit | Sicherheit in der Werkstatt: sich und andere schützen
+L0-02 | Werkzeuge | Handwerkzeuge, Messwerkzeuge und ihre Anwendung
+L0-03 | Grundlagen | Einheiten, Zahlen und Grundlagen der Physik für Mechaniker
+L0-04 | Grundlagen | Aufbau eines Fahrzeugs: die Hauptsysteme
+L0-05 | Grundlagen | Serviceinformationen lesen und die richtigen Fragen stellen
+L0-06 | Grundlagen | Betriebsstoffe, Filter und Wartungsplan
+%L1 | Stufe 1 – Auszubildender I | Motor und Routinewartung: wie Motoren arbeiten, Schmierung, Kühlung, Luft, Kraftstoff, Riemen und die regelmäßige Inspektion.
+L1-01 | Motor | Der Viertaktprozess: Benziner und Diesel
+L1-02 | Motor | Mechanische Motorteile: Block, Kopf, Ventile, Steuertrieb
+L1-03 | Schmierung | Motorschmierung und Ölwechsel
+L1-04 | Kühlung | Das Kühlsystem
+L1-05 | Luftansaugung | Luftansaugung, Filter und Turbolader
+L1-06 | Kraftstoff | Kraftstoffgrundlagen, Kraftstoffqualität und Wasserabscheidung
+L1-07 | Wartung | Riemen, Schläuche und die vollständige Inspektion
+L1-08 | Abgas | Abgasanlage und Rauchfarben
+%L2 | Stufe 2 – Auszubildender II | Grundlagen Fahrwerk und Elektrik: Bremsen, Federung, Lenkung, Reifen, Elektrizität, Batterie, Starten und Laden.
+L2-01 | Bremsen | Wie hydraulische Bremsen arbeiten: Scheiben und Trommeln
+L2-02 | Bremsen | Bremsenwartung, Fehler und ABS-Grundlagen
+L2-03 | Federung | Federungssysteme
+L2-04 | Lenkung | Lenksysteme und Achsvermessung
+L2-05 | Reifen | Reifen und Räder
+L2-06 | Elektrik | Grundlagen der Elektrizität und Umgang mit dem Multimeter
+L2-07 | Elektrik | Batterie und Startsystem
+L2-08 | Elektrik | Laden, Beleuchtung, Sicherungen, Relais und Kabelreparatur
+%L3 | Stufe 3 – Techniker | Antriebssysteme im Detail: Kupplung, Getriebe, Antriebsstrang, Allrad, Benzineinspritzung und Zündung, Dieseleinspritzung und Motorprüfung.
+L3-01 | Getriebe | Kupplung und Schaltgetriebe
+L3-02 | Getriebe | Automatikgetriebe und CVT
+L3-03 | Antriebsstrang | Kardanwellen, Gleichlaufgelenke, Differenziale und Achsen
+L3-04 | Antriebsstrang | Allradsysteme und Verteilergetriebe
+L3-05 | Kraftstoff und Zündung | Benzineinspritzung und Motorsensoren
+L3-06 | Kraftstoff und Zündung | Zündsysteme und Zündkerzen
+L3-07 | Diesel | Mechanische und elektronische Verteiler-/Reiheneinspritzpumpen
+L3-08 | Diesel | Common-Rail-Dieseleinspritzung
+L3-09 | Motor | Motorprüfung: Kompression, Druckverlust, Unterdruck und Zylinderabgleich
+%L4 | Stufe 4 – Erfahrener Techniker | Elektronische Diagnose, Netzwerke, Abgas, Klimaanlage, Karosserie und Lack, Sicherheitselektronik, schwere Lkw, Baumaschinen und Hybride.
+L4-01 | Diagnose | OBD-II, Diagnosegeräte und eine professionelle Diagnosestrategie
+L4-02 | Elektronik | Sensorprüfung, Oszilloskop und CAN-Bus-Netzwerke
+L4-03 | Abgas | AGR, DPF, SCR/AdBlue und Katalysatoren
+L4-04 | Klima | Klimaanlage und Heizung
+L4-05 | Karosserie | Karosserie: Aufbau, Instandsetzung von Teilen und Strukturvermessung
+L4-06 | Karosserie | Lack, Korrosionsschutz und Neulackierung
+L4-07 | Elektronik | Sicherheits- und Karosserieelektronik: Airbags, Wegfahrsperren, Schlüssel, Karosseriemodule
+L4-08 | Nutzfahrzeuge | Lkw: Druckluftbremsen, Retarder und schwere Fahrgestelle (MAN, Mercedes, andere)
+L4-09 | Nutzfahrzeuge | Baumaschinen: Hydraulik und Fahrwerk (Caterpillar und andere)
+L4-10 | Hybrid | Hybrid- und elektrifizierte Fahrzeuge – Sicherheitsbewusstsein
+%L5 | Stufe 5 – Kfz-Meister | Meisterschaft: fortgeschrittene Diagnose, Überholung nach Toleranz, Schadensanalyse, Flotten- und Werkstattmanagement, Ausbildung von Lehrlingen, Qualität und die Meisterprüfung.
+L5-01 | Diagnose | Fortgeschrittene Diagnose: sporadische Fehler und Fallstudien
+L5-02 | Motor | Motorüberholung: Messen, Bearbeiten und Montieren nach Toleranz
+L5-03 | Getriebe | Überholung und Einstellung von Getriebe und Differenzial
+L5-04 | Management | Schadensanalyse und Flotteninstandhaltungsmanagement
+L5-05 | Management | Werkstattmanagement, Kostenvoranschläge, Ethik und Kundenkommunikation
+L5-06 | Meisterschaft | Ausbildung von Lehrlingen, Qualitätssicherung und die Meisterprüfung
+%D | Fahrerkurs – Sich selbst helfen | Für jeden Fahrer: Warnzeichen verstehen, Grundprüfungen und Pannenhilfe am Straßenrand, fahrzeugschonend fahren und beurteilen, ob die Empfehlung eines Mechanikers sinnvoll ist.
+D-01 | Fahrer | Warnleuchten im Armaturenbrett: was sie bedeuten und wie dringend sie sind
+D-02 | Fahrer | Tägliche und wöchentliche Prüfungen, die jeder machen kann (10 Minuten)
+D-03 | Fahrer | Rad wechseln und sicher mit Reifen umgehen
+D-04 | Fahrer | Batterie, Starthilfe, Sicherungen und Glühlampen
+D-05 | Fahrer | Überhitzung und Lecks erkennen
+D-06 | Fahrer | Geräusche, Gerüche und Vibrationen: was sie bedeuten
+D-07 | Fahrer | Kraftstoff, Wasser im Diesel und falscher Kraftstoff
+D-08 | Fahrer | Fahrzeugschonend fahren auf kamerunischen Straßen
+D-09 | Fahrer | Reparaturen verstehen: die Empfehlung eines Mechanikers beurteilen
+D-10 | Fahrer | Sicherheit bei Panne und Unfall, und Gebrauchtwagen vor dem Kauf prüfen
+%TOY | Toyota-Spezialmodul | In Kamerun 1995–2025 verkaufte Toyota-Fahrzeuge: Identifikation, Motoren, Antriebsmerkmale, Wartung und bekannte Fehler. Für beste Ergebnisse zuerst Stufen 0–2 abschließen.
+TOY-01 | Toyota | Toyota in Kamerun und wie man jeden Toyota identifiziert
+TOY-02 | Toyota | Toyota-Dieselmotoren: L, KZ, HZ, PZ, HD, KD, GD, VD
+TOY-03 | Toyota | Toyota-Benzinmotoren: A, S, ZZ, NZ, ZR, AZ, AR, TR, RZ, GR, MZ, UZ/UR, FZ
+TOY-04 | Toyota | Toyota-Allrad, Fahrgestell und Sicherheitstechnik
+TOY-05 | Toyota | Toyota-Wartungspläne, Rückstellungen und Diagnose
+TOY-06 | Toyota | Bekannte Fehler nach Modell: Hilux, Land Cruiser, Prado, Fortuner, Hiace, Coaster, Corolla, Camry, RAV4, Yaris
+%MIT | Mitsubishi-Spezialmodul | In Kamerun 1995–2025 verkaufte Mitsubishi- und Mitsubishi-Fuso-Fahrzeuge: Identifikation, Motoren, Allradsysteme, Wartung und bekannte Fehler. Für beste Ergebnisse zuerst Stufen 0–2 abschließen.
+MIT-01 | Mitsubishi | Mitsubishi in Kamerun und Identifikation von Fahrzeug und Motor
+MIT-02 | Mitsubishi | Mitsubishi-Dieselmotoren: 4D56, 4M40, 4M41, 4N15 und Fuso-Motoren
+MIT-03 | Mitsubishi | Mitsubishi-Benzinmotoren und Pkw: Familien 4G, 6G, 4B, 4A
+MIT-04 | Mitsubishi | Mitsubishi-Allradsysteme: Easy Select, Super Select, AWC und Fuso-Antriebsstränge
+MIT-05 | Mitsubishi | Mitsubishi-Wartungspläne und bekannte Fehler nach Modell
+%MB | Mercedes-Benz-Spezialmodul | Mercedes-Benz-Pkw, Transporter und Lkw in Kamerun 1995–2025: Identifikation, Motoren, Elektronik, Lkw-Systeme und bekannte Fehler.
+MB-01 | Mercedes-Benz | Mercedes-Benz-Fahrzeuge und Motoren identifizieren; Diagnose
+MB-02 | Mercedes-Benz | Motoren und Getriebe von Mercedes-Pkw und Transportern; bekannte Fehler
+MB-03 | Mercedes-Benz | Mercedes-Lkw: Actros, Axor, Atego – Systeme, Fehler und Wartung
+%HON | Honda-Spezialmodul | Honda-Pkw und SUV in Kamerun 1995–2025: Identifikation, i-VTEC-Motoren, Getriebe, Hybride und bekannte Fehler.
+HON-01 | Honda | Honda-Fahrzeuge und Motoren identifizieren; VTEC erklärt
+HON-02 | Honda | Honda-Getriebe, Allrad und bekannte Fehler nach Modell
+HON-03 | Honda | Honda-Hybride und Elektronik
+%VW | Volkswagen-Spezialmodul | Volkswagen-Pkw, SUV und Transporter in Kamerun 1995–2025: Identifikation, TDI/TSI-Motoren, DSG-Getriebe und bekannte Fehler.
+VW-01 | Volkswagen | Volkswagen-Fahrzeuge identifizieren; TDI- und TSI-Motoren
+VW-02 | Volkswagen | DSG-Getriebe, 4MOTION, Elektronik und bekannte Fehler
+%HYU | Hyundai-Spezialmodul | Hyundai-Pkw, SUV, Transporter und leichte Lkw in Kamerun 1995–2025: Identifikation, CRDi- und Benzinmotoren, Getriebe und bekannte Fehler.
+HYU-01 | Hyundai | Hyundai-Fahrzeuge und Motoren identifizieren
+HYU-02 | Hyundai | Bekannte Hyundai-Fehler, Getriebe und Wartung
+%BMW | BMW-Spezialmodul | BMW-Pkw und SUV in Kamerun 1995–2025: Identifikation, Motoren, Kühlung, Elektronik und bekannte Fehler.
+BMW-01 | BMW | BMW-Fahrzeuge und Motoren identifizieren
+BMW-02 | BMW | BMW-Kühlsysteme, Elektronik, xDrive und bekannte Fehler
+%NIS | Nissan-Spezialmodul | Nissan-Pkw, Pick-ups, SUV und Transporter in Kamerun 1995–2025: Identifikation, Motoren (TD, ZD, YD, QD, QR, HR, VQ), CVT und Allrad, Wartung und bekannte Fehler.
+NIS-01 | Nissan | Nissan-Fahrzeuge und Motoren identifizieren
+NIS-02 | Nissan | Nissan-Dieselmotoren: TD, QD, ZD, YD – Wartung und bekannte Fehler
+NIS-03 | Nissan | Nissan-CVT, Allradsysteme und bekannte Fehler nach Modell
+%MAN | MAN Truck & Bus-Spezialmodul | MAN-Lkw und Busse in Kamerun 1995–2025: Identifikation, Motoren D08/D20/D26, TipMatic, EBS, Druckluftanlage, AdBlue und bekannte Fehler. Zuerst L4-08 (Lkw und Druckluftbremsen) abschließen.
+MAN-01 | MAN | MAN-Lkw und Motoren identifizieren; Diagnose
+MAN-02 | MAN | MAN-Systeme: TipMatic, EBS, Luftfederung, Retarder und bekannte Fehler
+%CAT | Caterpillar-Spezialmodul | Caterpillar-Maschinen, Motoren und Stromerzeuger in Kamerun: Identifikation, Motorfamilien, Hydraulik, Fahrwerk, Elektronik und Wartung nach Betriebsstunden. Zuerst L4-09 abschließen.
+CAT-01 | Caterpillar | Caterpillar-Maschinen und Motoren identifizieren und das Wartungssystem
+CAT-02 | Caterpillar | Cat-Maschinensysteme: Hydraulik, Antriebsstrang, Fahrwerk und Elektronik
