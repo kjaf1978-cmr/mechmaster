@@ -1,0 +1,157 @@
+%LEVEL VW | Volkswagen-Spezialmodul | Volkswagen-Pkw, SUV und Transporter in Kamerun 1995–2025: Identifikation, TDI/TSI-Motoren, DSG-Getriebe und bekannte Fehler.
+
+# VW-01 | Volkswagen | Volkswagen-Fahrzeuge identifizieren; TDI- und TSI-Motoren
+@practical FIN, Motorcode (am Block und auf dem Datenaufkleber in der Reserveradmulde oder im Serviceheft) und PR-Codes finden; alle Steuergeräte mit einem VAG-kompatiblen Diagnosegerät auslesen.
+In Kamerun anzutreffende Volkswagen-Modelle: **Golf** (Mk3–Mk8), **Passat** (B5–B8), **Polo**, **Jetta**, **Touareg** (7L, 7P, CR), **Tiguan**, **Amarok**-Pick-up (2010–2022, und ab 2023 auf Ranger-Basis), **Transporter T4/T5/T6**, **Crafter** sowie ältere **Santana**/Käfer-Typen. Viele sind Gebrauchtimporte aus Europa.
+
+## Identifikation
+- Der **Fahrzeugdatenträger** (Datenaufkleber) in der Reserveradmulde oder im Serviceheft zeigt FIN, Motorcode, Getriebecode, Farbcode und **PR-Codes** (Ausstattungscodes).
+- VW-Motorcodes bestehen aus **3–4 Buchstaben** (z. B. **AJM, ASZ, BKD, BXE, CFFB, CAYC, CJZA, CZEA, DFGA**). Derselbe 1.9 TDI existiert unter vielen Codes: immer nach Motorcode bestellen.
+- Der VW-Konzern teilt Motoren mit Audi, Skoda und Seat.
+
+## Diesel: TDI
+| Familie | Beispiele | Hinweise |
+|---|---|---|
+| **1.9 TDI VE-Pumpe** | 1Z, AHU, ALH | Sehr langlebig, mechanische/elektronische VE-Verteilerpumpe |
+| **1.9/2.0 TDI PD (Pumpe-Düse)** | AJM, ASZ, AVF, BKD, BXE | Von der Nockenwelle angetriebene Pumpe-Düse-Einheiten; **Verschleiß von Nockenwelle und Tassenstößeln** bei falschem Öl – VW-Öl 505.01/506.01 Pflicht; Zahnriemen |
+| **2.0 TDI CR (EA189/EA288)** | CFFB, CAYC, CBAB, CR**, DFGA | Common Rail; DPF, AGR-Kühler, Drallklappen; der EA189 war der vom Abgasskandal 2015 betroffene Motor |
+| **2.5 TDI R5** | AXD, AXE (T5, Touareg) | Verschleiß Nockenwelle/Stößel, Injektoren |
+| **3.0 TDI V6** | Touareg, Amarok V6 (CDUC/DDXC) | Steuerketten hinten, AGR, Ölkühler |
+| **2.0 BiTDI** | Amarok (CDCA, CNEA) | Injektoren, AGR, DPF, Zahnriemen |
+
+## Benziner: TSI/TFSI und ältere
+- **EA111 1.2/1.4 TSI** (CBZB, CAXA, CTHA): **Steuerkettenlängung** und Spannerprobleme bei frühen Motoren; Ölverbrauch.
+- **EA888 1.8/2.0 TSI/TFSI** (CDAA, CCZA): frühe Versionen mit hohem Ölverbrauch (Kolbenringe) und Ausfällen des Kettenspanners (kann Motorschaden verursachen); undichte Wasserpumpe/Thermostatgehäuse (Kunststoff).
+- Ältere: 1.6 8V, 2.0 8V, 1.8T (AWT), 2.8/3.6 VR6 (Kette hinten).
+
+## Diagnose
+VW-Händlersoftware: **ODIS**; freie Werkstätten nutzen verbreitet **VCDS** (VAG-COM) oder Mehrmarkengeräte. Viele Servicefunktionen brauchen es: Service-Rückstellung, DPF-Regeneration, Servicemodus der EPB (elektrische Parkbremse), DSG-Grundeinstellung, Drosselklappenanpassung, Batterieanmeldung.
+
+?? VW-Motorcodes bestehen typischerweise aus:
++ Drei oder vier Buchstaben (z. B. BKD, CFFB)
+- Nur einer Zahl
+- Zwei Ziffern
+- Der FIN
+= Teile immer nach Motorcode bestellen.
+?? PD-TDI-Motoren (Pumpe-Düse) erfordern:
++ Vorgeschriebenes VW-Öl (z. B. 505.01/506.01), um Verschleiß von Nockenwelle und Stößeln zu verhindern
+- Irgendein billiges Öl
+- Benzin
+- Keine Ölwechsel
+= Pumpe-Düse-Einheiten werden von der Nockenwelle unter sehr hoher Last angetrieben.
+?? Ein bekanntes Problem früher EA888-TSI-Motoren ist:
++ Hoher Ölverbrauch und Ausfall des Steuerkettenspanners
+- Blattfederbruch
+- Druckluftbremsen
+- Kettenspannung
+= Es gibt einen geänderten Spanner sowie geänderte Kolben/Ringe.
+?? Wo befindet sich der VW-Datenaufkleber mit PR-Codes meist?
++ In der Reserveradmulde oder im Serviceheft
+- Auf dem Dach
+- Nur unter der Batterie
+- Auf dem Reifen
+= Er listet Motor-, Getriebe- und Ausstattungscodes.
+?? Welches Werkzeug nutzen freie Werkstätten verbreitet für Fahrzeuge des VW-Konzerns?
++ VCDS (VAG-COM)
+- Techstream
+- MUT-III
+- Cat ET
+= Die Händlersoftware ist ODIS.
+?? EA189-2.0-TDI-Motoren sind bekannt dafür:
++ Die vom Abgasskandal 2015 betroffenen Motoren zu sein; außerdem DPF-/AGR-Probleme
+- Keine Elektronik zu haben
+- Mit Benzin zu laufen
+- Nur Luftfederung
+= Prüfen, ob Rückruf/Updates durchgeführt wurden.
+?? Frühe EA111-1.2/1.4-TSI-Motoren leiden oft unter:
++ Steuerkettenlängung / Spannerproblemen
+- Undichten Dieselinjektoren
+- Undichten Druckluftbremsen
+- Kettenverschleiß am Laufwerk
+= Rasseln beim Start ist ein Warnzeichen.
+?? Der Amarok 2.0 BiTDI verwendet:
++ Einen Biturbo-2.0-TDI mit Common Rail und Zahnriemen
+- Einen Benzin-V8
+- Eine VE-Verteilerpumpe
+- Nur einen Elektromotor
+= Injektoren, AGR und DPF sind Wartungspunkte.
+
+# VW-02 | Volkswagen | DSG-Getriebe, 4MOTION, Elektronik und bekannte Fehler
+@practical Einen DSG-Öl- und Filterwechsel (DQ250, Nasskupplung) mit dem korrekten temperaturabhängigen Befüllverfahren durchführen; DSG-Grundeinstellung mit einem Diagnosegerät durchführen; einen Fenster-/Türfehler über das Türsteuergerät diagnostizieren.
+## DSG (Direktschaltgetriebe – Doppelkupplung)
+- **DQ200 (0AM) 7-Gang, Trockenkupplung** (Polo, Golf, Jetta 1.2/1.4 TSI): Ausfälle der Mechatronik (Risse im Druckspeicher, Druckverlust), Kupplungsrupfen, ruckeliges Fahren bei niedriger Geschwindigkeit. Empfindlich gegen Hitze und Stop-and-go-Verkehr.
+- **DQ250 (02E) 6-Gang, Nasskupplung** (Golf/Passat/Tiguan 2.0): braucht etwa alle 60 000 km einen Öl- und Filterwechsel (bei erschwertem Einsatz früher); Mechatronikfehler.
+- **DQ381/DQ500** (neuer, größere Motoren, T5/T6).
+- Nach Reparaturen: **Grundeinstellung / Anpassung** mit Diagnosegerät.
+
+## Weitere Getriebe und Antriebsstrang
+- **Tiptronic** (Aisin-/ZF-Automatikgetriebe in Touareg, Passat, Amarok mit 8-Gang ZF 8HP).
+- **4MOTION**-Allrad mit **Haldex**-Kupplung (Golf, Tiguan, Passat): Haldex-Pumpe und -Filter brauchen Wartung; altes Öl verstopft die Pumpe → Allrad funktioniert nicht mehr.
+- **Touareg**: permanenter Allrad mit Verteilergetriebe; bei manchen Luftfederung.
+- **Amarok**: zuschaltbarer oder permanenter 4MOTION mit Torsen-Mittendifferential.
+
+## Bekannte Fehler nach Modell
+| Modell | Bekannte Probleme |
+|---|---|
+| **Golf Mk4 / Bora / Passat B5** | Fensterheber, Zündspulen (1.8T), Zentralverriegelung, Nockenwellenverschleiß bei PD |
+| **Golf Mk5/Mk6, Jetta** | DSG-DQ200-Mechatronik, TSI-Kette, AGR beim TDI, Wasserpumpe |
+| **Passat B6/B7** | EPB-Motoren, DQ250-Mechatronik, Probleme der 2.0 TDI PD/CR, Haldex |
+| **Polo** | DQ200, Kette beim 1.2 TSI, Fahrwerksbuchsen |
+| **Touareg 7L** | Luftfederung, Nockenwelle des 2.5 R5, Injektoren und Ölkühler der V6/V10-TDI, Mittellager der Kardanwelle |
+| **Tiguan** | TSI-Kette, Haldex, DSG, Buchsen der Hinterachse |
+| **Amarok** | BiTDI-Injektoren/AGR/DPF, Kupplung/Zweimassenschwungrad, Blattfedern bei Überladung, Stellmotor der Hinterachssperre |
+| **Transporter T4/T5** | Nockenwellen des 2.5 TDI R5, Zweimassenschwungrad, Vorderachse, Rost, Überladung |
+
+## VW-Elektronik
+- CAN-basiertes **Gateway**; viele Steuergeräte müssen nach dem Ersatz **codiert** werden (bei manchen SVM-Online-Codierung).
+- Ein Batteriewechsel erfordert bei vielen Modellen eine **Batterieanpassung/-codierung** (Ladestrategie).
+- Der **EPB-Servicemodus** muss vor dem Wechsel der hinteren Beläge mit einem Diagnosegerät aktiviert werden.
+
+?? Das 7-Gang-DSG DQ200 ist bekannt für:
++ Mechatronikausfälle und Kupplungsrupfen bei Hitze und Stop-and-go-Verkehr
+- Unzerstörbarkeit
+- Druckluftbremsen
+- Keine Kupplungen
+= Trockene Doppelkupplungsbauart.
+?? Was passiert, wenn Öl und Filter der Haldex-Kupplung nie gewechselt werden?
++ Die Pumpe verstopft und der Allrad funktioniert nicht mehr
+- Besserer Verbrauch
+- Nichts
+- Der Motor geht aus
+= In den Intervallen warten.
+?? Vor dem Wechsel der hinteren Beläge an einem VW mit elektrischer Parkbremse muss man:
++ Den EPB-Servicemodus mit einem Diagnosegerät aktivieren
+- Die Kraftstoffpumpe abklemmen
+- Das Getriebe ausbauen
+- Nichts
+= Den Kolben mit Gewalt zurückdrücken beschädigt den Motor.
+?? Nach einem Batteriewechsel an vielen modernen VW sollte man:
++ Die neue Batterie im Energiemanagement-Steuergerät codieren/anpassen
+- Nichts tun
+- Die Lichtmaschine ersetzen
+- Die Bremsen entlüften
+= Sonst ist die Ladestrategie falsch.
+?? Das DQ250-DSG mit Nasskupplung braucht:
++ Regelmäßige Öl- und Filterwechsel (etwa alle 60 000 km oder früher)
+- Keine Wartung
+- Motoröl
+- Kühlmittel
+= Nasskupplungen laufen in Öl, das altert.
+?? 2.5-R5-TDI-Motoren im Touareg 7L können leiden unter:
++ Verschleiß von Nockenwelle und Stößeln
+- Blattfederbruch
+- Kettenverschleiß am Laufwerk
+- Verschleiß der Sattelkupplung
+= Richtiges Öl verwenden und Ventiltrieb prüfen.
+?? Nach DSG-Reparaturen braucht das Getriebe:
++ Grundeinstellung / Anpassung mit einem Diagnosegerät
+- Nichts
+- Neue Reifen
+- Einen neuen Kühler
+= Die Kupplungseingriffspunkte müssen angelernt werden.
+?? VW 4MOTION bei Golf/Tiguan verwendet:
++ Eine Haldex-Lamellenkupplung zur Hinterachse
+- Nur ein zuschaltbares Verteilergetriebe
+- Druckluftbremsen
+- Einen CVT-Riemen
+= Elektronisch gesteuerter Allrad nach Bedarf.

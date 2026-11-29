@@ -1,0 +1,157 @@
+%LEVEL VW | Module spécialiste Volkswagen | Voitures, SUV et fourgons Volkswagen au Cameroun de 1995 à 2025 : identification, moteurs TDI/TSI, boîtes DSG et pannes connues.
+
+# VW-01 | Volkswagen | Identifier les véhicules Volkswagen ; moteurs TDI et TSI
+@practical Trouver le VIN, le code moteur (sur le bloc et sur l'étiquette de données dans le logement de la roue de secours ou le carnet d'entretien) et les codes PR ; lire tous les calculateurs avec une valise compatible VAG.
+Modèles Volkswagen rencontrés au Cameroun : **Golf** (Mk3–Mk8), **Passat** (B5–B8), **Polo**, **Jetta**, **Touareg** (7L, 7P, CR), **Tiguan**, pick-up **Amarok** (2010–2022, et 2023+ sur base Ranger), fourgons **Transporter T4/T5/T6**, **Crafter**, plus d'anciens types **Santana**/Coccinelle. Beaucoup sont importés d'occasion d'Europe.
+
+## Identification
+- L'**étiquette de données** (Fahrzeugdatenträger) dans le logement de la roue de secours ou le carnet d'entretien indique le VIN, le code moteur, le code boîte, le code peinture et les **codes PR** (codes d'options).
+- Les codes moteur VW comportent **3–4 lettres** (p. ex. **AJM, ASZ, BKD, BXE, CFFB, CAYC, CJZA, CZEA, DFGA**). Le même 1.9 TDI existe sous de nombreux codes : toujours commander par code moteur.
+- Le groupe VW partage ses moteurs avec Audi, Skoda et Seat.
+
+## Diesel : TDI
+| Famille | Exemples | Remarques |
+|---|---|---|
+| **1.9 TDI pompe VE** | 1Z, AHU, ALH | Très durable, pompe rotative VE mécanique/électronique |
+| **1.9/2.0 TDI PD (Pumpe-Düse, injecteurs-pompes)** | AJM, ASZ, AVF, BKD, BXE | Injecteurs-pompes entraînés par l'arbre à cames ; **usure de l'arbre à cames et des poussoirs** avec une mauvaise huile – huile VW 505.01/506.01 obligatoire ; courroie de distribution |
+| **2.0 TDI CR (EA189/EA288)** | CFFB, CAYC, CBAB, CR**, DFGA | Common rail ; FAP, refroidisseur EGR, volets de turbulence ; l'EA189 est le moteur concerné par l'affaire des émissions de 2015 |
+| **2.5 TDI R5** | AXD, AXE (T5, Touareg) | Usure arbre à cames/poussoirs, injecteurs |
+| **3.0 TDI V6** | Touareg, Amarok V6 (CDUC/DDXC) | Chaînes de distribution à l'arrière, EGR, refroidisseur d'huile |
+| **2.0 BiTDI** | Amarok (CDCA, CNEA) | Injecteurs, EGR, FAP, courroie de distribution |
+
+## Essence : TSI/TFSI et anciens
+- **EA111 1.2/1.4 TSI** (CBZB, CAXA, CTHA) : **allongement de la chaîne de distribution** et problèmes de tendeur sur les premiers moteurs ; consommation d'huile.
+- **EA888 1.8/2.0 TSI/TFSI** (CDAA, CCZA) : premières versions à forte consommation d'huile (segments) et pannes du tendeur de chaîne (peut détruire le moteur) ; fuites de la pompe à eau/du boîtier de thermostat (plastique).
+- Anciens : 1.6 8V, 2.0 8V, 1.8T (AWT), VR6 2.8/3.6 (chaîne à l'arrière).
+
+## Diagnostic
+Logiciel concessionnaire VW : **ODIS** ; les ateliers indépendants utilisent beaucoup **VCDS** (VAG-COM) ou des outils multimarques. Beaucoup de fonctions d'entretien en ont besoin : remise à zéro de l'entretien, régénération du FAP, mode entretien de l'EPB (frein de stationnement électrique), réglages de base de la DSG, adaptation du papillon, enregistrement de la batterie.
+
+?? Les codes moteur VW se composent en général de :
++ Trois ou quatre lettres (p. ex. BKD, CFFB)
+- Seulement un nombre
+- Deux chiffres
+- Le VIN
+= Toujours commander les pièces par code moteur.
+?? Les moteurs TDI PD (Pumpe-Düse) exigent :
++ L'huile VW prescrite (p. ex. 505.01/506.01) pour éviter l'usure de l'arbre à cames et des poussoirs
+- N'importe quelle huile bon marché
+- De l'essence
+- Aucune vidange
+= Les injecteurs-pompes sont entraînés par l'arbre à cames sous de très fortes charges.
+?? Un problème connu des premiers moteurs EA888 TSI est :
++ Une forte consommation d'huile et des pannes du tendeur de chaîne de distribution
+- La casse des ressorts à lames
+- Le freinage pneumatique
+- La tension des chenilles
+= Il existe un tendeur modifié et des pistons/segments modifiés.
+?? Où se trouve en général l'étiquette de données VW avec les codes PR ?
++ Dans le logement de la roue de secours ou le carnet d'entretien
+- Sur le toit
+- Seulement sous la batterie
+- Sur le pneu
+= Elle indique les codes moteur, boîte et options.
+?? Quel outil est très utilisé par les indépendants pour les véhicules du groupe VW ?
++ VCDS (VAG-COM)
+- Techstream
+- MUT-III
+- Cat ET
+= Le logiciel concessionnaire est ODIS.
+?? Les moteurs 2.0 TDI EA189 sont connus pour :
++ Être les moteurs concernés par l'affaire des émissions de 2015 ; aussi des problèmes de FAP/EGR
+- N'avoir aucune électronique
+- Fonctionner à l'essence
+- Seulement la suspension pneumatique
+= Vérifier que le rappel/les mises à jour ont été appliqués.
+?? Les premiers moteurs EA111 1.2/1.4 TSI souffrent souvent :
++ D'un allongement de la chaîne de distribution / de problèmes de tendeur
+- De fuites d'injecteurs diesel
+- De fuites du freinage pneumatique
+- D'usure des chenilles
+= Un claquement au démarrage est un signe d'alerte.
+?? L'Amarok 2.0 BiTDI utilise :
++ Un 2.0 TDI common rail bi-turbo avec courroie de distribution
+- Un V8 essence
+- Une pompe rotative VE
+- Seulement un moteur électrique
+= Injecteurs, EGR et FAP sont les points d'entretien.
+
+# VW-02 | Volkswagen | Boîtes DSG, 4MOTION, électronique et pannes connues
+@practical Faire une vidange huile et filtre d'une DSG (DQ250, embrayage humide) avec la bonne procédure de remplissage en température ; faire les réglages de base de la DSG avec une valise ; diagnostiquer une panne de vitre/porte à partir du calculateur de porte.
+## DSG (Direct Shift Gearbox – boîte à double embrayage)
+- **DQ200 (0AM) 7 rapports, embrayage à sec** (Polo, Golf, Jetta 1.2/1.4 TSI) : pannes du bloc mécatronique (fissures de l'accumulateur, perte de pression), broutement de l'embrayage, conduite saccadée à basse vitesse. Sensible à la chaleur et à la circulation en accordéon.
+- **DQ250 (02E) 6 rapports, embrayage humide** (Golf/Passat/Tiguan 2.0) : demande une vidange huile et filtre environ tous les 60 000 km (plus souvent en usage sévère) ; pannes de mécatronique.
+- **DQ381/DQ500** (plus récentes, gros moteurs, T5/T6).
+- Après réparation : **réglages de base / adaptation** avec une valise.
+
+## Autres boîtes et transmission
+- **Tiptronic** (boîtes automatiques Aisin/ZF sur Touareg, Passat, Amarok ZF 8HP 8 rapports).
+- Transmission intégrale **4MOTION** avec coupleur **Haldex** (Golf, Tiguan, Passat) : la pompe et le filtre Haldex demandent un entretien ; une vieille huile bouche la pompe → la transmission intégrale ne fonctionne plus.
+- **Touareg** : transmission intégrale permanente avec boîte de transfert ; suspension pneumatique sur certains.
+- **Amarok** : 4MOTION enclenchable ou permanente avec différentiel central Torsen.
+
+## Pannes connues par modèle
+| Modèle | Problèmes connus |
+|---|---|
+| **Golf Mk4 / Bora / Passat B5** | Lève-vitres, bobines d'allumage (1.8T), verrouillage centralisé, usure de l'arbre à cames des PD |
+| **Golf Mk5/Mk6, Jetta** | Mécatronique DSG DQ200, chaîne des TSI, EGR des TDI, pompe à eau |
+| **Passat B6/B7** | Moteurs d'EPB, mécatronique DQ250, problèmes des 2.0 TDI PD/CR, Haldex |
+| **Polo** | DQ200, chaîne du 1.2 TSI, silentblocs de suspension |
+| **Touareg 7L** | Suspension pneumatique, arbre à cames du 2.5 R5, injecteurs et refroidisseur d'huile des TDI V6/V10, palier central de l'arbre de transmission |
+| **Tiguan** | Chaîne des TSI, Haldex, DSG, silentblocs de suspension arrière |
+| **Amarok** | Injecteurs/EGR/FAP du BiTDI, embrayage/volant bimasse, ressorts à lames en surcharge, actionneur de blocage du différentiel arrière |
+| **Transporter T4/T5** | Arbres à cames du 2.5 TDI R5, volant bimasse, train avant, rouille, surcharge |
+
+## Électronique VW
+- **Passerelle** (gateway) basée sur le CAN ; beaucoup de calculateurs doivent être **codés** après remplacement (codage en ligne SVM pour certains).
+- Le remplacement de la batterie demande sur beaucoup de modèles une **adaptation/un codage de la batterie** (stratégie de charge).
+- Le **mode entretien de l'EPB** doit être activé avec une valise avant de changer les plaquettes arrière.
+
+?? La DSG DQ200 7 rapports est connue pour :
++ Des pannes du bloc mécatronique et un broutement de l'embrayage dans la chaleur et la circulation en accordéon
+- Être indestructible
+- Utiliser le freinage pneumatique
+- N'avoir aucun embrayage
+= Conception à double embrayage à sec.
+?? Que se passe-t-il si l'huile et le filtre du coupleur Haldex ne sont jamais changés ?
++ La pompe se bouche et la transmission intégrale ne fonctionne plus
+- La consommation baisse
+- Rien
+- Le moteur s'arrête
+= Entretenir aux intervalles prescrits.
+?? Avant de changer les plaquettes arrière d'une VW à frein de stationnement électrique, il faut :
++ Activer le mode entretien de l'EPB avec une valise
+- Débrancher la pompe à carburant
+- Déposer la boîte
+- Rien
+= Forcer le piston abîme le moteur électrique.
+?? Après le remplacement de la batterie sur beaucoup de VW récentes, il faut :
++ Coder/adapter la nouvelle batterie dans le calculateur de gestion d'énergie
+- Ne rien faire
+- Remplacer l'alternateur
+- Purger les freins
+= Sinon la stratégie de charge est fausse.
+?? La DSG DQ250 à embrayage humide demande :
++ Des vidanges huile et filtre régulières (environ tous les 60 000 km ou plus tôt)
+- Aucun entretien
+- De l'huile moteur
+- Du liquide de refroidissement
+= Les embrayages humides baignent dans une huile qui se dégrade.
+?? Les moteurs 2.5 R5 TDI du Touareg 7L peuvent souffrir :
++ D'usure de l'arbre à cames et des poussoirs
+- De casse des ressorts à lames
+- D'usure des chenilles
+- D'usure de la sellette
+= Utiliser la bonne huile et contrôler la distribution.
+?? Après une réparation de DSG, la boîte demande :
++ Des réglages de base / une adaptation avec un outil de diagnostic
+- Rien
+- Des pneus neufs
+- Un radiateur neuf
+= Les points d'engagement des embrayages doivent être appris.
+?? La 4MOTION des Golf/Tiguan utilise :
++ Un coupleur multidisque Haldex vers l'essieu arrière
+- Seulement une boîte de transfert enclenchable
+- Le freinage pneumatique
+- Une courroie de CVT
+= Transmission intégrale à la demande à commande électronique.

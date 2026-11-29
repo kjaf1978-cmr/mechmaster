@@ -1,0 +1,211 @@
+%LEVEL HON | Honda-Spezialmodul | Honda-Pkw und SUV in Kamerun 1995–2025: Identifikation, i-VTEC-Motoren, Getriebe, Hybride und bekannte Fehler.
+
+# HON-01 | Honda | Honda-Fahrzeuge und Motoren identifizieren; VTEC erklärt
+@practical FIN, Modellcode und Motorcode an einem Honda (z. B. CR-V oder Civic) finden; Codes mit einem Diagnosegerät lesen; das Ventilspiel an einem Motor der D-/B-/K-Serie nach Handbuch prüfen.
+In Kamerun verbreitete Honda-Fahrzeuge: **Civic** (EK, EU/EP, FD, FB, FC, FE), **Accord** (CG/CF, CL/CM, CP, CR, CV), **CR-V** (RD1, RD4–7, RE, RM, RW, RS), **Pilot**, **Fit/Jazz** (GD, GE, GK), **HR-V** (GH, RU), **City**, **Odyssey** und einige importierte **Ridgeline** (USA).
+
+## Honda-Motorcodes
+Honda-Motorcodes sind Buchstaben-Zahlen-Reihen: die Buchstaben bezeichnen die Familie, die Zahlen den Hubraum, danach folgt der Versionscode.
+| Familie | Beispiele | Verbaut in |
+|---|---|---|
+| **D-Serie** (1,3–1,7 L) | D15, D16, D17 | Civic 1990er–2005 |
+| **B-Serie** (1,6–2,0 L) | B18, B20 | CR-V RD1, Civic/Integra |
+| **F-Serie** (2,0–2,3 L) | F20, F22, F23 | Accord 1990er |
+| **K-Serie** (2,0–2,4 L, Kette) | K20, K24 | CR-V ab 2002, Accord ab 2003, Civic Si |
+| **L-Serie** (1,2–1,5 L) | L13, L15 | Fit/Jazz, City, HR-V |
+| **R-Serie** (1,8–2,0 L) | R18, R20 | Civic FD/FB, CR-V (einige Märkte) |
+| **J-Serie** (V6, Riemen) | J30, J35 | Accord V6, Pilot, Odyssey, Ridgeline |
+| **N-Serie** (i-DTEC-Diesel) | N22, N16 | CR-V/Civic/Accord-Diesel aus Europa |
+| **Earth Dreams** (Turbo/Direkteinspritzung) | L15B Turbo, K20C | Civic FC, CR-V RW |
+
+## VTEC und i-VTEC
+**VTEC** (Variable valve Timing and lift Electronic Control – elektronische Steuerung variabler Ventilsteuerzeiten und -hübe) schaltet mit Öldruck zwischen zwei Nockenprofilen um: ein sanfter Nocken für Sparsamkeit und ein Nocken mit großem Hub für Leistung bei hoher Drehzahl. **i-VTEC** ergänzt eine stufenlose Nockenwellenverstellung (VTC). Ölstand und Ölqualität sind entscheidend – zu wenig Öl verursacht VTEC-Codes (z. B. P2646/P2647, VTEC-Öldruckschalter) und laute VTC-Versteller (Rasseln beim Kaltstart an der K-Serie).
+
+## Diagnose
+Die Honda-Händlersoftware heißt **HDS** (Honda Diagnostic System, i-HDS). Ältere Hondas vor 1996 zeigen Blinkcodes an der LED des Steuergeräts oder über den Service-Prüfstecker.
+
+?? VTEC schaltet zwischen Nockenprofilen um mittels:
++ Motoröldruck, gesteuert durch ein Magnetventil
+- Eines Seilzugs
+- Kühlmittel
+- Bremsflüssigkeit
+= Zu niedriger Ölstand legt VTEC lahm.
+?? Welche Honda-Motorfamilie hat einen Zahnriemen (V6)?
++ J-Serie (J30/J35)
+- K-Serie
+- L-Serie
+- R-Serie
+= K, L und R haben Steuerketten.
+?? Die Honda-Händler-Diagnosesoftware ist:
++ HDS
+- Xentry
+- Techstream
+- MUT-III
+= Honda Diagnostic System.
+?? Der K24-Motor steckt im:
++ CR-V und Accord (ab 2002)
+- Fit 1.3
+- Nur Civic 1995
+- Lkw
+= 2,4-L-DOHC-i-VTEC mit Steuerkette.
+?? Ein Rasseln für 1–2 Sekunden beim Kaltstart an einem K-Serie-Motor kommt oft vom:
++ VTC-Versteller (Nockenwellenversteller)
+- Radlager
+- Auspuffendrohr
+- Scheibenwischer
+= Bekanntes Teil; Ölstand prüfen und Versteller bei anhaltendem Geräusch ersetzen.
+?? Viele Honda-Motoren brauchen regelmäßig:
++ Prüfung/Einstellung des Ventilspiels (Einstellschrauben)
+- Steuerkettenwechsel alle 10 000 km
+- Turbo-Überholung
+- Wartung der Druckluftbremse
+= Zu enge Auslassventile verursachen unruhigen Leerlauf und verbrannte Ventile.
+?? i-VTEC ergänzt VTEC um:
++ Stufenlose Nockenwellenverstellung (VTC)
+- Einen Turbolader
+- Eine Dieselpumpe
+- Ein zusätzliches Getriebe
+= Variable Steuerzeiten plus Hubumschaltung.
+?? Der L15-Motor steckt im:
++ Fit/Jazz, City, HR-V
+- Pilot V6
+- Ridgeline
+- Accord V6
+= 1,5-L-SOHC/DOHC-i-VTEC.
+
+# HON-02 | Honda | Honda-Getriebe, Allrad und bekannte Fehler nach Modell
+@practical Das Honda-Automatiköl mit originalem ATF DW-1 durch Ablassen und Befüllen wechseln (laut Vorgabe wiederholen); das Öl des CR-V-Hinterachsdifferentials prüfen (Dual Pump Fluid); den Luftspalt der Klimakompressorkupplung an einem CR-V diagnostizieren.
+## Getriebe
+- **Honda-Automatikgetriebe** sind eine Eigenkonstruktion (bei älteren Modellen Parallelwellen mit Kupplungen statt Planetensätzen). Sie reagieren sehr empfindlich auf die Ölsorte: **Honda ATF DW-1** (früher Z1) verwenden. Falsches Öl verursacht Ruckeln und harte Schaltvorgänge.
+- Die 5-Gang-Automatikgetriebe der V6-Accord/Odyssey/Pilot der frühen 2000er hatten bekannte Ausfälle (Überhitzung der Kupplungspakete, 3./4. Gang); Updates und ein externer Filter/Kühler helfen.
+- **CVT** (Fit, Civic FC, HR-V, CR-V RW): Honda HCF-2 verwenden; Ruckeln bei niedriger Geschwindigkeit wird oft durch Software-Update und Ölwechsel behoben.
+- **Real Time 4WD** (CR-V, HR-V, Pilot): das Hinterachsdifferential mit Doppelpumpe schaltet die Hinterräder zu, wenn vorne Schlupf entsteht. Es braucht regelmäßige Wechsel von **Honda Dual Pump Fluid II**; altes Öl verursacht Brummen/Ruckeln beim Lenken mit niedriger Geschwindigkeit.
+
+## Bekannte Fehler nach Modell
+| Modell | Bekannte Probleme |
+|---|---|
+| **Civic EK/EU (D-Serie)** | Zündverteiler/Zündmodul, Hauptrelais (springt warm nicht an), Rost an den hinteren Radläufen |
+| **Civic FD (R18)** | Sturz hinten (Reifen innen abgefahren), Motorlager, Klimakompressorkupplung |
+| **Civic FB/FC** | CVT-Ruckeln, undichte Klimakondensatoren (Steinschlag), Kraftstoffverdünnung beim 1.5 Turbo bei Kälte/Kurzstrecken |
+| **Accord CL/CM, CP** | Verschleiß des Automatikgetriebes (V6), Servolenkungsschläuche, Klimakompressor |
+| **CR-V RD1 (B20)** | Rost, vernachlässigtes Hinterachsdifferentialöl, Zündverteiler |
+| **CR-V RE/RM (K24 / R20)** | Ausfall der Klimakompressorkupplung (Luftspalt zu groß), VTC-Rasseln, Türschlossmotoren, Hinterachsdifferentialöl |
+| **CR-V RW (1.5 Turbo)** | Ölverdünnung durch Kraftstoff (steigender Ölstand, Geruch) – Software-Updates |
+| **Fit/Jazz GD/GE** | CVT (GD) Ruckeln/Ausfall, Zündspulen, elektrische Servolenkung |
+| **Pilot/Odyssey (J35)** | Zahnriemenintervall, VCM (Zylinderabschaltung) verursacht bei manchen Ölverbrauch und Fehlzündungen, Getriebe |
+| **HR-V** | CVT, Fahrwerksgeräusche |
+
+## Honda-Wartungsregeln
+- Den Codes des **Maintenance Minder** folgen (A = Ölwechsel, B = Ölwechsel + Inspektion; Untercodes 1–9 für Reifen, Filter, Flüssigkeiten, Riemen, Zündkerzen, Kühlmittel, Bremsflüssigkeit) – bei erschwertem Einsatz verkürzen.
+- Hauptrelais (ältere Hondas): sein Ausfall verhindert den Warmstart; nachlöten oder ersetzen.
+- Original-Honda-Flüssigkeiten verwenden (ATF DW-1, CVT HCF-2, Dual Pump Fluid, Honda-Servolenkungsöl).
+
+?? Welches ATF müssen Honda-Automatikgetriebe bekommen?
++ Honda ATF DW-1 (früher Z1) oder genau das vorgeschriebene Honda-Öl
+- Irgendein rotes Dexron-Öl
+- Motoröl
+- Bremsflüssigkeit
+= Honda-Getriebe sind sehr ölempfindlich.
+?? Ein CR-V brummt oder ruckelt beim Lenken mit niedriger Geschwindigkeit. Wahrscheinliche Ursache:
++ Altes Hinterachsdifferentialöl (Dual Pump)
+- Zu neues Motoröl
+- Sauberer Luftfilter
+- Zu wenig Scheibenwaschwasser
+= Mit Honda Dual Pump Fluid wechseln.
+?? Ein häufiges Klimaproblem beim CR-V RE/RM ist:
++ Zu großer Luftspalt der Kompressorkupplung / Kupplungsausfall
+- Verstopfter DPF
+- Druckluftbremsen
+- Kettenspannung
+= Unterlegscheiben oder Kupplungstausch stellen die Kühlung wieder her.
+?? Ältere Hondas, die warm nicht anspringen (Anlasser dreht), haben oft:
++ Ein defektes Hauptrelais (gerissene Lötstellen)
+- Platte Reifen
+- Zu viel Öl
+- Ein defektes Radio
+= Die Kraftstoffpumpe verliert die Versorgung, wenn das Relais warm wird.
+?? Honda-1.5-Turbomotoren (CR-V RW/Civic) können leiden unter:
++ Kraftstoffverdünnung des Öls (steigender Ölstand)
+- Blattfederbrüchen
+- Undichter Luftfederung
+- Keinem bekannten Problem
+= Software-Updates und Ölstandskontrolle.
+?? Der Honda-Maintenance-Minder-Code „A“ bedeutet:
++ Ölwechsel
+- Zahnriemen ersetzen
+- Prüfung der Druckluftbremse
+- Nur Reifenwechsel
+= B = Ölwechsel + Inspektion.
+?? J35-Motoren mit VCM in Pilot/Odyssey können zeigen:
++ Ölverbrauch und Fehlzündungen bei manchen Versionen
+- Keine Fehler
+- Undichte Dieselinjektoren
+- Ausfälle der Druckluftbremse
+= Variable Cylinder Management schaltet Zylinder ab.
+?? Hinterreifen eines Civic FD, die an der Innenkante abgefahren sind, kommen oft von:
++ Der Einstellung des Sturzes hinten
+- Fehlzündungen
+- Zu wenig Kühlmittel
+- Alter Batterie
+= Achsvermessung einstellen (bei manchen einstellbare Lenker).
+
+# HON-03 | Honda | Honda-Hybride und Elektronik
+@practical Die Hochvoltkomponenten eines Honda-Hybrids (IMA oder i-MMD) identifizieren; unter Aufsicht die 12-V-Batterie und die Statuscodes der IMA-Batterie mit einem Diagnosegerät prüfen.
+## IMA (Integrated Motor Assist – integrierte Motorunterstützung) – Civic Hybrid, Insight, CR-Z, Jazz Hybrid (2000er)
+Ein flacher Elektromotor zwischen Motor und Getriebe unterstützt den Verbrennungsmotor; Batterie etwa 100–200 V (NiMH). Häufiger Fehler: **Alterung der IMA-Batterie** (IMA-Leuchte, keine Unterstützung, Neukalibrierungszyklen).
+## i-MMD / e:HEV (Accord Hybrid, CR-V Hybrid, Jazz e:HEV, HR-V e:HEV, Civic e:HEV)
+Zwei Elektromotoren; der Verbrennungsmotor treibt meist einen Generator an; bei Autobahngeschwindigkeit verbindet eine Kupplung den Motor direkt mit den Rädern. Hochvolt bis ~500–700 V. Gleiche Sicherheitsregeln wie bei Toyota-Hybriden (orangefarbene Kabel, Servicestecker, Wartezeit, Spannungsfreiheit prüfen).
+## Hinweise zur Honda-Elektronik
+- **Wegfahrsperre**: Schlüssel müssen mit HDS angelernt werden; „Wegfahrsperrenleuchte blinkt“ = Schlüssel nicht erkannt.
+- **SRS** (Airbags): Rückrufe der Takata-Gasgeneratoren betrafen viele Honda-Modelle (Civic, Accord, CR-V, Fit, Pilot der 2000er) – per FIN prüfen.
+- **Elektrische Servolenkung**: Fehler bei niedriger Spannung.
+- **Leerlauf-Neuanlernen** ist bei vielen Modellen nach Abklemmen der Batterie oder Reinigen der Drosselklappe nötig.
+
+?? Hondas frühes Hybridsystem heißt:
++ IMA – Integrated Motor Assist
+- KDSS
+- PowerShift
+- Super Select
+= Elektromotor zwischen Motor und Getriebe.
+?? Welcher Rückruf betraf viele Honda-Modelle der 2000er?
++ Takata-Airbag-Gasgeneratoren
+- Blattfedern
+- Lufttrockner
+- Laufrollen
+= Per FIN prüfen.
+?? Honda-i-MMD-Hybride erreichen Hochvoltspannungen von etwa:
++ 500–700 V
+- 12 V
+- 24 V
+- Nur 48 V
+= HV-Schulung erforderlich.
+?? Eine blinkende Wegfahrsperrenleuchte bei einem Honda bedeutet:
++ Der Schlüssel wird nicht erkannt
+- Tank voll
+- Niedriger Reifendruck
+- Normaler Betrieb
+= Anlernen mit HDS.
+?? Nach dem Abklemmen der Batterie bei vielen Hondas sollte man:
++ Den Leerlauf neu anlernen
+- Das Steuergerät ersetzen
+- Reifen wechseln
+- Kühlmittel nachfüllen
+= Sonst kann der Leerlauf unruhig sein.
+?? Ein häufiger Fehler älterer IMA-Hybride ist:
++ Alterung der IMA-Batterie
+- Zahnriemen der L-Serie
+- Druckluftbremsen
+- Blattfedern
+= IMA-Warnleuchte und Verlust der Unterstützung.
+?? Bei i-MMD-Hybriden kann der Verbrennungsmotor bei Autobahngeschwindigkeit:
++ Die Räder über eine Kupplung direkt antreiben
+- Die Räder nie antreiben
+- Mit Diesel laufen
+- Nur die 12-V-Batterie laden
+= Sonst treibt er hauptsächlich einen Generator an.
+?? Vor Arbeiten am HV-System eines Honda-Hybrids muss man:
++ Das HV-Freischaltverfahren befolgen und Spannungsfreiheit prüfen
+- Nichts Besonderes tun
+- Die Reifen abnehmen
+- Wasser auf die Batterie gießen
+= Gleiche Grundsätze wie bei jedem Hybrid.
