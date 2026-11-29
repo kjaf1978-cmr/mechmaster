@@ -81,6 +81,12 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 .cert h2{font-size:34px}
 .back{background:none;border:0;color:var(--blue);font:700 16px Barlow,Arial,sans-serif;padding:8px 0;min-height:44px;cursor:pointer}
 .lock{opacity:.55}
+.gal{display:grid;grid-auto-flow:column;grid-auto-columns:min(82%,420px);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.gal figure{scroll-snap-align:start;margin:0}
+.gal figure img{height:240px;object-fit:cover;background:var(--card2)}
+.ph-hide{background:none;border:0;color:var(--muted);font:600 13px Barlow,Arial,sans-serif;cursor:pointer;padding:4px 0;min-height:32px}
+.linkrow{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.linkrow a{display:inline-flex;align-items:center;min-height:40px;padding:6px 12px;border-radius:20px;background:var(--bluebg);color:var(--blue);font-weight:700;text-decoration:none;font-size:14px}
 .toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:700;z-index:50;max-width:90vw}
 @media(max-width:600px){.hero{grid-template-columns:1fr}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--muted)}.stack td:empty{display:none}}
 @media print{header.top,nav.tabs,.noprint{display:none!important}body{padding:0}}
@@ -89,7 +95,7 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.0.0</span><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
+<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.1.0</span><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
 <main id="app"><p>Loading…</p></main>
 <nav class="tabs" id="tabs">
 <button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l9-4 9 4-9 4z"/><path d="M7 8v5c0 2 10 2 10 0V8"/></svg>Learn</button>
@@ -181,6 +187,7 @@ function figure(l){
   return h;
 }
 function lessonView(id){ return ()=>{
+  after=()=>{ fillGalleries(); fillMine(id); const f=document.getElementById('myfile'); if(f) f.addEventListener('change', async()=>{ if(!f.files[0]) return; try{ await addMyPhoto(id,f.files[0],document.getElementById('mynote').value.trim()); toast('Photo saved on this phone'); fillMine(id); }catch(e){ toast('Could not save the photo here'); } }); };
   const l=LESSON[id], lv=LESSONLEVEL[id]; const idx=lv.lessons.indexOf(l); const nxt=lv.lessons[idx+1]; const pr=S.prac[id];
   const figs=figure(l); const html=l.html;
   // insert figures after first h3 or at top
@@ -188,6 +195,7 @@ function lessonView(id){ return ()=>{
   return `${backBtn(lv.name)}
   <p class="muted small">${esc(lv.name)} · ${esc(l.cat)}</p><h1>${esc(l.title)}</h1>
   <article class="lesson">${body}</article>
+  ${photoSection(l)}
   ${l.prac?`<div class="prac"><h4>Practical task (for your portfolio)</h4><p>${esc(l.prac)}</p>
    ${pr?`<p class="small"><b>Logged ${esc(pr.date)}</b>${pr.note?': '+esc(pr.note):''}${pr.by?' · supervised by '+esc(pr.by):''}</p>`:''}
    <label class="small" for="pn">What did you do? (date, vehicle, result)</label><textarea id="pn" placeholder="e.g. Hilux KUN26, replaced front pads, discs 23.5 mm (min 22 mm)">${esc(pr?.note||'')}</textarea>
@@ -220,12 +228,86 @@ ACT_ANS = (v)=>{
 };
 var ACT_ANS;
 
+
+// ---------- real photos (licensed, Wikimedia Commons, fetched on the device) and own photos
+const PKEY='mechmaster.photos.v1';
+let PM; try{ PM=JSON.parse(localStorage.getItem(PKEY))||{}; }catch(e){ PM={}; }
+PM.t ||= {}; PM.hide ||= {};
+const psave=()=>{ try{ localStorage.setItem(PKEY, JSON.stringify(PM)); }catch(e){} };
+const TOPICS_BY_LESSON={}; for(const [tid,t] of Object.entries(D.ptopics||{})) for(const l of t.l) (TOPICS_BY_LESSON[l] ||= []).push(tid);
+for(const [l,a] of Object.entries(TOPICS_BY_LESSON)) a.sort((x,y)=>(D.ptopics[x].l[0]===l?0:1)-(D.ptopics[y].l[0]===l?0:1));
+const tlabel = tid => D.ptopics[tid].n;
+const stripTags = h => { const d=document.createElement('div'); d.innerHTML=h||''; return (d.textContent||'').trim(); };
+async function topicPhotos(tid, force){
+  if(PM.t[tid] && !force) return PM.t[tid].filter(p=>!PM.hide[p.u]);
+  if(!navigator.onLine) return null;
+  const q=D.ptopics[tid].q;
+  const url='https://commons.wikimedia.org/w/api.php?'+new URLSearchParams({action:'query',format:'json',origin:'*',generator:'search',gsrnamespace:'6',gsrsearch:q+' filetype:bitmap',gsrlimit:'15',prop:'imageinfo',iiprop:'url|extmetadata|mime|size',iiurlwidth:'960'});
+  const r=await fetch(url); if(!r.ok) throw new Error('http '+r.status); const d=await r.json();
+  const pages=Object.values(d.query?.pages||{}).sort((a,b)=>(a.index||99)-(b.index||99));
+  const out=[];
+  for(const p of pages){ const ii=p.imageinfo?.[0]; if(!ii||!/image\/(jpeg|png)/.test(ii.mime)||ii.width<600) continue;
+    const em=ii.extmetadata||{}; const lic=em.LicenseShortName?.value||'';
+    if(!/CC0|CC BY|CC-BY|Public domain|PD/i.test(lic) || /NC|ND/.test(lic)) continue;
+    out.push({u:ii.thumburl, t:p.title.replace(/^File:/,'').replace(/\.\w+$/,'').replace(/_/g,' '), a:stripTags(em.Artist?.value).slice(0,100)||'unknown', l:lic, s:ii.descriptionurl});
+    if(out.length>=6) break; }
+  PM.t[tid]=out; psave(); return out.filter(p=>!PM.hide[p.u]);
+}
+const extLinks = q => `<div class="linkrow"><a href="https://www.google.com/search?tbm=isch&q=${encodeURIComponent(q)}" target="_blank" rel="noopener">More real photos ↗</a><a href="https://www.google.com/search?q=${encodeURIComponent(q+' problem forum')}" target="_blank" rel="noopener">Forum threads ↗</a><a href="https://www.youtube.com/results?search_query=${encodeURIComponent(q+' repair')}" target="_blank" rel="noopener">Repair videos ↗</a></div>`;
+function galleryHTML(tid, items){
+  if(!items) return `<p class="small muted">Photos load when the phone is online, then stay available offline.</p>`;
+  if(!items.length) return `<p class="small muted">No openly licensed photo found – use the links below.</p>`;
+  return `<div class="gal">${items.map(p=>`<figure><img src="${esc(p.u)}" alt="${esc(p.t)}" loading="lazy"><figcaption>${esc(p.t)} – ${esc(p.a)}, ${esc(p.l)} · <a href="${esc(p.s)}" target="_blank" rel="noopener">source</a><br><button class="ph-hide" data-act="phhide" data-v="${esc(p.u)}" data-t="${esc(tid)}">✕ Wrong or unclear photo – hide</button></figcaption></figure>`).join('')}</div>`;
+}
+async function fillGalleries(){
+  for(const el of document.querySelectorAll('[data-gal]')){ const tid=el.dataset.gal;
+    try{ const items=await topicPhotos(tid); el.innerHTML=galleryHTML(tid,items); }catch(e){ el.innerHTML='<p class="small muted">Photo service busy – try again later.</p>'; } }
+}
+// own photos in IndexedDB
+let IDB=null;
+function idb(){ return IDB ||= new Promise((res,rej)=>{ try{ const r=indexedDB.open('mechmaster',1); r.onupgradeneeded=()=>r.result.createObjectStore('my',{keyPath:'id',autoIncrement:true}); r.onsuccess=()=>res(r.result); r.onerror=()=>rej(r.error); }catch(e){ rej(e); } }); }
+async function myPhotos(lesson){ const db=await idb(); return new Promise(res=>{ const out=[]; const c=db.transaction('my').objectStore('my').openCursor(); c.onsuccess=()=>{ const cur=c.result; if(cur){ if(cur.value.lesson===lesson) out.push(cur.value); cur.continue(); } else res(out); }; c.onerror=()=>res([]); }); }
+async function addMyPhoto(lesson,file,note){ const db=await idb(); return new Promise((res,rej)=>{ const tx=db.transaction('my','readwrite'); tx.objectStore('my').add({lesson,blob:file,note,date:today()}); tx.oncomplete=res; tx.onerror=()=>rej(tx.error); }); }
+async function delMyPhoto(id){ const db=await idb(); return new Promise(res=>{ const tx=db.transaction('my','readwrite'); tx.objectStore('my').delete(+id); tx.oncomplete=res; }); }
+async function fillMine(lesson){ const el=document.getElementById('mine'); if(!el) return;
+  try{ const ps=await myPhotos(lesson); el.innerHTML = ps.length?`<div class="gal">${ps.map(p=>`<figure><img src="${URL.createObjectURL(p.blob)}" alt="My photo"><figcaption>${esc(p.date)}${p.note?' – '+esc(p.note):''}<br><button class="ph-hide" data-act="mydel" data-v="${p.id}">Delete</button></figcaption></figure>`).join('')}</div>`:'<p class="small muted">No own photos yet.</p>'; }catch(e){ el.innerHTML='<p class="small muted">Own photos are not supported in this browser view.</p>'; } }
+function photoSection(l){
+  const tids=TOPICS_BY_LESSON[l.id]||[];
+  return `<section class="card"><h3 style="margin-top:0">Real-world photos</h3>
+   <p class="small">Openly licensed photos from Wikimedia Commons (credited), loaded on your phone and kept for offline use. Hide any photo that does not clearly show the part.</p>
+   ${tids.map(t=>`<h4>${esc(tlabel(t))}</h4><div data-gal="${esc(t)}"><p class="small muted">Loading photos…</p></div>${extLinks(D.ptopics[t].q)}`).join('') || extLinks(l.title)}
+   <h4>My own photos</h4><p class="small">Photograph real parts and faults in the workshop. They are stored only on this phone.</p><div id="mine"></div>
+   <label class="btn sec small" style="margin-top:6px">+ Add photo<input type="file" accept="image/*" capture="environment" id="myfile" hidden></label>
+   <input type="text" id="mynote" placeholder="Note (e.g. worn pad, Hilux KUN26, 2 mm left)" style="margin-top:8px"></section>`;
+}
+// photo identification drill (visual correlation)
+let PD=null;
+function drillPool(){ const pool=[]; for(const [tid,items] of Object.entries(PM.t)) for(const p of (items||[])) if(!PM.hide[p.u] && D.ptopics[tid]) pool.push({tid,p}); return pool; }
+function drillView(){
+  if(!PD) return backBtn();
+  if(PD.i>=PD.n) return `${backBtn('Learn')}<h2>Photo drill – result</h2><div class="hero"><div><h2>${PD.right} of ${PD.n} correct</h2><p>Recognising real parts quickly is a core workshop skill. Repeat until you are above 90 %.</p></div><div class="big">${Math.round(PD.right/PD.n*100)} %</div></div><button class="btn" data-act="drill">Another round</button>`;
+  const it=PD.qs[PD.i];
+  return `${backBtn('Leave drill')}<p class="muted small">Photo drill · ${PD.i+1} of ${PD.n}</p><h2>What does this photo show?</h2>
+   <figure><img src="${esc(it.p.u)}" alt="Photo to identify" style="max-height:360px"><figcaption>${esc(it.p.a)}, ${esc(it.p.l)} · <a href="${esc(it.p.s)}" target="_blank" rel="noopener">source</a></figcaption></figure>
+   ${it.opts.map(t=>`<button class="opt" data-act="dans" data-v="${esc(t)}" id="d_${esc(t)}">${esc(tlabel(t))}</button>`).join('')}<div id="fb"></div>`;
+}
+function startDrill(){ const pool=drillPool(); const tids=[...new Set(pool.map(x=>x.tid))];
+  if(tids.length<6) return toast('Load photos first: Progress → Download photos (needs internet)');
+  const qs=shuffle(pool).filter((x,i,a)=>a.findIndex(y=>y.tid===x.tid)===i).slice(0,10).map(x=>({...x,opts:shuffle([x.tid,...shuffle(tids.filter(t=>t!==x.tid)).slice(0,3)])}));
+  PD={qs,i:0,n:qs.length,right:0,answered:false}; push(drillView); }
+async function downloadAllPhotos(btn){
+  const ids=Object.keys(D.ptopics); let n=0, fail=0; btn.disabled=true;
+  for(const tid of ids){ try{ const items=await topicPhotos(tid); for(const p of (items||[])){ try{ await fetch(p.u,{mode:'no-cors'}); }catch(e){} } }catch(e){ fail++; await new Promise(r=>setTimeout(r,4000)); }
+    n++; btn.textContent=`Downloading… ${n}/${ids.length}`; await new Promise(r=>setTimeout(r,700)); }
+  btn.textContent = fail?`Done – ${fail} topics busy, tap again later`:'All photos downloaded'; btn.disabled=false; }
+
 // ---------- LEARN tab
 function vLearn(){
   const nx=nextLesson(); const dq=due().length; const lessonsTotal=D.levels.reduce((a,l)=>a+l.lessons.length,0); const passed=D.levels.reduce((a,l)=>a+levelLessonsPassed(l),0);
   let h=`<div class="hero"><div><h1>Mechanic training: from zero to Meister</h1><p>${passed} of ${lessonsTotal} lessons mastered · ${D.levels.filter(l=>examPassed(l.id)).length} of 6 levels graduated${S.streak.n?` · ${S.streak.n}-day streak`:''}</p></div>
    <div>${nx?`<button class="btn" data-act="${nx.exam?'levelexam':'lesson'}" data-v="${nx.exam?nx.lv.id:nx.l.id}">${nx.exam?'Take '+esc(nx.lv.name.split('–')[0].trim())+' exam':'Continue: '+esc(nx.l.id)}</button>`:`<button class="btn" data-act="meister">Meister exam</button>`}</div></div>`;
   h+=`<div class="card row"><div class="grow" style="flex:1"><b>Review queue</b><br><span class="small muted">${dq} question${dq===1?'':'s'} due for spaced repetition</span></div><button class="btn blue" data-act="review" ${dq?'':'disabled'}>Review now</button></div>`;
+  h+=`<div class="card row"><div style="flex:1"><b>Photo drill</b><br><span class="small muted">Identify real parts and vehicles from photos (${drillPool().length} photos available offline)</span></div><button class="btn blue" data-act="drill">Start drill</button></div>`;
   D.levels.forEach((lv,i)=>{ const un=levelUnlocked(i); const n=levelLessonsPassed(lv);
     h+=`<button class="item ${un?'':'lock'}" data-act="level" data-v="${i}"><span class="grow"><span class="t">${esc(lv.name)}</span><br><span class="s">${esc(lv.desc)}</span><div class="meter" style="margin-top:6px"><i style="width:${n/lv.lessons.length*100}%"></i></div></span>${examPassed(lv.id)?'<span class="badge ok">graduated</span>':un?`<span class="badge info">${n}/${lv.lessons.length}</span>`:'<span class="badge">locked</span>'}</button>`; });
   h+=`<button class="item" data-act="meister"><span class="grow"><span class="t">Meister graduation</span><br><span class="s">Final exam (${MEISTER_PASS*100} %), all 6 levels graduated and practical portfolio documented</span></span>${examPassed('MEISTER')?'<span class="badge ok">Meister</span>':'<span class="badge">goal</span>'}</button>`;
@@ -287,6 +369,7 @@ function vDiag(){
        ${note?`<p class="small"><b>${esc(b.name)} note:</b> ${esc(note)}</p>`:''}
        <details ${i===0?'open':''}><summary>How to confirm (tests)</summary><ol>${c.t.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></details>
        <details ${i===0?'open':''}><summary>How to fix</summary><ul>${c.f.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>
+       ${extLinks(c.n.replace(/\(.*?\)/g,'')+' '+b.name+(model?' '+model.name:''))}
        ${LESSON[c.l]?`<button class="btn sec small" data-act="lesson" data-v="${c.l}">Learn the principle: ${esc(c.l)} ${esc(LESSON[c.l].title)}</button>`:''}</div>`; }).join('');
     h+=`<p class="small muted">Ranking is a guide based on typical cause–symptom links. Always confirm with the listed tests before replacing parts. If a red "stop" item is possible, do not drive until it is ruled out.</p>`;
   } else h+=`<div class="card flat"><p class="muted" style="margin:0">Select at least one symptom to see likely causes.</p></div>`;
@@ -331,6 +414,7 @@ function vProgress(){ const m=mastery(); const c=certs(); const all=Object.keys(
   h+=`<h2>Certificates</h2>${c.length?c.map(x=>`<button class="item" data-act="cert" data-v="${x.id}"><span class="grow"><span class="t">${esc(x.name)}</span><br><span class="s">${esc(x.date)} · ${Math.round(x.sc*100)} %</span></span><span class="badge ok">view</span></button>`).join(''):'<p class="muted">No certificates yet – pass a level, brand or driver exam.</p>'}`;
   h+=`<h2>Portfolio</h2>${pr?Object.entries(S.prac).map(([id,p])=>`<div class="card flat"><b>${esc(id)} · ${esc(LESSON[id]?.title||'')}</b><br><span class="small">${esc(p.date)}${p.by?' · supervised by '+esc(p.by):''}</span><p style="margin:.3em 0 0">${esc(p.note||'(no note)')}</p></div>`).join(''):'<p class="muted">Log practical tasks at the end of each lesson.</p>'}`;
   h+=`<h2>Saved diagnoses</h2>${S.cases.length?S.cases.slice().reverse().map(k=>`<div class="card flat"><b>${esc(k.date)} · ${esc(k.brand)}${k.model?' '+esc(k.model):''}</b><br><span class="small">${esc(k.syms.join('; '))}</span><br><span class="small muted">Top causes: ${esc(k.top.join('; '))}</span></div>`).join(''):'<p class="muted">Save a case from the Diagnose tab to keep a record.</p>'}`;
+  h+=`<h2>Real photos</h2><div class="card"><p class="small">Download the licensed photos for all ${Object.keys(D.ptopics).length} topics now (Wi-Fi recommended), so lessons and the photo drill work offline. ${Object.keys(PM.t).length} topics already loaded.</p><button class="btn blue" data-act="dlphotos">Download photos</button></div>`;
   h+=`<h2>Backup</h2><div class="card"><p class="small">Your progress is stored on this device only. Copy the backup code to keep it safe or move it to another phone.</p><div class="row"><button class="btn sec" data-act="export">Copy backup code</button><button class="btn sec" data-act="importshow">Restore from code</button><button class="btn sec" data-act="reset">Reset progress</button></div><div id="bk"></div></div>
   <p class="small muted">MechMaster v${esc(D.v)} · content: ${Object.keys(LESSON).length} lessons, ${Object.keys(Q).length} questions, ${D.diag.syms.length} symptoms, ${D.diag.causes.length} root causes, ${D.brands.length} brands. Photos from Wikimedia Commons under their stated licences. Always confirm specifications in the manufacturer's workshop manual.</p>`;
   after=()=>{ const n=$('#lname'); n.addEventListener('change',()=>{ S.name=n.value.trim(); save(); toast('Name saved'); }); };
@@ -363,6 +447,15 @@ const ACT = {
   dsave:()=>{ const b=brandById(S.brand); const r=rank(); S.cases.push({date:today(),brand:b.name,model:DX.model!==''?b.models[+DX.model].name:'',syms:[...DX.sel].map(id=>SYM[id].t),top:r.slice(0,3).map(x=>x.c.n)}); S.cases=S.cases.slice(-50); save(); toast('Case saved in Progress'); },
   logprac:v=>{ const note=$('#pn').value.trim(), by=$('#pb').value.trim(); if(!note) return toast('Describe what you did first'); S.prac[v]={date:today(),note,by}; save(); toast('Practical task logged'); render(); },
   cert:v=>push(certView(v)),
+  phhide:(v,t)=>{ PM.hide[v]=1; psave(); t.closest('figure').remove(); toast('Photo hidden'); },
+  mydel:async v=>{ await delMyPhoto(v); const id=stack.length?null:null; document.querySelector(`[data-act="mydel"][data-v="${v}"]`)?.closest('figure')?.remove(); toast('Deleted'); },
+  dlphotos:(v,t)=>downloadAllPhotos(t),
+  drill:()=>{ if(PD && stack.length && stack[stack.length-1]===drillView) stack.pop(); startDrill(); },
+  dans:(v)=>{ if(!PD||PD.answered) return; PD.answered=true; const it=PD.qs[PD.i]; const ok=v===it.tid; if(ok) PD.right++;
+    document.getElementById('d_'+it.tid)?.classList.add('right'); if(!ok) document.getElementById('d_'+v)?.classList.add('wrong');
+    const lessons=D.ptopics[it.tid].l.filter(x=>LESSON[x]);
+    $('#fb').innerHTML=`<div class="card"><b>${ok?'Correct.':'Not quite.'}</b> This is: ${esc(tlabel(it.tid))}. ${lessons.length?`Learn more in ${lessons.map(x=>esc(x)).join(', ')}.`:''}<div class="row" style="margin-top:10px"><button class="btn" data-act="dnext">${PD.i+1<PD.n?'Next photo':'See result'}</button></div></div>`; },
+  dnext:()=>{ PD.i++; PD.answered=false; render(); window.scrollTo(0,0); },
   print:()=>{ try{ window.print(); }catch(e){ toast('Printing is not available here – use the installed app'); } },
   export:async()=>{ const code=btoa(unescape(encodeURIComponent(JSON.stringify(S)))); try{ await navigator.clipboard.writeText(code); toast('Backup code copied'); }catch(e){ $('#bk').innerHTML=`<p class="small">Copy this code:</p><textarea readonly>${esc(code)}</textarea>`; } },
   importshow:()=>{ $('#bk').innerHTML=`<label class="small" for="imp">Paste backup code</label><textarea id="imp"></textarea><button class="btn" data-act="import">Restore</button>`; },

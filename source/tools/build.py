@@ -2,7 +2,7 @@ import json, re, os, sys, shutil, html
 ROOT = "/home/claude"
 SRC = ROOT + "/src"
 DIST = ROOT + "/dist"
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 
 def inline(s):
     s = html.escape(s, quote=False)
@@ -120,7 +120,13 @@ def main():
     for l in allless:
         l["ph"] = [p for p in l["ph"] if p in photos]
     lessons_n = len(allless); q_n = sum(len(l["q"]) for l in allless)
-    data = {"v": VERSION, "levels": levels, "driver": driver, "brands": brands, "diag": diag, "obd": obd,
+    sys.path.insert(0, ROOT + "/tools")
+    from photo_topics import TOPICS, LABELS
+    ptopics = {t["id"]: {"q": t["q"], "n": LABELS[t["id"]], "l": t["lessons"].split(",")} for t in TOPICS}
+    for t in TOPICS:
+        for lid in t["lessons"].split(","):
+            assert lid in {l["id"] for l in allless}, ("unknown lesson in photo topic", t["id"], lid)
+    data = {"v": VERSION, "ptopics": ptopics, "levels": levels, "driver": driver, "brands": brands, "diag": diag, "obd": obd,
             "photos": {k: {kk: v[kk] for kk in ("file", "artist", "license", "source", "title")} for k, v in photos.items()}}
     if os.path.exists(DIST): shutil.rmtree(DIST)
     os.makedirs(DIST + "/img")

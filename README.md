@@ -3,7 +3,7 @@
 Offline app (installable on Android) for vehicle diagnosis and auto-mechanic training, from zero to Meister level.
 Covers vehicles sold in Cameroon from 1995 to 2025.
 
-**Version:** 1.0.0
+**Version:** 1.1.0
 
 ## What it contains
 - **Mechanic course:** Level 0 (Discovery) to Level 5 (Master Technician / Meister), 47 lessons. Each lesson has a practical task and a multiple-choice quiz. Spaced-repetition review (questions return after 1, 3, 7, 16 and 35 days). Level exams (pass mark 80 %) and a Meister final exam (pass mark 85 %), plus a practical portfolio.
@@ -22,3 +22,7 @@ Covers vehicles sold in Cameroon from 1995 to 2025.
 To rebuild, run `python3 source/tools/build.py` (paths are set at the top of the script).
 
 Specifications are typical values. Always confirm them in the manufacturer's workshop manual.
+
+## Real photos (since v1.1.0)
+Lessons show openly licensed photos from Wikimedia Commons, loaded on the phone the first time it is online and cached for offline use (Progress → Download photos). Licences are filtered to CC0, CC BY, CC BY-SA and public domain; each photo shows its author, licence and source link. Wrong or unclear photos can be hidden.
+Each topic also links to image searches, forum threads and repair videos on the web. You can add your own workshop photos to any lesson; they stay on the phone. A photo drill trains recognising real parts.
