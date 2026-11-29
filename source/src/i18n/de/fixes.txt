@@ -1074,3 +1074,125 @@ C rearbrakes
  p Neue Backen und Federn wie auf der anderen Seite einbauen, vorstellen, bis die Trommel gerade noch aufgleitet, dann Bremspedal/Handbremse betätigen, um die Selbstnachstellung abzuschließen.
  v Höheres Pedal, die Handbremse hält mit weniger Raststufen, Hinterräder nach dem Bremsen frei.
  x Hintere Backen bei jeder zweiten Wartung prüfen; den Zubehörsatz mit den Backen ersetzen.
+
+# ---------- FAHRWERK, LENKUNG, REIFEN ----------
+C shocks
+ ! Schraubenfedern an Federbeinen speichern große Kräfte: einen richtigen Federspanner mit beiden gesicherten Haken verwenden; nie die obere Mutter eines Federbeins bei ungespannter Feder lösen.
+ k Neue Stoßdämpfer (Achspaar), Federspanner für Federbeine, neue Domlager/Anschlagpuffer/Staubmanschetten, Drehmomentschlüssel.
+ p Bestätigen: jede Ecke kräftig herunterdrücken und loslassen – mehr als ein Nachschwingen = verschlissen. Nach Öl suchen, das am Dämpferkörper herunterläuft, und nach verschlissenen Buchsen.
+ p Beide Dämpfer der Achse ersetzen. Bei Federbeinen: Feder gleichmäßig spannen, obere Mutter lösen, die Feder mit neuem Domlager und neuer Manschette auf das neue Federbein umbauen; Federenden in ihre Sitze ausrichten.
+ p Gummigelagerte Schrauben nur anziehen, wenn das Fahrzeug in normaler Fahrhöhe auf seinen Rädern steht (sonst werden die Buchsen verdreht und verschleißen schnell).
+ p Nach dem Ersatz der vorderen Federbeine die Achsvermessung prüfen.
+ v Das Auto beruhigt sich nach einem Nachschwingen; kein Poltern über Unebenheiten; stabil bei höherer Geschwindigkeit.
+ x Stoßdämpfer auf schlechten Straßen alle 20 000 km prüfen; paarweise ersetzen.
+
+C swaylinks
+ k Neue Koppelstangen und/oder Stabilisatorbuchsen, Schlüssel (oft ein Innensechskant zum Gegenhalten des Kugelzapfens), Rostlöser.
+ p Bestätigen: Klopfen über kleine Unebenheiten oder auf unebener Straße bei niedriger Geschwindigkeit. Räder am Boden, jede Koppelstange greifen und drücken – Spiel oder Klicken = verschlissen. Die Rahmenbuchsen des Stabilisators auf Risse prüfen.
+ p Koppelstange ausbauen: den Kugelzapfen mit dem Innensechskant gegenhalten, während die Mutter gelöst wird. Neue Koppelstangen und Buchsen einbauen.
+ p Muttern der Koppelstangen anziehen, wenn das Fahrzeug auf den Rädern steht (oder beide Seiten gleich belastet sind), damit der Stabilisator nicht vorgespannt wird.
+ v Kein Klopfen über Bodenwellen oder Schlaglöcher.
+ x Koppelstangen prüfen, wenn die Räder für Bremsarbeiten abgenommen sind.
+
+C balljoint
+ ! Ein Traggelenk, das sich löst, lässt das Rad wegknicken: verschlissene Gelenke sofort ersetzen. Einen Kugelgelenkabzieher verwenden, keinen Hammer auf das Zapfengewinde.
+ k Kugelgelenkabzieher, neue Traggelenke oder komplette Querlenker, Einpresswerkzeug für Buchsen, neue Muttern und Splinte, Drehmomentschlüssel; anschließend Achsvermessung.
+ p Bestätigen: Rad anheben, sodass die Aufhängung hängt, das Rad bei 12 und 6 Uhr kippen, während ein Helfer das Gelenk beobachtet (oder mit einem Hebel unter dem Reifen): sichtbare Bewegung im Gelenk = verschlissen. Eingerissene Manschetten lassen Schmutz ein.
+ p Querlenkerbuchsen auf Risse und Bewegung prüfen (den Lenker gegen seine Aufnahme hebeln).
+ p Das verschlissene Gelenk ausbauen (verschraubt, vernietet oder eingepresst – Handbuch befolgen); das neue mit neuer selbstsichernder Mutter oder Kronenmutter und Splint einbauen, mit vorgeschriebenem Drehmoment angezogen.
+ p Buchsenschrauben in normaler Fahrhöhe anziehen. Achsvermessung durchführen lassen.
+ v Kein Spiel am Gelenk; kein Schlag beim Bremsen oder über Unebenheiten; Lenkung gerade.
+ x Gelenke mit Schmiernippel bei jeder Wartung abschmieren; eingerissene Manschetten früh ersetzen.
+
+C springs
+ ! Nie unter einem Fahrzeug arbeiten, das nur auf einem Wagenheber steht. Blattfederpakete und Schraubenfedern speichern Energie – richtige Spanner verwenden und die Achse beim Ausbau abstützen.
+ k Neue Feder oder neues Federpaket (oder einzelne Blätter), neue Federbriden und Muttern (nicht wiederverwenden), Herzbolzen, Buchsen/Federlaschen, Unterstellböcke, Drehmomentschlüssel.
+ p Bestätigen: Fahrzeug steht an einer Ecke oder hinten tiefer (Höhe von Radmitte bis Radlauf auf beiden Seiten messen – mehr als etwa 1–2 cm Unterschied), sichtbar gebrochenes Blatt, Poltern über Unebenheiten, verschobene Achse (Radstand auf beiden Seiten prüfen).
+ p Rahmen auf Böcke stellen und die Achse mit einem Heber abstützen; Federbriden und Federaugenbolzen/Lasche entfernen; gebrochene Blätter oder das komplette Paket ersetzen, neue Buchsen.
+ p Den Herzbolzen in die Zentrierbohrung der Achse setzen, neue Federbriden, Muttern gleichmäßig über Kreuz mit vorgeschriebenem Drehmoment anziehen; nach 500 km nachziehen (Briden setzen sich).
+ p Bei Schraubenfedern: achsweise paarweise mit der richtigen Federrate für die Last ersetzen.
+ v Gleiche Fahrhöhe auf beiden Seiten; Achse rechtwinklig zum Rahmen; kein Poltern.
+ x Nutzlast einhalten; bei Lkw und Pick-ups Federbriden bei Wartungen nachziehen.
+
+C strutmount
+ ! Zum Zerlegen des Federbeins einen Federspanner verwenden – eine losgelassene Feder kann töten.
+ k Neues Domlager und Lager, Federspanner, Drehmomentschlüssel, Achsvermessung nach der Arbeit.
+ p Bestätigen: Schlagen oder Knarzen oben am Federbein beim Lenken im Stand oder über Unebenheiten; rissiger Gummi sichtbar am Domlager unter der Motorhaube.
+ p Federbein ausbauen, Feder spannen, obere Mutter lösen, neues Domlager und Lager einbauen (Lagerseite wie markiert), mit richtig sitzender Feder zusammenbauen.
+ p Obere Mutter mit vorgeschriebenem Drehmoment anziehen; Achsvermessung prüfen.
+ v Kein Knarzen beim Lenken im Stand, kein Schlag über Unebenheiten.
+ x Domlager beim Ersatz der Federbeine mit erneuern.
+
+C tierod
+ ! Vor dem Ausbau die Umdrehungen des alten Spurstangenkopfs markieren oder zählen, damit die Spur ungefähr erhalten bleibt; danach die Achsvermessung durchführen lassen.
+ k Kugelgelenkabzieher, neue Spurstangenköpfe oder Axialgelenke, neue Muttern/Splinte, Schlüssel, Achsvermessung.
+ p Bestätigen: Räder am Boden, Motor aus, ein Helfer bewegt das Lenkrad leicht nach links/rechts, während Sie jedes Gelenk festhalten – jedes Spiel, bevor sich das Rad bewegt = verschlissenes Gelenk. Auch die Axialgelenke unter den Lenkmanschetten prüfen.
+ p Kontermutter lösen, Gewindeposition markieren, Gelenk vom Lenkhebel abdrücken, alten Kopf unter Zählen der Umdrehungen abschrauben, neuen Kopf mit gleicher Umdrehungszahl aufschrauben.
+ p Neue Mutter (und Splint) montieren, mit vorgeschriebenem Drehmoment anziehen, Kontermutter anziehen. Eingerissene Lenkmanschetten ersetzen.
+ p Sofort die Achsvermessung (Spur) einstellen lassen – falsche Spur verschleißt Reifen schnell.
+ v Kein Spiel in der Lenkung, gerades Lenkrad, das Fahrzeug fährt geradeaus.
+ x Lenkgelenke bei jeder Wartung prüfen; eingerissene Manschetten ersetzen.
+
+C alignment
+ k Professioneller Achsvermessungsstand (am besten) oder Schnur-/Maßband-Methode für eine vorläufige Spurprüfung, Lenkradfeststeller.
+ p Vor dem Einstellen verschlissene Gelenke, Buchsen und Lager ersetzen und den Reifendruck einstellen – eine Einstellung an verschlissenen Teilen hält nicht.
+ p Spur, Sturz und Nachlauf bei unbeladenem Fahrzeug auf ebener Fläche messen. Mit den Herstellerwerten vergleichen (Spur oft 0–2 mm Vorspur bei Pick-ups mit Hinterradantrieb; siehe Handbuch).
+ p Spur an den Spurstangen einstellen (auf beiden Seiten gleich viele Umdrehungen, damit das Lenkrad gerade bleibt); Sturz/Nachlauf an Exzentern oder Beilagen, wo vorhanden. Lassen sich die Werte nicht erreichen, nach verbogenen Teilen suchen (Querlenker, Achsschenkel, Achse).
+ v Lenkrad gerade, das Fahrzeug zieht nicht, Reifen verschleißen gleichmäßig (nach 2 000 km prüfen).
+ x Achsvermessung nach einem großen Schlagloch oder Bordsteinkontakt und auf schlechten Straßen alle 20 000 km prüfen.
+
+C tyrepressure
+ k Genauer Reifendruckprüfer, Kompressor, Ventileinsatzdreher, Seifenwasser.
+ p Die richtigen Drücke auf dem Aufkleber an der Türsäule, an der Tankklappe oder im Handbuch finden (vorne und hinten können sich unterscheiden; höhere Werte bei voller Beladung).
+ p Drücke kalt prüfen (weniger als 2 km gefahren oder 3 Stunden gestanden). Warme Reifen zeigen etwa 0,2–0,4 bar mehr – bei warmen Reifen keine Luft ablassen, um sie zu „korrigieren“.
+ p Auf den Sollwert füllen; auch das Reserverad prüfen.
+ p Verliert ein Reifen ständig Druck, Seifenwasser auf Lauffläche, Ventil und Felgenrand sprühen, um die Blasen zu finden (Loch, undichtes Ventil, Felgenkorrosion); reparieren.
+ v Alle Reifen auf Solldruck; eine Woche später immer noch korrekt.
+ x Drücke alle zwei Wochen sowie vor langen Fahrten oder schweren Lasten prüfen.
+
+C imbalance
+ k Auswuchtmaschine, Auswuchtgewichte, Schlagmessgerät, eventuell neue Felge oder neuer Reifen.
+ p Bestätigen: Lenkradflattern bei einer bestimmten Geschwindigkeit (oft 80–110 km/h), das darüber oder darunter nachlässt; verlorenes Auswuchtgewicht (saubere Stelle auf der Felge).
+ p Alle Räder auswuchten; Felge und Reifen auf Schlag (sollte unter etwa 1 mm liegen) und Beulen prüfen.
+ p Eine verbogene Stahlfelge richten oder ersetzen; einen Reifen mit gerissenem Gürtel (Beule in der Lauffläche, Taumeln beim Drehen) ersetzen.
+ p Radmuttern über Kreuz mit dem Drehmomentschlüssel anziehen.
+ v Kein Flattern bei keiner Geschwindigkeit; Lenkrad ruhig.
+ x Nach jeder Reifenreparatur oder jedem Radtausch neu auswuchten.
+
+C tyredamage
+ ! Nicht mit einem Reifen fahren, der eine Beule in der Flanke, einen Schnitt bis zur Karkasse oder sichtbaren Stahl hat: er kann platzen. Das Reserverad montieren.
+ k Reserverad, Wagenheber und Radschlüssel, Pilz-Reparatursatz (professionelle Reparatur von innen), neuer Reifen mit gleicher Größe, gleichem Tragfähigkeitsindex und Geschwindigkeitsindex.
+ p Prüfen: Beule oder Schnitt in der Flanke = Reifen ersetzen (Flanken lassen sich nicht reparieren). Profiltiefe unter 1,6 mm (gesetzliches Minimum in vielen Ländern; 3 mm auf nasser Straße empfohlen) = ersetzen.
+ p Loch in der Lauffläche bis etwa 6 mm im mittleren Bereich: Reifen von der Felge nehmen, innen auf Schäden durch Plattfahren prüfen, von innen mit einem kombinierten Reparaturpilz reparieren.
+ p Neuen oder reparierten Reifen montieren, Rad auswuchten, auf Solldruck füllen.
+ p Reifen einer Achse möglichst paarweise ersetzen (gleiches Modell und gleicher Verschleiß).
+ v Kein Luftverlust nach 24 Stunden; keine Vibration.
+ x Reifen wöchentlich auf Schnitte und Nägel prüfen; nicht mit zu wenig Luft fahren.
+
+C steerbox
+ k Servolenkungsöl des vorgeschriebenen Typs (ATF oder Spezialöl – siehe Behälterdeckel), neue Schläuche/Dichtungen, Einstellwerkzeug für das Lenkgetriebe oder Austausch-Lenkgetriebe, neue Pumpe bei Bedarf.
+ p Ölstand prüfen (Motor aus oder wie markiert) und nach Lecks an Schläuchen, Pumpe und Lenkgetriebe-/Zahnstangendichtungen suchen. Schaumiges Öl = Lufteintritt (niedriger Stand oder undichter Saugschlauch).
+ p Lecks reparieren, auffüllen und entlüften: bei laufendem Motor 10-mal langsam von Anschlag zu Anschlag lenken, nachfüllen, bis keine Blasen mehr kommen.
+ p Spiel am Lenkrad bei Kugelumlauflenkung (Pick-ups, Lkw): zuerst Befestigung des Lenkgetriebes und Gelenke prüfen; dann die Einstellschraube für das Segmentwellenspiel in kleinen Schritten laut Handbuch nachstellen (zu fest macht die Lenkung schwergängig und ohne Rückstellung).
+ p Heulende Pumpe mit richtigem Öl = verschlissene Pumpe: ersetzen. Schwere Lenkung zu einer Seite = verschlissenes Ventil in Zahnstange/Lenkgetriebe: überholen.
+ v Leichte, leise Lenkung ohne übermäßiges Spiel (oft weniger als etwa 30 mm am Lenkradkranz); keine Lecks.
+ x Den Ölstand bei jeder Wartung prüfen; die Lenkung nicht länger als einige Sekunden am Anschlag halten.
+
+C deathwobble
+ ! Ein heftiges Flattern der Vorderachse bei einem Fahrzeug mit Starrachse kann zum Kontrollverlust führen: entschlossen verlangsamen und anhalten; bis zur Reparatur nicht schnell fahren.
+ k Lenkungsdämpfer, Panhardstab-Buchsen, Spurstangenköpfe, Achsschenkellager/Vorspann-Beilagen, Achsvermessungsgerät, Drehmomentschlüssel.
+ p Räder am Boden und Motor läuft: ein Helfer dreht das Lenkrad leicht hin und her, während Sie jedes Gelenk beobachten: Spurstangenköpfe, Lenkschubstange, Panhardstab-Buchsen und -Aufnahmen, Befestigung des Lenkgetriebes – jede Bewegung, bevor sich die Räder bewegen, muss repariert werden.
+ p Vorspannung der Achsschenkel/Achsschenkelbolzen und Radlager prüfen (Rad anheben, bei 12 und 6 Uhr kippen).
+ p Verschlissene Teile ersetzen, alle Lenkungs- und Panhardstabschrauben mit vorgeschriebenem Drehmoment anziehen, einen neuen Lenkungsdämpfer einbauen (ein Dämpfer verdeckt die Ursache, behebt sie aber nicht).
+ p Achsvermessung einstellen, besonders Nachlauf und Spur; Räder auswuchten.
+ v Kein Flattern über Unebenheiten bei 80–100 km/h; kein Spiel in den Lenkgelenken.
+ x Bei Fahrzeugen mit Starrachse Lenkung und Panhardstab bei jeder Wartung prüfen; nach Geländeeinsatz nachziehen.
+
+C steercoupling
+ ! Gelenke der Lenksäule sind Sicherheitsteile: neue Schrauben verwenden, wo vorgeschrieben, und richtig sichern.
+ k Neue Lenkzwischenwelle oder Hardyscheibe, neue Klemmschrauben, Drehmomentschlüssel, Schraubensicherung wenn vorgeschrieben.
+ p Bestätigen: Klopfen oder Spiel im Lenkrad, das von der Lenksäule und nicht von den Rädern kommt. Die Gelenke der Zwischenwelle halten, während ein Helfer das Lenkrad leicht dreht: Bewegung in einem Gelenk oder an der Verzahnung = verschlissen.
+ p Befestigungsschrauben von Lenkgetriebe oder Zahnstange auf festen Sitz prüfen – lose Befestigungen ergeben ähnliche Symptome.
+ p Lage der Welle markieren (Lenkung geradeaus), Zwischenwelle oder Kupplung ersetzen, neue Klemmschrauben mit vorgeschriebenem Drehmoment anziehen (die Schraube muss durch die Nut in der Verzahnung gehen).
+ v Kein Klopfen und kein Spiel in der Lenksäule; Lenkrad mittig.
+ x Befestigungsschrauben und Kupplungen bei jeder Wartung prüfen.

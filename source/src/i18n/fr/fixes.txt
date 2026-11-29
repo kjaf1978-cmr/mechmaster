@@ -1074,3 +1074,125 @@ C rearbrakes
  p Poser les mâchoires et ressorts neufs comme de l'autre côté, prérégler jusqu'à ce que le tambour glisse juste, puis actionner pédale/frein à main pour finir le rattrapage automatique.
  v Pédale plus haute, frein à main qui tient avec moins de crans, roues arrière libres après freinage.
  x Contrôler les mâchoires arrière un entretien sur deux ; remplacer le kit d'accessoires avec les mâchoires.
+
+# ---------- SUSPENSION, DIRECTION, PNEUS ----------
+C shocks
+ ! Les ressorts hélicoïdaux des jambes de force emmagasinent une grande force : utiliser un vrai compresseur de ressorts avec les deux crochets bien en place ; ne jamais dévisser l'écrou supérieur d'une jambe ressort non comprimé.
+ k Amortisseurs neufs (paire d'essieu), compresseur de ressorts pour jambes de force, coupelles/butées/soufflets neufs, clé dynamométrique.
+ p Confirmer : appuyer fort sur chaque coin puis relâcher – plus d'un rebond = usé. Rechercher de l'huile qui coule le long du corps de l'amortisseur et des silentblocs usés.
+ p Remplacer les deux amortisseurs de l'essieu. Jambes de force : comprimer le ressort uniformément, retirer l'écrou supérieur, transférer le ressort sur la jambe neuve avec coupelle et soufflet neufs ; placer les extrémités du ressort dans leurs logements.
+ p Ne serrer les vis à silentblocs que véhicule sur ses roues à hauteur de caisse normale (sinon les silentblocs sont vrillés et s'usent vite).
+ p Contrôler la géométrie après remplacement des jambes avant.
+ v La voiture se stabilise après un rebond ; pas de cognement sur les bosses ; stable à vitesse élevée.
+ x Inspecter les amortisseurs tous les 20 000 km sur mauvaises routes ; les remplacer par paire.
+
+C swaylinks
+ k Biellettes et/ou silentblocs de barre stabilisatrice neufs, clés (souvent une clé Allen pour tenir la rotule), dégrippant.
+ p Confirmer : cognement sur petites bosses ou routes inégales à basse vitesse. Roues au sol, saisir chaque biellette et pousser – jeu ou claquement = biellette usée. Contrôler les silentblocs de fixation de la barre au châssis (fissures).
+ p Déposer la biellette : tenir la rotule avec la clé Allen en dévissant l'écrou. Poser biellettes et silentblocs neufs.
+ p Serrer les écrous des biellettes véhicule sur ses roues (ou les deux côtés chargés de la même façon) pour ne pas précontraindre la barre.
+ v Plus de cognement sur ralentisseurs ou nids-de-poule.
+ x Inspecter les biellettes quand les roues sont déposées pour les freins.
+
+C balljoint
+ ! Une rotule qui se déboîte fait plier la roue : remplacer immédiatement les rotules usées. Utiliser un arrache-rotule, pas un marteau sur le filetage.
+ k Arrache-rotule, rotules ou triangles complets neufs, outils de presse pour silentblocs, écrous et goupilles neufs, clé dynamométrique ; géométrie ensuite.
+ p Confirmer : lever la roue pour que la suspension pende, basculer la roue à 12 h et 6 h pendant qu'un aide regarde la rotule (ou faire levier sous le pneu) : mouvement visible dans la rotule = usée. Un soufflet déchiré laisse entrer la saleté.
+ p Examiner les silentblocs de triangle (fissures, mouvement – faire levier entre le bras et son support).
+ p Déposer la rotule usée (boulonnée, rivetée ou emmanchée – suivre le manuel) ; poser la neuve avec un écrou autofreiné neuf ou un écrou crénelé et une goupille, serrés au couple prescrit.
+ p Serrer les vis des silentblocs à hauteur de caisse normale. Faire régler la géométrie.
+ v Pas de jeu à la rotule ; pas de claquement au freinage ou sur les bosses ; direction droite.
+ x Graisser à chaque entretien les rotules munies de graisseurs ; remplacer tôt les soufflets déchirés.
+
+C springs
+ ! Ne jamais travailler sous un véhicule soutenu seulement par un cric. Lames et ressorts hélicoïdaux emmagasinent de l'énergie – utiliser de vrais compresseurs et soutenir le pont pendant la dépose.
+ k Ressort ou paquet de lames neuf (ou lames individuelles), brides et écrous neufs (ne pas les réutiliser), boulon central, silentblocs/jumelles, chandelles, clé dynamométrique.
+ p Confirmer : véhicule plus bas d'un coin ou à l'arrière (mesurer la hauteur centre de roue – passage de roue des deux côtés : plus d'environ 1–2 cm d'écart), lame cassée visible, cognement sur les bosses, pont décalé (contrôler l'empattement des deux côtés).
+ p Soutenir le châssis sur chandelles et le pont avec un cric ; retirer brides et axes d'œil/jumelle ; remplacer les lames cassées ou le paquet complet, silentblocs neufs.
+ p Engager le boulon central dans le trou de centrage du pont, poser des brides neuves, serrer les écrous uniformément en croix au couple prescrit ; resserrer après 500 km (les brides se tassent).
+ p Ressorts hélicoïdaux : les remplacer par paire d'essieu avec la bonne raideur pour la charge.
+ v Hauteur de caisse égale des deux côtés ; pont d'équerre avec le châssis ; pas de cognement.
+ x Respecter la charge utile ; resserrer les brides à chaque entretien sur les camions et pick-up.
+
+C strutmount
+ ! Utiliser un compresseur de ressorts pour démonter la jambe de force – un ressort libéré peut tuer.
+ k Coupelle supérieure et roulement neufs, compresseur de ressorts, clé dynamométrique, géométrie après l'intervention.
+ p Confirmer : claquement ou grincement en haut de la jambe en braquant à l'arrêt ou sur les bosses ; caoutchouc fissuré visible sur la coupelle sous le capot.
+ p Déposer la jambe, comprimer le ressort, retirer l'écrou supérieur, poser coupelle et roulement neufs (roulement dans le sens marqué), remonter avec le ressort correctement en place.
+ p Serrer l'écrou supérieur au couple prescrit ; contrôler la géométrie.
+ v Plus de grincement en braquant à l'arrêt, plus de claquement sur les bosses.
+ x Remplacer les coupelles en même temps que les jambes de force.
+
+C tierod
+ ! Marquer ou compter les tours de l'ancienne rotule de direction avant la dépose pour garder un parallélisme proche ; faire régler la géométrie ensuite.
+ k Arrache-rotule, rotules ou biellettes de direction neuves, écrous/goupilles neufs, clés, réglage de géométrie.
+ p Confirmer : roues au sol et moteur arrêté, un aide bouge légèrement le volant à gauche/à droite pendant que vous tenez chaque articulation – tout jeu libre avant que la roue bouge = articulation usée. Contrôler aussi les rotules axiales sous les soufflets de crémaillère.
+ p Desserrer le contre-écrou, marquer la position sur le filetage, extraire la rotule du levier de direction, dévisser l'ancienne en comptant les tours, visser la neuve du même nombre de tours.
+ p Poser l'écrou neuf (et la goupille), serrer au couple prescrit, serrer le contre-écrou. Remplacer les soufflets de crémaillère déchirés.
+ p Faire régler immédiatement la géométrie (parallélisme) – un mauvais parallélisme use vite les pneus.
+ v Pas de jeu dans la direction, volant droit, le véhicule roule droit.
+ x Inspecter les articulations de direction à chaque entretien ; remplacer les soufflets déchirés.
+
+C alignment
+ k Banc de géométrie professionnel (le mieux), ou méthode à la ficelle/au mètre pour un contrôle provisoire du parallélisme, cale-volant.
+ p Avant le réglage, remplacer rotules, silentblocs et roulements usés et régler les pressions des pneus – un réglage sur des pièces usées ne tient pas.
+ p Mesurer parallélisme, carrossage et chasse véhicule à vide sur une surface plane. Comparer avec les valeurs du constructeur (parallélisme souvent 0–2 mm de pincement sur les pick-up à propulsion ; voir le manuel).
+ p Régler le parallélisme aux biellettes (même nombre de tours de chaque côté pour garder le volant droit) ; carrossage/chasse aux excentriques ou cales s'il y en a. Si les valeurs ne peuvent pas être atteintes, chercher des pièces tordues (triangles, porte-fusées, pont).
+ v Volant droit, le véhicule ne tire pas, les pneus s'usent régulièrement (contrôler après 2 000 km).
+ x Contrôler la géométrie après un gros nid-de-poule ou une bordure, et tous les 20 000 km sur mauvaises routes.
+
+C tyrepressure
+ k Manomètre de pneus précis, compresseur, outil d'obus de valve, eau savonneuse.
+ p Trouver les bonnes pressions sur l'étiquette du montant de porte, la trappe à carburant ou le manuel (avant et arrière peuvent différer ; valeurs plus élevées en pleine charge).
+ p Contrôler les pressions à froid (moins de 2 km parcourus ou 3 heures d'arrêt). Des pneus chauds indiquent environ 0,2–0,4 bar de plus – ne pas dégonfler des pneus chauds pour les « corriger ».
+ p Gonfler à la valeur prescrite ; contrôler aussi la roue de secours.
+ p Si un pneu perd régulièrement de la pression, pulvériser de l'eau savonneuse sur la bande de roulement, la valve et le bord de jante pour voir les bulles (crevaison, valve qui fuit, jante corrodée) ; réparer.
+ v Tous les pneus à la pression prescrite ; toujours corrects une semaine plus tard.
+ x Contrôler les pressions toutes les deux semaines et avant les longs trajets ou les lourdes charges.
+
+C imbalance
+ k Équilibreuse, masses d'équilibrage, comparateur de voile, éventuellement jante ou pneu neuf.
+ p Confirmer : tremblement du volant à une vitesse précise (souvent 80–110 km/h) qui diminue au-dessus ou en dessous ; masse d'équilibrage perdue (trace propre sur la jante).
+ p Équilibrer toutes les roues ; contrôler le voile de la jante et du pneu (doit être inférieur à environ 1 mm) et les hernies.
+ p Redresser une jante acier tordue ou la remplacer ; remplacer un pneu à ceinture cassée (bosse sur la bande de roulement, voile en rotation).
+ p Serrer les écrous de roue en étoile à la clé dynamométrique.
+ v Pas de tremblement à aucune vitesse ; volant stable.
+ x Rééquilibrer après chaque réparation ou permutation de pneus.
+
+C tyredamage
+ ! Ne pas rouler avec un pneu qui a une hernie sur le flanc, une coupure jusqu'aux nappes ou de l'acier visible : il peut éclater. Monter la roue de secours.
+ k Roue de secours, cric et clé de roue, kit de réparation champignon (réparation professionnelle par l'intérieur), pneu neuf de mêmes dimensions, indice de charge et indice de vitesse.
+ p Inspecter : hernie ou coupure sur le flanc = remplacer le pneu (les flancs ne se réparent pas). Profondeur de sculpture sous 1,6 mm (minimum légal dans beaucoup de pays ; 3 mm conseillés sur route mouillée) = remplacer.
+ p Crevaison de la bande de roulement jusqu'à environ 6 mm dans la zone centrale : démonter le pneu de la jante, contrôler l'intérieur (dégâts dus au roulage à plat), réparer par l'intérieur avec un champignon combiné.
+ p Monter le pneu neuf ou réparé, équilibrer la roue, gonfler à la pression prescrite.
+ p Remplacer si possible les pneus d'un même essieu par paire (même modèle et même usure).
+ v Pas de perte d'air après 24 heures ; pas de vibration.
+ x Contrôler les pneus chaque semaine (coupures, clous) ; éviter de rouler pneus dégonflés.
+
+C steerbox
+ k Liquide de direction assistée du type prescrit (ATF ou liquide spécial – voir le bouchon du réservoir), durites/joints neufs, outils de réglage du boîtier ou boîtier en échange standard, pompe neuve si nécessaire.
+ p Contrôler le niveau (moteur arrêté ou comme indiqué) et chercher les fuites aux durites, à la pompe et aux joints du boîtier/de la crémaillère. Liquide mousseux = entrée d'air (niveau bas ou durite d'aspiration qui fuit).
+ p Réparer les fuites, remplir et purger : moteur tournant, tourner lentement 10 fois de butée à butée, compléter jusqu'à ce qu'il n'y ait plus de bulles.
+ p Jeu au volant avec un boîtier à recirculation de billes (pick-up, camions) : contrôler d'abord les fixations du boîtier et les articulations ; puis régler par petites quantités la vis de précharge du secteur selon le manuel (trop serré rend la direction dure et sans rappel).
+ p Pompe qui siffle avec le bon liquide = pompe usée : la remplacer. Direction dure d'un côté = valve de crémaillère/boîtier usée : la reconditionner.
+ v Direction légère et silencieuse sans jeu excessif (souvent moins d'environ 30 mm à la jante du volant) ; pas de fuite.
+ x Contrôler le niveau à chaque entretien ; ne pas tenir la direction en butée plus de quelques secondes.
+
+C deathwobble
+ ! Un violent tremblement du train avant sur un véhicule à pont rigide peut faire perdre le contrôle : ralentir fermement et s'arrêter ; ne pas rouler vite avant réparation.
+ k Amortisseur de direction, silentblocs de barre Panhard, rotules de barre de direction, roulements de pivots/cales de précharge, banc de géométrie, clé dynamométrique.
+ p Roues au sol et moteur tournant, un aide tourne légèrement le volant dans les deux sens pendant que vous regardez chaque articulation : rotules de barre d'accouplement, barre de commande, silentblocs et fixations de barre Panhard, fixation du boîtier de direction – tout mouvement avant que les roues bougent doit être réparé.
+ p Contrôler la précharge des pivots et les roulements de roue (lever la roue, basculer à 12 h et 6 h).
+ p Remplacer les pièces usées, serrer toutes les vis de direction et de barre Panhard au couple prescrit, poser un amortisseur de direction neuf (un amortisseur masque la cause mais ne la supprime pas).
+ p Régler la géométrie, surtout chasse et parallélisme ; équilibrer les roues.
+ v Plus de tremblement en passant des bosses à 80–100 km/h ; pas de jeu dans les articulations de direction.
+ x Inspecter direction et barre Panhard à chaque entretien sur les véhicules à pont rigide ; resserrer après un usage tout-terrain.
+
+C steercoupling
+ ! Les articulations de colonne de direction sont des pièces de sécurité : utiliser des vis neuves quand c'est prescrit et les freiner correctement.
+ k Arbre intermédiaire ou flector de direction neuf, vis de serrage neuves, clé dynamométrique, frein-filet si prescrit.
+ p Confirmer : cognement ou jeu ressenti au volant qui vient de la colonne et non des roues. Tenir les articulations de l'arbre intermédiaire pendant qu'un aide tourne légèrement le volant : mouvement dans une articulation ou aux cannelures = usé.
+ p Contrôler le serrage des vis de fixation du boîtier ou de la crémaillère – des fixations desserrées donnent des symptômes semblables.
+ p Marquer la position de l'arbre (direction en ligne droite), remplacer l'arbre intermédiaire ou le flector, poser des vis de serrage neuves serrées au couple prescrit (la vis doit passer dans la gorge des cannelures).
+ v Plus de cognement ni de jeu dans la colonne de direction ; volant centré.
+ x Contrôler vis de fixation et accouplements à chaque entretien.

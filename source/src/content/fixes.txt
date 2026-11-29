@@ -1076,3 +1076,125 @@ C rearbrakes
  p Fit new shoes and springs as on the other side, pre-adjust until the drum just slides on, then operate the brake pedal/handbrake to finish self-adjustment.
  v Higher pedal, handbrake holds with fewer clicks, rear wheels free after braking.
  x Check rear shoes at every second service; replace the hardware kit with the shoes.
+
+# ---------- SUSPENSION, STEERING, TYRES ----------
+C shocks
+ ! Coil springs on struts store great force: use a proper spring compressor with both hooks secured; never undo the top nut of a strut with the spring not compressed.
+ k New shock absorbers (axle pair), spring compressor for struts, new top mounts/bump stops/dust boots, torque wrench.
+ p Confirm: push down hard on each corner and release – more than one rebound = worn. Look for oil leaking down the body of the shock and worn bushes.
+ p Replace both shocks on the axle. For struts: compress the spring evenly, remove the top nut, transfer the spring to the new strut with new top mount and boot; align the spring ends in their seats.
+ p Tighten rubber-bushed bolts only with the vehicle standing on its wheels at normal ride height (otherwise the bushes are twisted and wear quickly).
+ p Check wheel alignment after replacing front struts.
+ v The car settles after one rebound; no knocking over bumps; stable at speed.
+ x Inspect shocks every 20 000 km on rough roads; replace in pairs.
+
+C swaylinks
+ k New anti-roll bar links and/or bushes, spanners (often a hex key to hold the ball stud), penetrating oil.
+ p Confirm: knocking over small bumps or uneven roads at low speed. With the wheels on the ground, grip each link and push – play or clicking = worn link. Check the bar's frame bushes for cracks.
+ p Remove the link: hold the ball stud with the hex key while undoing the nut. Fit new links and bushes.
+ p Tighten link nuts with the vehicle on its wheels (or both sides loaded equally) to avoid preloading the bar.
+ v No knock over speed bumps or potholes.
+ x Inspect links when the wheels are off for brake work.
+
+C balljoint
+ ! A ball joint that separates makes the wheel fold under: replace worn joints immediately. Use a ball-joint splitter, not a hammer on the stud thread.
+ k Ball joint splitter, new ball joints or complete control arms, bush press tools, new nuts and split pins, torque wrench; wheel alignment afterwards.
+ p Confirm: lift the wheel so the suspension hangs, rock the wheel at 12 and 6 o'clock while a helper watches the joint (or use a pry bar under the tyre): visible movement in the joint = worn. Torn rubber boots let in dirt.
+ p Inspect control arm bushes for cracks and movement (pry the arm against its mount).
+ p Remove the worn joint (bolted, riveted or pressed – follow the manual); fit the new one with a new self-locking nut or castle nut and split pin, tightened to specification.
+ p Tighten bush bolts at normal ride height. Have wheel alignment set.
+ v No play at the joint; no clunk when braking or over bumps; steering straight.
+ x Grease joints that have nipples at every service; replace torn boots early.
+
+C springs
+ ! Never work under a vehicle supported only by a jack. Leaf spring packs and coil springs store energy – use proper compressors and support the axle when removing.
+ k New spring or leaf pack (or individual leaves), new U-bolts and nuts (do not reuse), centre bolt, bushes/shackles, axle stands, torque wrench.
+ p Confirm: vehicle sitting lower on one corner or at the rear (measure ride height from wheel centre to arch on both sides – more than about 1–2 cm difference), broken leaf visible, knocking over bumps, axle shifted (check wheelbase on both sides).
+ p Support the chassis on stands and the axle with a jack; remove U-bolts and spring eye bolts/shackle; replace broken leaves or the complete pack, new bushes.
+ p Fit the centre bolt into the axle locating hole, new U-bolts, tighten nuts evenly in a cross pattern to specification; retighten after 500 km (U-bolts settle).
+ p For coil springs: replace in axle pairs with the correct rating for the load.
+ v Equal ride height both sides; axle square to the frame; no knocks.
+ x Respect the payload; retighten U-bolts at services on trucks and pickups.
+
+C strutmount
+ ! Use a spring compressor when separating the strut – a released spring can kill.
+ k New top mount and bearing, spring compressor, torque wrench, wheel alignment after the job.
+ p Confirm: clunk or creak from the top of the strut when turning the steering on the spot or going over bumps; cracked rubber visible at the top mount under the bonnet.
+ p Remove the strut, compress the spring, remove the top nut, fit the new top mount and bearing (bearing side as marked), reassemble with the spring correctly seated.
+ p Tighten the top nut to specification; check alignment.
+ v No creak when turning on the spot, no clunk over bumps.
+ x Replace top mounts when replacing struts.
+
+C tierod
+ ! Mark or count the turns of the old tie rod end before removal to keep the toe setting close; have alignment set afterwards.
+ k Ball joint splitter, new tie rod ends or inner rods, new nuts/split pins, spanners, wheel alignment.
+ p Confirm: with the wheels on the ground and engine off, a helper rocks the steering wheel left/right slightly while you hold each joint – any free play before the wheel moves = worn joint. Check the inner joints under the rack boots too.
+ p Loosen the lock nut, mark the thread position, split the joint from the steering arm, unscrew the old end counting turns, screw on the new end by the same number of turns.
+ p Fit the new nut (and split pin), tighten to specification, tighten the lock nut. Replace torn rack boots.
+ p Have the wheel alignment (toe) set immediately – wrong toe wears tyres quickly.
+ v No play in the steering, straight steering wheel, vehicle tracks straight.
+ x Inspect steering joints at every service; replace torn boots.
+
+C alignment
+ k Professional alignment equipment (best), or string/tape method for a temporary toe check, steering wheel holder.
+ p Before aligning, replace worn joints, bushes and bearings and set tyre pressures – alignment on worn parts does not hold.
+ p Measure toe, camber and caster with the vehicle unloaded on a level surface. Compare with the manufacturer's values (toe often 0–2 mm toe-in on rear-wheel-drive pickups; see manual).
+ p Adjust toe at the tie rods (equal turns each side to keep the steering wheel straight); camber/caster at adjustable cams or shims where fitted. If values cannot be reached, look for bent parts (control arms, knuckles, axle).
+ v Steering wheel straight, vehicle does not pull, tyres wear evenly (check after 2 000 km).
+ x Check alignment after hitting a large pothole or kerb, and every 20 000 km on rough roads.
+
+C tyrepressure
+ k Accurate tyre pressure gauge, compressor, valve core tool, soapy water.
+ p Find the correct pressures on the door pillar sticker, fuel flap or manual (front and rear can differ; higher values for full load).
+ p Check pressures cold (driven less than 2 km or parked for 3 hours). Hot tyres read about 0.2–0.4 bar higher – do not let air out of hot tyres to "correct" them.
+ p Inflate to specification; check the spare too.
+ p If one tyre keeps losing pressure, spray soapy water on the tread, valve and rim edge to find the bubbles (puncture, leaking valve, rim corrosion); repair.
+ v All tyres at the specified pressure; still correct one week later.
+ x Check pressures every two weeks and before long trips or carrying heavy loads.
+
+C imbalance
+ k Wheel balancer, balance weights, runout gauge, possibly a new rim or tyre.
+ p Confirm: steering wheel shake at a particular speed (often 80–110 km/h) that eases above or below; a lost balance weight (clean spot on the rim).
+ p Balance all wheels on a balancer; check the rim and tyre for runout (should be under about 1 mm) and bulges.
+ p Straighten a bent steel rim or replace it; replace a tyre with a broken belt (lump in the tread, wobble when spinning).
+ p Tighten wheel nuts in a star pattern with a torque wrench.
+ v No shake at any speed; steering wheel steady.
+ x Rebalance after every tyre repair or rotation.
+
+C tyredamage
+ ! Do not drive on a tyre with a sidewall bulge, cut to the cords, or exposed steel: it can burst. Fit the spare.
+ k Spare wheel, jack and wheel brace, tyre plug-patch repair kit (professional internal repair), new tyre of the same size, load index and speed rating.
+ p Inspect: bulge or cut on the sidewall = replace the tyre (sidewalls cannot be repaired). Tread depth below 1.6 mm (legal minimum in many countries; 3 mm recommended on wet roads) = replace.
+ p Tread puncture up to about 6 mm in the central area: remove the tyre from the rim, inspect inside for damage from running flat, repair from inside with a combined plug-patch.
+ p Fit the new or repaired tyre, balance the wheel, inflate to specification.
+ p Replace tyres on the same axle in pairs where possible (same model and wear).
+ v No air loss after 24 hours; no vibration.
+ x Check tyres weekly for cuts and nails; avoid driving on deflated tyres.
+
+C steerbox
+ k Power steering fluid of the specified type (ATF or special fluid – see the reservoir cap), new hoses/seals, steering box adjustment tools or exchange box, new pump if needed.
+ p Check fluid level (engine off or as marked) and look for leaks at hoses, pump and box/rack seals. Foamy fluid = air entering (low level or leaking suction hose).
+ p Repair leaks, refill and bleed: engine running, turn lock to lock slowly 10 times, top up until no more bubbles appear.
+ p Play at the steering wheel with a recirculating ball box (pickups, trucks): check box mountings and joints first; then adjust the box sector shaft preload screw by small amounts per manual (too tight makes steering stiff and not self-centring).
+ p Whining pump with correct fluid = worn pump: replace. Heavy steering on one side = worn rack/box valve: recondition.
+ v Light, quiet steering with no excessive free play (often less than about 30 mm at the rim); no leaks.
+ x Check the fluid level at every service; do not hold the steering at full lock for more than a few seconds.
+
+C deathwobble
+ ! A violent front-end shake on a solid-axle vehicle can cause loss of control: slow down firmly and stop; do not drive fast until repaired.
+ k Steering damper, panhard rod bushes, track rod ends, swivel hub bearings/preload shims, wheel alignment equipment, torque wrench.
+ p With wheels on the ground and engine running, a helper turns the steering wheel back and forth slightly while you watch every joint: track rod ends, drag link, panhard rod bushes and mounts, steering box mounting – any movement before the wheels move must be repaired.
+ p Check swivel/king pin preload and wheel bearings (lift the wheel, rock at 12 and 6 o'clock).
+ p Replace worn parts, tighten all steering and panhard bolts to specification, fit a new steering damper (a damper hides but does not cure the cause).
+ p Set alignment, especially caster and toe; balance the wheels.
+ v No shake when hitting bumps at 80–100 km/h; no play in the steering joints.
+ x Inspect steering and panhard joints at every service on solid-axle vehicles; retighten after off-road use.
+
+C steercoupling
+ ! Steering column joints are safety parts: use new bolts where specified and secure them properly.
+ k New intermediate shaft or flexible coupling, new pinch bolts, torque wrench, thread locker if specified.
+ p Confirm: knocking or play felt in the steering wheel that comes from the column, not the wheels. Hold the intermediate shaft joints while a helper turns the wheel slightly: movement in a joint or at the splines = worn.
+ p Check the steering box or rack mounting bolts for tightness – loose mounts give similar symptoms.
+ p Mark the shaft position (steering straight-ahead), replace the intermediate shaft or coupling, fit new pinch bolts tightened to specification (the bolt must pass through the groove in the splines).
+ v No knock or play in the steering column; steering wheel centred.
+ x Check mounting bolts and couplings at every service.
