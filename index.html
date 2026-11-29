@@ -113,7 +113,7 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.14.0</span><button class="hsearch" id="hsearch" aria-label="Search: describe the situation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button><select id="langsel" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="de">DE</option></select><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
+<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.15.0</span><button class="hsearch" id="hsearch" aria-label="Search: describe the situation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button><select id="langsel" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="de">DE</option></select><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
 <main id="app"><p>Loading…</p></main>
 <nav class="tabs" id="tabs">
 <button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l9-4 9 4-9 4z"/><path d="M7 8v5c0 2 10 2 10 0V8"/></svg>Learn</button>
@@ -122,13 +122,13 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <button data-tab="driver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M3.5 10h17M12 14v7"/></svg>Driver</button>
 <button data-tab="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Progress</button>
 </nav>
-<script src="diagrams.js?v=1.14.0"></script>
-<script src="diagrams2.js?v=1.14.0"></script>
-<script src="diagrams3.js?v=1.14.0"></script>
-<script src="data.js?v=1.14.0"></script>
-<script src="search.js?v=1.14.0"></script>
-<script src="stats.js?v=1.14.0"></script>
-<script>(function(){var L;try{L=(JSON.parse(localStorage.getItem('mechmaster.v1'))||{}).lang;}catch(e){}if(!L){var n=(navigator.language||'en').slice(0,2).toLowerCase();L=(n==='fr'||n==='de')?n:'en';}window.APPLANGCODE=L;document.documentElement.lang=L;if(L!=='en')document.write('<script src="lang.'+L+'.js?v=1.14.0"><\/script>');})();</script>
+<script src="diagrams.js?v=1.15.0"></script>
+<script src="diagrams2.js?v=1.15.0"></script>
+<script src="diagrams3.js?v=1.15.0"></script>
+<script src="data.js?v=1.15.0"></script>
+<script src="search.js?v=1.15.0"></script>
+<script src="stats.js?v=1.15.0"></script>
+<script>(function(){var L;try{L=(JSON.parse(localStorage.getItem('mechmaster.v1'))||{}).lang;}catch(e){}if(!L){var n=(navigator.language||'en').slice(0,2).toLowerCase();L=(n==='fr'||n==='de')?n:'en';}window.APPLANGCODE=L;document.documentElement.lang=L;if(L!=='en')document.write('<script src="lang.'+L+'.js?v=1.15.0"><\/script>');})();</script>
 <script>
 {
 const D = window.APPDATA;
@@ -513,7 +513,7 @@ function vDiag(){
   if(DX.cat) h+=`<div class="card"><div class="chips">${ST().symOrder(vctx, learnData(), DX.cat).map(s=>`<button class="chip ${DX.sel.has(s.id)?'on':''}" data-act="sym" data-v="${s.id}">${esc(s.t)}</button>`).join('')}</div></div>`;
   h+=`<h3>When does it happen?</h3><div class="chips">${CONDS.map(c=>`<button class="chip ${DX.cond.has(c[0])?'on':''}" data-act="cond" data-v="${c[0]}">${esc(c[1])}</button>`).join('')}</div>`;
   const r=rank();
-  h+=`<div class="row" style="margin:16px 0"><button class="btn" data-act="dclear" ${DX.sel.size?'':'disabled'}>Clear</button>${r.length?'<button class="btn sec" data-act="dsave">Save this case</button><button class="btn blue" data-act="report">Report / PDF</button>':''}</div>`;
+  h+=`<div class="row" style="margin:16px 0"><button class="btn" data-act="dclear" ${DX.sel.size?'':'disabled'}>Clear</button>${r.length?'<button class="btn sec" data-act="dsave">Save this case</button><button class="btn blue" data-act="report">Report / PDF</button><button class="btn sec" data-act="parts">Parts & catalogues</button>':''}</div>`;
   if(r.length){ const model=DX.model!==''?b.models[+DX.model]:null;
     h+=`<h2>Most likely causes</h2>`;
     if(model) h+=`<div class="card flat"><b>${esc(b.name)} ${esc(model.name)}</b> <span class="muted small">${esc(model.code)} · ${esc(model.years)} · engines: ${esc(model.engines.join(', '))}</span><p class="small" style="margin:.4em 0 0"><b>Known issues for this model:</b> ${esc(model.issues.join('; '))}.</p></div>`;
@@ -522,7 +522,7 @@ function vDiag(){
        <p class="row" style="margin:8px 0"><span class="badge ${u[0]}">${esc(u[1])}</span><span class="badge">${esc(c.who==='DIY'?'Driver can check':c.who==='Mechanic'?'Mechanic job':'Specialist / special tools')}</span></p>
        ${note?`<p class="small"><b>${esc(b.name)} note:</b> ${esc(note)}</p>`:''}
        <details ${i===0?'open':''}><summary>How to confirm (tests)</summary><ol>${c.t.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></details>
-       ${fixHTML(c,i===0)}
+       ${fixHTML(c,i===0)}${partLinks(c)}
        ${extLinks(c.n.replace(/\(.*?\)/g,'')+' '+b.name+(model?' '+model.name:''))}
        ${LESSON[c.l]?`<button class="btn sec small" data-act="lesson" data-v="${c.l}">Learn the principle: ${esc(c.l)} ${esc(LESSON[c.l].title)}</button>`:''}</div>`; }).join('');
     h+=`<p class="small muted">Ranking is a guide based on typical cause–symptom links. Always confirm with the listed tests before replacing parts. If a red "stop" item is possible, do not drive until it is ruled out.</p>`;
@@ -572,13 +572,32 @@ function reportView(){ const b=brandById(S.brand); const m=DX.model!==''?b.model
     ${m&&m.issues.length?`<li><b>Known issues for this model:</b> ${m.issues.map(esc).join('; ')}</li>`:''}
     <li><b>Most likely systems for this vehicle:</b> ${sp.map(x=>`${CATN(x.id)} (${Math.round(x.p*100)} %)`).join(', ')} <span class="rp-sm">(<span>statistics</span> ${esc(STINFO.ver)})</span></li>
     ${lessons.length?`<li><b>Training for the mechanic:</b> ${lessons.map(l=>`${esc(l)} ${esc(LESSON[l].title)}`).join('; ')}</li>`:''}
+    <li><b>Where to find parts:</b><ul>${partsPrint()}</ul></li>
     <li><span>After the repair, record the confirmed cause in the app (Progress → Saved diagnoses) so the statistics learn.</span></li></ol>
    <p class="rp-sm"><span>This report ranks likely causes from the symptoms; it is a guide, not a guarantee. Always confirm with tests before replacing parts and follow the manufacturer's data for torques and fluids.</span></p>
    <div class="rp-sign"><div><span>Mechanic signature</span></div><div><span>Customer signature</span></div></div></div>`;
   after=()=>{ document.querySelectorAll('[data-rp]').forEach(el=>el.addEventListener('change',()=>{ const o=el.dataset.o==='R'?(S.rep||(S.rep={})):(DX.cust||(DX.cust={})); o[el.dataset.rp]=el.value.trim(); save(); render(); })); };
   return h; }
+
+// ---- spare parts: catalogues and shops (Europe, Asia, Americas, Cameroon) ----
+const LT=o=>o[LANG]||o.en;
+const qEN=c=>(c.n_en||c.n);
+function partQuery(c){ const b=brandById(S.brand); const m=DX.model!==''?b.models[+DX.model]:null; return `${b.name} ${m?(m._en||m.name):''} ${qEN(c)}`.replace(/\s+/g,' ').trim(); }
+function partLinks(c){ const q=encodeURIComponent(partQuery(c)); const truck=['sinotruk','shacman','chinese'].includes(S.brand);
+  return `<div class="linkrow noprint"><span class="small"><b>Find parts:</b></span><a href="https://www.google.com/search?q=${q}+part+number" target="_blank" rel="noopener">Google ↗</a><a href="https://www.ebay.com/sch/i.html?_nkw=${q}" target="_blank" rel="noopener">eBay ↗</a>${truck?`<a href="https://www.alibaba.com/trade/search?SearchText=${q}" target="_blank" rel="noopener">Alibaba ↗</a>`:''}<a href="#" data-act="parts">Catalogues</a></div>`; }
+function linkItems(filter){ const out=[]; for(const g of D.links.groups) for(const it of g.items) if(filter(it)) out.push({g,it}); return out; }
+function partsView(){ const b=brandById(S.brand); const mine=it=>it.b.includes(S.brand);
+  let h=`${stack.length?backBtn():''}<h1>Parts & catalogues</h1><p>Online catalogues and shops for spare parts in Europe, Asia, the Americas and Cameroon. Links open in the browser (internet needed).</p>
+  <div class="card"><b>How to order the right part</b><ol class="small" style="margin:.4em 0"><li>Note the VIN (17 characters, on the windscreen, door pillar or registration card) or the Japanese frame number.</li><li>Find the genuine part number in a free catalogue (PartSouq, Amayama, 7zap) using the VIN.</li><li>Search that number in several shops and compare price plus shipping to Cameroon.</li><li>Prefer genuine or known brands for brakes, steering and timing parts; beware of copies sold as genuine.</li><li>For European shops that do not ship to Cameroon, use a forwarding service.</li></ol></div>`;
+  const top=linkItems(mine);
+  if(top.length) h+=`<h2><span>Best for</span> ${esc(b.name)}</h2>${top.map(({it})=>linkCard(it)).join('')}`;
+  for(const g of D.links.groups){ h+=`<h2 data-notr>${esc(LT(g.n))}</h2>${g.items.map(linkCard).join('')}`; }
+  return h; }
+function linkCard(it){ return `<a class="item" href="${esc(it.u)}" target="_blank" rel="noopener" style="text-decoration:none"><span class="grow"><span class="t" data-notr>${esc(it.n)} <span class="small muted">· ${esc(it.r)}</span> ↗</span><br><span class="s" data-notr>${esc(LT(it.d))}</span></span></a>`; }
+function partsPrint(){ const top=linkItems(it=>it.b.includes(S.brand)).slice(0,4); const gen=linkItems(it=>it.n==='PartSouq'||it.n==='7zap').slice(0,2); const L=[...top,...gen].filter((x,i,a)=>a.findIndex(y=>y.it.u===x.it.u)===i).slice(0,5);
+  return L.map(({it})=>`<li data-notr><b>${esc(it.n)}</b> (${esc(it.r)}) – ${esc(it.u)}</li>`).join(''); }
 function vBrands(){ const b=brandById(S.brand);
-  let h=`<h1>Brands</h1><p>Study one brand at a time. The active brand adds model-specific notes in Diagnose.</p><div class="chips">${ST().brandOrder(D.brands).map(x=>`<button class="chip ${x.id===S.brand?'on':''}" data-act="setbrand" data-v="${x.id}">${esc(x.name)}</button>`).join('')}</div>`;
+  let h=`<h1>Brands</h1><p>Study one brand at a time. The active brand adds model-specific notes in Diagnose.</p><div class="chips">${ST().brandOrder(D.brands).map(x=>`<button class="chip ${x.id===S.brand?'on':''}" data-act="setbrand" data-v="${x.id}">${esc(x.name)}</button>`).join('')}</div><div class="row" style="margin-top:10px"><button class="btn blue" data-act="parts">Parts & catalogues</button></div>`;
   const lv=b.level; const n=levelLessonsPassed(lv);
   h+=`<div class="hero" style="margin-top:14px"><div><h2>${esc(b.name)}</h2><p>${esc(lv.desc)}</p></div><div class="big">${n}/${lv.lessons.length}</div></div>`;
   h+=`<button class="item" data-act="models"><span class="grow"><span class="t">Model database – ${b.models.length} models</span><br><span class="s">Years, model codes, engines, drive and known issues (Cameroon 1995–2025)</span></span><span class="badge info">open</span></button>`;
@@ -644,6 +663,7 @@ const ACT = {
   learnreset:(v,t)=>{ if(t.dataset.sure){ S.cases.forEach(k=>delete k.ok); save(); toast('Learning reset'); render(); } else { t.dataset.sure='1'; t.textContent='Tap again to confirm reset'; } },
   statsupd:()=>refreshStats(true),
   report:()=>push(reportView),
+  parts:(v,t,e)=>{ if(e) e.preventDefault(); push(partsView); },
   casereport:v=>{ const k=S.cases[+v]; if(!k||!k.st) return; S.brand=k.st.b; DX={catAuto:true,cat:null,sel:new Set(k.st.sel.filter(id=>SYM[id])),cond:new Set(k.st.cond),text:k.st.text||'',model:k.st.m||'',obd:k.st.obd||'',show:false}; push(reportView); },
   dclear:()=>{ DX={catAuto:true,cat:null,sel:new Set(),cond:new Set(),text:'',model:''}; render(); },
   dsave:()=>{ const b=brandById(S.brand); const r=rank(); S.cases.push({date:today(),brand:b.name,model:DX.model!==''?b.models[+DX.model].name:'',syms:[...DX.sel].map(id=>SYM[id].t),top:r.slice(0,3).map(x=>x.c.n),tid:r.slice(0,3).map(x=>x.c.id),cls:vehCtx().cls,st:{b:S.brand,m:DX.model,sel:[...DX.sel],cond:[...DX.cond],text:DX.text,obd:DX.obd||''}}); S.cases=S.cases.slice(-50); save(); toast('Case saved in Progress'); },

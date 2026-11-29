@@ -13,7 +13,7 @@ for(const code of ['en','fr','de']){
    if(errs.length>n0||len<20){bad++;console.log(code,'FAIL',where||a+' '+v,errs.slice(n0),len);} };
  const tab=async t=>{await p.$eval(`#tabs [data-tab="${t}"]`,e=>e.click());await w(40);};
  let n=0;
- for(const t of ['learn','diag','brands','driver','progress']){await tab(t);n++;}
+ for(const t of ['learn','diag','brands','driver','progress']){await tab(t);n++;} await act('parts',undefined,'parts view');
  for(const id of LESSONS){await act('lesson',id);await act('quiz',id,'quiz '+id);n+=2;}
  for(const br of A.brands){await tab('brands');await act('setbrand',br.id,'brand '+br.id);await act('models',undefined,'models '+br.id);n+=2;}
  await tab('diag');

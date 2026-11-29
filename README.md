@@ -49,6 +49,9 @@ The OBD-II fault code lookup links each of its 63 codes to the matching causes a
 
 Procedures live in `source/src/content/fixes.txt` (English) and `source/src/i18n/{fr,de}/fixes.txt`. The build stops if any cause has no procedure, or if a translation has a different number of lines in any section.
 
+## Spare parts & catalogues (since v1.15.0)
+Brands → "Parts & catalogues" (also in Diagnose): 26 checked links in 8 groups – genuine catalogues by VIN (PartSouq, Amayama, Megazip, 7zap), Asia (BE FORWARD Japan, Alibaba, Made-in-China, AliExpress), Europe (Autodoc, Mister Auto, Oscaro, kfzteile24, daparto), Americas (RockAuto, eBay), truck and machine networks (Cat parts, Renault Trucks Africa, Volvo/SMT Cameroon), Cameroon suppliers directory, forwarding services to Cameroon, VIN decoder and recall check. Links for the active brand are shown first. Every likely cause in Diagnose has "Find parts" search links (Google, eBay, Alibaba for Chinese trucks) and the PDF report lists where to find parts. Data: `source/src/content/links.json` (descriptions in EN/FR/DE).
+
 ## Diagnostic report / PDF (since v1.14.0)
 Diagnose → "Report / PDF" (also for every saved case in Progress) opens a formatted A4 report: workshop, mechanic, customer, plate, mileage; vehicle (brand, model, engines, year, region, roads); problem reported (description, symptoms, conditions, fault code with explanation); the 5 most likely causes with likelihood, urgency, tests and full repair procedure for the top 3; recommendations (do-not-drive warnings, order of checks, known model issues, most likely systems, training) and signature lines. "Print / save as PDF" uses the phone's print dialog ("Save as PDF"). Test: `tests/report.js` (EN/FR/DE, real PDF output).
 

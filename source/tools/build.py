@@ -2,7 +2,7 @@ import json, re, os, sys, shutil, html
 ROOT = "/home/claude"
 SRC = ROOT + "/src"
 DIST = ROOT + "/dist"
-VERSION = "1.14.0"
+VERSION = "1.15.0"
 
 def inline(s):
     s = html.escape(s, quote=False)
@@ -302,7 +302,14 @@ def main():
             for vv in o: _srcs(vv)
     _srcs({k: v for k, v in stats.items() if k != "sources"})
     for vv in stats["cause_src"].values(): assert vv in srcs
-    data = {"v": VERSION, "stats": stats, "ptopics": ptopics, "sections": sections, "syn": syn, "levels": levels, "driver": driver, "brands": brands, "diag": diag, "obd": obd, "obdsys": obdsys,
+    links = json.load(open(f"{SRC}/content/links.json", encoding="utf-8"))
+    for g in links["groups"]:
+        assert set(g["n"]) == {"en", "fr", "de"}, ("links group needs en/fr/de", g["id"])
+        for it in g["items"]:
+            assert it["u"].startswith("https://"), ("links: https only", it["n"])
+            assert set(it["d"]) == {"en", "fr", "de"}, ("links item needs en/fr/de", it["n"])
+            for b in it["b"]: assert b == "all" or b in bids, ("links: unknown brand", it["n"], b)
+    data = {"v": VERSION, "links": links, "stats": stats, "ptopics": ptopics, "sections": sections, "syn": syn, "levels": levels, "driver": driver, "brands": brands, "diag": diag, "obd": obd, "obdsys": obdsys,
             "photos": {k: {kk: v[kk] for kk in ("file", "artist", "license", "source", "title")} for k, v in photos.items()}}
     if os.path.exists(DIST): shutil.rmtree(DIST)
     os.makedirs(DIST + "/img")

@@ -1,0 +1,77 @@
+{
+ "note": "Links checked 2026-11-29. Many European shops do not ship to Cameroon directly; use a forwarding service (see group 'ship').",
+ "groups": [
+  {"id": "oem", "n": {"en": "Genuine parts catalogues – find the exact part number with the VIN", "fr": "Catalogues de pièces d'origine – trouver la référence exacte avec le VIN", "de": "Originalteilekataloge – genaue Teilenummer per FIN finden"},
+   "items": [
+    {"n": "PartSouq", "u": "https://partsouq.com/en/catalog/genuine", "r": "UAE / Asia", "b": ["toyota","nissan","mitsubishi","hyundai","kia","suzuki","mazda","honda","isuzu","mercedes","bmw","volkswagen","ford","peugeot"],
+     "d": {"en": "Free genuine catalogues by VIN or frame number, exploded diagrams, ships worldwide from Dubai.", "fr": "Catalogues d'origine gratuits par VIN ou numéro de châssis, vues éclatées, livraison mondiale depuis Dubaï.", "de": "Kostenlose Originalkataloge per FIN oder Rahmennummer, Explosionszeichnungen, weltweiter Versand aus Dubai."}},
+    {"n": "Amayama", "u": "https://www.amayama.com/en/genuine-catalogs", "r": "Japan / UAE / Europe", "b": ["toyota","mitsubishi","honda","mazda","mercedes","nissan","suzuki","bmw","isuzu"],
+     "d": {"en": "Genuine Japanese parts with VIN or Japanese frame number search; warehouses in Japan, UAE and Latvia.", "fr": "Pièces japonaises d'origine, recherche par VIN ou numéro de châssis japonais ; entrepôts au Japon, aux Émirats et en Lettonie.", "de": "Japanische Originalteile, Suche per FIN oder japanischer Rahmennummer; Lager in Japan, VAE und Lettland."}},
+    {"n": "Megazip", "u": "https://megazip.net/", "r": "Japan / UAE / USA", "b": ["toyota","honda","suzuki","nissan","mitsubishi"],
+     "d": {"en": "Over 10 million genuine Japanese parts with diagrams, delivery to more than 200 countries.", "fr": "Plus de 10 millions de pièces japonaises d'origine avec schémas, livraison dans plus de 200 pays.", "de": "Über 10 Millionen japanische Originalteile mit Zeichnungen, Lieferung in über 200 Länder."}},
+    {"n": "7zap", "u": "https://7zap.com/en/", "r": "Global", "b": ["all"],
+     "d": {"en": "Independent electronic parts catalogue (EPC) for 60+ brands and VIN decoder – use it to find part numbers, then buy anywhere.", "fr": "Catalogue électronique de pièces (EPC) indépendant pour plus de 60 marques et décodeur de VIN – pour trouver les références, puis acheter n'importe où.", "de": "Unabhängiger elektronischer Teilekatalog (EPC) für über 60 Marken und FIN-Decoder – Teilenummern finden, dann überall kaufen."}}
+   ]},
+  {"id": "asia", "n": {"en": "Asia – used and new parts, trucks and machines", "fr": "Asie – pièces neuves et d'occasion, camions et engins", "de": "Asien – neue und gebrauchte Teile, Lkw und Maschinen"},
+   "items": [
+    {"n": "BE FORWARD Auto Parts", "u": "https://autoparts.beforward.jp/", "r": "Japan", "b": ["toyota","nissan","honda","mazda","mitsubishi","suzuki","isuzu"],
+     "d": {"en": "New and used Japanese parts (engines, gearboxes, body parts) shipped from Japan, with Africa support by WhatsApp.", "fr": "Pièces japonaises neuves et d'occasion (moteurs, boîtes, carrosserie) expédiées du Japon, assistance Afrique par WhatsApp.", "de": "Neue und gebrauchte japanische Teile (Motoren, Getriebe, Karosserie) aus Japan, Afrika-Support per WhatsApp."}},
+    {"n": "Alibaba", "u": "https://www.alibaba.com/", "r": "China", "b": ["sinotruk","shacman","chinese","caterpillar"],
+     "d": {"en": "Chinese factories and traders for HOWO, Shacman, Weichai and machine parts. Order by part number (e.g. VG1540030004) and check supplier ratings.", "fr": "Usines et négociants chinois pour pièces HOWO, Shacman, Weichai et engins. Commander par référence (ex. VG1540030004) et vérifier les notes du fournisseur.", "de": "Chinesische Hersteller und Händler für HOWO-, Shacman-, Weichai- und Maschinenteile. Per Teilenummer bestellen (z. B. VG1540030004) und Lieferantenbewertungen prüfen."}},
+    {"n": "Made-in-China", "u": "https://www.made-in-china.com/", "r": "China", "b": ["sinotruk","shacman","chinese"],
+     "d": {"en": "Audited Chinese suppliers of truck parts (WD615 engine parts, HW19710 gearbox parts, cabs, axles).", "fr": "Fournisseurs chinois audités de pièces camion (moteur WD615, boîte HW19710, cabines, ponts).", "de": "Geprüfte chinesische Lieferanten für Lkw-Teile (Motor WD615, Getriebe HW19710, Fahrerhäuser, Achsen)."}},
+    {"n": "AliExpress", "u": "https://www.aliexpress.com/", "r": "China", "b": ["all"],
+     "d": {"en": "Small parts, sensors, tools and OBD scan tools in small quantities with postal delivery.", "fr": "Petites pièces, capteurs, outils et valises OBD en petites quantités, livraison par la poste.", "de": "Kleinteile, Sensoren, Werkzeug und OBD-Diagnosegeräte in kleinen Mengen mit Postversand."}}
+   ]},
+  {"id": "europe", "n": {"en": "Europe – aftermarket and genuine parts", "fr": "Europe – pièces adaptables et d'origine", "de": "Europa – Ersatz- und Originalteile"},
+   "items": [
+    {"n": "AUTODOC", "u": "https://www.autodoc.fr/", "r": "France / EU", "b": ["peugeot","mercedes","volkswagen","bmw","ford","renaulttrucks","all"],
+     "d": {"en": "Very large European catalogue by model and engine; video repair guides.", "fr": "Très grand catalogue européen par modèle et moteur ; tutoriels vidéo de réparation.", "de": "Sehr großer europäischer Katalog nach Modell und Motor; Reparaturvideos."}},
+    {"n": "Mister Auto", "u": "https://www.mister-auto.com/", "r": "France / EU", "b": ["all"],
+     "d": {"en": "More than 300,000 parts and accessories; French customer service.", "fr": "Plus de 300 000 pièces et accessoires ; service client en français.", "de": "Über 300.000 Teile und Zubehör; französischsprachiger Kundendienst."}},
+    {"n": "Oscaro", "u": "https://www.oscaro.com/", "r": "France", "b": ["peugeot","all"],
+     "d": {"en": "French parts shop, strong for Peugeot, Citroën and Renault.", "fr": "Boutique française de pièces, forte sur Peugeot, Citroën et Renault.", "de": "Französischer Teileshop, stark bei Peugeot, Citroën und Renault."}},
+    {"n": "kfzteile24", "u": "https://www.kfzteile24.de/", "r": "Germany", "b": ["mercedes","volkswagen","bmw","all"],
+     "d": {"en": "German parts shop, strong for Mercedes, VW and BMW.", "fr": "Boutique allemande, forte sur Mercedes, VW et BMW.", "de": "Deutscher Teileshop, stark bei Mercedes, VW und BMW."}},
+    {"n": "daparto", "u": "https://www.daparto.de/", "r": "Germany", "b": ["all"],
+     "d": {"en": "German price comparison across many parts shops.", "fr": "Comparateur de prix allemand entre de nombreuses boutiques.", "de": "Deutscher Preisvergleich über viele Teileshops."}}
+   ]},
+  {"id": "america", "n": {"en": "Americas", "fr": "Amériques", "de": "Amerika"},
+   "items": [
+    {"n": "RockAuto", "u": "https://www.rockauto.com/", "r": "USA", "b": ["ford","kia","hyundai","toyota","nissan","honda","all"],
+     "d": {"en": "Large US catalogue with low prices; useful for US-import vehicles (Explorer, Sorento, Camry). Ships internationally.", "fr": "Grand catalogue américain à bas prix ; utile pour les véhicules importés des États-Unis (Explorer, Sorento, Camry). Livre à l'international.", "de": "Großer US-Katalog mit niedrigen Preisen; nützlich für US-Importe (Explorer, Sorento, Camry). Internationaler Versand."}},
+    {"n": "eBay", "u": "https://www.ebay.com/", "r": "Global", "b": ["all"],
+     "d": {"en": "New and used parts from sellers worldwide (including BE FORWARD Japan); check the seller rating.", "fr": "Pièces neuves et d'occasion de vendeurs du monde entier (dont BE FORWARD Japon) ; vérifier la note du vendeur.", "de": "Neue und gebrauchte Teile von Verkäufern weltweit (auch BE FORWARD Japan); Verkäuferbewertung prüfen."}}
+   ]},
+  {"id": "trucks", "n": {"en": "Trucks and machines – manufacturer networks", "fr": "Camions et engins – réseaux constructeurs", "de": "Lkw und Maschinen – Herstellernetze"},
+   "items": [
+    {"n": "Cat Parts (parts.cat.com)", "u": "https://parts.cat.com/", "r": "Global", "b": ["caterpillar"],
+     "d": {"en": "Official Caterpillar store: 1.4 million parts, search by model or serial number, schematics; order through your Cat dealer.", "fr": "Boutique officielle Caterpillar : 1,4 million de pièces, recherche par modèle ou numéro de série, schémas ; commande via le concessionnaire Cat.", "de": "Offizieller Caterpillar-Shop: 1,4 Millionen Teile, Suche nach Modell oder Seriennummer, Schaltpläne; Bestellung über den Cat-Händler."}},
+    {"n": "Renault Trucks Africa – network", "u": "https://www.renault-trucks.africa/en-afr/static/our-network", "r": "Africa", "b": ["renaulttrucks"],
+     "d": {"en": "Official Renault Trucks dealer and parts network in Africa, including Cameroon.", "fr": "Réseau officiel de concessionnaires et de pièces Renault Trucks en Afrique, Cameroun compris.", "de": "Offizielles Renault-Trucks-Händler- und Teilenetz in Afrika, einschließlich Kamerun."}},
+    {"n": "Volvo Trucks Cameroon (SMT)", "u": "https://www.volvotrucks.com/en-cm", "r": "Cameroon", "b": ["renaulttrucks"],
+     "d": {"en": "Volvo dealer in Douala and Yaoundé; DXi engines of Renault Trucks share many Volvo parts.", "fr": "Concessionnaire Volvo à Douala et Yaoundé ; les moteurs DXi de Renault Trucks partagent beaucoup de pièces Volvo.", "de": "Volvo-Händler in Douala und Yaoundé; DXi-Motoren von Renault Trucks teilen viele Volvo-Teile."}}
+   ]},
+  {"id": "cameroon", "n": {"en": "Cameroon – local suppliers", "fr": "Cameroun – fournisseurs locaux", "de": "Kamerun – lokale Lieferanten"},
+   "items": [
+    {"n": "Go Africa Online – spare parts directory", "u": "https://www.goafricaonline.com/cm/directory/spare-parts-car-motorcycle", "r": "Cameroon", "b": ["all"],
+     "d": {"en": "Directory of about 170 spare-parts sellers in Douala, Yaoundé and other towns, with addresses and phone numbers.", "fr": "Annuaire d'environ 170 vendeurs de pièces à Douala, Yaoundé et autres villes, avec adresses et téléphones.", "de": "Verzeichnis von etwa 170 Teilehändlern in Douala, Yaoundé und anderen Städten mit Adressen und Telefonnummern."}},
+    {"n": "Go Africa Online – car dealers", "u": "https://www.goafricaonline.com/cm/directory/car-motorcycle-dealerships", "r": "Cameroon", "b": ["all"],
+     "d": {"en": "Official dealers (CAMI/CFAO, Tractafric, others) – genuine parts and warranty work.", "fr": "Concessionnaires officiels (CAMI/CFAO, Tractafric, autres) – pièces d'origine et travaux sous garantie.", "de": "Vertragshändler (CAMI/CFAO, Tractafric, andere) – Originalteile und Garantiearbeiten."}}
+   ]},
+  {"id": "ship", "n": {"en": "Delivery to Cameroon from Europe and the USA", "fr": "Livraison au Cameroun depuis l'Europe et les États-Unis", "de": "Lieferung nach Kamerun aus Europa und den USA"},
+   "items": [
+    {"n": "Easy-Delivery", "u": "https://www.easy-delivery.com/fr/livraison/auto-doc/cameroun", "r": "France / USA → Cameroon", "b": ["all"],
+     "d": {"en": "Forwarding address in France or the USA; reships orders (e.g. Autodoc) to Cameroon.", "fr": "Adresse de réexpédition en France ou aux États-Unis ; réexpédie les commandes (ex. Autodoc) au Cameroun.", "de": "Weiterleitungsadresse in Frankreich oder den USA; schickt Bestellungen (z. B. Autodoc) nach Kamerun."}},
+    {"n": "ColisExpat", "u": "https://www.colisexpat.com/fr/livraison-expedition/cameroun/mister-auto/", "r": "France → Cameroon", "b": ["all"],
+     "d": {"en": "Forwarding service for French shops such as Mister Auto.", "fr": "Service de réexpédition pour les boutiques françaises comme Mister Auto.", "de": "Weiterleitungsdienst für französische Shops wie Mister Auto."}}
+   ]},
+  {"id": "tools", "n": {"en": "Other useful links – VIN, recalls", "fr": "Autres liens utiles – VIN, rappels", "de": "Weitere nützliche Links – FIN, Rückrufe"},
+   "items": [
+    {"n": "NHTSA recalls (USA)", "u": "https://www.nhtsa.gov/recalls", "r": "USA", "b": ["ford","kia","hyundai","toyota","nissan","honda","all"],
+     "d": {"en": "Check open safety recalls by VIN for vehicles sold in the USA (many imports: Explorer, Sorento, Camry, Theta II engines).", "fr": "Vérifier les rappels de sécurité ouverts par VIN pour les véhicules vendus aux États-Unis (beaucoup d'importations : Explorer, Sorento, Camry, moteurs Theta II).", "de": "Offene Sicherheitsrückrufe per FIN für in den USA verkaufte Fahrzeuge prüfen (viele Importe: Explorer, Sorento, Camry, Theta-II-Motoren)."}},
+    {"n": "7zap VIN decoder", "u": "https://7zap.com/en/", "r": "Global", "b": ["all"],
+     "d": {"en": "Decode the VIN to get model, engine and build options before ordering parts.", "fr": "Décoder le VIN pour connaître modèle, moteur et options avant de commander.", "de": "FIN dekodieren, um Modell, Motor und Ausstattung vor der Bestellung zu kennen."}}
+   ]}
+ ]
+}
