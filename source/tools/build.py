@@ -2,7 +2,7 @@ import json, re, os, sys, shutil, html
 ROOT = "/home/claude"
 SRC = ROOT + "/src"
 DIST = ROOT + "/dist"
-VERSION = "1.3.0"
+VERSION = "1.4.0"
 
 def inline(s):
     s = html.escape(s, quote=False)
@@ -102,8 +102,8 @@ def parse_diag(path):
 def main():
     levels = [parse_lessons(f"{SRC}/content/{n}.txt") for n in ["L0", "L1", "L2", "L3", "L4", "L5"]]
     driver = parse_lessons(f"{SRC}/content/D.txt")
-    brandfiles = {"toyota": "T", "mitsubishi": "M", "mercedes": "MB", "honda": "HO", "volkswagen": "VW", "hyundai": "HY", "bmw": "BM", "caterpillar": "CAT"}
-    models = json.load(open(f"{SRC}/content/models.json")); models.update(json.load(open(f"{SRC}/content/models2.json")))
+    brandfiles = {"toyota": "T", "mitsubishi": "M", "mercedes": "MB", "honda": "HO", "volkswagen": "VW", "hyundai": "HY", "bmw": "BM", "nissan": "NI", "man": "MAN", "caterpillar": "CAT"}
+    models = json.load(open(f"{SRC}/content/models.json")); models.update(json.load(open(f"{SRC}/content/models2.json"))); models.update(json.load(open(f"{SRC}/content/models3.json")))
     brands = []
     for bid, fn in brandfiles.items():
         lv = parse_lessons(f"{SRC}/content/{fn}.txt")

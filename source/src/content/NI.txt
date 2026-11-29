@@ -1,0 +1,212 @@
+%LEVEL NIS | Nissan specialist module | Nissan cars, pickups, SUVs and vans in Cameroon 1995–2025: identification, engines (TD, ZD, YD, QD, QR, HR, VQ), CVT and 4WD, service and known faults.
+
+# NIS-01 | Nissan | Identifying Nissan vehicles and engines
+@practical Locate the VIN, the model code on the identification plate (e.g. D22, D40, Y61) and the engine number stamped on the block; read codes with a Consult-compatible scan tool.
+Nissan vehicles common in Cameroon: the **Hardbody / NP300 / Navara** pickups (D21, D22, D40, D23/NP300), the **Patrol** (Y60, Y61, Y62), **Pathfinder** (R50, R51), **X-Trail** (T30, T31, T32), **Qashqai**, **Sunny / Almera / Sentra**, **Tiida**, **Note**, the **Urvan / Caravan / NV350** vans and minibuses, the **Civilian** bus and the **Cabstar / Atlas** light trucks.
+
+## Nissan model codes
+The chassis code identifies the model generation: **D22** (Navara/Hardbody 1997–2015 in some markets), **D40** (Navara 2005–2015), **D23** (NP300 Navara 2014+), **Y61** (Patrol 1997–2016, still built for some markets), **Y62** (Patrol 2010+), **T30/T31/T32** (X-Trail 1st/2nd/3rd generation), **E25/E26** (Urvan/Caravan/NV350), **W41** (Civilian).
+
+## Nissan engine codes
+Letters = family, numbers = displacement in decilitres, then suffixes (DE = DOHC + electronic injection; DDTi = direct-injection diesel turbo intercooled; ETi = electronic, turbo, intercooled).
+| Engine | Type | Typical vehicles |
+|---|---|---|
+| **TD25 / TD27 / TD27T** | 2.5/2.7 L IDI diesel, timing gears | D21/D22 Hardbody, Terrano, Urvan, Cabstar |
+| **QD32 / QD32T** | 3.2 L IDI diesel | D22, Urvan, Atlas, Civilian |
+| **TD42 / TD42T** | 4.2 L inline-6 IDI diesel | Patrol Y60/Y61, Civilian |
+| **ZD30DDTi / ZD30DDTi CR** | 3.0 L direct injection (pump, later common rail) | Patrol Y61, Navara D22, Cabstar, Urvan |
+| **YD25DDTi** | 2.5 L common rail, timing chain | Navara D22/D40, Pathfinder R51, NP300, Urvan/NV350 |
+| **YS23DDT(T)** | 2.3 L common rail (Renault-Nissan) | Navara D23/NP300 (Europe) |
+| **KA24DE** | 2.4 L petrol | D22 petrol, X-Trail T30 (some markets) |
+| **QR20DE / QR25DE** | 2.0/2.5 L petrol, chain | X-Trail T30/T31, Altima, Sentra |
+| **MR20DE / HR15DE / HR16DE** | 2.0/1.5/1.6 L petrol, chain | Qashqai, Tiida, Note, Sunny, Almera |
+| **VQ35DE / VQ40DE** | 3.5/4.0 L V6, chain | Pathfinder R51, Murano, Navara D40 V6 |
+| **TB45E / TB48DE / VK56VD** | 4.5–5.6 L petrol | Patrol Y61/Y62 |
+
+## Diagnostics
+Nissan dealer software is **Consult (Consult III plus)**. Older Nissans (1990s) display flash codes by turning a screw on the ECU or bridging terminals at the diagnostic connector; ECUs under the dashboard or seat show red/green LED codes.
+
+?? In Nissan engine code YD25DDTi, "25" means:
++ 2.5 litres displacement
+- 25th version
+- 250 horsepower
+- 25 valves
+= Numbers after the family letters give displacement in decilitres.
+?? Which Nissan diesel is the 4.2 L inline six used in the Patrol Y60/Y61?
++ TD42
+- YD25DDTi
+- QR25DE
+- HR16DE
+= The TD42 and TD42T are prized for durability.
+?? Nissan's dealer diagnostic software is called:
++ Consult
+- Techstream
+- HDS
+- Xentry
+= Consult III plus for modern vehicles.
+?? The D40 model code refers to:
++ Navara 2005–2015
+- Patrol Y61
+- Sunny
+- Civilian bus
+= D22 is the older Hardbody/Navara, D23 the NP300.
+?? The YD25DDTi uses which timing drive?
++ Timing chain
+- Rubber belt only
+- No timing drive
+- Gears only
+= Chain and tensioner wear must be monitored.
+?? The ZD30DDTi is found in:
++ Patrol Y61, Navara D22, Cabstar, Urvan
+- Note and Micra
+- Altima V6
+- Qashqai petrol
+= 3.0 L 4-cylinder diesel.
+?? How did many 1990s Nissans show fault codes without a scan tool?
++ Flashing LEDs on the ECU or check-engine light, after activating diagnostic mode
+- Through the radio
+- By horn signals
+- They had no fault memory
+= Count the long and short flashes.
+?? "DDTi" in a Nissan diesel name stands for:
++ Direct injection Diesel Turbo intercooled
+- Double Drive Transfer
+- Diesel Dual Timing
+- Digital Display Transmission
+= Direct-injection turbo intercooled diesel.
+
+# NIS-02 | Nissan | Nissan diesel engines: TD, QD, ZD, YD – service and known faults
+@practical On a YD25DDTi, inspect timing chain noise at cold start, read rail pressure and injector values; on a ZD30, check coolant level and look for signs of overheating; on a TD27, check timing gear backlash noise and injector nozzles.
+| Engine | Known issues to check first | Service notes |
+|---|---|---|
+| **TD25/TD27/TD27T** | Head cracking after overheating; injection pump leaks; worn nozzles (knock, smoke); glow plugs | Timing **gears** (no belt) – very robust; adjust valve clearance at intervals |
+| **QD32** | Similar to TD; underpowered when overloaded; overheating on hills | Gear-driven, durable |
+| **TD42/TD42T** | Head cracking if overheated (turbo versions run hotter); injection pump; high fuel use | Very durable; turbo versions need careful cooling and EGT awareness |
+| **ZD30DDTi** | **Overheating leads to piston and head damage (known weakness)**, especially early versions; EGR valve clogging; injector problems on the common-rail version; turbo VNT sticking | Keep cooling system perfect (radiator, fan clutch, coolant), monitor temperature closely; many owners fit additional temperature gauges |
+| **YD25DDTi** | **Timing chain and tensioner/guide wear** (rattle → can jump teeth); injector wear; EGR clogging; turbo VNT sticking (later); intake swirl valve; DMF on manuals | Change oil often (chain life depends on clean oil); replace chain kit at first signs of rattle |
+| **YS23DDT** | Newer: DPF/EGR on Euro versions, timing chain | Use specified low-SAPS oil |
+
+## Fuel and water
+Common-rail engines (YD25, ZD30 CR, YS23) are sensitive to water and dirt in fuel – drain the separator often, fit a pre-filter for remote use.
+
+?? A known serious weakness of the ZD30DDTi is:
++ Overheating leading to piston and cylinder head damage
+- Air suspension failure
+- Timing belt breakage every 20 000 km
+- Air brake failure
+= Keep the cooling system perfect and watch the temperature gauge.
+?? A rattle at cold start on a YD25DDTi should be checked for:
++ Timing chain, tensioner and guide wear
+- Wheel bearings
+- Normal operation
+- Wipers
+= A stretched chain can jump teeth and cause major damage.
+?? TD27 engines use which timing drive?
++ Gears
+- Rubber belt
+- Chain
+- Electric motor
+= Very durable gear drive.
+?? Why are frequent oil changes particularly important on the YD25DDTi?
++ Timing chain and tensioner life depend on clean oil
+- To change the colour
+- They are not important
+- To cool the AdBlue
+= Dirty oil accelerates chain wear.
+?? Heavy black smoke and knocking on a TD27 often comes from:
++ Worn injector nozzles
+- New tyres
+- Clean air filter
+- Correct timing
+= Pop-test and recondition nozzles.
+?? Turbo VNT sticking on later YD25 and ZD30 causes:
++ Loss of power or over-boost, limp mode
+- Brake failure
+- Radio noise
+- Better economy
+= Soot jams the vanes; clean or replace.
+?? Which Nissan diesel is a 4.2 L six used in Patrol and Civilian?
++ TD42
+- QD32
+- TD25
+- YS23
+= The QD32 is a 3.2 L four-cylinder.
+?? On common-rail Nissan diesels in regions with poor fuel, a good practice is:
++ Draining the water separator often and fitting a pre-filter
+- Never changing the fuel filter
+- Adding petrol
+- Removing the filter
+= Water and dirt destroy injectors.
+
+# NIS-03 | Nissan | Nissan CVT, 4WD systems and known faults by model
+@practical Check CVT fluid condition and the CVT fluid deterioration counter with a scan tool; demonstrate 2WD/4H/4L on a Navara and Patrol; check the X-Trail ALL MODE 4×4 operation and the rear coupling.
+## CVT (Xtronic)
+Nissan uses Jatco CVTs in X-Trail T31/T32, Qashqai, Sentra, Tiida, Note and Altima. They need the exact fluid (**NS-2** older, **NS-3** newer) and periodic changes, especially in heat and on hills. Typical faults: judder, whining, slipping, overheating → limp mode, especially when towing or driving long hills. Check the **CVT fluid deterioration counter** with Consult; update software; replace fluid. Many CVT failures follow years of "lifetime" fluid in hot climates.
+
+## 4WD systems
+- **Part-time 4WD** (Navara D21/D22/D40, Patrol Y60/Y61, Terrano): 2H/4H/4L via transfer case; manual or automatic free-wheeling hubs (D22) or electric shift (D40). Rear differential lock on some Patrol and Navara versions.
+- **ALL MODE 4×4 / i** (X-Trail, Qashqai, Pathfinder R51): electronically controlled coupling to the rear axle; LOCK mode for slippery conditions. Identical tyres required.
+- **Patrol Y62**: full-time 4WD, Hydraulic Body Motion Control.
+
+## Known faults by model
+| Model | Known issues |
+|---|---|
+| **Navara D22** | ZD30 overheating, TD/QD head cracks, leaf springs, free-wheel hubs, rust |
+| **Navara D40** | **Chassis cracking/frame corrosion on some early D40 (2005–2010)** – inspect behind the cab and at spring hangers; YD25 chain; injector; clutch/DMF; rear springs |
+| **NP300 D23** | YS23/YD25 EGR, DPF (Euro), coil-spring rear (some) – overload care |
+| **Patrol Y61** | ZD30 overheating, TD42 durable, rear coil springs, steering box, rust |
+| **Patrol Y62** | VK56 petrol thirst, HBMC hydraulic suspension leaks, brakes |
+| **Pathfinder R51** | YD25 chain, VQ40, automatic gearbox cooler (radiator) internal leak mixing coolant and ATF on some years – check ATF for pink milky colour |
+| **X-Trail T30/T31/T32** | CVT (T31/T32), QR25 oil consumption on some, rear coupling, A/C compressor |
+| **Sunny / Almera / Tiida / Note** | CVT (some), ignition coils, suspension bushes |
+| **Urvan / NV350** | Overload (springs, clutch), YD25/ZD30 issues |
+| **Civilian bus** | TD42/ZD30 cooling, brakes, overload |
+
+?? Nissan CVTs require which fluid type?
++ The specified Nissan CVT fluid (NS-2 or NS-3, as specified)
+- Any automatic fluid (Dexron)
+- Engine oil
+- Brake fluid
+= Wrong fluid destroys the CVT belt grip.
+?? What should be inspected carefully on early Navara D40 pickups?
++ The chassis frame for cracks and corrosion (behind the cab, spring hangers)
+- Only the radio
+- The sunroof
+- The headlight colour
+= A known issue on some early D40.
+?? A pink milky automatic fluid on a Pathfinder R51 suggests:
++ Coolant mixing with ATF through a failed radiator transmission cooler
+- Normal fluid
+- Too much oil
+- Brake fluid contamination
+= Repair quickly: coolant destroys the gearbox clutches.
+?? ALL MODE 4×4 on the X-Trail is:
++ An electronically controlled coupling sending torque to the rear axle when needed
+- A manual part-time transfer case
+- Air suspension
+- A diesel pump
+= Identical tyres are essential.
+?? CVT overheating and limp mode are common when:
++ Towing heavy loads or driving long hills in hot weather
+- Parked overnight
+- Washing the car
+- Using the radio
+= Respect towing limits and change fluid regularly.
+?? The CVT fluid deterioration counter is read:
++ With a Consult-compatible scan tool
+- On the dipstick colour only
+- From the tyre
+- It does not exist
+= It tells when the fluid must be changed.
+?? Patrol Y62 HBMC is:
++ Hydraulic Body Motion Control suspension
+- A gearbox
+- A diesel injector
+- A brake pad
+= Leaks cause warnings and ride problems.
+?? D22 Navara with manual hubs must have the hubs set to:
++ LOCK for 4WD
+- FREE for 4WD
+- Any position
+- Removed
+= Free = front wheels disconnected.

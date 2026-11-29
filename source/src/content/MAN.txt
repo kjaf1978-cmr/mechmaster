@@ -1,0 +1,151 @@
+%LEVEL MAN | MAN Truck & Bus specialist module | MAN trucks and buses in Cameroon 1995–2025: identification, D08/D20/D26 engines, TipMatic, EBS, air system, AdBlue and known faults. Complete L4-08 (trucks and air brakes) first.
+
+# MAN-01 | MAN | Identifying MAN trucks and engines; diagnostics
+@practical Read the VIN and the vehicle data plate of a MAN TGS or TGA; identify the engine (D20/D26/D08), gearbox and axle configuration; connect a MAN-cats or compatible truck scan tool and read all control units.
+MAN trucks are common in Cameroon in logging, mining, construction (tippers), fuel and container transport (Douala port corridor to Chad and the Central African Republic) and as buses. Models: **F2000** (1994–2001), **TGA** (2000–2008), **TGS** and **TGX** (2007–2025), **TGM** and **TGL** (medium and light), **CLA** (simplified truck for emerging markets, India-built), older **F90/M90/L2000**, and **Lion's Coach / Lion's City** buses.
+
+## Model names and configuration
+Example: **MAN TGS 33.400 6×4 BB**:
+- **33** = gross vehicle weight rating in tonnes (33 t).
+- **400** = engine power in metric horsepower (PS).
+- **6×4** = 6 wheel positions, 4 driven.
+- Suffixes: **BB** = leaf-sprung (Blatt-Blatt) for construction/off-road, **BL** = leaf front + air rear, **LL** = air-sprung front and rear, **BLS** tractor unit.
+
+## MAN engines
+| Engine | Type | Vehicles |
+|---|---|---|
+| **D0826 / D0836** | 6.9 L inline 6 (D0836 common rail) | L2000, TGL, TGM |
+| **D2866 / D2876** | 12 L / 12.8 L inline 6 (pump-line-nozzle, then unit injection) | F2000, TGA |
+| **D2066** | 10.5 L inline 6 (unit pumps early, then common rail) | TGA, TGS |
+| **D2676** | 12.4 L inline 6 common rail | TGA, TGS, TGX |
+| **D3876** | 15.2 L inline 6 | TGX high power |
+| **D0834 / D0836 / D1556 (CLA)** | Smaller engines | TGL/TGM/CLA |
+Emission levels vary: many trucks for Cameroon are **Euro 2/3** (no AdBlue); Euro 4/5 TGS/TGX use **AdBlue SCR** and Euro 6 adds DPF.
+
+## Diagnostics
+MAN dealer software is **MAN-cats** (cats = computer aided testing system). The truck's central computers (e.g. **FFR** – vehicle management computer on TGA/TGS, **EDC** – engine control, **EBS** – braking, **TCU/TipMatic** – gearbox, **ECAS** – air suspension) communicate over CAN. Many faults are read as SPN/FMI codes (J1939) or MAN-specific codes.
+
+?? In MAN TGS 33.400, "400" refers to:
++ Engine power in PS (metric horsepower)
+- Payload in kg
+- Wheelbase in cm
+- Fuel tank size
+= 33 = gross weight in tonnes.
+?? The suffix "BB" on a MAN truck means:
++ Leaf springs front and rear (construction/off-road)
+- Air suspension all round
+- Bus body
+- Blue colour
+= LL = air springs front and rear.
+?? MAN dealer diagnostic software is:
++ MAN-cats
+- Xentry
+- Consult
+- Techstream
+= Computer Aided Testing System.
+?? The D2676 engine is a:
++ 12.4 L inline 6-cylinder common-rail diesel
+- 2.0 L petrol
+- V8 petrol
+- Electric motor
+= Used in TGA, TGS, TGX.
+?? Why do many MAN trucks in Cameroon not use AdBlue?
++ They are built to Euro 2/3 emission levels without SCR
+- AdBlue is forbidden
+- MAN never used SCR
+- They run on petrol
+= Euro 4+ versions need AdBlue.
+?? The FFR on a MAN TGA/TGS is:
++ The vehicle management computer coordinating other control units
+- A fuel filter
+- A brake chamber
+- A tyre size
+= Fahrzeugführungsrechner (vehicle management computer).
+?? A 6×4 MAN tipper has:
++ Three axles, two of them driven
+- Six driven wheels and four brakes
+- Six gears and four axles
+- Front-wheel drive only
+= Count wheel positions, not twin tyres.
+?? MAN CLA trucks are:
++ Simplified trucks built for emerging markets
+- Luxury coaches
+- Electric vans
+- Military tanks
+= Built in India for markets like Africa and Asia.
+
+# MAN-02 | MAN | MAN systems: TipMatic, EBS, air suspension, retarders and known faults
+@practical Perform a TipMatic clutch teach-in and gearbox calibration with the diagnostic tool after clutch replacement; inspect the air system (dryer, four-circuit valve, leaks); check ECAS ride height; review typical MAN fault codes.
+## Gearboxes
+- **ZF Ecosplit / Ecomid** manual gearboxes (16 or 9 speed) with air-assisted range and splitter (F2000, TGA).
+- **MAN TipMatic** (ZF AS-Tronic based automated manual): electronic clutch actuator and gear actuator operated by air. Faults: air pressure/quality (water in air → actuator failure), clutch wear (requires **teach-in** after clutch replacement), gear position sensors, software.
+- **MAN HydroDrive** (TGS): hydrostatic front-wheel drive engaged on demand – useful for construction sites without a full 6×6.
+
+## Braking
+- **EBS** (Knorr-Bremse/WABCO) with ABS, ASR (traction control) and brake wear monitoring; disc brakes on TGS/TGX.
+- **EVBec / EVB** (exhaust valve brake) engine brake, **Intarder** (ZF hydraulic retarder) on many long-haul trucks.
+
+## Air system and suspension
+Air dryer cartridge, four-circuit protection valve, ECAS (electronically controlled air suspension) on BL/LL versions: height sensors, solenoid valve block, air bellows.
+
+## Known faults in Cameroonian use
+- **Cooling**: blocked radiators/intercoolers on dusty roads; viscous fan clutch; overheating on long climbs (e.g. Ngaoundéré cliff) – clean cores, check fan engagement.
+- **Air system**: water in tanks when the dryer cartridge is old → TipMatic actuator faults and brake valve corrosion.
+- **Fuel**: contaminated diesel damaging common-rail injectors and HP pumps (D2066/D2676 CR) → fit additional water separators, drain daily.
+- **AdBlue/SCR** (Euro 4/5): crystallised dosing module, NOx sensor failures, derating when AdBlue quality is poor.
+- **Electrical**: corroded connectors behind the cab and on the chassis, chafed harnesses at the cab tilt hinge.
+- **Chassis**: leaf springs and spring hangers on overloaded BB tippers, king pins, fifth wheel lock wear, frame cracks.
+- **D2066 early unit pumps**: solenoid and cable faults; injector nozzles.
+- **Cab**: tilt pump, cab suspension bushes.
+
+## Service
+Use MAN-approved oils (e.g. **MAN M3277** for long drain, **M3477** low-ash for DPF engines); follow the service computer interval but shorten in severe use; daily driver checks (fluids, air tank drains if manual, tyres, wheel nuts, lights, leaks); greasing per lube chart (king pins, propshafts, spring pins, fifth wheel).
+
+?? After replacing the clutch on a MAN TipMatic, you must:
++ Perform the clutch teach-in / calibration with the diagnostic tool
+- Nothing
+- Replace the engine
+- Add brake fluid to the gearbox
+= The control unit must learn the new clutch position.
+?? Water in the air tanks of a MAN TGS can cause:
++ TipMatic actuator faults and brake valve corrosion
+- Better shifting
+- Lower fuel use
+- No problems
+= Change the dryer cartridge on schedule.
+?? MAN HydroDrive is:
++ Hydrostatic front-wheel drive engaged on demand
+- A water pump
+- An air dryer
+- A cab tilt system
+= Gives extra traction without a full mechanical 6×6.
+?? ECAS on MAN trucks controls:
++ Air suspension ride height
+- Engine timing
+- Radio volume
+- Fuel injection
+= Electronically controlled air suspension.
+?? Overheating MAN trucks on long climbs should first be checked for:
++ Blocked radiator/intercooler cores and fan clutch engagement
+- Tyre colour
+- Seat position
+- Mirror adjustment
+= Dust and insects clog cores.
+?? Which MAN oil standard is used for low-ash oils on DPF engines?
++ MAN M3477
+- MAN M3277 only for all
+- DOT 4
+- ATF Type T-IV
+= Low-SAPS oil protects the DPF.
+?? A derated (power-limited) Euro 5 MAN with AdBlue warnings needs:
++ Checks of AdBlue quality, doser, NOx sensors and fault codes
+- More engine oil
+- New tyres
+- A bigger fuel tank
+= SCR faults force power reduction.
+?? Overloaded MAN BB tippers commonly suffer from:
++ Broken leaf springs, worn spring hangers and frame cracks
+- Too much power
+- Better brakes
+- Low fuel consumption
+= Respect axle loads.

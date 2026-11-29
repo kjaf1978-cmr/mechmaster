@@ -273,6 +273,8 @@ C injectorwear | Worn or leaking injectors | 3 | 1 | Mechanic | L3-08
  fix Clean/recondition or replace injectors; code new CR injectors to the ECU; fix fuel quality cause.
  note toyota: 1KD/2KD injectors are a known weak point; always replace copper washers.
  note mitsubishi: 4D56 DI-D and 4M41 CR injectors are known weak points in poor fuel conditions.
+ note nissan: YD25DDTi and ZD30 common-rail injectors suffer with contaminated fuel.
+ note man: D2066/D2676 common-rail injectors are damaged by water in fuel – fit extra separators.
 C injwasher | Leaking injector sealing washer ("chuffing") | 2 | 1 | Mechanic | L3-08
  sym en-tick 2, sm-black 1, en-lowpower 1, en-blowby 1, en-misfire 1
  cond cold 1, accel 1
@@ -311,6 +313,7 @@ C turbo | Turbocharger failure or VGT vanes sticking | 2 | 1 | Specialist | L1-0
  fix Repair/replace turbo AND fix cause: oil supply, oil quality, air filter, foreign objects.
  note toyota: 1KD later versions, 1GD and 2KD: VGT sticking from soot is common.
  note mitsubishi: 4D56 HP (high-power) versions: VGT sticking common.
+ note nissan: YD25/ZD30 later versions: VNT vanes stick from soot.
 C egr | EGR valve / intake carbon clogging | 3 | 1 | Mechanic | L4-03
  sym en-lowpower 2, sm-black 2, en-idle-unstable 2, en-stall 1, wa-mil 2, en-hesitate 1
  cond idle 1, accel 1
@@ -328,6 +331,7 @@ C adblue | AdBlue / SCR system fault | 1 | 1 | Specialist | L4-03
  sym fu-adblue 3, en-limp 2, wa-mil 1
  test Check AdBlue level and quality (refractometer ~32.5 %), dosing module crystals, NOx sensors.
  fix Refill/flush correct fluid, clean doser, replace faulty sensor/pump.
+ note man: Euro 4/5 TGS/TGX: crystallised doser and NOx sensor faults cause derating.
 C vacuumleak | Vacuum / unmetered air leak (petrol) | 3 | 1 | Mechanic | L3-05
  sym en-idle-unstable 3, en-hiss 3, en-stall 2, wa-mil 2, en-hesitate 1
  cond idle 3, cold 1
@@ -401,6 +405,7 @@ C timingchain | Worn timing chain, tensioner or guides | 2 | 1 | Specialist | L1
  test Check cam/crank correlation values; listen with stethoscope at chain cover.
  fix Replace chain kit (chain, guides, tensioner, sprockets as needed).
  note toyota: VVT actuator rattle at start on ZR/AR/GR engines is a related known item.
+ note nissan: YD25DDTi timing chain/tensioner wear is a known weakness – act on any cold-start rattle.
 C timingbelt | Timing belt worn/over interval or jumped teeth | 2 | 2 | Specialist | L1-02
  sym st-crank-nostart 2, en-lowpower 1, en-misfire 1
  cond intermittent 1
@@ -432,6 +437,7 @@ C headgasket | Blown head gasket / cracked head | 2 | 2 | Specialist | L3-09
  fix Replace gasket; skim/replace head; find cause of overheating; flush cooling system and replace oil.
  note toyota: 1KZ-TE, 2L/3L/5L and 1HZ heads crack after overheating.
  note mitsubishi: 4D56 IDI and 4M40 heads are known to crack after overheating.
+ note nissan: ZD30DDTi is known for head and piston damage after overheating; TD27/QD32 heads crack when overheated.
 C egrcooler | Leaking EGR cooler (diesel) | 1 | 1 | Mechanic | L4-03
  sym sm-white-hot 2, co-coolantloss 3, co-bubbles 1
  cond hot 1
@@ -448,12 +454,14 @@ C radiator | Blocked radiator (external dirt or internal scale) | 3 | 1 | Mechan
  cond hot 2, load 2
  test Inspect fins for dust/mud/insects; feel radiator surface for cold areas (blocked tubes); flow test.
  fix Clean fins from engine side with low-pressure water; flush or replace radiator.
+ note man: Blocked radiator/intercooler cores on dusty roads are the main cause of TGS/TGA overheating on climbs.
 C fan | Cooling fan / viscous coupling / fan relay fault | 3 | 1 | Mechanic | L1-04
  sym co-overheat-traffic 3, co-overheat 2, ac-warm 2
  cond idle 3, hot 2
  test Electric fan: check it runs when hot or with A/C on; test relay, fuse and temp switch.
  test Viscous fan: hot engine switched off, fan should resist turning (check with a rag, never with engine running).
  fix Replace fan motor, relay, switch or viscous coupling.
+ note man: Check the viscous fan clutch engagement on TGA/TGS when overheating at low speed.
 C waterpump | Water pump leaking or failing | 2 | 1 | Mechanic | L1-04
  sym co-coolant-leak 3, co-coolantloss 2, co-overheat 2
  cond hot 1
@@ -526,6 +534,7 @@ C canbus | CAN bus / module power fault | 1 | 1 | Specialist | L4-02
  cond intermittent 2, rain 1
  test Check module powers/grounds; measure CAN-H/CAN-L resistance (≈60 Ω) and voltages; disconnect modules one by one.
  fix Repair wiring/connectors (water ingress), replace faulty module.
+ note man: Check connectors behind the cab and harness chafing at the cab tilt hinge (FFR, EBS, TipMatic faults).
 C abssensor | ABS wheel speed sensor or tone ring fault | 3 | 1 | Mechanic | L2-02
  sym wa-abs 3, wa-4wd-flash 1
  cond bumps 1, water 1
@@ -578,6 +587,7 @@ C atflow | Low or degraded automatic transmission fluid | 3 | 1 | Mechanic | L3-
  cond hot 2, cold 1
  test Check ATF level by manufacturer method (temperature!); look at colour/smell.
  fix Correct leaks; top up or change with exactly specified fluid.
+ note nissan: Pathfinder R51: a leaking radiator transmission cooler can mix coolant into the ATF (pink, milky fluid).
 C autointernal | Automatic internal wear / solenoid / valve body fault | 2 | 1 | Specialist | L3-02
  sym au-slip 2, au-harsh 2, au-noshift 3, wa-mil 1
  cond hot 1
@@ -593,6 +603,7 @@ C cvt | CVT belt/pulley wear or fluid degradation | 2 | 1 | Specialist | L3-02
  cond hot 2, load 2
  test Read CVT fluid temperature and deterioration counter; check codes.
  fix Change CVT fluid (specified type); repair/replace CVT.
+ note nissan: Jatco Xtronic CVT (X-Trail, Qashqai, Sentra, Note): check the fluid deterioration counter with Consult; use NS-2/NS-3 only.
 C cvjoint | Worn CV joint / torn boot | 3 | 1 | Mechanic | L3-03
  sym dr-click-turn 3, dr-vib-accel 1
  cond turning 3, accel 2
@@ -698,6 +709,7 @@ C springs | Broken or sagging spring / leaf spring / loose U-bolts | 2 | 1 | Mec
  cond load 3, bumps 1
  test Measure ride height left/right; inspect leaves for cracks; check U-bolt torque.
  fix Replace spring/leaf pack, torque U-bolts; respect payload.
+ note man: Leaf springs on overloaded BB tippers break; check U-bolt torque.
 C strutmount | Worn strut top mount / bearing | 2 | 0 | Mechanic | L2-03
  sym su-noise-turn 3, su-clunk 1
  cond turning 3
@@ -783,6 +795,8 @@ C frameoverload | Frame cracks from overloading/fatigue | 2 | 2 | Specialist | L
  cond load 3, bumps 2
  test Inspect frame behind cab and at spring hangers; dye penetrant test.
  fix Manufacturer-approved frame repair/reinforcement; respect payload.
+ note nissan: Early Navara D40: inspect frame behind the cab and at spring hangers for cracks/corrosion.
+ note man: BB tippers: check spring hangers and frame near the rear bogie.
 C trim | Loose trim, dashboard clips or door panels | 3 | 0 | DIY | L4-05
  sym bo-rattle 3
  cond bumps 3
@@ -800,10 +814,12 @@ C aircompressor | Truck air compressor / governor / air dryer fault | 2 | 2 | Me
  sym tr-airslow 3, tr-water-tanks 3
  test Time build-up 5–7 bar; check governor cut-out; inspect dryer cartridge; oil carry-over.
  fix Replace dryer cartridge, governor, or compressor; drain tanks.
+ note man: Water in the air system causes TipMatic actuator faults – change the dryer cartridge on schedule.
 C airleak | Air leak in truck brake system | 3 | 2 | Mechanic | L4-08
  sym tr-airleak 3, tr-airslow 2, tr-springbrake 1
  test Engine off, brakes released then applied: pressure drop per minute against limits; soapy water on fittings.
  fix Replace leaking fittings, lines, valves, chambers.
+ note man: Leaks also cause TipMatic shift faults (gear actuator uses air).
 C springchamber | Spring brake chamber or parking valve fault | 2 | 2 | Mechanic | L4-08
  sym tr-springbrake 3
  test Check supply pressure to spring chamber; check parking valve and relay valve.
@@ -812,6 +828,7 @@ C slackadjust | Brake adjustment / slack adjuster / worn linings (truck) | 3 | 2
  sym tr-weakbrake 3, br-pull 1
  test Measure push-rod stroke; inspect linings and drums.
  fix Adjust/replace slack adjusters, replace linings/drums.
+ note man: TGS/TGX disc brakes: check pad wear via EBS data and caliper slides.
 C exhbrake | Exhaust brake / retarder control fault | 2 | 1 | Mechanic | L4-08
  sym tr-retarder 3
  test Check air or electrical supply to exhaust flap; retarder codes.
