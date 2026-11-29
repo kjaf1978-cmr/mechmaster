@@ -778,3 +778,189 @@ C hvbattery
  p Nach der Reparatur Codes löschen und fahren, damit das System den Ladezustand neu lernt.
  v Keine Hybridwarnung; Blockspannungen unter Last ausgeglichen; Batterietemperatur normal.
  x Den Kühllufteinlass der Batterie sauber halten (alle 6 Monate prüfen); nicht mit Gepäck zustellen.
+
+# ---------- KUPPLUNG UND GETRIEBE ----------
+C clutchwear
+ ! Getriebeausbau: das Fahrzeug auf Unterstellböcke stellen und das Getriebe mit einem Heber abstützen; es wiegt bei Pkw und Pick-ups 30–80 kg.
+ k Kupplungssatz (Scheibe, Druckplatte, Ausrücklager), Zentrierdorn, neue Schwungradschrauben, hinterer Kurbelwellendichtring bei Undichtigkeit, Hochtemperaturfett für die Getriebewellenverzahnung, Drehmomentschlüssel.
+ p Rutschen bestätigen: im 3. oder 4. Gang bei etwa 50 km/h voll Gas geben – steigt die Drehzahl, ohne dass das Fahrzeug beschleunigt, rutscht die Kupplung. Zuerst auch das Pedalspiel prüfen (hydraulische Kupplungen stellen selbst nach; Seilzugkupplungen müssen eventuell eingestellt werden).
+ p Getriebe ausbauen. Scheibe (Belagstärke über den Nieten, Öl), Druckplatte (blaue Hitzeflecken, Risse, ungleiche Federzungen) und Schwungrad (Risse, Hitzeflecken, Verschleißrille) prüfen.
+ p Ist die Scheibe ölig, das Ölleck (hinterer Kurbelwellendichtring oder Getriebeeingangswellendichtring) finden und beheben, bevor die neue Kupplung eingebaut wird.
+ p Schwungrad plandrehen (nur Einmassenschwungrad) oder ersetzen; die neue Scheibe richtig herum einsetzen (markiert „Schwungradseite“), mit dem Dorn zentrieren, Druckplattenschrauben über Kreuz mit vorgeschriebenem Drehmoment anziehen.
+ p Verzahnung der Getriebeeingangswelle leicht einfetten (dünner Film), neues Ausrücklager einsetzen, Getriebe einbauen, ohne es an der Scheibe hängen zu lassen.
+ v Kein Rutschen beim Vollgastest im 4. Gang; die Kupplung greift weich etwa in der Mitte des Pedalwegs.
+ x Den Fuß nicht auf dem Kupplungspedal ruhen lassen; das Fahrzeug am Berg nicht mit schleifender Kupplung halten; Nutzlast einhalten.
+
+C clutchhyd
+ ! Brems-/Kupplungsflüssigkeit greift Lack an und ist giftig: Verschüttetes sofort abwischen, Hände waschen.
+ k Richtige Flüssigkeit (DOT 3/4, wie auf dem Behälter angegeben), Entlüftungsschlauch und Flasche, Schlüssel für die Entlüftungsschraube, neuer Geber- und/oder Nehmerzylinder.
+ p Flüssigkeitsstand im Kupplungsbehälter prüfen (oft mit der Bremse gemeinsam). Nach Lecks am Geberzylinder (hinter dem Pedal, nasser Teppich), am Schlauch und am Nehmerzylinder suchen (am Getriebe – Gummimanschette zurückziehen: Flüssigkeit darin = undicht).
+ p Ein Pedal, das ohne äußeres Leck langsam bis zum Boden sinkt = innere Undichtigkeit im Geberzylinder.
+ p Den undichten Zylinder ersetzen. Entlüften: Behälter füllen, Schlauch von der Entlüftungsschraube des Nehmers in eine Flasche führen, Helfer tritt das Pedal und hält es, Schraube öffnen, vor dem Loslassen des Pedals schließen; wiederholen, bis keine Blasen mehr kommen. Den Behälter beim Entlüften voll halten.
+ p Manche Fahrzeuge lassen sich besser entlüften, wenn der Nehmerzylinder ausgebaut und mit der Entlüftungsschraube nach oben gehalten wird.
+ v Festes Pedal, die Kupplung trennt vollständig (Gänge gehen bei laufendem Motor ohne Kratzen hinein), Stand nach einer Woche stabil.
+ x Die Flüssigkeit alle 2 Jahre wechseln; sie nimmt Wasser auf und lässt Zylinder korrodieren.
+
+C releasebearing
+ k Kupplungssatz mit Ausrücklager (zusammen ersetzen), Werkzeug für den Getriebeausbau, Hochtemperaturfett.
+ p Bestätigen: ein Surren oder Quietschen, das beim Treten des Kupplungspedals auftritt oder sich ändert (das Lager dreht) – im Gegensatz zum Getriebeeingangswellenlager, das bei losgelassenem Pedal im Leerlauf laut ist.
+ p Bei leisem Geräusch den Ersatz bei der nächsten Kupplungsarbeit einplanen. Mahlt es laut, bald ersetzen: ein zerfallendes Lager beschädigt die Federzungen der Druckplatte.
+ p Getriebe ausbauen, Ausrücklager ersetzen (und Kupplungssatz bei Verschleiß), Gabellager und Führungshülse auf Verschleißrillen prüfen; Gabellager und Kontaktpunkte der Gabel leicht einfetten.
+ v Kein Geräusch beim Treten des Kupplungspedals.
+ x Den Fuß nicht auf dem Kupplungspedal ruhen lassen.
+
+C inputbearing
+ k Werkzeug für Getriebeüberholung (Abzieher, Presse) oder Getriebewerkstatt, Lager- und Dichtungssatz, richtiges Getriebeöl.
+ p Bestätigen: Heulen oder Brummen im Leerlauf bei laufendem Motor und losgelassener Kupplung, das beim Treten des Pedals verschwindet (Eingangswelle steht). Ein Geräusch in allen Gängen, das sich mit der Last ändert = Vorgelegewellenlager oder andere Lager.
+ p Zuerst Stand und Zustand des Getriebeöls prüfen: zu wenig oder falsches Öl macht Lager laut. Am Magneten der Ablassschraube nach Metallspänen suchen.
+ p Getriebe ausbauen und überholen: verschlissene Lager ersetzen, Verzahnungen und Synchronisierungen prüfen, neue Dichtungen einbauen, mit dem vorgeschriebenen Öl füllen (z. B. GL-4 75W-90 – Achtung: GL-5 kann bei manchen Getrieben die Messing-Synchronringe beschädigen).
+ v Kein Heulen im Leerlauf oder in irgendeinem Gang; weiches Schalten.
+ x Getriebeölstand alle 20 000 km prüfen; im vorgeschriebenen Intervall oder nach Wasserdurchfahrten wechseln.
+
+C dmf
+ k Zweimassenschwungrad (ZMS) und Kupplungssatz (oder zugelassener Umrüstsatz), neue Schwungradschrauben, Werkzeug für den Getriebeausbau.
+ p Bestätigen: Klappern oder Klopfen im Leerlauf, das beim Treten der Kupplung aufhört, Rupfen beim Anfahren, Schlag beim Abstellen des Motors. Manche Diagnosegeräte zeigen „Drehungleichförmigkeit“-Werte des ZMS.
+ p Bei ausgebautem Getriebe: die Sekundärseite (Kupplungsseite) gegen die Primärseite drehen – freier Verdrehweg über dem Herstellergrenzwert (oft etwa 15–20 mm am Rand) oder Kippspiel über dem Grenzwert = verschlissen.
+ p Ein ZMS kann nicht überarbeitet werden: zusammen mit dem Kupplungssatz ersetzen und neue Schwungradschrauben mit vorgeschriebenem Drehmoment anziehen.
+ v Kein Klappern im Leerlauf; weiches Anfahren.
+ x Den Motor nicht bei sehr niedriger Drehzahl in hohen Gängen quälen; nicht im 2. Gang anfahren.
+
+C synchro
+ k Richtiges Getriebeöl, Werkzeug für Getriebeüberholung oder Werkstatt, Synchronringe, Synchronkörper, Schaltgabeln, Rastfedern nach Bedarf.
+ p Bestätigen: Kratzen beim Einlegen eines bestimmten Gangs (besonders schnell) = Synchronisierung dieses Gangs; Gang springt heraus = verschlissene Klauen, Schaltgabel oder Rastung.
+ p Zuerst prüfen, ob die Kupplung vollständig trennt (Kratzen in allen Gängen = Kupplungsproblem, siehe Kupplungshydraulik). Ölstand und Ölsorte prüfen.
+ p Überholung: verschlissene Synchronringe ersetzen (Spalt zwischen Ring und Gangkonus mit der Fühlerlehre messen – unter dem Minimum, z. B. etwa 0,5–0,8 mm, = ersetzen), Synchronkörper und Schiebemuffen bei abgerundeten Zähnen, verschlissene Gabeln, Rastfedern.
+ p Mit dem vorgeschriebenen Öl füllen.
+ v Alle Gänge gehen weich und ohne Kratzen hinein, keiner springt unter Last oder im Schiebebetrieb heraus.
+ x Kupplung ganz durchtreten, ohne Gewalt schalten; die richtige Ölsorte verwenden.
+
+C gearmount
+ ! Motor oder Getriebe mit Heber und Holzklotz abstützen, bevor ein Lager abgeschraubt wird.
+ k Heber, Holzklotz, Montierhebel, neue Lager, Drehmomentschlüssel.
+ p Bestätigen: Motorhaube offen, Hand- und Fußbremse angezogen, D (Automatik) oder 1. Gang bei langsam kommender Kupplung einlegen, ein Helfer beobachtet den Motor: Anheben um mehr als etwa 1–2 cm oder ein Schlag = verschlissene Lager. Auf eingerissenen Gummi oder Flüssigkeit aus Hydrolagern prüfen.
+ p Motor/Getriebe abstützen, verschlissenes Lager ausbauen, neues einbauen, Schrauben mit vorgeschriebenem Drehmoment anziehen, wenn der Motor in seiner normalen Ruhelage ist (nicht angehoben).
+ v Kein Schlag beim Wechsel von Vorwärts auf Rückwärts, weniger Vibration im Leerlauf.
+ x Ruckartiges Einkuppeln und durchdrehende Räder vermeiden.
+
+C atflow
+ ! Heißes ATF (Automatikgetriebeöl) verbrennt; den Stand so prüfen, wie das Handbuch es vorschreibt (oft bei laufendem Motor und Öl auf Betriebstemperatur).
+ k Genau das vorgeschriebene Öl (z. B. Toyota WS, Dexron VI, Honda DW-1, Mercedes 236.14 – nie „Universal“-Öl ohne Freigabe), Trichter, neuer Ablassschrauben-Dichtring, Filter und Wannendichtung, wenn die Wanne abgebaut wird, Diagnosegerät für die Öltemperatur bei Getrieben ohne Peilstab.
+ p Stand prüfen: Auto auf ebenem Boden, Motor im Leerlauf, Wählhebel durch alle Stellungen führen, zurück auf P, Peilstab im HOT-Bereich ablesen. Getriebe ohne Peilstab: Verfahren mit Kontroll-/Einfüllschraube bei vorgeschriebener Temperatur (oft 35–45 °C, mit Diagnosegerät abgelesen).
+ p Zustand prüfen: rot/rosa und klar = gut; dunkelbraun mit verbranntem Geruch = gealtert; rosa-milchig = Kühlmittel im Öl (siehe Hinweis Pathfinder-Kühler).
+ p In kleinen Mengen nachfüllen oder wechseln: Ablassen und Befüllen (dabei wird nur etwa ein Drittel bis die Hälfte ersetzt – für einen vollständigen Wechsel 2–3 Mal mit kurzen Fahrten dazwischen wiederholen). Filter ersetzen, wenn zugänglich.
+ p Lecks beheben: Wannendichtung, Kühlerleitungen, Abtriebsdichtringe.
+ v Stand bei Betriebstemperatur korrekt, weiche Schaltvorgänge, kein Rutschen.
+ x ATF in heißem Klima oder mit Anhänger alle 40 000–60 000 km wechseln, auch wenn es als „Lebensdauerfüllung“ bezeichnet wird.
+
+C autointernal
+ ! Probefahrt nur dort, wo es sicher ist; ein Getriebe im Notlauf kann in einem Gang bleiben.
+ k Diagnosegerät mit Getriebedaten und Adaptionswerten, vorgeschriebenes ATF, Magnetventile/Schieberkasten oder Austauschgetriebe; Werkstatthandbuch.
+ p Getriebecodes und Live-Daten lesen: Magnetventilfehler, Übersetzungsfehler (Rutschen in einem bestimmten Gang), Öltemperatur.
+ p Zuerst Ölstand und -zustand prüfen (siehe Ursache ATF): viele „innere“ Fehler sind zu wenig oder verbranntes Öl.
+ p Elektrische Fehler: Widerstand der Magnetventile am Getriebestecker messen (mit Handbuch vergleichen) und Verkabelung und Stecker auf eingedrungenes Öl prüfen.
+ p Defekte Magnetventile oder den Schieberkasten ersetzen; bei viel Metallabrieb oder verbrannten Kupplungen das Getriebe überholen oder tauschen und den Ölkühler spülen.
+ p Nach der Reparatur: Adaptionswerte zurücksetzen und die Lernfahrt oder das Lernverfahren mit dem Diagnosegerät durchführen.
+ v Weiche Schaltvorgänge in allen Gängen ohne Hochdrehen (Drehzahl steigt beim Schalten) und keine Codes nach einer Probefahrt.
+ x Regelmäßige ATF-Wechsel; das Getriebe vor hoher Last warmfahren; nicht über die zulässige Anhängelast ziehen.
+
+C converter
+ k Diagnosegerät (Schlupfdaten der Wandlerüberbrückungskupplung), vorgeschriebenes ATF, eventuell neuer Drehmomentwandler.
+ p Bestätigen: Rütteln wie über Rüttelstreifen bei etwa 60–90 km/h und leichtem Beschleunigen, wenn die Wandlerüberbrückungskupplung schließt. Das Diagnosegerät zeigt steigenden TCC-Schlupf (Wandlerüberbrückungskupplung).
+ p ATF mit genau dem vorgeschriebenen Öl wechseln (Reibwertverbesserer sind entscheidend); manchmal beheben 2–3 Ölwechsel das Rütteln. Getriebesoftware aktualisieren, wenn der Hersteller ein Update anbietet.
+ p Bleibt das Rütteln, den Drehmomentwandler ersetzen (Getriebeausbau) und den Ölkühler spülen.
+ v Kein Rütteln bei Überbrückungsgeschwindigkeiten; TCC-Schlupf im geschlossenen Zustand nahe null.
+ x Nur das vorgeschriebene ATF verwenden.
+
+C cvt
+ k Genau das richtige CVT-Öl (z. B. Nissan NS-2/NS-3, Toyota FE, Honda HCF-2), Diagnosegerät mit CVT-Funktionen (Ölalterungszähler, Übersetzungsdaten der Kegelscheiben), neuer Filter, falls vorhanden.
+ p Codes und Daten lesen: Öltemperatur, Alterungszähler (Nissan), Übersetzungsfehler der Kegelscheiben (Bandschlupf).
+ p CVT-Öl nach vorgeschriebenem Verfahren wechseln (oft temperaturabhängige Befüllung); Filter ersetzen. Ölzähler zurücksetzen.
+ p Software aktualisieren, wenn verfügbar (behebt bei vielen Modellen das Rupfen).
+ p Bleiben Rutschen, lautes Heulen oder Metallabrieb, sind Band/Kegelscheiben beschädigt: CVT instand setzen oder tauschen.
+ v Weiches Beschleunigen ohne Rupfen oder Hochdrehen; keine Überhitzungswarnung an einer langen Steigung.
+ x CVT-Öl bei heißem oder bergigem Einsatz alle 40 000–60 000 km wechseln; Anhängelasten einhalten.
+
+C cvjoint
+ ! Das Fahrzeug auf Unterstellböcke stellen; die Antriebswellenmutter sitzt sehr fest – bei Rad am Boden lösen.
+ k Antriebswelle oder Gleichlaufgelenksatz (Gelenk, Manschette, Fett, Schellen), Schellenzange, neue Achsmutter, Drehmomentschlüssel.
+ p Bestätigen: Knacken beim engen Einlenken unter Beschleunigung = verschlissenes äußeres Gelenk. Eingerissene Manschette mit herausgeschleudertem Fett im Radkasten = das Gelenk fällt bald aus.
+ p Früh entdeckte gerissene Manschette (kein Knacken, Fett sauber): Manschette ersetzen, altes Fett entfernen, mit dem mitgelieferten Fett neu füllen, Schellen anbringen.
+ p Knackendes Gelenk: Gelenk oder komplette Antriebswelle ersetzen. Achsmutter entfernen, unteres Traggelenk oder Spurstange bei Bedarf trennen, Welle aus Nabe und Getriebe ziehen (Getriebeöl auffangen).
+ p Neue Welle mit neuem Sicherungsring einbauen, neue Achsmutter mit vorgeschriebenem Drehmoment (oft 200–300 Nm) anziehen und sichern (verstemmen oder Splint); Getriebeöl auffüllen.
+ v Kein Knacken bei vollem Lenkeinschlag unter Beschleunigung; Manschetten intakt und trocken.
+ x Gelenkmanschetten bei jeder Wartung prüfen – eine Manschette kostet viel weniger als ein Gelenk.
+
+C ujoint
+ ! Die Lage der Kardanwelle vor dem Ausbau markieren (Phasenmarken); die Welle abstützen – sie ist schwer.
+ k Neue Kreuzgelenke mit Sicherungsringen, Mittellager, Fettpresse, Schraubstock oder Presse mit Nüssen, Farbmarker.
+ p Bestätigen: Schlag beim Lastwechsel, Vibration bei höherer Geschwindigkeit, Rostpulver an den Lagerbüchsen. Die Welle nahe jedem Gelenk greifen und verdrehen/kippen: jedes Spiel = verschlissenes Gelenk.
+ p Welle und Flansche markieren, Welle ausbauen. Sicherungsringe entfernen, das alte Kreuz mit Schraubstock und Nüssen auspressen, neues Kreuz und Büchsen einsetzen (die Nadeln nicht verrutschen lassen), Sicherungsringe einsetzen.
+ p Verschlissenes Mittellager ersetzen (Gummi rissig, Spiel); die Phasenlage des Schiebestücks wie markiert einhalten – falsche Phasenlage verursacht Vibrationen.
+ p Neue Gelenke über die Schmiernippel abschmieren, bis an allen vier Büchsen frisches Fett austritt.
+ v Kein Schlag und keine Vibration; kein Spiel an den Gelenken.
+ x Kreuzgelenke und Schiebestücke bei jeder Wartung abschmieren (bei rauem Einsatz alle 5 000–10 000 km).
+
+C wheelbearing
+ ! Das Fahrzeug auf Unterstellböcke stellen, nie nur auf einen Wagenheber. ABS-Sensorkabel und Impulsringe sind empfindlich.
+ k Lagersatz oder Radnabeneinheit, Dichtungen, Presse oder Lagerabzieher, Fett (für Kegelrollenlager), neue Achsmutter und Splint, Drehmomentschlüssel, Messuhr (optional).
+ p Bestätigen: Summen oder Brummen, das mit der Geschwindigkeit zunimmt und sich beim Lenken nach links/rechts ändert (Lagerbelastung). Rad anheben: bei 12 und 6 Uhr kippen – Spiel = Lager (oder Traggelenk, prüfen, was sich bewegt); drehen – Rauigkeit oder Geräusch = verschlissenes Lager.
+ p Radnabeneinheiten (abgedichtet): abschrauben und komplett ersetzen; Achsmutter mit vorgeschriebenem Drehmoment anziehen.
+ p Kegelrollenlager (viele Pick-ups und Lkw): reinigen, neu fetten, neue Dichtungen einbauen; Vorspannung nach Handbuch einstellen (meist: Mutter unter Drehen des Rades anziehen, um die Lager zu setzen, lösen, dann auf das vorgeschriebene kleine Drehmoment oder die Drehkraft anziehen), mit Splint sichern.
+ v Kein Geräusch bei Fahrt; kein Spiel; die Nabe überhitzt nach einer Fahrt nicht (warm ist in Ordnung, zu heiß zum Anfassen nicht).
+ x Kegelrollenlager alle 40 000 km oder nach tiefen Wasserdurchfahrten warten und neu fetten.
+
+C differential
+ k Differentialöl der vorgeschriebenen Spezifikation (z. B. GL-5 80W-90; Sperrdifferentiale brauchen LSD-Zusatz oder Spezialöl), Überholwerkzeug oder Spezialist (Ritzeleinbautiefe, Vorspannung und Zahnflankenspiel erfordern Messuhren und Tragbildpaste).
+ p Bestätigen: Heulen beim Beschleunigen oder Verzögern bei bestimmten Geschwindigkeiten, Schlag durch Spiel, Metallspäne an der Ablassschraube.
+ p Zuerst Ölstand und -zustand prüfen; mit richtigem Öl auffüllen. Leichtes Geräusch kann bleiben, aber das verhindert weitere Schäden.
+ p Überholung durch einen Spezialisten: Ritzel- und Ausgleichsgehäuselager ersetzen, Ritzeleinbautiefe, Lagervorspannung und Zahnflankenspiel einstellen (typisch 0,1–0,2 mm, siehe Handbuch) und das Tragbild mit Tragbildpaste prüfen.
+ v Kein Heulen unter Last oder im Schiebebetrieb; richtiger Ölstand.
+ x Differentialöl im vorgeschriebenen Intervall und nach Wasserdurchfahrten wechseln; prüfen, ob die Entlüftungen frei sind.
+
+C axlewater
+ k Richtige Öle für Getriebe, Verteilergetriebe und Achsen, Auffangwannen, Satz verlängerter Entlüftungsschläuche, neue Dichtringe für Ablass-/Einfüllschrauben.
+ p Aus jedem Aggregat etwas Öl ablassen: milchiges oder graues Öl oder Wassertropfen = Verunreinigung.
+ p Vollständig ablassen, befüllen, eine kurze Strecke fahren und erneut ablassen/befüllen, um Restwasser zu entfernen.
+ p Undichte Dichtungen prüfen und ersetzen; bei Aggregaten, die oft im Wasser sind, verlängerte Entlüftungsschläuche hoch verlegen (z. B. in den Motorraum).
+ p Ist das Fahrzeug lange mit Wasser im Öl gefahren, die Lager auf Rost und Grübchen prüfen.
+ v Das Öl bleibt nach der nächsten Durchfahrt sauber; kein Lagergeräusch.
+ x Nach jeder tiefen Wasserdurchfahrt die Öle innerhalb weniger Tage prüfen.
+
+C hubactuator
+ ! Das Zuschalten des Allrads auf losem Untergrund oder auf Böcken prüfen – nie auf trockenem Asphalt bei höherer Geschwindigkeit.
+ k Diagnosegerät (Allradcodes), Vakuumpumpe mit Manometer (bei Unterdrucksystemen), Multimeter, neues Magnetventil, neuer Stellmotor oder neue Nabenteile.
+ p System bestimmen: manuelle Freilaufnaben (auf LOCK stellen), automatische Naben, Unterdruck-ADD (automatisch abkoppelndes Differential, z. B. Hilux) oder elektrische Stellmotoren.
+ p Unterdrucksysteme: Unterdruckschläuche auf Risse prüfen (häufig) und ob die Magnetventile schalten; den Steller mit einer Hand-Vakuumpumpe prüfen – er muss Unterdruck halten und sich bewegen.
+ p Elektrische Systeme: Codes lesen, Versorgung des Stellmotors und Positionsschalter prüfen; die Allradleuchte hängt vom Positionsschalter ab.
+ p Manuelle/automatische Naben: ausbauen, reinigen, fetten und verschlissene Teile ersetzen.
+ v Die Allradanzeige leuchtet und die Vorderräder treiben an (auf losem Untergrund prüfen); das Abschalten funktioniert richtig.
+ x Den Allrad jeden Monat für einige Kilometer zuschalten, damit die Mechanik beweglich bleibt.
+
+C windup
+ k Keine Teile nötig; Bedienungsanleitung des Allradsystems.
+ p Zuschaltbarer Allrad (ohne Mittendifferential) koppelt Vorder- und Hinterachse starr. Auf trockenem Asphalt legen die Räder in Kurven unterschiedliche Wege zurück und der Antriebsstrang „verspannt“: schwere Lenkung, radierende Reifen, Schläge, Schäden am Verteilergetriebe.
+ p Auf festem, trockenem Untergrund 2H wählen. 4H nur auf losem oder rutschigem Untergrund (Schotter, Schlamm, Sand, nasses Gras) verwenden.
+ p Verspannung lösen: anhalten, einige Meter geradeaus rückwärts fahren, dann 2H wählen.
+ p Super-Select-/permanente Systeme (mit Mittendifferential) können 4H mit offenem Mitteldifferential auf Asphalt nutzen; das Mitteldifferential auf Asphalt nie sperren.
+ v Leichte Lenkung und kein Radieren auf fester Straße in 2H; der Allrad schaltet weich zu und ab.
+ x Jedem Fahrer des Fahrzeugs den richtigen Allradgebrauch erklären.
+
+C autonodrive
+ ! Ein Fahrzeug im Notlauf oder ohne Antrieb muss mit angehobenen Antriebsrädern oder auf einem Abschleppwagen bewegt werden – ein Automatik auf den Rädern zu schleppen kann es zerstören.
+ k Vorgeschriebenes ATF, Diagnosegerät, Gestängeteile, Wählhebelschalter, Werkstatthandbuch.
+ p Ölstand prüfen (siehe ATF): sehr wenig Öl = kein Antrieb. Nach einem großen Leck suchen (Kühlerleitungen, Ölwanne).
+ p Wählgestänge oder -seilzug prüfen: der Hebel am Getriebe muss sich in jede Stellung bewegen, wenn der Wählhebel bewegt wird. Gebrochene Seilzugbuchsen sind häufig.
+ p Codes lesen: Fehler des Wählhebelschalters (Neutral-/Parkschalter) oder Notlauf. Einstellung des Wählhebelschalters prüfen.
+ p Kein Antrieb bei richtigem Öl und Gestänge: defekte Ölpumpe, gebrochene Kupplungen oder Fehler im Schieberkasten – Getriebe überholen oder tauschen.
+ v Antrieb in allen Stellungen, richtige Ganganzeige im Armaturenbrett, keine Codes.
+ x Ölstand regelmäßig prüfen; kleine Lecks reparieren, bevor der Stand sinkt.
+
+C amtfault
+ ! Lkw-Druckluftanlagen speichern hohen Druck: vor dem Lösen von Luftleitungen den Druck ablassen; das Fahrzeug mit Unterlegkeilen sichern.
+ k Diagnosegerät (z. B. MAN-cats, Xentry Truck, ZF-Testman), neue Lufttrocknerpatrone, Stellerventile, Teile des Kupplungsstellers.
+ p Getriebecodes lesen. Luftversorgung prüfen: Systemdruck (oft 8–10 bar), Wasser in den Behältern (entwässern), Alter der Trocknerpatrone.
+ p Gesättigte Trocknerpatrone ersetzen und alle Behälter entwässern; Wasser und Öl in der Luft zerstören die Ventile von Getriebe- und Kupplungssteller.
+ p Stellerventile mit dem Diagnosegerät prüfen; defekte ersetzen.
+ p Nach Arbeiten an Kupplung oder Stellern das Anlernen der Kupplung / die Getriebekalibrierung mit dem Diagnosegerät durchführen.
+ v Weiche automatische Schaltvorgänge, keine Getriebewarnungen, Kupplungsgreifpunkt angelernt.
+ x Trocknerpatrone jährlich (oder laut Vorgabe) ersetzen; Behälter täglich entwässern, wenn keine automatische Entwässerung vorhanden ist.

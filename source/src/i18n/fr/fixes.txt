@@ -778,3 +778,189 @@ C hvbattery
  p Après réparation, effacer les codes et rouler pour que le système réapprenne l'état de charge.
  v Pas d'alerte hybride ; tensions des blocs équilibrées en charge ; température de batterie normale.
  x Garder propre l'entrée d'air de refroidissement de la batterie (contrôler tous les 6 mois) ; ne pas la boucher avec des bagages.
+
+# ---------- EMBRAYAGE ET BOÎTE ----------
+C clutchwear
+ ! Dépose de la boîte : mettre le véhicule sur chandelles et soutenir la boîte avec un cric ; elle pèse 30–80 kg sur les voitures et pick-up.
+ k Kit d'embrayage (disque, mécanisme, butée), outil de centrage, vis de volant neuves, bague arrière de vilebrequin si elle fuit, graisse haute température pour les cannelures de l'arbre primaire, clé dynamométrique.
+ p Confirmer le patinage : en 3e ou 4e vers 50 km/h, accélérer à fond – si le régime monte sans que le véhicule accélère, l'embrayage patine. Contrôler aussi d'abord la garde à la pédale (les embrayages hydrauliques se rattrapent seuls ; ceux à câble peuvent demander un réglage).
+ p Déposer la boîte. Examiner le disque (épaisseur de garniture au-dessus des rivets, huile), le mécanisme (taches bleues de chaleur, fissures, doigts inégaux), le volant (fissures, taches de chaleur, rainure d'usure).
+ p Si le disque est huileux, trouver et réparer la fuite d'huile (bague arrière de vilebrequin ou bague d'arbre primaire) avant de poser l'embrayage neuf.
+ p Rectifier le volant (monomasse seulement) ou le remplacer ; poser le disque neuf dans le bon sens (marqué « côté volant »), le centrer avec l'outil, serrer les vis du mécanisme en croix au couple prescrit.
+ p Graisser légèrement les cannelures de l'arbre primaire (film fin), poser la butée neuve, remonter la boîte sans la laisser pendre sur le disque.
+ v Plus de patinage au test pleine charge en 4e ; l'embrayage accroche en douceur vers le milieu de la course de la pédale.
+ x Ne pas laisser le pied sur la pédale d'embrayage ; ne pas faire patiner l'embrayage pour tenir le véhicule en côte ; respecter la charge utile.
+
+C clutchhyd
+ ! Le liquide de frein/d'embrayage abîme la peinture et est toxique : essuyer immédiatement les coulures, se laver les mains.
+ k Liquide correct (DOT 3/4 comme indiqué sur le réservoir), tuyau et bocal de purge, clé pour la vis de purge, émetteur et/ou récepteur neuf.
+ p Contrôler le niveau dans le réservoir d'embrayage (souvent commun avec les freins). Chercher les fuites à l'émetteur (derrière la pédale, moquette mouillée), au flexible et au récepteur (sur la boîte – retrousser le soufflet : du liquide à l'intérieur = fuite).
+ p Une pédale qui descend lentement jusqu'au plancher sans fuite extérieure = fuite interne de l'émetteur.
+ p Remplacer le cylindre qui fuit. Purger : remplir le réservoir, brancher un tuyau de la vis de purge du récepteur dans un bocal, un aide enfonce la pédale et la tient, ouvrir la vis, la fermer avant que la pédale soit relâchée ; recommencer jusqu'à ce qu'il n'y ait plus de bulles. Maintenir le réservoir plein pendant la purge.
+ p Certains véhicules se purgent mieux récepteur déposé et tenu vis de purge vers le haut.
+ v Pédale ferme, l'embrayage débraye complètement (les rapports passent sans craquer moteur tournant), niveau stable après une semaine.
+ x Changer le liquide tous les 2 ans ; il absorbe l'eau et corrode les cylindres.
+
+C releasebearing
+ k Kit d'embrayage avec butée (les remplacer ensemble), outils de dépose de boîte, graisse haute température.
+ p Confirmer : bruit de sifflement ou de roulement qui apparaît ou change quand on appuie sur la pédale d'embrayage (la butée tourne) – contrairement au roulement d'arbre primaire, bruyant pédale relâchée au point mort.
+ p Prévoir le remplacement au prochain embrayage si le bruit est léger. S'il grince fort, remplacer rapidement : une butée qui se désagrège abîme les doigts du mécanisme.
+ p Déposer la boîte, remplacer la butée (et le kit d'embrayage s'il est usé), contrôler le pivot de fourchette et le tube guide (rainures d'usure) ; graisser légèrement le pivot et les points de contact de la fourchette.
+ v Plus de bruit en appuyant sur la pédale d'embrayage.
+ x Ne pas garder le pied sur la pédale d'embrayage.
+
+C inputbearing
+ k Outils de révision de boîte (extracteurs, presse) ou atelier de boîtes, kit de roulements et de joints, huile de boîte correcte.
+ p Confirmer : sifflement ou grondement au point mort moteur tournant et embrayage relâché, qui disparaît quand on appuie sur la pédale (l'arbre primaire s'arrête). Un bruit sur tous les rapports qui change avec la charge = roulements d'arbre intermédiaire ou autres.
+ p Contrôler d'abord le niveau et l'état de l'huile de boîte : un niveau bas ou une mauvaise huile rendent les roulements bruyants. Chercher de la limaille sur l'aimant du bouchon de vidange.
+ p Déposer et réviser la boîte : remplacer les roulements usés, contrôler dentures et synchroniseurs, poser des joints neufs, remplir avec l'huile prescrite (p. ex. GL-4 75W-90 – attention : la GL-5 peut abîmer les synchroniseurs en laiton de certaines boîtes).
+ v Pas de sifflement au point mort ni sur aucun rapport ; passages souples.
+ x Contrôler le niveau d'huile de boîte tous les 20 000 km ; la vidanger à l'intervalle prescrit ou après un passage dans l'eau.
+
+C dmf
+ k Volant bimasse (DMF) et kit d'embrayage (ou kit de conversion s'il est homologué), vis de volant neuves, outils de dépose de boîte.
+ p Confirmer : claquement ou cognement au ralenti qui s'arrête quand on débraye, broutement au démarrage, « clonk » à l'arrêt du moteur. Certaines valises affichent des valeurs d'« irrégularité de rotation » du volant bimasse.
+ p Boîte déposée : tourner la partie secondaire (côté embrayage) par rapport à la primaire – une rotation libre supérieure à la limite du constructeur (souvent environ 15–20 mm au bord) ou un basculement au-delà de la limite = usé.
+ p Un volant bimasse ne se rectifie pas : le remplacer avec le kit d'embrayage et poser des vis de volant neuves serrées au couple prescrit.
+ v Plus de claquement au ralenti ; démarrage en douceur.
+ x Éviter de faire peiner le moteur à très bas régime sur les rapports élevés ; ne pas démarrer en 2e.
+
+C synchro
+ k Huile de boîte correcte, outils de révision de boîte ou atelier, bagues de synchro, moyeux, fourchettes, ressorts de verrouillage selon les besoins.
+ p Confirmer : craquement en passant un rapport précis (surtout vite) = synchroniseur de ce rapport ; rapport qui saute = crabots, fourchette ou verrouillage usés.
+ p Vérifier d'abord que l'embrayage débraye complètement (craquement sur tous les rapports = problème d'embrayage, voir hydraulique d'embrayage). Contrôler le niveau et le type d'huile.
+ p Révision : remplacer les bagues de synchro usées (mesurer au jeu de cales l'écart entre la bague et le cône du pignon – sous le minimum, p. ex. environ 0,5–0,8 mm, = remplacer), moyeux et baladeurs si les dents sont arrondies, fourchettes usées, ressorts de verrouillage.
+ p Remplir avec l'huile prescrite.
+ v Tous les rapports passent en douceur sans craquer, aucun ne saute en charge ou en frein moteur.
+ x Débrayer à fond, passer les vitesses sans forcer ; utiliser la bonne huile.
+
+C gearmount
+ ! Soutenir le moteur ou la boîte avec un cric et une cale en bois avant de déboulonner un support.
+ k Cric, cale en bois, levier, supports neufs, clé dynamométrique.
+ p Confirmer : capot ouvert, frein à main et frein de service serrés, engager D (automatique) ou la 1re en relâchant doucement l'embrayage, un aide regarde le moteur : soulèvement de plus d'environ 1–2 cm ou claquement = supports usés. Chercher le caoutchouc déchiré ou le liquide qui fuit des supports hydrauliques.
+ p Soutenir moteur/boîte, déposer le support usé, poser le neuf, serrer les vis au couple prescrit moteur en position de repos normale (pas soulevé).
+ v Plus de claquement en passant de marche avant en marche arrière, moins de vibrations au ralenti.
+ x Éviter les embrayages brutaux et les patinages de roues.
+
+C atflow
+ ! L'ATF (huile de boîte automatique) chaude brûle ; contrôler le niveau comme le prescrit le manuel (souvent moteur tournant, huile à température de fonctionnement).
+ k Exactement l'huile prescrite (p. ex. Toyota WS, Dexron VI, Honda DW-1, Mercedes 236.14 – jamais d'« universelle » non homologuée), entonnoir, joint de bouchon de vidange neuf, filtre et joint de carter si le carter est déposé, valise pour la température de l'huile sur les boîtes sans jauge.
+ p Contrôler le niveau : voiture sur sol plat, moteur au ralenti, passer le sélecteur par toutes les positions, revenir sur P, lire la jauge dans la zone HOT. Boîtes sans jauge : procédure du bouchon de remplissage/niveau à la température prescrite (souvent 35–45 °C lue à la valise).
+ p Contrôler l'état : rouge/rose et limpide = bon ; brun foncé avec odeur de brûlé = dégradée ; rose laiteux = contamination par le liquide de refroidissement (voir la note Pathfinder radiateur).
+ p Faire l'appoint petit à petit, ou vidanger : vidange-remplissage (seul un tiers à la moitié environ est remplacé à chaque fois – recommencer 2–3 fois avec de courts trajets entre deux pour un remplacement complet). Remplacer le filtre s'il est accessible.
+ p Réparer les fuites : joint de carter, tuyaux du refroidisseur, joints de sortie.
+ v Niveau correct à température de fonctionnement, passages souples, pas de patinage.
+ x Vidanger l'ATF tous les 40 000–60 000 km en climat chaud ou en traction de remorque, même si elle est dite « à vie ».
+
+C autointernal
+ ! Faire l'essai routier seulement là où c'est sûr ; une boîte en mode dégradé peut rester sur un seul rapport.
+ k Valise avec données et adaptations de boîte, ATF prescrite, électrovannes/bloc hydraulique ou boîte en échange standard ; manuel d'atelier.
+ p Lire les codes et les données en direct de la boîte : défauts d'électrovannes, erreurs de rapport (patinage sur un rapport précis), température de l'huile.
+ p Contrôler d'abord niveau et état de l'huile (voir la cause ATF) : beaucoup de pannes « internes » sont une huile basse ou brûlée.
+ p Défauts électriques : mesurer la résistance des électrovannes au connecteur de la boîte (comparer avec le manuel) et contrôler câblage et connecteur (huile infiltrée).
+ p Remplacer les électrovannes défectueuses ou le bloc hydraulique ; en présence de beaucoup de limaille ou d'embrayages brûlés, réviser ou échanger la boîte et rincer le refroidisseur.
+ p Après réparation : réinitialiser les adaptations et faire la conduite ou la procédure d'apprentissage à la valise.
+ v Passages souples sur tous les rapports sans emballement (régime qui monte pendant le passage) et aucun code après l'essai routier.
+ x Vidanges d'ATF régulières ; laisser la boîte chauffer avant les fortes charges ; ne pas tracter au-delà de la limite autorisée.
+
+C converter
+ k Valise (données de glissement de l'embrayage du convertisseur), ATF prescrite, éventuellement un convertisseur neuf.
+ p Confirmer : vibration comme en roulant sur des bandes rugueuses vers 60–90 km/h en légère accélération, au moment où l'embrayage de pontage du convertisseur s'enclenche. La valise montre le glissement du TCC (embrayage de pontage) qui augmente.
+ p Vidanger l'ATF avec exactement l'huile prescrite (les modificateurs de friction comptent) ; parfois 2–3 vidanges-remplissages suppriment la vibration. Mettre à jour le logiciel de la boîte si le constructeur propose une mise à jour.
+ p Si la vibration persiste, remplacer le convertisseur (dépose de la boîte) et rincer le refroidisseur.
+ v Plus de vibration aux vitesses de pontage ; glissement du TCC proche de zéro une fois ponté.
+ x N'utiliser que l'ATF prescrite.
+
+C cvt
+ k Huile CVT exacte (p. ex. Nissan NS-2/NS-3, Toyota FE, Honda HCF-2), valise avec fonctions CVT (compteur de dégradation de l'huile, rapport des poulies), filtre neuf s'il y en a un.
+ p Lire codes et données : température de l'huile, compteur de dégradation (Nissan), erreurs de rapport des poulies (patinage de la courroie).
+ p Vidanger l'huile CVT selon la procédure prescrite (souvent remplissage contrôlé en température) ; remplacer le filtre. Remettre à zéro le compteur d'huile.
+ p Mettre à jour le logiciel si possible (corrige les à-coups sur beaucoup de modèles).
+ p Si patinage, fort sifflement ou limaille persistent, courroie/poulies sont abîmées : réparer ou échanger la CVT.
+ v Accélération souple sans à-coups ni emballement du régime ; pas d'alerte de surchauffe dans une longue montée.
+ x Vidanger l'huile CVT tous les 40 000–60 000 km en usage chaud ou montagneux ; ne pas tracter au-delà des limites.
+
+C cvjoint
+ ! Mettre le véhicule sur chandelles ; l'écrou de transmission est très serré – le desserrer roue au sol.
+ k Transmission ou kit de joint homocinétique (joint, soufflet, graisse, colliers), pince à colliers de soufflet, écrou de moyeu neuf, clé dynamométrique.
+ p Confirmer : claquement en braquant fort en accélération = joint extérieur usé. Soufflet déchiré avec de la graisse projetée dans le passage de roue = le joint va bientôt lâcher.
+ p Soufflet déchiré découvert tôt (pas de claquement, graisse propre) : remplacer le soufflet, retirer l'ancienne graisse, regarnir avec la graisse fournie, poser les colliers.
+ p Joint qui claque : remplacer le joint ou la transmission complète. Retirer l'écrou de moyeu, désaccoupler la rotule inférieure ou la biellette de direction si nécessaire, sortir la transmission du moyeu et de la boîte (recueillir l'huile de boîte).
+ p Poser la transmission neuve avec un circlip neuf, un écrou de moyeu neuf serré au couple prescrit (souvent 200–300 Nm) et freiné (maté ou goupillé) ; compléter l'huile de boîte.
+ v Plus de claquement en braquage maximal en accélération ; soufflets intacts et secs.
+ x Inspecter les soufflets à chaque entretien – un soufflet coûte bien moins qu'un joint.
+
+C ujoint
+ ! Marquer la position de l'arbre de transmission avant la dépose (repères de phasage) ; soutenir l'arbre – il est lourd.
+ k Croisillons (cardans) neufs avec circlips, palier central, pompe à graisse, étau ou presse avec douilles, marqueur de peinture.
+ p Confirmer : claquement à la reprise, vibration en vitesse, poussière de rouille autour des bols. Saisir l'arbre près de chaque cardan et le tourner/basculer : tout jeu = cardan usé.
+ p Marquer arbre et brides, déposer l'arbre. Retirer les circlips, chasser l'ancien croisillon à l'étau avec des douilles, poser le croisillon et les bols neufs (sans faire tomber les aiguilles), poser les circlips.
+ p Remplacer un palier central usé (caoutchouc fissuré, jeu) ; respecter le phasage de la coulisse comme marqué – un mauvais phasage provoque des vibrations.
+ p Graisser les cardans neufs par les graisseurs jusqu'à voir sortir de la graisse fraîche aux quatre bols.
+ v Plus de claquement ni de vibration ; pas de jeu aux cardans.
+ x Graisser cardans et coulisses à chaque entretien (tous les 5 000–10 000 km en usage difficile).
+
+C wheelbearing
+ ! Mettre le véhicule sur chandelles, jamais seulement sur un cric. Les fils de capteurs ABS et les cibles sont fragiles.
+ k Kit de roulement ou moyeu complet, joints, presse ou extracteur, graisse (roulements coniques), écrou de moyeu et goupille neufs, clé dynamométrique, comparateur (facultatif).
+ p Confirmer : ronronnement ou grondement qui augmente avec la vitesse et change en virage à gauche/à droite (charge sur le roulement). Roue levée : la basculer à 12 h et 6 h – jeu = roulement (ou rotule, regarder ce qui bouge) ; la faire tourner – rugosité ou bruit = roulement usé.
+ p Moyeux-roulements (étanches) : déboulonner et remplacer l'ensemble ; serrer l'écrou de transmission au couple prescrit.
+ p Roulements à rouleaux coniques (beaucoup de pick-up et camions) : nettoyer, regarnir de graisse, poser des joints neufs ; régler la précharge selon le manuel (en général : serrer l'écrou en tournant la roue pour asseoir les roulements, desserrer, puis serrer au faible couple ou à l'effort de rotation prescrit), freiner avec la goupille.
+ v Plus de bruit en roulant ; pas de jeu ; le moyeu ne surchauffe pas après un trajet (tiède, oui ; trop chaud pour y laisser la main, non).
+ x Entretenir et regarnir les roulements coniques tous les 40 000 km ou après des passages dans l'eau profonde.
+
+C differential
+ k Huile de pont de la norme prescrite (p. ex. GL-5 80W-90 ; les différentiels à glissement limité demandent un additif LSD ou une huile spécifique), outils de révision ou spécialiste (profondeur de pignon, précharge et jeu demandent comparateurs et pâte de marquage).
+ p Confirmer : sifflement à l'accélération ou à la décélération à certaines vitesses, claquement dû au jeu, limaille sur le bouchon de vidange.
+ p Contrôler d'abord niveau et état de l'huile ; remplir avec l'huile correcte. Un léger bruit peut subsister, mais cela évite d'aggraver les dégâts.
+ p Révision par un spécialiste : remplacer les roulements de pignon et de boîtier, régler profondeur du pignon, précharge des roulements et jeu (en général 0,1–0,2 mm, voir le manuel) et contrôler la portée des dents à la pâte de marquage.
+ v Pas de sifflement en charge ni en frein moteur ; niveau d'huile correct.
+ x Vidanger l'huile de pont à l'intervalle prescrit et après un passage dans l'eau ; vérifier que les reniflards sont dégagés.
+
+C axlewater
+ k Huiles correctes pour boîte, boîte de transfert et ponts, bacs de vidange, kit de rallonges de reniflards, joints de bouchons neufs.
+ p Vidanger un peu d'huile de chaque organe : huile laiteuse ou grise, ou gouttes d'eau = contamination.
+ p Vidanger complètement, remplir, rouler un peu, puis vidanger/remplir de nouveau pour éliminer l'eau restante.
+ p Contrôler et remplacer les joints qui fuient ; poser des rallonges de reniflards montant en hauteur (p. ex. jusqu'au compartiment moteur) pour les organes souvent dans l'eau.
+ p Si le véhicule a longtemps roulé avec de l'eau dans l'huile, examiner les roulements (rouille, piqûres).
+ v L'huile reste propre après le passage suivant ; pas de bruit de roulement.
+ x Après chaque passage dans l'eau profonde, contrôler les huiles dans les jours qui suivent.
+
+C hubactuator
+ ! Tester l'engagement du 4×4 sur un sol meuble ou sur chandelles – jamais sur bitume sec en vitesse.
+ k Valise (codes 4×4), pompe à vide avec manomètre (systèmes à dépression), multimètre, électrovanne, actionneur ou pièces de moyeux neufs.
+ p Identifier le système : moyeux débrayables manuels (mettre sur LOCK), moyeux automatiques, ADD à dépression (différentiel à désaccouplement automatique, p. ex. Hilux), ou actionneurs électriques.
+ p Systèmes à dépression : contrôler les durites de dépression (fissures fréquentes) et la commutation des électrovannes ; tester l'actionneur avec une pompe à vide manuelle – il doit tenir le vide et bouger.
+ p Systèmes électriques : lire les codes, contrôler l'alimentation de l'actionneur et le contacteur de position ; le voyant 4×4 dépend de ce contacteur.
+ p Moyeux manuels/automatiques : déposer, nettoyer, graisser et remplacer les pièces usées.
+ v Le voyant 4×4 s'allume et les roues avant entraînent (vérifier sur sol meuble) ; le désengagement se fait correctement.
+ x Engager le 4×4 quelques kilomètres chaque mois pour garder le mécanisme en mouvement.
+
+C windup
+ k Aucune pièce nécessaire ; notice du système 4×4.
+ p Le 4×4 enclenchable (sans différentiel central) bloque ensemble les ponts avant et arrière. Sur bitume sec, les roues parcourent des distances différentes en virage et la transmission se « tord » : direction lourde, pneus qui frottent, claquements, boîte de transfert abîmée.
+ p Choisir 2H sur sol ferme et sec. N'utiliser 4H que sur sol meuble ou glissant (gravier, boue, sable, herbe mouillée).
+ p Pour libérer la contrainte : s'arrêter, reculer quelques mètres en ligne droite, puis passer en 2H.
+ p Les systèmes Super Select / permanents (avec différentiel central) peuvent utiliser 4H sur bitume différentiel central ouvert ; ne jamais bloquer le différentiel central sur bitume.
+ v Direction légère et pas de frottement de pneus sur route ferme en 2H ; le 4×4 s'engage et se désengage en douceur.
+ x Apprendre à chaque conducteur du véhicule l'utilisation correcte du 4×4.
+
+C autonodrive
+ ! Un véhicule en mode dégradé ou sans entraînement doit être remorqué roues motrices levées ou sur un plateau – remorquer une automatique sur ses roues peut la détruire.
+ k ATF prescrite, valise, pièces de tringlerie, contacteur de position, manuel d'atelier.
+ p Contrôler le niveau d'huile (voir ATF) : huile très basse = pas d'entraînement. Chercher une grosse fuite (tuyaux de refroidisseur, carter).
+ p Contrôler la tringlerie ou le câble du sélecteur : le levier sur la boîte doit aller à chaque position quand on bouge le sélecteur. Les bagues de câble cassées sont fréquentes.
+ p Lire les codes : défauts du contacteur de position (point mort/parking) ou mode dégradé. Contrôler le réglage du contacteur de position.
+ p Pas d'entraînement avec huile et tringlerie correctes : pompe à huile défaillante, embrayages cassés ou défaut du bloc hydraulique – réviser ou échanger la boîte.
+ v Entraînement dans toutes les positions, bonne indication du rapport au tableau de bord, aucun code.
+ x Contrôles réguliers de l'huile ; réparer les petites fuites avant que le niveau baisse.
+
+C amtfault
+ ! Les circuits d'air des camions sont sous forte pression : faire tomber la pression avant de débrancher des conduites d'air ; caler le véhicule avec des cales de roues.
+ k Outil de diagnostic (p. ex. MAN-cats, Xentry Truck, ZF-Testman), cartouche de dessiccateur neuve, électrovannes d'actionneurs, pièces d'actionneur d'embrayage.
+ p Lire les codes de boîte. Contrôler l'alimentation en air : pression du circuit (souvent 8–10 bar), eau dans les réservoirs (purger), âge de la cartouche du dessiccateur.
+ p Remplacer une cartouche saturée et purger tous les réservoirs ; l'eau et l'huile dans l'air détruisent les électrovannes de la boîte et de l'actionneur d'embrayage.
+ p Tester les électrovannes des actionneurs avec l'outil de diagnostic ; remplacer celles qui sont défectueuses.
+ p Après un travail sur l'embrayage ou un actionneur, faire l'apprentissage de l'embrayage / l'étalonnage de la boîte avec l'outil de diagnostic.
+ v Passages automatiques souples, pas d'alerte de boîte, point d'embrayage appris.
+ x Remplacer la cartouche du dessiccateur chaque année (ou selon la prescription) ; purger les réservoirs chaque jour s'il n'y a pas de purge automatique.

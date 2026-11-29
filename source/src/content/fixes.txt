@@ -780,3 +780,189 @@ C hvbattery
  p After repair, clear codes and drive to let the system relearn the state of charge.
  v No hybrid warning; block voltages balanced under load; battery temperature normal.
  x Keep the battery cooling intake clean (check every 6 months); do not block it with luggage.
+
+# ---------- CLUTCH & GEARBOX ----------
+C clutchwear
+ ! Gearbox removal: support the vehicle on axle stands and the gearbox on a jack; it weighs 30–80 kg on cars and pickups.
+ k Clutch kit (disc, pressure plate, release bearing), clutch alignment tool, new flywheel bolts, crankshaft rear oil seal if leaking, high-temperature grease for the input shaft splines, torque wrench.
+ p Confirm slip: in 3rd or 4th gear at about 50 km/h, press the accelerator fully – if engine rpm rises without the vehicle accelerating, the clutch slips. Also check the clutch pedal free play first (hydraulic clutches self-adjust; cable clutches may need adjustment).
+ p Remove the gearbox. Inspect the disc (lining thickness above the rivets, oil contamination), pressure plate (blue heat spots, cracks, uneven fingers), flywheel (cracks, heat spots, wear groove).
+ p If the disc is oily, find and fix the oil leak (rear crankshaft seal or gearbox input seal) before fitting the new clutch.
+ p Resurface the flywheel (single-mass only) or replace it; fit the new disc with the correct side towards the flywheel (marked "flywheel side"), centre it with the alignment tool, tighten pressure plate bolts in a cross pattern to specification.
+ p Lightly grease the input shaft splines (thin film), fit the new release bearing, refit the gearbox without letting it hang on the disc.
+ v No slip in the 4th-gear full-throttle test; the clutch engages smoothly in the middle of the pedal travel.
+ x Do not rest the foot on the clutch pedal; do not slip the clutch to hold the vehicle on a hill; respect the payload.
+
+C clutchhyd
+ ! Brake/clutch fluid damages paint and is poisonous: wipe spills immediately, wash hands.
+ k Correct fluid (DOT 3/4 as marked on the reservoir), bleed hose and bottle, spanner for the bleed screw, new master and/or slave cylinder.
+ p Check the fluid level in the clutch reservoir (often shared with the brakes). Look for leaks at the master cylinder (behind the pedal, wet carpet), the hose and the slave cylinder (on the gearbox – pull back the rubber boot: fluid inside = leaking).
+ p A pedal that slowly sinks to the floor with no external leak = internal leak in the master cylinder.
+ p Replace the leaking cylinder. Bleed: fill the reservoir, attach a hose from the slave bleed screw into a bottle, helper presses the pedal and holds it, open the screw, close it before the pedal is released; repeat until no bubbles. Keep the reservoir topped up during bleeding.
+ p Some vehicles bleed better with the slave cylinder removed and held with the bleed screw upwards.
+ v Firm pedal, clutch fully disengages (gears engage without grating with the engine running), level stable after a week.
+ x Change the fluid every 2 years; it absorbs water and corrodes cylinders.
+
+C releasebearing
+ k Clutch kit with release bearing (replace them together), gearbox removal tools, high-temperature grease.
+ p Confirm: a whirring or squealing noise that appears or changes when the clutch pedal is pressed (bearing turning) – unlike an input shaft bearing, which is noisy with the pedal released in neutral.
+ p Plan the replacement with the next clutch job if the noise is light. If it grinds loudly, replace soon: a collapsed bearing damages the pressure plate fingers.
+ p Remove the gearbox, replace the release bearing (and clutch kit if worn), check the fork pivot and the guide tube for wear grooves; grease the pivot and fork contact points lightly.
+ v No noise when pressing the clutch pedal.
+ x Do not ride the clutch pedal.
+
+C inputbearing
+ k Gearbox overhaul tools (pullers, press) or a gearbox workshop, bearing and seal kit, correct gearbox oil.
+ p Confirm: whine or rumble in neutral with the engine running and clutch released, which disappears when the clutch pedal is pressed (input shaft stops). A noise in all gears that changes with load = countershaft or other bearings.
+ p Check the gearbox oil level and condition first: low or wrong oil makes bearings noisy. Look for metal particles on the drain plug magnet.
+ p Remove and overhaul the gearbox: replace worn bearings, check gear teeth and synchronisers, fit new seals, refill with the specified oil (e.g. GL-4 75W-90 – note: GL-5 can damage brass synchronisers in some gearboxes).
+ v No whine in neutral or in any gear; smooth shifting.
+ x Check the gearbox oil level every 20 000 km; change it at the specified interval or after wading.
+
+C dmf
+ k Dual-mass flywheel (DMF) and clutch kit (or conversion kit if approved), new flywheel bolts, gearbox removal tools.
+ p Confirm: rattle or knocking at idle that stops when the clutch is pressed, judder when pulling away, clonk when switching off the engine. Some scan tools show DMF "rotational irregularity" values.
+ p With the gearbox removed: turn the secondary (clutch) side against the primary side – free rotation more than the manufacturer's limit (often about 15–20 mm at the edge) or rocking movement (tilting) beyond limit = worn.
+ p A DMF cannot be resurfaced: replace it, together with the clutch kit, and fit new flywheel bolts tightened to specification.
+ v No rattle at idle; smooth pulling away.
+ x Avoid labouring the engine at very low rpm in high gears; do not start in 2nd gear.
+
+C synchro
+ k Correct gearbox oil, gearbox overhaul tools or workshop, synchroniser rings, hubs, selector forks, detent springs as required.
+ p Confirm: grating when changing into a specific gear (especially quickly) = that gear's synchroniser; gear jumping out = worn dog teeth, selector fork or detent.
+ p Check the clutch disengages fully first (grating in all gears = clutch problem, see clutch hydraulics). Check oil level and grade.
+ p Overhaul: replace worn synchro rings (measure the gap between the ring and the gear cone with a feeler gauge – below the minimum, e.g. about 0.5–0.8 mm, = replace), hubs and sleeves if teeth are rounded, forks if worn, detent springs.
+ p Refill with the specified oil.
+ v All gears engage smoothly without grating, no jumping out under load or on the overrun.
+ x Fully depress the clutch, change gear without force; use the correct oil grade.
+
+C gearmount
+ ! Support the engine or gearbox with a jack and a wooden block before unbolting a mount.
+ k Jack, wooden block, pry bar, new mounts, torque wrench.
+ p Confirm: open the bonnet, apply the handbrake and footbrake, select Drive (automatic) or 1st gear with the clutch slowly released, and have a helper watch the engine: lifting more than about 1–2 cm or a clunk = worn mounts. Inspect for torn rubber or fluid leaking from hydraulic mounts.
+ p Support the engine/gearbox, remove the worn mount, fit the new one, tighten bolts to specification with the engine in its normal resting position (not lifted).
+ v No clunk when changing from forward to reverse, less vibration at idle.
+ x Avoid violent clutch engagement and wheel spin.
+
+C atflow
+ ! Hot ATF (automatic transmission fluid) burns; check the level as the manual specifies (often engine running, fluid at operating temperature).
+ k Exactly the specified fluid (e.g. Toyota WS, Dexron VI, Honda DW-1, Mercedes 236.14 – never "universal" if not approved), funnel, new drain plug washer, filter and pan gasket if the pan is removed, scan tool for the fluid temperature on dipstick-less gearboxes.
+ p Check level: car on level ground, engine idling, move the selector through all positions, back to P, read the dipstick at the HOT range. Gearboxes without dipstick: use the fill/level plug procedure at the specified temperature (often 35–45 °C read with a scan tool).
+ p Check the condition: red/pink and clear = good; dark brown with burnt smell = degraded; pink milky = coolant contamination (see Pathfinder radiator note).
+ p Top up a little at a time, or change: drain and refill (only about a third to half is replaced each time – repeat 2–3 times with short drives in between for a full change). Replace the filter if accessible.
+ p Fix leaks: pan gasket, cooler lines, output seals.
+ v Level correct at operating temperature, shifts smooth, no slipping.
+ x Change ATF every 40 000–60 000 km in hot climates or towing, even if called "lifetime".
+
+C autointernal
+ ! Road test only where it is safe; a gearbox in limp mode may stay in one gear.
+ k Scan tool with gearbox data and adaptations, specified ATF, solenoid/valve body parts or exchange gearbox; workshop manual.
+ p Read gearbox codes and live data: solenoid faults, ratio errors (slip in a specific gear), fluid temperature.
+ p Check fluid level and condition first (see ATF cause): many "internal" faults are low or burnt fluid.
+ p Electrical faults: measure solenoid resistance at the gearbox connector (compare with the manual) and check wiring and the connector for oil ingress.
+ p Replace faulty solenoids or the valve body; with heavy metal debris or burnt clutches, overhaul or exchange the gearbox and flush the cooler.
+ p After repair: reset adaptations and perform the learning drive or procedure with the scan tool.
+ v Smooth shifts in all gears with no flare (rpm rising during a shift) and no codes after a test drive.
+ x Regular ATF changes; let the gearbox warm up before heavy loads; do not tow beyond the rated limit.
+
+C converter
+ k Scan tool (torque converter clutch slip data), specified ATF, possibly a new torque converter.
+ p Confirm: shudder like driving over rumble strips at about 60–90 km/h under light acceleration, when the converter lock-up clutch engages. Scan tool shows TCC (torque converter clutch) slip rising.
+ p Change the ATF with exactly the specified fluid (friction modifiers matter); sometimes 2–3 drain-and-refills cure the shudder. Update gearbox software if a manufacturer update exists.
+ p If the shudder persists, replace the torque converter (gearbox removal) and flush the cooler.
+ v No shudder at lock-up speeds; TCC slip near zero when locked.
+ x Use only the specified ATF.
+
+C cvt
+ k Exact CVT fluid (e.g. Nissan NS-2/NS-3, Toyota FE, Honda HCF-2), scan tool with CVT functions (fluid degradation counter, pulley ratio data), new filter if fitted.
+ p Read codes and data: fluid temperature, degradation counter (Nissan), pulley ratio errors (belt slip).
+ p Change the CVT fluid by the specified procedure (often temperature-controlled fill); replace the filter. Reset the fluid counter.
+ p Update software if available (fixes judder on many models).
+ p If slipping, loud whining or metal debris persists, the belt/pulleys are damaged: repair or exchange the CVT.
+ v Smooth acceleration without judder or rpm flare; no overheating warning on a long climb.
+ x Change CVT fluid every 40 000–60 000 km in hot or hilly use; avoid towing beyond limits.
+
+C cvjoint
+ ! Support the vehicle on axle stands; the drive shaft nut is very tight – loosen it with the wheel on the ground.
+ k Drive shaft or CV joint kit (joint, boot, grease, clamps), boot clamp pliers, new hub nut, torque wrench.
+ p Confirm: clicking when turning sharply under acceleration = worn outer joint. Torn boot with grease thrown around the wheel arch = joint will soon fail.
+ p Torn boot found early (no clicking, grease clean): replace the boot, clean old grease, repack with the supplied grease, fit clamps.
+ p Clicking joint: replace the joint or the complete drive shaft. Remove hub nut, separate the lower ball joint or tie rod as needed, pull the shaft out of the hub and gearbox (catch gearbox oil).
+ p Fit the new shaft with new circlip, new hub nut tightened to the specified torque (often 200–300 Nm) and secured (staked or split pin); top up gearbox oil.
+ v No clicking on full-lock turns under acceleration; boots intact and dry.
+ x Inspect CV boots at every service – a boot costs far less than a joint.
+
+C ujoint
+ ! Mark the propeller shaft position before removal (phase marks); support the shaft – it is heavy.
+ k New U-joints (universal joints) with circlips, centre bearing, grease gun, vice or press with sockets, paint marker.
+ p Confirm: clunk when taking up drive, vibration at speed, rust dust around the joint caps. Grip the shaft near each joint and twist/rock: any play = worn joint.
+ p Mark the shaft and flanges, remove the shaft. Remove circlips, press the old cross out with a vice and sockets, fit the new cross and caps (do not knock the needle rollers out of place), fit circlips.
+ p Replace a worn centre bearing (rubber cracked, play); keep the shaft slip yoke phasing as marked – wrong phasing causes vibration.
+ p Grease new joints through the nipples until fresh grease shows at all four caps.
+ v No clunk or vibration; no play at the joints.
+ x Grease U-joints and slip yokes at every service (every 5 000–10 000 km in rough use).
+
+C wheelbearing
+ ! Support the vehicle on axle stands, never only on a jack. ABS sensor wires and tone rings are fragile.
+ k Bearing kit or hub unit, seals, press or bearing puller, grease (for tapered bearings), new hub nut and split pin, torque wrench, dial gauge (optional).
+ p Confirm: humming or growling that increases with speed and changes when steering left/right (loading the bearing). Lift the wheel: rock it at 12 and 6 o'clock – play = bearing (or ball joint, check which moves); spin it – roughness or noise = worn bearing.
+ p Hub units (sealed): unbolt and replace the complete unit; tighten the axle nut to specification.
+ p Tapered roller bearings (many pickups and trucks): clean, repack with grease, fit new seals; set preload per manual (typical: tighten the nut while turning the wheel to seat the bearings, back off, then tighten to the specified small torque or rotating force), lock with the split pin.
+ v No noise at speed; no play; the hub does not overheat after a drive (warm is fine, too hot to touch is not).
+ x Service tapered bearings and repack every 40 000 km or after deep water crossings.
+
+C differential
+ k Differential oil of the specified grade (e.g. GL-5 80W-90; limited-slip types need LSD additive or specific oil), overhaul tools or a specialist (pinion depth, preload and backlash need dial gauges and marking compound).
+ p Confirm: whine on acceleration or deceleration at certain speeds, clunk from play, metal particles on the drain plug.
+ p Check oil level and condition first; refill with the correct oil. Light noise may continue, but this prevents further damage.
+ p Overhaul by a specialist: replace pinion and carrier bearings, set pinion depth, bearing preload and backlash (typically 0.1–0.2 mm, see manual) and check the tooth contact pattern with marking compound.
+ v No whine under load or on the overrun; correct oil level.
+ x Change differential oil at the specified interval and after wading; check breathers are clear.
+
+C axlewater
+ k Correct oils for gearbox, transfer case and axles, drain pans, extended breather hoses kit, new drain/fill plug washers.
+ p Drain a little oil from each unit: milky or grey oil, or water drops = contamination.
+ p Drain completely, refill, drive a short distance, and drain/refill again to remove remaining water.
+ p Check and replace leaking seals; fit extended breather hoses routed up high (e.g. to the engine bay) for units that are often in water.
+ p If the vehicle drove a long time with water in the oil, inspect bearings for rust and pitting.
+ v Oil stays clean after the next crossing; no bearing noise.
+ x After every deep water crossing, check the oils within a few days.
+
+C hubactuator
+ ! Test 4WD engagement on a loose surface or on stands – never on dry tarmac at speed.
+ k Scan tool (4WD codes), vacuum pump with gauge (for vacuum-operated systems), multimeter, new solenoid, actuator or hub parts.
+ p Identify the system: manual free-wheel hubs (set to LOCK), automatic hubs, vacuum ADD (Automatic Disconnecting Differential, e.g. Hilux), or electric actuators.
+ p Vacuum systems: check vacuum hoses for cracks (common) and that the solenoid valves switch; test the actuator with a hand vacuum pump – it must hold vacuum and move.
+ p Electric systems: read codes, check the actuator supply and position switch; the 4WD light depends on the position switch.
+ p Manual/automatic hubs: remove, clean, grease and replace worn parts.
+ v The 4WD indicator comes on and the front wheels drive (check on loose ground); disengages properly.
+ x Engage 4WD for a few kilometres every month to keep the mechanism moving.
+
+C windup
+ k No parts needed; owner's manual for the 4WD system.
+ p Part-time 4WD (no centre differential) locks front and rear axles together. On dry tarmac the wheels travel different distances in turns and the drive line "winds up": heavy steering, tyre scrub, clunks, transfer case damage.
+ p Select 2H on firm, dry surfaces. Use 4H only on loose or slippery surfaces (gravel, mud, sand, wet grass).
+ p To release wind-up: stop, drive a few metres backwards in a straight line, then select 2H.
+ p Super Select / full-time systems (centre differential) can use 4H on tarmac with the centre diff open; never lock the centre diff on tarmac.
+ v Steering light and no scrubbing on firm roads in 2H; 4WD engages and disengages smoothly.
+ x Teach every driver of the vehicle the correct use of 4WD.
+
+C autonodrive
+ ! A vehicle in limp mode or without drive must be towed with the drive wheels lifted or on a truck – towing an automatic on its wheels can destroy it.
+ k Specified ATF, scan tool, linkage parts, range sensor, workshop manual.
+ p Check fluid level (see ATF): very low fluid = no drive. Look for a large leak (cooler lines, pan).
+ p Check the selector linkage or cable: the lever on the gearbox must move to each position when the selector is moved. Broken cable bushes are common.
+ p Read codes: range sensor (neutral/park switch) faults or limp mode. Check the range sensor adjustment.
+ p No drive with correct fluid and linkage: failed oil pump, broken clutches or valve body fault – overhaul or exchange the gearbox.
+ v Drive in all positions, correct gear indication on the dash, no codes.
+ x Regular fluid checks; repair small leaks before the level drops.
+
+C amtfault
+ ! Truck air systems store high pressure: release pressure before disconnecting air lines; secure the vehicle with wheel chocks.
+ k Diagnostic tool (e.g. MAN-cats, Xentry Truck, ZF-Testman), new air dryer cartridge, actuator valves, clutch actuator parts.
+ p Read gearbox codes. Check the air supply: system pressure (often 8–10 bar), water in the tanks (drain), dryer cartridge age.
+ p Replace a saturated dryer cartridge and drain all tanks; water and oil in the air destroy gearbox and clutch actuator valves.
+ p Test the actuator valves with the diagnostic tool; replace faulty ones.
+ p After clutch or actuator work, perform the clutch teach-in / gearbox calibration with the diagnostic tool.
+ v Smooth automatic shifting, no gearbox warnings, clutch engagement point learned.
+ x Replace the dryer cartridge every year (or as specified); drain tanks daily if there is no automatic drain.
