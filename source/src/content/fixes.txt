@@ -383,3 +383,230 @@ C knockfuel
  p Check that the engine is not running too hot or lean (cooling system, vacuum leaks).
  v No pinging when accelerating hard uphill in a high gear; no knock codes.
  x Buy fuel from reliable stations and use the specified octane.
+
+# ---------- ENGINE MECHANICAL ----------
+C bearings
+ ! Stop driving now: a knocking bearing can break a connecting rod through the block within minutes.
+ k Oil pressure gauge, compression tester, engine overhaul tools or an engine workshop; new bearings, oil pump, oil and filter, gasket set.
+ p Confirm: deep knock that rises with rpm and gets louder under load; low oil pressure (measure with a mechanical gauge in the sender hole – compare with the manual, often at least about 1 bar at hot idle and 3–4 bar at 3 000 rpm).
+ p Drain the oil through a clean cloth or look into the filter: bronze/copper glitter = bearing material.
+ p Remove the engine or the sump and inspect: big-end (connecting rod) and main bearing shells, crankshaft journals. Measure the journals with a micrometer and the clearance with Plastigauge (oil clearance often about 0.03–0.06 mm; see manual).
+ p Have the crankshaft ground to the next undersize if journals are scored or oval, fit matching undersize bearings, replace the oil pump and clean all oil passages; replace rods if damaged.
+ p Find why it happened: low oil level, wrong or old oil, overheating, blocked oil pickup, oil diluted with fuel or coolant.
+ v After rebuild: oil pressure within specification hot, no knock; recheck oil level after 50 km.
+ x Check oil level weekly; change oil and filter at the correct interval with the correct grade.
+
+C lowoil
+ ! Hot oil burns: check the level with the engine stopped for 5 minutes, on level ground.
+ k Correct oil (viscosity, e.g. 15W-40 or 5W-30, and quality, e.g. API CI-4 or ACEA C3, from the manual), funnel, rag; for an oil change: new filter and sump washer, drain pan, filter wrench, torque wrench.
+ p Pull the dipstick, wipe, push in fully, pull again: the level must be between the MIN and MAX marks. The difference between the marks is usually about 1 litre on a car.
+ p Top up a little at a time (0.5 litre), wait 1 minute, recheck – never above MAX (too much oil foams and can damage seals and turbos).
+ p If the oil is black and thick, smells of fuel, or is milky (coolant), change it: drain warm, replace the filter (oil the new filter's seal, tighten by hand ¾ turn after contact), new sump washer, tighten the plug to specification, fill to MAX.
+ p Find where it goes: look for leaks (see oil leak) and blue smoke (see piston rings, valve stem seals, turbo seals). Measure consumption: more than about 0.5 litre per 1 000 km is high for most engines.
+ v Level at MAX, oil pressure light off, no new drops under the vehicle after one night.
+ x Check the level weekly and before long trips; use the specified grade.
+
+C oilpump
+ ! Do not run an engine with the oil light on: bearings are destroyed within minutes.
+ k Mechanical oil pressure gauge, new pressure sender/switch, sump gasket, pickup gasket, oil pump or repair parts, oil and filter.
+ p Measure real oil pressure with a mechanical gauge screwed into the sender hole. Good pressure with the light on = the sender or its wire is faulty: replace the sender (cheap) and check the wire is not shorted to ground.
+ p Low real pressure: check level and oil grade first. Then remove the sump: inspect the pickup strainer for sludge, gasket pieces or silicone blocking it, and check the pickup O-ring/gasket (a leaking joint sucks air).
+ p Clean the sump and pickup; if the oil pump is worn (measure rotor clearances against the manual) or the relief valve sticks, replace or repair the pump.
+ p Investigate sludge: very long oil change intervals, short trips, coolant contamination. Flush with fresh oil and change again after 1 000 km.
+ v Oil pressure within specification at hot idle and at 3 000 rpm; light goes out within 2 seconds of starting.
+ x Do not use too much silicone sealant (it breaks off into the sump); change oil on time.
+
+C valveclear
+ ! Work on a cold engine (clearances are specified cold unless the manual says otherwise).
+ k Feeler gauges, spanners and screwdriver for screw adjusters (or a micrometer and new shims for shim types), new valve cover gasket, workshop manual with clearances and firing order.
+ p Remove the valve cover. Turn the engine by hand with a spanner on the crankshaft pulley until cylinder 1 is at TDC (top dead centre) on compression – both valves of cylinder 1 are closed (rockers loose) and the timing marks align.
+ p Measure each valve with a feeler gauge between the rocker and the valve stem (or the cam and the bucket). Typical cold values: intake about 0.15–0.25 mm, exhaust about 0.25–0.35 mm – always use the manual value for the engine.
+ p Screw adjusters: loosen the lock nut, turn the screw until the feeler slides with light drag, hold the screw and tighten the lock nut, re-check. Shim type: calculate the new shim thickness = old shim + (measured – specified clearance) and fit it.
+ p Adjust the valves allowed at this position, turn the crank 360° and adjust the rest (follow the manual's table).
+ p Hydraulic lifters that tick after warm-up: change oil (correct grade); if a lifter still ticks, replace it.
+ v The ticking noise is gone or reduced to a light even sound; smooth idle; recheck after 1 000 km on new engines.
+ x Check clearances at the manual's interval (often every 40 000–60 000 km on screw-adjusted engines); too-tight exhaust valves burn.
+
+C timingchain
+ ! A chain that jumps teeth can bend valves: stop using the engine if rattling is loud or the timing codes appear.
+ k Timing tools for the engine (cam and crank locking tools), chain kit (chain, guides, tensioner, sometimes sprockets), gaskets and seals, scan tool (cam/crank correlation data).
+ p Confirm: rattle at cold start for 1–5 seconds that gets longer, cam/crank correlation codes (e.g. P0016–P0019), or the tensioner extended to its limit when inspected.
+ p Remove the timing cover following the manual. Lock the crank and cams with the special tools before removing the chain.
+ p Inspect guides (broken plastic pieces?), tensioner, sprocket teeth. Replace the chain, guides and tensioner together; replace sprockets if teeth are hooked.
+ p Fit the new chain with all marks aligned, release the tensioner, turn the engine by hand two full turns and recheck that marks align.
+ p Refit the cover with new gaskets and seals; change oil and filter.
+ v No rattle at cold start; scan tool cam/crank correlation within specification; no codes.
+ x Change oil on time with the correct grade – chain wear depends on clean oil.
+
+C timingbelt
+ ! On most engines a broken belt means pistons hit valves: replace at the interval, do not wait.
+ k Timing belt kit (belt, tensioner, idlers; on 4D56/D4BH also the balance shaft belt), water pump if belt-driven, cam/crank locking tools, torque wrench, workshop manual.
+ p Check the interval: often 60 000–100 000 km or 4–6 years (whichever comes first). Inspect the belt: cracks on the back, missing teeth, oil soaking, frayed edges = replace now.
+ p Turn the crank to TDC cylinder 1, align all timing marks and fit the locking tools. Remove the old belt, tensioner and idlers.
+ p Replace the water pump if belt-driven, and any leaking cam/crank seals (oil destroys belts).
+ p Fit the new belt in the order given by the manual (usually crank – idler – cam – tensioner), keeping the tight side tight; set tension as specified (automatic tensioner pointer in its window).
+ p Remove tools, turn the crank two full turns by hand – it must turn freely – and recheck all marks.
+ v Marks align after two turns, engine starts normally, no whining from the tensioner; write the date and km on a sticker in the engine bay.
+ x Replace the belt kit at the interval (shorter in heat and dust); fix oil leaks that reach the belt.
+
+C rings
+ ! Compression testing: disable fuel and ignition so the engine cannot start; keep fingers away from the fan and belts.
+ k Compression tester, oil can, leak-down tester (optional), engine overhaul tools or engine workshop.
+ p Compression test on a warm engine, all plugs/injectors out, throttle open: compare every cylinder with the manual (e.g. petrol often 10–14 bar, diesel 25–35 bar) and with each other (more than about 10–15 % difference is a fault).
+ p Wet test: squirt a teaspoon of oil into a low cylinder and test again. If compression rises clearly, the rings/cylinder are worn; if not, valves or head gasket.
+ p Confirm with blow-by: lots of smoke from the oil filler with the engine running and high oil consumption.
+ p Repair: engine overhaul – measure bores for wear and ovality, hone or rebore, fit new rings and pistons if needed, new bearings and gaskets.
+ p Find the cause: dust entering the engine (see dusting), overheating, wrong oil, long oil change intervals.
+ v After overhaul: even compression, little blow-by, oil consumption below about 0.25 litre per 1 000 km after running-in.
+ x Keep the air intake sealed and the oil clean; follow the running-in instructions after overhaul.
+
+C stemseals
+ k Valve spring compressor, seal installer, new valve stem seals; head-on method: air line adapter in the plug hole and compressed air (about 6–7 bar) to hold the valves up; or head removal.
+ p Confirm: blue smoke for a few seconds at start-up after standing, or when accelerating after a long downhill (oil runs down the guides). Wet compression test normal.
+ p Head-on method (many petrol engines): bring the piston of the cylinder to TDC, fill the cylinder with compressed air to hold the valves, compress each spring, remove collets and spring, pull the old seal, fit the new seal with the installer.
+ p Check the valve guide play by rocking the valve: excessive play means worn guides – the head must be removed and reconditioned.
+ p Reassemble the springs and collets carefully (make sure collets sit correctly), refit and adjust valve clearance where needed.
+ v No blue puff at start-up; oil consumption reduced.
+ x Use correct oil and avoid over-revving cold engines.
+
+C turboseal
+ ! Do not run a turbo diesel that is leaking a lot of oil into the intake: it can run away on its own oil (see fuel cut / runaway cause).
+ k Torch, crankcase pressure check (manometer or glove over the filler), new oil drain pipe gasket, turbo repair kit or new turbo.
+ p Check where the oil goes: oil in the intake hose after the turbo = compressor seal; oil dripping from the exhaust/turbine side = turbine seal.
+ p Check the cause first: the turbo oil drain pipe must be clear and must run downhill without kinks; high crankcase pressure (worn engine, blocked breather) pushes oil out of the turbo seals.
+ p Check shaft play: radial play is normal within limits, but blade contact with the housing means worn bearings.
+ p Clear the drain, repair the breather, then repair or replace the turbo; change oil and filter.
+ v Intake pipes dry after 500 km, no blue smoke, boost normal.
+ x Let the engine idle 1–2 minutes before switch-off after hard driving; change oil on time.
+
+C headgasket
+ ! Never open a hot cooling system. Do not keep driving with coolant in the oil (milky): it destroys bearings.
+ k Combustion leak tester (block tester with blue fluid that turns yellow), cooling system pressure tester, compression tester, head gasket set, new head bolts if stretch-type, straight edge and feeler gauge, torque wrench and angle gauge.
+ p Confirm: block tester on the radiator neck – fluid turns yellow = combustion gas in the coolant. Pressure test the cooling system (to the cap's rating, e.g. 1.0–1.1 bar) and watch for pressure loss. Compression test: two adjacent low cylinders = gasket between them.
+ p Remove the head following the manual. Check head flatness with a straight edge in several directions: more than about 0.05–0.1 mm distortion (see manual) = have the head skimmed by a machine shop; check for cracks (pressure test).
+ p Clean the block and head faces without scratching (plastic scraper), blow out bolt holes (oil or water in a blind hole cracks the block when tightening).
+ p Fit the new gasket the right way up (marking "TOP"), new head bolts if they are stretch bolts, tighten in the manual's sequence and stages (e.g. Nm then angle).
+ p Change oil and filter (and again after 500 km if it was milky), refill and bleed the cooling system. Find and fix the cause of overheating.
+ v No combustion gas in the block test, no coolant loss after 1 000 km, oil clean, temperature steady.
+ x Never drive with the temperature gauge rising; fix leaks and fans early.
+
+C egrcooler
+ ! Coolant leaking inside an EGR cooler can fill a cylinder: if a lot of coolant was lost, crank the engine with the injectors/glow plugs out first to prevent hydraulic lock.
+ k Cooling system pressure tester, endoscope (optional), new EGR cooler and gaskets, coolant.
+ p Confirm: coolant loss with no external leak, white sweet-smelling smoke, coolant traces in the EGR pipe or intake. Pressure test the cooling system and look into the EGR outlet with an endoscope or by removing the pipe.
+ p Remove and pressure test the cooler under water (bubbles = leak), or replace it directly if clearly leaking.
+ p Fit the new cooler with new gaskets; bleed the cooling system.
+ p Check the cylinders for coolant damage: compression test; if the engine hydro-locked, inspect connecting rods.
+ v No coolant loss after 1 000 km, no white smoke.
+ x Correct coolant mix stops internal corrosion of the cooler.
+
+# ---------- COOLING ----------
+C thermostat
+ ! Let the engine cool fully before opening the system.
+ k New thermostat of the correct temperature (e.g. 82 or 88 °C) and new gasket/O-ring, scraper, coolant, infrared thermometer.
+ p Confirm: stuck closed = engine overheats quickly while the radiator top hose stays cool; stuck open = engine takes very long to warm up, heater weak, gauge stays low.
+ p Drain coolant below the thermostat level, remove the housing and thermostat. Test the old one in hot water: it should start opening at its marked temperature.
+ p Clean the faces, fit the new thermostat the correct way round (spring towards the engine, jiggle valve/air bleed at the top), new gasket, tighten bolts evenly.
+ p Refill and bleed the system (see air lock).
+ v Engine reaches normal temperature (gauge middle) in 5–10 minutes of driving; top hose becomes hot when the thermostat opens; temperature stays steady.
+ x Never remove the thermostat permanently in hot climates – the engine runs too cold or the coolant flows too fast to cool.
+
+C radiator
+ ! Fins are sharp and thin: use only low-pressure water from the engine side; never a high-pressure washer close to the fins.
+ k Garden hose or low-pressure washer, soft brush, cooling system flush product, new radiator if blocked inside or leaking, coolant.
+ p External blockage: shine a torch through the radiator – mud, insects and grass block the light. Wash from the engine side outwards so dirt goes out the way it came in. Also clean between radiator, A/C condenser and intercooler.
+ p Internal blockage: with the engine warm, feel the radiator surface (carefully) or use an infrared thermometer: cold sections or a large difference between top and bottom = blocked tubes.
+ p Flush the system with a cleaning product (follow instructions), then with clean water, and refill with correct coolant. If cold spots remain, the radiator must be rodded out by a radiator shop or replaced.
+ p Replace leaking radiators; check plastic end tanks for cracks.
+ v Temperature stays normal in traffic and uphill; even surface temperature across the radiator.
+ x Clean the fins at each service on dusty roads; use the correct coolant mix (often 50 % concentrate, 50 % clean water), never only water.
+
+C fan
+ ! Electric fans can start at any moment even with the ignition off: keep hands clear; disconnect the fan connector when working nearby.
+ k Multimeter, test lamp, fused jumper wire, new relay, fan motor, thermo-switch or viscous coupling.
+ p Electric fan: when the engine is hot (or A/C on), the fan must run. If not, check the fuse, swap the relay, and test the motor directly: connect it to the battery with a fused jumper – it must run strongly.
+ p Motor runs on direct power: check the temperature switch/sensor and the relay control (scan tool fan test on modern cars).
+ p Viscous coupling (engine-driven fan): engine hot and off, try to turn the fan by hand – there should be firm resistance. If it spins freely or there is oil on the coupling, replace the coupling. With the engine hot, the fan should roar noticeably.
+ p Check the fan shroud: missing or broken shrouds reduce cooling greatly at low speed.
+ v The fan switches on at the specified temperature (often 95–100 °C) and the temperature stays steady in slow traffic.
+ x Replace viscous couplings at the first sign of oil leakage; keep shrouds fitted.
+
+C waterpump
+ ! Let the engine cool. On belt-driven pumps behind the timing belt, follow the timing belt procedure.
+ k New water pump and gasket/O-ring, timing belt kit if the pump is driven by the timing belt, coolant, drain pan.
+ p Confirm: coolant drip from the weep hole under the pump, crusty traces, or play/rough noise when rocking the pulley by hand (belt off).
+ p Drain coolant, remove belts (or the timing belt), remove the pump. Clean the mating face completely.
+ p Fit the new pump with a new gasket (no sealant unless specified), tighten bolts evenly to specification. Replace the timing belt and tensioner at the same time if the pump is behind it.
+ p Refill with the correct coolant and bleed.
+ v No drips from the weep hole after a hot run and a night parked; temperature normal.
+ x Use the correct coolant – plain water and wrong coolant wear the pump seal.
+
+C coolanthose
+ ! Never open the radiator cap on a hot engine. Wait until the top hose can be squeezed easily (no pressure).
+ k New hoses (shaped to fit), new clamps, cap pressure tester and new cap of the correct pressure rating (stamped on it, e.g. 0.9 or 1.1 bar), correct coolant.
+ p Find the leak with the system cold and then under pressure: pressure tester on the radiator neck, pump to the cap's rating and look for drips. Squeeze hoses: soft, swollen, cracked or oil-soaked hoses must be replaced.
+ p Test the cap on the tester: it must hold its rated pressure. A weak cap lets coolant boil over.
+ p Replace hoses and clamps: cut old hoses off rather than forcing them (plastic necks break). Clean the necks, push hoses fully on and position clamps just behind the bead.
+ p Refill with coolant of the correct type and mix, and bleed the system.
+ v The system holds test pressure for 10 minutes with no drop; no leaks after a hot drive; level stable for a week.
+ x Replace all main hoses every 4–5 years in hot climates; keep a spare top hose and coolant on long trips.
+
+C airlock
+ ! Do not open bleed screws or caps on a hot engine.
+ k Correct coolant, funnel kit (spill-free filler that sits on the radiator neck), screwdriver for bleed screws, workshop manual for the bleeding procedure.
+ p Park with the front of the vehicle raised slightly (radiator neck highest). Fit the spill-free funnel and fill.
+ p Open bleed screws (often on the thermostat housing or heater hoses) until coolant without bubbles comes out, then close them.
+ p Start the engine, set the heater to maximum heat, idle and raise to 2 000 rpm from time to time. Bubbles rise into the funnel; keep the level in the funnel.
+ p When the thermostat opens (top hose hot) and the fan has cycled once, and no more bubbles rise, stop, let it cool slightly, remove the funnel, fit the cap, top up the expansion tank to the cold mark.
+ v Heater blows hot, temperature gauge steady; level unchanged after the next cold start.
+ x Always bleed after any coolant work; some engines (e.g. Hilux 1KD, many VWs) need their specific procedure.
+
+C oilcooler
+ ! Oil in the coolant or coolant in the oil damages the engine: do not drive further than necessary.
+ k New oil cooler (or its seals), new oil filter housing gaskets, cooling system flush product, oil and filter, coolant.
+ p Confirm: brown/black oily layer in the expansion tank (oil in coolant) or milky oil on the dipstick (coolant in oil). Rule out the head gasket with a block test (combustion gas).
+ p Remove the oil cooler (often under the oil filter housing) and pressure test it, or replace it with new seals.
+ p Flush the cooling system several times with a degreasing flush product and water until no oil remains; refill with correct coolant.
+ p Change oil and filter; if coolant was in the oil, change again after 500 km and check bearings (oil pressure).
+ v Coolant stays clean, oil level and colour normal after 1 000 km.
+ x Correct coolant and oil change intervals protect the cooler seals.
+
+# ---------- LEAKS ----------
+C oilleak
+ ! Oil dripping onto the exhaust can catch fire: repair leaks above the exhaust immediately.
+ k Degreaser, UV dye and UV torch (optional), new gaskets/seals, sealant only where specified, torque wrench.
+ p Clean the engine with degreaser, drive 20 km, then look from above and below for the highest wet point – oil runs down, so the source is always above the drips. UV dye in the oil shows the source clearly.
+ p Common sources: valve cover gasket, oil filter seal, sump plug washer, sump gasket, front and rear crankshaft seals, cam seals, oil cooler, turbo oil lines, oil pressure sender.
+ p Check crankcase pressure before replacing seals: a blocked breather/PCV or a worn engine pushes oil out everywhere – fix that first.
+ p Replace the leaking gasket/seal: clean faces fully, fit new parts, tighten bolts evenly to the specified torque (overtightening squashes gaskets and causes leaks).
+ v Engine stays dry after 200 km; no drips on the ground after a night.
+ x Do not overfill the oil; replace valve cover gaskets when they become hard.
+
+C fuelleak
+ ! Do not drive and do not start the engine with a fuel leak: fire risk. Work outdoors, no sparks, extinguisher ready. Release fuel pressure before opening lines.
+ k New fuel hoses/pipes/seals, fuel hose clamps (not worm clamps on injection hoses unless specified), absorbent material, rags.
+ p Find the leak: with the ignition on (pump running) or the engine idling briefly, look and smell along the fuel line from tank to engine – filter, hoses, injector seals and return lines, tank and filler neck.
+ p Replace leaking hoses with proper fuel hose of the correct pressure rating; replace cracked plastic lines and injector O-rings; tighten fittings to specification.
+ p Clean all spilled fuel and let vapours clear before starting.
+ v No fuel smell, no wet joints after running and after a night parked.
+ x Replace fuel hoses older than 6–8 years; use only fuel-rated hose and clamps.
+
+C manifold
+ ! Exhaust parts are extremely hot and studs are often seized: let them cool; use heat and penetrating oil; never use a flame near fuel lines.
+ k Penetrating oil, heat (induction heater or torch where safe), new studs and nuts, new manifold gasket, stud extractor; drilling and tapping tools if a stud breaks; new manifold if cracked.
+ p Confirm: ticking at cold start that quietens as it warms, soot marks at the joint, exhaust smell in the cabin. Look for a crack (often between cylinders on cast manifolds).
+ p Soak studs with penetrating oil for several hours, heat and remove the nuts slowly. If a stud breaks, extract or drill and tap it.
+ p Check manifold flatness with a straight edge; have it machined or replace it if cracked or warped.
+ p Fit a new gasket and new studs/nuts, tighten from the centre outwards to the specified torque.
+ v No ticking at cold start, no soot marks after 500 km.
+ x Avoid sudden cold water splashing on a hot manifold (river crossings): it cracks cast iron.
+
+C heatercore
+ ! The coolant is hot and pressurised; the airbag may be in the work area – disconnect the battery and wait as the manual specifies before removing the dashboard.
+ k New heater core, clamps, new O-rings, coolant; dashboard removal tools; or temporary: hose to bypass the heater core.
+ p Confirm: sweet coolant smell in the cabin, misted windows with a greasy film, wet carpet on the passenger side, coolant loss.
+ p Temporary repair: join the two heater hoses in the engine bay with a short pipe to bypass the core (no heating then) – only as a short-term measure.
+ p Remove the parts needed to reach the heater box (often the dashboard), remove the core, fit the new one with new O-rings and clamps.
+ p Refill and bleed the cooling system; dry the carpets fully to prevent mould and corroded wiring under them.
+ v No coolant smell or misting, carpets dry, heater hot.
+ x Correct coolant mix prevents internal corrosion of the thin heater core tubes.

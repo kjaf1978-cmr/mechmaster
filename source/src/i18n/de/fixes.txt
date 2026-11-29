@@ -381,3 +381,230 @@ C knockfuel
  p Prüfen, dass der Motor nicht zu heiß oder zu mager läuft (Kühlsystem, Falschluft).
  v Kein Klingeln beim kräftigen Beschleunigen bergauf im hohen Gang; keine Klopfcodes.
  x An zuverlässigen Tankstellen tanken und die vorgeschriebene Oktanzahl verwenden.
+
+# ---------- MOTORMECHANIK ----------
+C bearings
+ ! Sofort aufhören zu fahren: ein klopfendes Lager kann ein Pleuel innerhalb von Minuten durch den Block schlagen.
+ k Öldruckmesser, Kompressionsprüfer, Werkzeug für Motorüberholung oder Motorenwerkstatt; neue Lagerschalen, Ölpumpe, Öl und Filter, Dichtungssatz.
+ p Bestätigen: tiefes Klopfen, das mit der Drehzahl steigt und unter Last lauter wird; niedriger Öldruck (mit mechanischem Messgerät in der Geberbohrung messen – mit Handbuch vergleichen, oft mindestens etwa 1 bar im warmen Leerlauf und 3–4 bar bei 3 000 1/min).
+ p Das Öl durch ein sauberes Tuch ablassen oder den Filter öffnen: bronze-/kupferfarbener Glitter = Lagermaterial.
+ p Motor oder Ölwanne ausbauen und prüfen: Pleuel- und Hauptlagerschalen, Kurbelwellenzapfen. Zapfen mit der Mikrometerschraube messen, Lagerspiel mit Plastigauge (Ölspiel oft etwa 0,03–0,06 mm; siehe Handbuch).
+ p Kurbelwelle bei riefigen oder ovalen Zapfen auf das nächste Untermaß schleifen lassen, passende Untermaßlager einbauen, Ölpumpe ersetzen und alle Ölkanäle reinigen; beschädigte Pleuel ersetzen.
+ p Die Ursache finden: niedriger Ölstand, falsches oder altes Öl, Überhitzung, verstopftes Ölansaugsieb, mit Kraftstoff oder Kühlmittel verdünntes Öl.
+ v Nach der Instandsetzung: Öldruck warm im Sollbereich, kein Klopfen; Ölstand nach 50 km erneut prüfen.
+ x Ölstand wöchentlich prüfen; Öl und Filter im richtigen Intervall mit der richtigen Sorte wechseln.
+
+C lowoil
+ ! Heißes Öl verbrennt: den Ölstand bei 5 Minuten abgestelltem Motor auf ebenem Boden prüfen.
+ k Richtiges Öl (Viskosität, z. B. 15W-40 oder 5W-30, und Qualität, z. B. API CI-4 oder ACEA C3, laut Handbuch), Trichter, Lappen; für einen Ölwechsel: neuer Filter und Ablassschrauben-Dichtring, Auffangwanne, Filterschlüssel, Drehmomentschlüssel.
+ p Peilstab herausziehen, abwischen, ganz einstecken, wieder herausziehen: der Stand muss zwischen MIN und MAX liegen. Der Abstand zwischen den Marken entspricht beim Pkw meist etwa 1 Liter.
+ p In kleinen Mengen nachfüllen (0,5 Liter), 1 Minute warten, erneut prüfen – nie über MAX (zu viel Öl schäumt und kann Dichtungen und Turbos schädigen).
+ p Ist das Öl schwarz und dick, riecht nach Kraftstoff oder ist milchig (Kühlmittel), wechseln: warm ablassen, Filter ersetzen (Dichtung des neuen Filters einölen, nach Anlage von Hand ¾ Umdrehung anziehen), neuer Dichtring, Ablassschraube mit vorgeschriebenem Drehmoment anziehen, bis MAX füllen.
+ p Herausfinden, wohin es geht: nach Lecks suchen (siehe Ölleck) und nach blauem Rauch (siehe Kolbenringe, Ventilschaftdichtungen, Turbodichtungen). Verbrauch messen: mehr als etwa 0,5 Liter pro 1 000 km ist bei den meisten Motoren hoch.
+ v Stand bei MAX, Öldruckleuchte aus, nach einer Nacht keine neuen Tropfen unter dem Fahrzeug.
+ x Ölstand wöchentlich und vor langen Fahrten prüfen; die vorgeschriebene Sorte verwenden.
+
+C oilpump
+ ! Den Motor nie mit leuchtender Öldruckleuchte laufen lassen: die Lager sind in Minuten zerstört.
+ k Mechanischer Öldruckmesser, neuer Öldruckschalter/-geber, Ölwannendichtung, Dichtung des Ansaugsiebs, Ölpumpe oder Reparaturteile, Öl und Filter.
+ p Den tatsächlichen Öldruck mit einem mechanischen Messgerät in der Geberbohrung messen. Guter Druck bei leuchtender Lampe = Schalter oder Kabel defekt: den Schalter ersetzen (billig) und prüfen, dass das Kabel keinen Masseschluss hat.
+ p Niedriger tatsächlicher Druck: zuerst Ölstand und Ölsorte prüfen. Dann die Ölwanne abbauen: das Ansaugsieb auf Schlamm, Dichtungsreste oder Silikon prüfen, die es verstopfen, und die Dichtung/den O-Ring des Ansaugrohrs prüfen (eine undichte Verbindung saugt Luft).
+ p Ölwanne und Sieb reinigen; ist die Ölpumpe verschlissen (Rotorspiele laut Handbuch messen) oder klemmt das Überdruckventil, Pumpe ersetzen oder instand setzen.
+ p Den Schlamm untersuchen: sehr lange Ölwechselintervalle, Kurzstrecken, Kühlmittel im Öl. Mit frischem Öl spülen und nach 1 000 km erneut wechseln.
+ v Öldruck im warmen Leerlauf und bei 3 000 1/min im Sollbereich; die Leuchte erlischt innerhalb von 2 Sekunden nach dem Start.
+ x Nicht zu viel Silikondichtmasse verwenden (sie bricht ab und gelangt in die Wanne); Öl rechtzeitig wechseln.
+
+C valveclear
+ ! Bei kaltem Motor arbeiten (Spiele gelten kalt, wenn das Handbuch nichts anderes sagt).
+ k Fühlerlehren, Schlüssel und Schraubendreher für Einstellschrauben (oder Mikrometerschraube und neue Einstellplättchen bei Tassenstößeln), neue Ventildeckeldichtung, Werkstatthandbuch mit Spielen und Zündfolge.
+ p Ventildeckel abnehmen. Den Motor mit einem Schlüssel an der Kurbelwellenriemenscheibe von Hand drehen, bis Zylinder 1 im Zünd-OT (oberer Totpunkt) steht – beide Ventile von Zylinder 1 sind geschlossen (Kipphebel lose) und die Steuermarken fluchten.
+ p Jedes Ventil mit der Fühlerlehre zwischen Kipphebel und Ventilschaft (oder Nocken und Tasse) messen. Typische Kaltwerte: Einlass etwa 0,15–0,25 mm, Auslass etwa 0,25–0,35 mm – immer den Handbuchwert des Motors verwenden.
+ p Einstellschrauben: Kontermutter lösen, Schraube drehen, bis die Lehre mit leichtem Widerstand gleitet, Schraube halten und Kontermutter anziehen, nachmessen. Plättchen: neue Plättchendicke = altes Plättchen + (gemessenes – vorgeschriebenes Spiel) berechnen und einsetzen.
+ p Die in dieser Stellung zulässigen Ventile einstellen, die Kurbelwelle um 360° drehen und die übrigen einstellen (Tabelle im Handbuch befolgen).
+ p Hydrostößel, die nach dem Warmlaufen klappern: Öl wechseln (richtige Sorte); klappert ein Stößel weiter, ersetzen.
+ v Das Tickern ist weg oder nur noch ein leichtes, gleichmäßiges Geräusch; ruhiger Leerlauf; bei neuen Motoren nach 1 000 km nachprüfen.
+ x Spiele im Handbuchintervall prüfen (bei Motoren mit Einstellschrauben oft alle 40 000–60 000 km); zu enge Auslassventile verbrennen.
+
+C timingchain
+ ! Eine Kette, die Zähne überspringt, kann Ventile verbiegen: den Motor nicht mehr benutzen, wenn das Rasseln laut ist oder Steuerzeitencodes erscheinen.
+ k Einstellwerkzeuge für den Motor (Arretierwerkzeuge für Nockenwellen und Kurbelwelle), Steuerkettensatz (Kette, Gleitschienen, Spanner, manchmal Kettenräder), Dichtungen und Wellendichtringe, Diagnosegerät (Daten Nocken-/Kurbelwellenzuordnung).
+ p Bestätigen: Rasseln beim Kaltstart für 1–5 Sekunden, das länger wird, Codes für Nocken-/Kurbelwellenzuordnung (z. B. P0016–P0019) oder bei der Prüfung bis zum Anschlag ausgefahrener Spanner.
+ p Steuergehäusedeckel nach Handbuch abbauen. Kurbelwelle und Nockenwellen vor dem Abnehmen der Kette mit den Spezialwerkzeugen arretieren.
+ p Gleitschienen (abgebrochene Kunststoffstücke?), Spanner und Zähne der Kettenräder prüfen. Kette, Schienen und Spanner gemeinsam ersetzen; Kettenräder bei hakenförmigen Zähnen ersetzen.
+ p Neue Kette mit allen Marken fluchtend auflegen, Spanner freigeben, den Motor von Hand zwei volle Umdrehungen drehen und prüfen, ob die Marken fluchten.
+ p Deckel mit neuen Dichtungen und Wellendichtringen montieren; Öl und Filter wechseln.
+ v Kein Rasseln beim Kaltstart; Nocken-/Kurbelwellenzuordnung im Diagnosegerät im Sollbereich; keine Codes.
+ x Öl rechtzeitig mit der richtigen Sorte wechseln – der Kettenverschleiß hängt von sauberem Öl ab.
+
+C timingbelt
+ ! Bei den meisten Motoren schlagen bei einem Zahnriemenriss die Kolben gegen die Ventile: im Intervall wechseln, nicht abwarten.
+ k Zahnriemensatz (Riemen, Spanner, Umlenkrollen; beim 4D56/D4BH auch der Ausgleichswellenriemen), Wasserpumpe falls vom Riemen angetrieben, Arretierwerkzeuge für Nocken- und Kurbelwelle, Drehmomentschlüssel, Werkstatthandbuch.
+ p Intervall prüfen: oft 60 000–100 000 km oder 4–6 Jahre (was zuerst eintritt). Riemen prüfen: Risse am Rücken, fehlende Zähne, Öl getränkt, ausgefranste Kanten = jetzt ersetzen.
+ p Kurbelwelle auf OT Zylinder 1 drehen, alle Steuermarken ausrichten und Arretierwerkzeuge einsetzen. Alten Riemen, Spanner und Umlenkrollen abbauen.
+ p Die Wasserpumpe ersetzen, wenn sie vom Riemen angetrieben wird, sowie undichte Nocken-/Kurbelwellendichtringe (Öl zerstört Riemen).
+ p Neuen Riemen in der Reihenfolge laut Handbuch auflegen (meist Kurbelwelle – Umlenkrolle – Nockenwelle – Spanner), dabei das Zugtrum straff halten; Spannung wie vorgeschrieben einstellen (Zeiger des automatischen Spanners im Fenster).
+ p Werkzeuge entfernen, Kurbelwelle von Hand zwei volle Umdrehungen drehen – sie muss frei drehen – und alle Marken erneut prüfen.
+ v Marken fluchten nach zwei Umdrehungen, der Motor startet normal, kein Heulen vom Spanner; Datum und km-Stand auf einem Aufkleber im Motorraum notieren.
+ x Riemensatz im Intervall ersetzen (bei Hitze und Staub kürzer); Öllecks beheben, die den Riemen erreichen.
+
+C rings
+ ! Kompressionsprüfung: Kraftstoff und Zündung abschalten, damit der Motor nicht anspringen kann; Finger von Lüfter und Riemen fernhalten.
+ k Kompressionsprüfer, Ölkanne, Druckverlusttester (optional), Werkzeug für Motorüberholung oder Motorenwerkstatt.
+ p Kompressionsprüfung am warmen Motor, alle Kerzen/Injektoren ausgebaut, Drosselklappe offen: jeden Zylinder mit dem Handbuch (z. B. Benziner oft 10–14 bar, Diesel 25–35 bar) und mit den anderen vergleichen (mehr als etwa 10–15 % Unterschied ist ein Fehler).
+ p Nasstest: einen Teelöffel Öl in einen schwachen Zylinder geben und erneut messen. Steigt die Kompression deutlich, sind Ringe/Zylinder verschlissen; wenn nicht, Ventile oder Zylinderkopfdichtung.
+ p Mit Blow-by bestätigen: viel Rauch aus dem Öleinfüllstutzen bei laufendem Motor und hoher Ölverbrauch.
+ p Reparatur: Motorüberholung – Zylinder auf Verschleiß und Unrundheit messen, honen oder aufbohren, bei Bedarf neue Ringe und Kolben, neue Lager und Dichtungen.
+ p Die Ursache finden: Staub im Motor (siehe diese Ursache), Überhitzung, falsches Öl, lange Ölwechselintervalle.
+ v Nach der Überholung: gleichmäßige Kompression, wenig Blow-by, Ölverbrauch nach dem Einfahren unter etwa 0,25 Liter pro 1 000 km.
+ x Ansaugtrakt dicht und Öl sauber halten; nach der Überholung die Einfahrvorschriften befolgen.
+
+C stemseals
+ k Ventilfederspanner, Montagewerkzeug für Dichtungen, neue Ventilschaftdichtungen; bei eingebautem Kopf: Druckluftadapter für das Kerzenloch und Druckluft (etwa 6–7 bar), die die Ventile oben hält; oder Kopfausbau.
+ p Bestätigen: blauer Rauch für einige Sekunden beim Start nach Standzeit oder beim Beschleunigen nach langer Bergabfahrt (Öl läuft an den Führungen hinunter). Nasse Kompressionsprüfung normal.
+ p Methode bei eingebautem Kopf (viele Benziner): den Kolben des Zylinders auf OT bringen, den Zylinder mit Druckluft füllen, um die Ventile zu halten, jede Feder spannen, Keile und Feder entnehmen, alte Dichtung abziehen, neue mit dem Werkzeug aufsetzen.
+ p Spiel der Ventilführung durch Kippen des Ventils prüfen: zu viel Spiel bedeutet verschlissene Führungen – der Kopf muss ausgebaut und überholt werden.
+ p Federn und Keile sorgfältig wieder montieren (korrekten Sitz der Keile prüfen), zusammenbauen und bei Bedarf das Ventilspiel einstellen.
+ v Kein blauer Rauchstoß mehr beim Start; Ölverbrauch geringer.
+ x Richtiges Öl verwenden und kalte Motoren nicht hochdrehen.
+
+C turboseal
+ ! Einen Turbodiesel, der viel Öl in den Ansaugtrakt fördert, nicht laufen lassen: er kann mit seinem eigenen Öl durchgehen (siehe Ursache Abstellventil / Durchgehen).
+ k Taschenlampe, Prüfung des Kurbelgehäusedrucks (Manometer oder Handschuh über dem Einfüllstutzen), neue Dichtung der Ölrücklaufleitung, Turbo-Reparatursatz oder neuer Turbo.
+ p Prüfen, wohin das Öl geht: Öl im Ansaugschlauch nach dem Turbo = Dichtung auf der Verdichterseite; Öl tropft an Abgas-/Turbinenseite = Dichtung auf der Turbinenseite.
+ p Zuerst die Ursache prüfen: die Ölrücklaufleitung des Turbos muss frei sein und ohne Knick abwärts verlaufen; hoher Kurbelgehäusedruck (verschlissener Motor, verstopfte Entlüftung) drückt Öl aus den Turbodichtungen.
+ p Wellenspiel prüfen: Radialspiel ist in Grenzen normal, aber Schaufelkontakt mit dem Gehäuse bedeutet verschlissene Lager.
+ p Rücklauf freimachen, Entlüftung reparieren, dann den Turbo instand setzen oder ersetzen; Öl und Filter wechseln.
+ v Ansaugrohre nach 500 km trocken, kein blauer Rauch, normaler Ladedruck.
+ x Nach scharfer Fahrt den Motor 1–2 Minuten im Leerlauf laufen lassen, bevor er abgestellt wird; Öl rechtzeitig wechseln.
+
+C headgasket
+ ! Nie ein heißes Kühlsystem öffnen. Mit Kühlmittel im Öl (milchig) nicht weiterfahren: das zerstört die Lager.
+ k CO2-Lecktester (Prüfflüssigkeit, die von blau nach gelb umschlägt), Kühlsystem-Abdrückgerät, Kompressionsprüfer, Zylinderkopfdichtungssatz, neue Kopfschrauben bei Dehnschrauben, Haarlineal und Fühlerlehre, Drehmomentschlüssel und Winkelscheibe.
+ p Bestätigen: Lecktester am Kühlerstutzen – Flüssigkeit wird gelb = Verbrennungsgase im Kühlmittel. Kühlsystem abdrücken (mit dem Druck des Deckels, z. B. 1,0–1,1 bar) und auf Druckverlust achten. Kompressionsprüfung: zwei benachbarte schwache Zylinder = Dichtung zwischen ihnen durchgebrannt.
+ p Kopf nach Handbuch abbauen. Planheit mit dem Haarlineal in mehreren Richtungen prüfen: mehr als etwa 0,05–0,1 mm Verzug (siehe Handbuch) = Kopf von einer Motoreninstandsetzung planen lassen; auf Risse prüfen (Druckprüfung).
+ p Dichtflächen von Block und Kopf ohne Kratzer reinigen (Kunststoffschaber), Schraubenlöcher ausblasen (Öl oder Wasser in einem Sackloch sprengt den Block beim Anziehen).
+ p Neue Dichtung richtig herum einlegen (Markierung „TOP“), neue Kopfschrauben bei Dehnschrauben, in Reihenfolge und Stufen laut Handbuch anziehen (z. B. Nm, dann Winkel).
+ p Öl und Filter wechseln (bei milchigem Öl nach 500 km erneut), Kühlsystem füllen und entlüften. Die Ursache der Überhitzung finden und beheben.
+ v Kein Verbrennungsgas beim Lecktest, kein Kühlmittelverlust nach 1 000 km, Öl sauber, Temperatur stabil.
+ x Nie mit steigender Temperaturanzeige weiterfahren; Lecks und Lüfter früh reparieren.
+
+C egrcooler
+ ! Kühlmittel, das in einem AGR-Kühler austritt, kann einen Zylinder füllen: wenn viel Kühlmittel verloren ging, den Motor zuerst mit ausgebauten Injektoren/Glühkerzen durchdrehen, um einen Wasserschlag (hydraulische Blockade) zu vermeiden.
+ k Kühlsystem-Abdrückgerät, Endoskop (optional), neuer AGR-Kühler und Dichtungen, Kühlmittel.
+ p Bestätigen: Kühlmittelverlust ohne äußeres Leck, weißer süßlich riechender Rauch, Kühlmittelspuren im AGR-Rohr oder Ansaugtrakt. Kühlsystem abdrücken und mit dem Endoskop oder nach Abbau des Rohrs in den AGR-Ausgang sehen.
+ p Den Kühler ausbauen und unter Wasser abdrücken (Blasen = Leck) oder bei eindeutigem Leck direkt ersetzen.
+ p Neuen Kühler mit neuen Dichtungen einbauen; Kühlsystem entlüften.
+ p Zylinder auf Kühlmittelschäden prüfen: Kompressionsprüfung; hatte der Motor einen Wasserschlag, Pleuel prüfen.
+ v Kein Kühlmittelverlust nach 1 000 km, kein weißer Rauch.
+ x Die richtige Kühlmittelmischung verhindert innere Korrosion des Kühlers.
+
+# ---------- KÜHLUNG ----------
+C thermostat
+ ! Den Motor vollständig abkühlen lassen, bevor das System geöffnet wird.
+ k Neues Thermostat mit der richtigen Temperatur (z. B. 82 oder 88 °C) und neue Dichtung/O-Ring, Schaber, Kühlmittel, Infrarotthermometer.
+ p Bestätigen: geschlossen hängend = Motor überhitzt schnell, während der obere Kühlerschlauch kühl bleibt; offen hängend = Motor braucht sehr lange zum Warmwerden, schwache Heizung, Anzeige bleibt niedrig.
+ p Kühlmittel bis unter das Thermostat ablassen, Gehäuse und Thermostat ausbauen. Das alte in heißem Wasser prüfen: es sollte bei der aufgedruckten Temperatur zu öffnen beginnen.
+ p Dichtflächen reinigen, das neue Thermostat richtig herum einsetzen (Feder zum Motor, Entlüftungsventil oben), neue Dichtung, Schrauben gleichmäßig anziehen.
+ p Füllen und entlüften (siehe Luftblase).
+ v Der Motor erreicht in 5–10 Minuten Fahrt Normaltemperatur (Anzeige Mitte); der obere Schlauch wird heiß, wenn das Thermostat öffnet; die Temperatur bleibt stabil.
+ x Das Thermostat in heißem Klima nie dauerhaft entfernen – der Motor läuft zu kalt oder das Kühlmittel fließt zu schnell, um zu kühlen.
+
+C radiator
+ ! Lamellen sind dünn und scharf: nur Wasser mit niedrigem Druck von der Motorseite verwenden; nie einen Hochdruckreiniger nahe an die Lamellen halten.
+ k Gartenschlauch oder Niederdruckreiniger, weiche Bürste, Kühlsystem-Spülmittel, neuer Kühler bei innerer Verstopfung oder Leck, Kühlmittel.
+ p Äußere Verstopfung: mit einer Taschenlampe durch den Kühler leuchten – Schlamm, Insekten und Gras blockieren das Licht. Von der Motorseite nach außen spülen, damit der Schmutz den Weg nimmt, auf dem er hereinkam. Auch zwischen Kühler, Klimakondensator und Ladeluftkühler reinigen.
+ p Innere Verstopfung: bei warmem Motor die Kühleroberfläche (vorsichtig) fühlen oder ein Infrarotthermometer verwenden: kalte Bereiche oder großer Unterschied zwischen oben und unten = verstopfte Rohre.
+ p Das System mit einem Reinigungsmittel spülen (Anleitung befolgen), dann mit klarem Wasser, und mit richtigem Kühlmittel füllen. Bleiben kalte Stellen, muss der Kühler von einem Kühlerbauer durchstoßen oder ersetzt werden.
+ p Undichte Kühler ersetzen; Kunststoff-Wasserkästen auf Risse prüfen.
+ v Die Temperatur bleibt im Stau und bergauf normal; gleichmäßige Oberflächentemperatur über den ganzen Kühler.
+ x Auf staubigen Straßen die Lamellen bei jeder Wartung reinigen; die richtige Kühlmittelmischung verwenden (oft 50 % Konzentrat, 50 % sauberes Wasser), nie nur Wasser.
+
+C fan
+ ! Elektrolüfter können jederzeit anlaufen, auch bei ausgeschalteter Zündung: Hände fernhalten; bei Arbeiten in der Nähe den Lüfterstecker abziehen.
+ k Multimeter, Prüflampe, abgesichertes Überbrückungskabel, neues Relais, Lüftermotor, Thermoschalter oder Visco-Kupplung.
+ p Elektrolüfter: bei heißem Motor (oder eingeschalteter Klimaanlage) muss der Lüfter laufen. Wenn nicht, Sicherung prüfen, Relais tauschen und den Motor direkt testen: mit abgesichertem Kabel an die Batterie anschließen – er muss kräftig laufen.
+ p Läuft der Motor bei direkter Versorgung: Temperaturschalter/-sensor und Relaisansteuerung prüfen (bei modernen Autos Lüftertest mit dem Diagnosegerät).
+ p Visco-Kupplung (motorgetriebener Lüfter): Motor heiß und aus, versuchen, den Lüfter von Hand zu drehen – es muss deutlicher Widerstand spürbar sein. Dreht er frei oder ist Öl an der Kupplung, die Kupplung ersetzen. Bei heißem Motor muss der Lüfter deutlich hörbar rauschen.
+ p Lüfterzarge prüfen: fehlende oder gebrochene Zargen verringern die Kühlung bei niedriger Geschwindigkeit stark.
+ v Der Lüfter schaltet bei der vorgeschriebenen Temperatur ein (oft 95–100 °C) und die Temperatur bleibt im Stop-and-go stabil.
+ x Visco-Kupplungen beim ersten Anzeichen von Ölaustritt ersetzen; Zargen montiert lassen.
+
+C waterpump
+ ! Motor abkühlen lassen. Bei Pumpen hinter dem Zahnriemen das Zahnriemenverfahren befolgen.
+ k Neue Wasserpumpe und Dichtung/O-Ring, Zahnriemensatz, wenn die Pumpe vom Zahnriemen angetrieben wird, Kühlmittel, Auffangwanne.
+ p Bestätigen: Kühlmittel tropft aus der Leckagebohrung unter der Pumpe, verkrustete Spuren, oder Spiel/rauhes Geräusch beim Kippen der Riemenscheibe von Hand (Riemen ab).
+ p Kühlmittel ablassen, Riemen (oder Zahnriemen) abnehmen, Pumpe ausbauen. Dichtfläche vollständig reinigen.
+ p Neue Pumpe mit neuer Dichtung einbauen (keine Dichtmasse, wenn nicht vorgeschrieben), Schrauben gleichmäßig mit vorgeschriebenem Drehmoment anziehen. Zahnriemen und Spanner gleichzeitig ersetzen, wenn die Pumpe dahinter sitzt.
+ p Mit dem richtigen Kühlmittel füllen und entlüften.
+ v Keine Tropfen aus der Leckagebohrung nach heißer Fahrt und einer Nacht Standzeit; normale Temperatur.
+ x Das richtige Kühlmittel verwenden – reines Wasser und falsches Kühlmittel verschleißen die Pumpendichtung.
+
+C coolanthose
+ ! Den Kühlerdeckel nie bei heißem Motor öffnen. Warten, bis sich der obere Schlauch leicht zusammendrücken lässt (kein Druck).
+ k Neue Schläuche (Formschläuche), neue Schellen, Deckel-Prüfgerät und neuer Deckel mit richtigem Druckwert (eingeprägt, z. B. 0,9 oder 1,1 bar), richtiges Kühlmittel.
+ p Das Leck kalt und dann unter Druck suchen: Abdrückgerät am Kühlerstutzen, auf den Deckeldruck pumpen und nach Tropfen suchen. Schläuche drücken: weiche, aufgequollene, rissige oder ölgetränkte Schläuche müssen ersetzt werden.
+ p Den Deckel am Prüfgerät testen: er muss seinen Nenndruck halten. Ein schwacher Deckel lässt das Kühlmittel überkochen.
+ p Schläuche und Schellen ersetzen: alte Schläuche aufschneiden statt sie mit Gewalt abzuziehen (Kunststoffstutzen brechen). Stutzen reinigen, Schläuche ganz aufschieben und Schellen direkt hinter den Wulst setzen.
+ p Mit Kühlmittel des richtigen Typs und Mischungsverhältnisses füllen und das System entlüften.
+ v Das System hält den Prüfdruck 10 Minuten ohne Abfall; keine Lecks nach heißer Fahrt; Stand eine Woche lang stabil.
+ x In heißem Klima alle Hauptschläuche alle 4–5 Jahre ersetzen; auf langen Fahrten einen oberen Ersatzschlauch und Kühlmittel mitführen.
+
+C airlock
+ ! Entlüftungsschrauben oder Deckel nicht bei heißem Motor öffnen.
+ k Richtiges Kühlmittel, Einfülltrichter-Set (auslaufsicherer Trichter, der auf den Kühlerstutzen gesetzt wird), Schraubendreher für Entlüftungsschrauben, Werkstatthandbuch für das Entlüftungsverfahren.
+ p Mit leicht angehobener Fahrzeugfront parken (Kühlerstutzen am höchsten Punkt). Den auslaufsicheren Trichter aufsetzen und füllen.
+ p Entlüftungsschrauben öffnen (oft am Thermostatgehäuse oder an Heizungsschläuchen), bis blasenfreies Kühlmittel austritt, dann schließen.
+ p Motor starten, Heizung auf maximale Wärme stellen, im Leerlauf laufen lassen und gelegentlich auf 2 000 1/min erhöhen. Blasen steigen in den Trichter; den Stand im Trichter halten.
+ p Wenn das Thermostat geöffnet hat (oberer Schlauch heiß), der Lüfter einmal gelaufen ist und keine Blasen mehr aufsteigen, abstellen, etwas abkühlen lassen, Trichter abnehmen, Deckel aufsetzen, Ausgleichsbehälter bis zur Kaltmarke auffüllen.
+ v Die Heizung bläst heiß, Temperaturanzeige stabil; Stand beim nächsten Kaltstart unverändert.
+ x Nach jeder Arbeit am Kühlsystem entlüften; manche Motoren (z. B. Hilux 1KD, viele VW) brauchen ihr eigenes Verfahren.
+
+C oilcooler
+ ! Öl im Kühlmittel oder Kühlmittel im Öl schädigt den Motor: nicht weiter fahren als nötig.
+ k Neuer Ölkühler (oder seine Dichtungen), neue Dichtungen des Ölfiltergehäuses, Kühlsystem-Spülmittel, Öl und Filter, Kühlmittel.
+ p Bestätigen: braun-schwarze ölige Schicht im Ausgleichsbehälter (Öl im Kühlmittel) oder milchiges Öl am Peilstab (Kühlmittel im Öl). Die Zylinderkopfdichtung mit einem CO2-Lecktest ausschließen.
+ p Den Ölkühler (oft unter dem Ölfiltergehäuse) ausbauen und abdrücken oder mit neuen Dichtungen ersetzen.
+ p Das Kühlsystem mehrmals mit entfettendem Spülmittel und Wasser spülen, bis kein Öl mehr da ist; mit richtigem Kühlmittel füllen.
+ p Öl und Filter wechseln; war Kühlmittel im Öl, nach 500 km erneut wechseln und die Lager prüfen (Öldruck).
+ v Das Kühlmittel bleibt sauber, Ölstand und -farbe nach 1 000 km normal.
+ x Das richtige Kühlmittel und rechtzeitige Ölwechsel schützen die Kühlerdichtungen.
+
+# ---------- UNDICHTIGKEITEN ----------
+C oilleak
+ ! Auf den Auspuff tropfendes Öl kann Feuer fangen: Lecks oberhalb des Auspuffs sofort reparieren.
+ k Entfetter, UV-Kontrastmittel und UV-Lampe (optional), neue Dichtungen/Dichtringe, Dichtmasse nur, wo vorgeschrieben, Drehmomentschlüssel.
+ p Den Motor mit Entfetter reinigen, 20 km fahren, dann von oben und unten die höchste nasse Stelle suchen – Öl läuft nach unten, die Quelle liegt also immer über den Tropfen. UV-Kontrastmittel im Öl zeigt die Quelle deutlich.
+ p Häufige Quellen: Ventildeckeldichtung, Ölfilterdichtung, Ablassschrauben-Dichtring, Ölwannendichtung, vorderer und hinterer Kurbelwellendichtring, Nockenwellendichtringe, Ölkühler, Turbo-Ölleitungen, Öldruckschalter.
+ p Vor dem Ersatz von Dichtungen den Kurbelgehäusedruck prüfen: eine verstopfte Entlüftung/PCV oder ein verschlissener Motor drückt überall Öl heraus – das zuerst beheben.
+ p Die undichte Dichtung ersetzen: Flächen vollständig reinigen, neue Teile einbauen, Schrauben gleichmäßig mit vorgeschriebenem Drehmoment anziehen (zu festes Anziehen quetscht Dichtungen und verursacht Lecks).
+ v Der Motor bleibt nach 200 km trocken; nach einer Nacht keine Tropfen am Boden.
+ x Nicht zu viel Öl einfüllen; Ventildeckeldichtungen ersetzen, wenn sie hart werden.
+
+C fuelleak
+ ! Mit einem Kraftstoffleck nicht fahren und den Motor nicht starten: Brandgefahr. Im Freien arbeiten, keine Funken, Feuerlöscher bereit. Vor dem Öffnen von Leitungen den Kraftstoffdruck abbauen.
+ k Neue Kraftstoffschläuche/-leitungen/-dichtungen, Kraftstoffschlauchschellen (keine Schneckengewindeschellen an Einspritzschläuchen, wenn nicht vorgeschrieben), Bindemittel, Lappen.
+ p Leck finden: bei eingeschalteter Zündung (Pumpe läuft) oder kurz laufendem Motor die Kraftstoffleitung vom Tank bis zum Motor ansehen und riechen – Filter, Schläuche, Injektordichtungen und Rücklaufleitungen, Tank und Einfüllstutzen.
+ p Undichte Schläuche durch echten Kraftstoffschlauch mit richtiger Druckstufe ersetzen; rissige Kunststoffleitungen und Injektor-O-Ringe ersetzen; Verbindungen mit vorgeschriebenem Drehmoment anziehen.
+ p Allen ausgelaufenen Kraftstoff entfernen und die Dämpfe abziehen lassen, bevor gestartet wird.
+ v Kein Kraftstoffgeruch, keine feuchten Verbindungen nach Betrieb und nach einer Nacht Standzeit.
+ x Kraftstoffschläuche älter als 6–8 Jahre ersetzen; nur kraftstofffeste Schläuche und Schellen verwenden.
+
+C manifold
+ ! Auspuffteile sind extrem heiß und Stehbolzen oft festgerostet: abkühlen lassen; Wärme und Rostlöser verwenden; nie eine Flamme nahe an Kraftstoffleitungen.
+ k Rostlöser, Wärme (Induktionsheizgerät oder Brenner, wo sicher), neue Stehbolzen und Muttern, neue Krümmerdichtung, Stehbolzenauszieher; Bohr- und Gewindeschneidwerkzeug, falls ein Bolzen abreißt; neuer Krümmer bei Riss.
+ p Bestätigen: Tickern beim Kaltstart, das beim Warmwerden leiser wird, Rußspuren an der Verbindung, Abgasgeruch im Innenraum. Nach einem Riss suchen (bei Gusskrümmern oft zwischen den Zylindern).
+ p Stehbolzen mehrere Stunden mit Rostlöser einweichen, erwärmen und Muttern langsam lösen. Reißt ein Bolzen ab, ausdrehen oder ausbohren und Gewinde nachschneiden.
+ p Planheit des Krümmers mit dem Haarlineal prüfen; bei Riss oder Verzug planen lassen oder ersetzen.
+ p Neue Dichtung und neue Stehbolzen/Muttern einbauen, von der Mitte nach außen mit vorgeschriebenem Drehmoment anziehen.
+ v Kein Tickern beim Kaltstart, keine Rußspuren nach 500 km.
+ x Plötzliches kaltes Wasser auf einem heißen Krümmer vermeiden (Wasserdurchfahrten): Gusseisen reißt.
+
+C heatercore
+ ! Das Kühlmittel ist heiß und unter Druck; im Arbeitsbereich kann der Airbag sitzen – vor dem Ausbau des Armaturenbretts die Batterie abklemmen und die im Handbuch genannte Zeit warten.
+ k Neuer Heizungswärmetauscher, Schellen, neue O-Ringe, Kühlmittel; Werkzeug für den Armaturenbrettausbau; oder provisorisch: Rohr, um den Wärmetauscher zu überbrücken.
+ p Bestätigen: süßlicher Kühlmittelgeruch im Innenraum, beschlagene Scheiben mit schmierigem Film, nasser Teppich auf der Beifahrerseite, Kühlmittelverlust.
+ p Provisorische Reparatur: die beiden Heizungsschläuche im Motorraum mit einem kurzen Rohr verbinden, um den Wärmetauscher zu überbrücken (dann keine Heizung) – nur als kurzfristige Lösung.
+ p Die Teile ausbauen, die zum Heizungskasten führen (oft das Armaturenbrett), den Wärmetauscher entnehmen, den neuen mit neuen O-Ringen und Schellen einbauen.
+ p Kühlsystem füllen und entlüften; Teppiche vollständig trocknen, um Schimmel und korrodierte Kabel darunter zu vermeiden.
+ v Kein Kühlmittelgeruch oder Beschlagen mehr, Teppiche trocken, Heizung heiß.
+ x Die richtige Kühlmittelmischung verhindert innere Korrosion der dünnen Rohre des Wärmetauschers.

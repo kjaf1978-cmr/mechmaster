@@ -381,3 +381,230 @@ C knockfuel
  p Vérifier que le moteur ne tourne pas trop chaud ou trop pauvre (refroidissement, prises d'air).
  v Pas de cliquetis en accélérant fort en côte sur un rapport élevé ; pas de code de cliquetis.
  x Acheter le carburant dans des stations fiables et utiliser l'indice d'octane prescrit.
+
+# ---------- MÉCANIQUE MOTEUR ----------
+C bearings
+ ! Arrêter de rouler tout de suite : un coussinet qui cogne peut faire passer une bielle à travers le bloc en quelques minutes.
+ k Manomètre de pression d'huile, compressiomètre, outillage de révision moteur ou atelier moteur ; coussinets, pompe à huile, huile et filtre neufs, pochette de joints.
+ p Confirmer : cognement grave qui monte avec le régime et augmente en charge ; pression d'huile basse (mesurer avec un manomètre mécanique dans le trou du manocontact – comparer avec le manuel, souvent au moins environ 1 bar au ralenti chaud et 3–4 bar à 3 000 tr/min).
+ p Vidanger l'huile à travers un chiffon propre ou ouvrir le filtre : des paillettes bronze/cuivre = matériau de coussinet.
+ p Déposer le moteur ou le carter et examiner : coussinets de bielle et de palier, tourillons du vilebrequin. Mesurer les tourillons au micromètre et le jeu au Plastigauge (jeu d'huile souvent environ 0,03–0,06 mm ; voir le manuel).
+ p Faire rectifier le vilebrequin à la cote inférieure si les tourillons sont rayés ou ovalisés, poser des coussinets à la cote correspondante, remplacer la pompe à huile et nettoyer toutes les canalisations d'huile ; remplacer les bielles abîmées.
+ p Trouver pourquoi c'est arrivé : niveau d'huile bas, huile mauvaise ou usée, surchauffe, crépine d'huile bouchée, huile diluée par du carburant ou du liquide de refroidissement.
+ v Après réfection : pression d'huile dans les valeurs à chaud, pas de cognement ; recontrôler le niveau d'huile après 50 km.
+ x Contrôler le niveau d'huile chaque semaine ; vidanger huile et filtre à l'intervalle correct avec la bonne huile.
+
+C lowoil
+ ! L'huile chaude brûle : contrôler le niveau moteur arrêté depuis 5 minutes, sur sol plat.
+ k Huile correcte (viscosité, p. ex. 15W-40 ou 5W-30, et qualité, p. ex. API CI-4 ou ACEA C3, selon le manuel), entonnoir, chiffon ; pour une vidange : filtre et joint de bouchon neufs, bac de vidange, clé à filtre, clé dynamométrique.
+ p Sortir la jauge, l'essuyer, l'enfoncer à fond, la ressortir : le niveau doit être entre les repères MIN et MAX. L'écart entre les repères vaut en général environ 1 litre sur une voiture.
+ p Faire l'appoint petit à petit (0,5 litre), attendre 1 minute, recontrôler – jamais au-dessus du MAX (trop d'huile mousse et peut abîmer joints et turbo).
+ p Si l'huile est noire et épaisse, sent le carburant ou est laiteuse (liquide de refroidissement), la vidanger : vidanger à chaud, remplacer le filtre (huiler le joint du filtre neuf, serrer à la main ¾ de tour après contact), joint de bouchon neuf, serrer le bouchon au couple prescrit, remplir jusqu'au MAX.
+ p Trouver où elle passe : chercher les fuites (voir fuite d'huile) et la fumée bleue (voir segments, joints de queues de soupapes, joints de turbo). Mesurer la consommation : plus d'environ 0,5 litre aux 1 000 km est élevé pour la plupart des moteurs.
+ v Niveau au MAX, voyant de pression d'huile éteint, pas de nouvelles gouttes sous le véhicule après une nuit.
+ x Contrôler le niveau chaque semaine et avant les longs trajets ; utiliser l'huile prescrite.
+
+C oilpump
+ ! Ne pas faire tourner un moteur avec le voyant d'huile allumé : les coussinets sont détruits en quelques minutes.
+ k Manomètre mécanique de pression d'huile, manocontact/sonde de pression neuf, joint de carter, joint de crépine, pompe à huile ou pièces de réparation, huile et filtre.
+ p Mesurer la vraie pression d'huile avec un manomètre mécanique vissé dans le trou du manocontact. Bonne pression avec le voyant allumé = le manocontact ou son fil est défectueux : remplacer le manocontact (bon marché) et vérifier que le fil n'est pas à la masse.
+ p Pression réelle basse : contrôler d'abord le niveau et le type d'huile. Puis déposer le carter : examiner la crépine (boue, morceaux de joint ou silicone qui la bouchent) et le joint/joint torique de la crépine (une jonction qui fuit aspire de l'air).
+ p Nettoyer carter et crépine ; si la pompe à huile est usée (mesurer les jeux des rotors selon le manuel) ou si le clapet de décharge grippe, remplacer ou réparer la pompe.
+ p Chercher l'origine de la boue : intervalles de vidange très longs, trajets courts, contamination par le liquide de refroidissement. Rincer à l'huile neuve et vidanger de nouveau après 1 000 km.
+ v Pression d'huile dans les valeurs au ralenti chaud et à 3 000 tr/min ; le voyant s'éteint dans les 2 secondes après le démarrage.
+ x Ne pas mettre trop de pâte silicone (elle se détache dans le carter) ; vidanger à temps.
+
+C valveclear
+ ! Travailler moteur froid (les jeux sont donnés à froid sauf indication contraire du manuel).
+ k Jeu de cales, clés et tournevis pour les vis de réglage (ou micromètre et pastilles neuves pour les poussoirs à pastilles), joint de couvre-culasse neuf, manuel d'atelier avec les jeux et l'ordre d'allumage.
+ p Déposer le couvre-culasse. Tourner le moteur à la main avec une clé sur la poulie de vilebrequin jusqu'à ce que le cylindre 1 soit au PMH (point mort haut) compression – les deux soupapes du cylindre 1 sont fermées (culbuteurs libres) et les repères de calage sont alignés.
+ p Mesurer chaque soupape avec une cale entre culbuteur et queue de soupape (ou entre came et poussoir). Valeurs typiques à froid : admission environ 0,15–0,25 mm, échappement environ 0,25–0,35 mm – toujours utiliser la valeur du manuel pour le moteur.
+ p Vis de réglage : desserrer le contre-écrou, tourner la vis jusqu'à ce que la cale glisse avec un léger frottement, tenir la vis et serrer le contre-écrou, recontrôler. Pastilles : calculer l'épaisseur de la nouvelle pastille = ancienne pastille + (jeu mesuré – jeu prescrit) et la poser.
+ p Régler les soupapes autorisées dans cette position, tourner le vilebrequin de 360° et régler les autres (suivre le tableau du manuel).
+ p Poussoirs hydrauliques qui claquent moteur chaud : vidanger (bonne huile) ; si un poussoir claque encore, le remplacer.
+ v Le claquement a disparu ou n'est plus qu'un léger bruit régulier ; ralenti régulier ; recontrôler après 1 000 km sur un moteur neuf.
+ x Contrôler les jeux à l'intervalle du manuel (souvent tous les 40 000–60 000 km sur les moteurs à vis de réglage) ; des soupapes d'échappement trop serrées brûlent.
+
+C timingchain
+ ! Une chaîne qui saute des dents peut tordre les soupapes : ne plus utiliser le moteur si le claquement est fort ou si les codes de calage apparaissent.
+ k Outils de calage du moteur (piges d'arbres à cames et de vilebrequin), kit chaîne (chaîne, patins, tendeur, parfois pignons), joints et bagues, valise (données de corrélation came/vilebrequin).
+ p Confirmer : claquement de 1–5 secondes au démarrage à froid qui s'allonge, codes de corrélation came/vilebrequin (p. ex. P0016–P0019), ou tendeur sorti en butée à l'inspection.
+ p Déposer le carter de distribution selon le manuel. Bloquer vilebrequin et arbres à cames avec les outils spéciaux avant de retirer la chaîne.
+ p Examiner les patins (morceaux de plastique cassés ?), le tendeur, les dents des pignons. Remplacer ensemble chaîne, patins et tendeur ; remplacer les pignons si les dents sont en crochet.
+ p Poser la chaîne neuve avec tous les repères alignés, libérer le tendeur, tourner le moteur à la main de deux tours complets et vérifier que les repères sont alignés.
+ p Remonter le carter avec joints et bagues neufs ; vidanger huile et filtre.
+ v Pas de claquement au démarrage à froid ; corrélation came/vilebrequin dans les valeurs à la valise ; aucun code.
+ x Vidanger à temps avec la bonne huile – l'usure de la chaîne dépend d'une huile propre.
+
+C timingbelt
+ ! Sur la plupart des moteurs, une courroie cassée fait taper les pistons dans les soupapes : remplacer à l'intervalle, ne pas attendre.
+ k Kit de distribution (courroie, tendeur, galets ; sur 4D56/D4BH aussi la courroie d'arbres d'équilibrage), pompe à eau si entraînée par la courroie, outils de blocage came/vilebrequin, clé dynamométrique, manuel d'atelier.
+ p Vérifier l'intervalle : souvent 60 000–100 000 km ou 4–6 ans (au premier atteint). Examiner la courroie : craquelures au dos, dents manquantes, imprégnée d'huile, bords effilochés = remplacer maintenant.
+ p Mettre le cylindre 1 au PMH, aligner tous les repères de calage et poser les outils de blocage. Déposer l'ancienne courroie, le tendeur et les galets.
+ p Remplacer la pompe à eau si elle est entraînée par la courroie, ainsi que les bagues d'étanchéité d'arbres à cames/vilebrequin qui fuient (l'huile détruit les courroies).
+ p Poser la courroie neuve dans l'ordre donné par le manuel (en général vilebrequin – galet – arbre à cames – tendeur), en gardant le brin tendu bien tendu ; régler la tension comme prescrit (index du tendeur automatique dans sa fenêtre).
+ p Retirer les outils, tourner le vilebrequin à la main de deux tours complets – il doit tourner librement – et recontrôler tous les repères.
+ v Repères alignés après deux tours, le moteur démarre normalement, pas de sifflement du tendeur ; noter la date et le kilométrage sur une étiquette dans le compartiment moteur.
+ x Remplacer le kit à l'intervalle (plus court avec chaleur et poussière) ; réparer les fuites d'huile qui atteignent la courroie.
+
+C rings
+ ! Test de compression : couper carburant et allumage pour que le moteur ne puisse pas démarrer ; garder les doigts loin du ventilateur et des courroies.
+ k Compressiomètre, burette d'huile, testeur d'étanchéité des cylindres (facultatif), outillage de révision moteur ou atelier moteur.
+ p Test de compression moteur chaud, toutes les bougies/injecteurs déposés, papillon ouvert : comparer chaque cylindre au manuel (p. ex. essence souvent 10–14 bar, diesel 25–35 bar) et entre eux (plus d'environ 10–15 % d'écart est un défaut).
+ p Test humide : verser une cuillère à café d'huile dans un cylindre faible et retester. Si la compression monte nettement, segments/cylindre sont usés ; sinon, soupapes ou joint de culasse.
+ p Confirmer par le blow-by : beaucoup de fumée au bouchon de remplissage moteur tournant et forte consommation d'huile.
+ p Réparation : révision moteur – mesurer l'usure et l'ovalisation des cylindres, roder ou réaléser, poser des segments et pistons neufs si nécessaire, coussinets et joints neufs.
+ p Trouver la cause : poussière dans le moteur (voir cette cause), surchauffe, mauvaise huile, vidanges trop espacées.
+ v Après révision : compressions homogènes, peu de blow-by, consommation d'huile inférieure à environ 0,25 litre aux 1 000 km après rodage.
+ x Garder l'admission étanche et l'huile propre ; suivre les consignes de rodage après révision.
+
+C stemseals
+ k Lève-soupapes, outil de pose des joints, joints de queues de soupapes neufs ; méthode culasse en place : raccord d'air pour le trou de bougie et air comprimé (environ 6–7 bar) pour maintenir les soupapes ; ou dépose de la culasse.
+ p Confirmer : fumée bleue quelques secondes au démarrage après un arrêt, ou en accélérant après une longue descente (l'huile descend le long des guides). Test de compression humide normal.
+ p Méthode culasse en place (beaucoup de moteurs essence) : amener le piston du cylindre au PMH, remplir le cylindre d'air comprimé pour tenir les soupapes, comprimer chaque ressort, retirer clavettes et ressort, arracher l'ancien joint, poser le neuf avec l'outil.
+ p Contrôler le jeu des guides en faisant basculer la soupape : un jeu excessif signifie des guides usés – la culasse doit être déposée et refaite.
+ p Remonter soigneusement ressorts et clavettes (vérifier qu'elles sont bien en place), remonter et régler le jeu aux soupapes si nécessaire.
+ v Plus de bouffée bleue au démarrage ; consommation d'huile réduite.
+ x Utiliser la bonne huile et éviter les hauts régimes moteur froid.
+
+C turboseal
+ ! Ne pas faire tourner un turbo diesel qui envoie beaucoup d'huile dans l'admission : il peut s'emballer sur sa propre huile (voir la cause électrovanne d'arrêt / emballement).
+ k Lampe, contrôle de la pression de carter (manomètre ou gant sur le remplissage), joint neuf du tuyau de retour d'huile, kit de réparation de turbo ou turbo neuf.
+ p Contrôler où va l'huile : huile dans la durite d'admission après le turbo = joint côté compresseur ; huile qui goutte côté échappement/turbine = joint côté turbine.
+ p Contrôler d'abord la cause : le tuyau de retour d'huile du turbo doit être dégagé et descendre sans coude ; une forte pression de carter (moteur usé, reniflard bouché) chasse l'huile par les joints du turbo.
+ p Contrôler le jeu de l'axe : un jeu radial est normal dans les limites, mais un contact des ailettes avec le carter signifie des paliers usés.
+ p Dégager le retour, réparer le reniflard, puis réparer ou remplacer le turbo ; vidanger huile et filtre.
+ v Tuyaux d'admission secs après 500 km, pas de fumée bleue, suralimentation normale.
+ x Laisser tourner le moteur au ralenti 1–2 minutes avant de couper après une conduite soutenue ; vidanger à temps.
+
+C headgasket
+ ! Ne jamais ouvrir un circuit de refroidissement chaud. Ne pas continuer à rouler avec du liquide dans l'huile (laiteuse) : cela détruit les coussinets.
+ k Testeur de fuite de combustion (test au liquide bleu qui devient jaune), testeur de pression du circuit de refroidissement, compressiomètre, pochette de joint de culasse, vis de culasse neuves si elles sont à allongement, règle et cales, clé dynamométrique et rapporteur d'angle.
+ p Confirmer : testeur sur le goulot du radiateur – le liquide devient jaune = gaz de combustion dans le liquide de refroidissement. Tester le circuit sous pression (à la valeur du bouchon, p. ex. 1,0–1,1 bar) et surveiller la perte de pression. Test de compression : deux cylindres voisins faibles = joint percé entre eux.
+ p Déposer la culasse selon le manuel. Contrôler sa planéité à la règle dans plusieurs directions : une déformation de plus d'environ 0,05–0,1 mm (voir le manuel) = faire surfacer la culasse par un rectifieur ; rechercher les fissures (test sous pression).
+ p Nettoyer les plans du bloc et de la culasse sans les rayer (grattoir plastique), souffler les trous de vis (de l'huile ou de l'eau dans un trou borgne fend le bloc au serrage).
+ p Poser le joint neuf dans le bon sens (marquage « TOP »), des vis de culasse neuves si ce sont des vis à allongement, serrer dans l'ordre et par étapes du manuel (p. ex. Nm puis angle).
+ p Vidanger huile et filtre (et de nouveau après 500 km si elle était laiteuse), remplir et purger le circuit de refroidissement. Trouver et supprimer la cause de la surchauffe.
+ v Pas de gaz de combustion au test, pas de perte de liquide après 1 000 km, huile propre, température stable.
+ x Ne jamais rouler avec l'aiguille de température qui monte ; réparer tôt fuites et ventilateurs.
+
+C egrcooler
+ ! Du liquide qui fuit dans un refroidisseur EGR peut remplir un cylindre : si beaucoup de liquide a été perdu, lancer d'abord le moteur injecteurs/bougies de préchauffage déposés pour éviter un coup d'eau (blocage hydraulique).
+ k Testeur de pression du circuit de refroidissement, endoscope (facultatif), refroidisseur EGR et joints neufs, liquide de refroidissement.
+ p Confirmer : perte de liquide sans fuite extérieure, fumée blanche à odeur sucrée, traces de liquide dans le tuyau EGR ou l'admission. Tester le circuit sous pression et regarder dans la sortie EGR à l'endoscope ou en déposant le tuyau.
+ p Déposer le refroidisseur et le tester sous pression dans l'eau (bulles = fuite), ou le remplacer directement si la fuite est évidente.
+ p Poser le refroidisseur neuf avec des joints neufs ; purger le circuit de refroidissement.
+ p Contrôler les cylindres (dégâts dus au liquide) : test de compression ; si le moteur a pris un coup d'eau, examiner les bielles.
+ v Pas de perte de liquide après 1 000 km, pas de fumée blanche.
+ x Un bon mélange de liquide de refroidissement empêche la corrosion interne du refroidisseur.
+
+# ---------- REFROIDISSEMENT ----------
+C thermostat
+ ! Laisser le moteur refroidir complètement avant d'ouvrir le circuit.
+ k Thermostat neuf de la bonne température (p. ex. 82 ou 88 °C) et joint/joint torique neuf, grattoir, liquide de refroidissement, thermomètre infrarouge.
+ p Confirmer : bloqué fermé = le moteur surchauffe vite alors que la durite supérieure du radiateur reste froide ; bloqué ouvert = le moteur met très longtemps à chauffer, chauffage faible, aiguille basse.
+ p Vidanger le liquide sous le niveau du thermostat, déposer le boîtier et le thermostat. Tester l'ancien dans l'eau chaude : il doit commencer à s'ouvrir à la température marquée.
+ p Nettoyer les plans, poser le thermostat neuf dans le bon sens (ressort côté moteur, clapet de purge en haut), joint neuf, serrer les vis uniformément.
+ p Remplir et purger le circuit (voir poche d'air).
+ v Le moteur atteint la température normale (aiguille au milieu) en 5–10 minutes de route ; la durite supérieure devient chaude à l'ouverture du thermostat ; la température reste stable.
+ x Ne jamais supprimer définitivement le thermostat en climat chaud – le moteur tourne trop froid ou le liquide circule trop vite pour refroidir.
+
+C radiator
+ ! Les ailettes sont fines et coupantes : n'utiliser que de l'eau à basse pression côté moteur ; jamais de nettoyeur haute pression près des ailettes.
+ k Tuyau d'arrosage ou nettoyeur basse pression, brosse souple, produit de rinçage du circuit, radiateur neuf s'il est bouché intérieurement ou fuit, liquide de refroidissement.
+ p Bouchage extérieur : éclairer le radiateur avec une lampe – boue, insectes et herbe bloquent la lumière. Laver depuis le côté moteur vers l'extérieur pour que la saleté ressorte par où elle est entrée. Nettoyer aussi entre radiateur, condenseur de climatisation et échangeur.
+ p Bouchage intérieur : moteur chaud, toucher la surface du radiateur (prudemment) ou utiliser un thermomètre infrarouge : des zones froides ou une grande différence entre haut et bas = tubes bouchés.
+ p Rincer le circuit avec un produit nettoyant (suivre les instructions), puis à l'eau claire, et remplir de liquide correct. S'il reste des zones froides, le radiateur doit être débouché par un radiateuriste ou remplacé.
+ p Remplacer les radiateurs qui fuient ; contrôler les boîtes à eau en plastique (fissures).
+ v La température reste normale dans les embouteillages et en côte ; température de surface homogène sur tout le radiateur.
+ x Nettoyer les ailettes à chaque entretien sur pistes poussiéreuses ; utiliser le bon mélange de liquide (souvent 50 % de concentré, 50 % d'eau propre), jamais de l'eau seule.
+
+C fan
+ ! Les ventilateurs électriques peuvent démarrer à tout moment, même contact coupé : garder les mains à distance ; débrancher le connecteur du ventilateur pour travailler à proximité.
+ k Multimètre, lampe témoin, fil de pontage avec fusible, relais, moteur de ventilateur, thermocontact ou visco-coupleur neufs.
+ p Ventilateur électrique : moteur chaud (ou climatisation en marche), le ventilateur doit tourner. Sinon, contrôler le fusible, échanger le relais et tester le moteur directement : le brancher à la batterie avec un fil de pontage à fusible – il doit tourner fort.
+ p Le moteur tourne en alimentation directe : contrôler le thermocontact/la sonde de température et la commande du relais (test du ventilateur à la valise sur les voitures récentes).
+ p Visco-coupleur (ventilateur entraîné par le moteur) : moteur chaud et arrêté, essayer de tourner le ventilateur à la main – il doit y avoir une nette résistance. S'il tourne librement ou s'il y a de l'huile sur le coupleur, remplacer le coupleur. Moteur chaud, le ventilateur doit souffler bruyamment.
+ p Contrôler la buse du ventilateur : une buse absente ou cassée réduit fortement le refroidissement à basse vitesse.
+ v Le ventilateur s'enclenche à la température prescrite (souvent 95–100 °C) et la température reste stable dans les embouteillages.
+ x Remplacer le visco-coupleur au premier signe de fuite d'huile ; garder les buses en place.
+
+C waterpump
+ ! Laisser refroidir le moteur. Si la pompe est entraînée par la courroie de distribution, suivre la procédure de la courroie.
+ k Pompe à eau et joint/joint torique neufs, kit de distribution si la pompe est entraînée par la courroie de distribution, liquide de refroidissement, bac de vidange.
+ p Confirmer : goutte de liquide au trou témoin sous la pompe, traces croûteuses, ou jeu/bruit rugueux en faisant basculer la poulie à la main (courroie déposée).
+ p Vidanger le liquide, déposer les courroies (ou la courroie de distribution), déposer la pompe. Nettoyer complètement le plan de joint.
+ p Poser la pompe neuve avec un joint neuf (pas de pâte sauf si prescrit), serrer les vis uniformément au couple prescrit. Remplacer en même temps courroie et tendeur de distribution si la pompe est derrière.
+ p Remplir de liquide correct et purger.
+ v Plus de gouttes au trou témoin après un trajet à chaud et une nuit de stationnement ; température normale.
+ x Utiliser le bon liquide – l'eau seule et un mauvais liquide usent la garniture de la pompe.
+
+C coolanthose
+ ! Ne jamais ouvrir le bouchon du radiateur moteur chaud. Attendre que la durite supérieure se pince facilement (plus de pression).
+ k Durites neuves (préformées), colliers neufs, testeur de pression de bouchon et bouchon neuf de la bonne pression (gravée dessus, p. ex. 0,9 ou 1,1 bar), liquide de refroidissement correct.
+ p Trouver la fuite circuit froid puis sous pression : testeur sur le goulot du radiateur, pomper jusqu'à la valeur du bouchon et chercher les gouttes. Pincer les durites : molles, gonflées, craquelées ou imbibées d'huile = à remplacer.
+ p Tester le bouchon sur le testeur : il doit tenir sa pression nominale. Un bouchon faible fait bouillir et déborder le liquide.
+ p Remplacer durites et colliers : couper les vieilles durites plutôt que de forcer (les embouts plastique cassent). Nettoyer les embouts, enfoncer les durites à fond et placer les colliers juste derrière le bourrelet.
+ p Remplir de liquide du bon type et au bon mélange, et purger le circuit.
+ v Le circuit tient la pression de test 10 minutes sans baisse ; pas de fuite après un trajet à chaud ; niveau stable pendant une semaine.
+ x Remplacer toutes les durites principales tous les 4–5 ans en climat chaud ; garder une durite supérieure et du liquide de rechange pour les longs trajets.
+
+C airlock
+ ! Ne pas ouvrir de vis de purge ni de bouchon moteur chaud.
+ k Liquide de refroidissement correct, kit entonnoir (entonnoir anti-débordement qui se fixe sur le goulot du radiateur), tournevis pour les vis de purge, manuel d'atelier pour la procédure de purge.
+ p Garer l'avant du véhicule légèrement surélevé (goulot du radiateur au point le plus haut). Poser l'entonnoir anti-débordement et remplir.
+ p Ouvrir les vis de purge (souvent sur le boîtier de thermostat ou les durites de chauffage) jusqu'à ce que le liquide sorte sans bulles, puis les fermer.
+ p Démarrer, mettre le chauffage au maximum, laisser au ralenti en montant de temps en temps à 2 000 tr/min. Les bulles remontent dans l'entonnoir ; maintenir le niveau dans l'entonnoir.
+ p Quand le thermostat s'est ouvert (durite supérieure chaude), que le ventilateur s'est enclenché une fois et qu'aucune bulle ne remonte plus, arrêter, laisser un peu refroidir, retirer l'entonnoir, poser le bouchon, compléter le vase d'expansion jusqu'au repère à froid.
+ v Le chauffage souffle chaud, l'aiguille de température est stable ; niveau inchangé au démarrage à froid suivant.
+ x Toujours purger après une intervention sur le refroidissement ; certains moteurs (p. ex. Hilux 1KD, beaucoup de VW) demandent leur procédure spécifique.
+
+C oilcooler
+ ! De l'huile dans le liquide ou du liquide dans l'huile abîme le moteur : ne pas rouler plus que nécessaire.
+ k Refroidisseur d'huile neuf (ou ses joints), joints neufs du support de filtre à huile, produit de rinçage du circuit, huile et filtre, liquide de refroidissement.
+ p Confirmer : couche huileuse brune/noire dans le vase d'expansion (huile dans le liquide) ou huile laiteuse sur la jauge (liquide dans l'huile). Éliminer le joint de culasse par un test de gaz de combustion.
+ p Déposer le refroidisseur d'huile (souvent sous le support de filtre à huile) et le tester sous pression, ou le remplacer avec des joints neufs.
+ p Rincer plusieurs fois le circuit avec un produit dégraissant et de l'eau jusqu'à ce qu'il ne reste plus d'huile ; remplir de liquide correct.
+ p Vidanger huile et filtre ; s'il y avait du liquide dans l'huile, vidanger de nouveau après 500 km et contrôler les coussinets (pression d'huile).
+ v Le liquide reste propre, niveau et couleur de l'huile normaux après 1 000 km.
+ x Le bon liquide et des vidanges à temps protègent les joints du refroidisseur.
+
+# ---------- FUITES ----------
+C oilleak
+ ! De l'huile qui coule sur l'échappement peut prendre feu : réparer immédiatement les fuites situées au-dessus de l'échappement.
+ k Dégraissant, traceur UV et lampe UV (facultatif), joints/bagues neufs, pâte uniquement là où elle est prescrite, clé dynamométrique.
+ p Nettoyer le moteur au dégraissant, rouler 20 km, puis chercher d'en haut et d'en bas le point humide le plus haut – l'huile coule vers le bas, la source est donc toujours au-dessus des gouttes. Un traceur UV dans l'huile montre clairement la source.
+ p Sources fréquentes : joint de couvre-culasse, joint du filtre à huile, joint du bouchon de vidange, joint de carter, bagues avant et arrière de vilebrequin, bagues d'arbres à cames, refroidisseur d'huile, tuyaux d'huile du turbo, manocontact d'huile.
+ p Contrôler la pression de carter avant de remplacer des joints : un reniflard/PCV bouché ou un moteur usé chasse l'huile partout – régler cela d'abord.
+ p Remplacer le joint/la bague qui fuit : nettoyer complètement les plans, poser des pièces neuves, serrer les vis uniformément au couple prescrit (un serrage excessif écrase les joints et provoque des fuites).
+ v Le moteur reste sec après 200 km ; pas de gouttes au sol après une nuit.
+ x Ne pas trop remplir d'huile ; remplacer les joints de couvre-culasse quand ils durcissent.
+
+C fuelleak
+ ! Ne pas rouler et ne pas démarrer avec une fuite de carburant : risque d'incendie. Travailler dehors, pas d'étincelles, extincteur prêt. Faire tomber la pression avant d'ouvrir les conduites.
+ k Durites/tuyaux/joints de carburant neufs, colliers pour carburant (pas de colliers à vis sans fin sur les durites d'injection sauf si prescrit), absorbant, chiffons.
+ p Trouver la fuite : contact mis (pompe en marche) ou moteur brièvement au ralenti, regarder et sentir le long de la conduite du réservoir au moteur – filtre, durites, joints d'injecteurs et retours, réservoir et goulotte.
+ p Remplacer les durites qui fuient par de la vraie durite à carburant de la bonne pression ; remplacer les conduites plastique fendues et les joints toriques d'injecteurs ; serrer les raccords au couple prescrit.
+ p Nettoyer tout le carburant répandu et laisser les vapeurs se dissiper avant de démarrer.
+ v Pas d'odeur de carburant, pas de raccord humide après fonctionnement et après une nuit de stationnement.
+ x Remplacer les durites de carburant de plus de 6–8 ans ; n'utiliser que durites et colliers prévus pour le carburant.
+
+C manifold
+ ! Les pièces d'échappement sont extrêmement chaudes et les goujons souvent grippés : les laisser refroidir ; utiliser chaleur et dégrippant ; jamais de flamme près des conduites de carburant.
+ k Dégrippant, chauffage (chauffage à induction ou chalumeau là où c'est sûr), goujons et écrous neufs, joint de collecteur neuf, extracteur de goujons ; outils de perçage et taraudage si un goujon casse ; collecteur neuf s'il est fissuré.
+ p Confirmer : tic-tac au démarrage à froid qui diminue en chauffant, traces de suie au joint, odeur d'échappement dans l'habitacle. Chercher une fissure (souvent entre deux cylindres sur les collecteurs en fonte).
+ p Imbiber les goujons de dégrippant plusieurs heures, chauffer et dévisser lentement les écrous. Si un goujon casse, l'extraire ou le percer et retarauder.
+ p Contrôler la planéité du collecteur à la règle ; le faire rectifier ou le remplacer s'il est fissuré ou voilé.
+ p Poser un joint neuf et des goujons/écrous neufs, serrer du centre vers l'extérieur au couple prescrit.
+ v Plus de tic-tac au démarrage à froid, pas de traces de suie après 500 km.
+ x Éviter les éclaboussures d'eau froide sur un collecteur chaud (passages de gué) : la fonte se fissure.
+
+C heatercore
+ ! Le liquide est chaud et sous pression ; l'airbag peut se trouver dans la zone de travail – débrancher la batterie et attendre le temps indiqué par le manuel avant de déposer la planche de bord.
+ k Radiateur de chauffage neuf, colliers, joints toriques neufs, liquide de refroidissement ; outils de dépose de planche de bord ; ou provisoire : tuyau pour shunter le radiateur de chauffage.
+ p Confirmer : odeur sucrée de liquide dans l'habitacle, buée grasse sur les vitres, moquette mouillée côté passager, perte de liquide.
+ p Réparation provisoire : relier les deux durites de chauffage dans le compartiment moteur par un tube court pour shunter le radiateur (plus de chauffage) – seulement à court terme.
+ p Déposer les éléments nécessaires pour atteindre le boîtier de chauffage (souvent la planche de bord), retirer le radiateur, poser le neuf avec joints toriques et colliers neufs.
+ p Remplir et purger le circuit ; sécher complètement les moquettes pour éviter moisissures et corrosion du câblage en dessous.
+ v Plus d'odeur de liquide ni de buée, moquettes sèches, chauffage chaud.
+ x Un bon mélange de liquide empêche la corrosion interne des fins tubes du radiateur de chauffage.
