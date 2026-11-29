@@ -1,0 +1,351 @@
+%LEVEL MIT | Mitsubishi-Spezialmodul | In Kamerun 1995–2025 verkaufte Mitsubishi- und Mitsubishi-Fuso-Fahrzeuge: Identifikation, Motoren, Allradsysteme, Wartung und bekannte Fehler. Für beste Ergebnisse zuerst Stufen 0–2 abschließen.
+
+# MIT-01 | Mitsubishi | Mitsubishi in Kamerun und Identifikation von Fahrzeug und Motor
+@practical An zwei Mitsubishi-Fahrzeugen (z. B. einem L200 und einem Pajero oder Canter) FIN, Modellcode, Motorcode und Farbcode finden und den Motorcode entschlüsseln.
+Mitsubishi-Pick-ups (L200/Triton), SUV (Pajero, Pajero Sport, Outlander) sowie die leichten Lkw und Busse von **Mitsubishi Fuso** (Canter, Rosa – Fuso gehört seit den 2000er-Jahren zu Daimler Truck, Teile und Motoren stammen aber weiter von Mitsubishi ab) sind in Kamerun verbreitet, neu über Händler wie auch als Gebrauchtimporte. Viele L200 und Pajero fahren in Flotten von NGOs, Bergbau, Forstwirtschaft und Behörden.
+
+## Mitsubishi-Motorcodes
+Mitsubishi-Codes sind leicht zu lesen: **erste Ziffer = Zylinderzahl**, **Buchstabe = Motortyp**, **Ziffern = Familie/Hubraum**.
+| Buchstabe | Bedeutung | Beispiele |
+|---|---|---|
+| **G** | Benziner, ältere Familien | 4G63, 4G64, 4G93, 4G15, 6G72, 6G74, 6G75 |
+| **D** | Diesel, ältere Familien | 4D56 (2,5 L), 4D33, 4D34, 4D35 (Fuso) |
+| **M** | Neuere Dieselfamilie | 4M40 (2,8 L), 4M41 (3,2 L), 4M42, 4M50, 4M51 (Fuso) |
+| **B / A** | Neuere Benzinerfamilien | 4B11, 4B12 (Lancer, Outlander, ASX), 4A92 |
+| **N** | Neueste Dieselfamilie | 4N14 (2,3 L), 4N15 (2,4 L) – L200 KL/Triton, Pajero Sport KS |
+| **P** | Fuso-Lkw-Diesel | 4P10 (3,0 L, Canter ab ~2010) |
+Also **4M41** = 4 Zylinder, Diesel der M-Familie, 3,2 L; **6G75** = 6 Zylinder, Benziner, 3,8-L-V6.
+
+## Modellcodes
+Mitsubishi-Modellcodes auf dem Typschild bezeichnen auch Baureihe, Generation und Antrieb: z. B. **K74T** (L200 3. Generation, 4×4, 2,5 Diesel, „T“ Nutzfahrzeug), **KB4T** (Triton/L200 4. Generation 4×4), **KL1T/KL2T** (L200 5. Generation), **V46W/V26W** (Pajero 2. Generation), **V68W/V78W** (Pajero 3. Generation), **V88W/V98W** (Pajero 4. Generation), **KH4W** (Pajero Sport 2. Generation), **KS1W** (Pajero Sport 3. Generation), **FE/FB** (Canter). Teile immer nach vollständigem Modellcode und FIN/Rahmennummer bestellen – Motor- und Bremsvarianten unterscheiden sich innerhalb desselben Modellnamens.
+
+## Diagnosezugang
+Die Mitsubishi-Händlersoftware ist **MUT-III** (Mitsubishi Universal Tester); Fuso hat eigene Geräte. Die meisten professionellen Mehrmarken-Diagnosegeräte lesen Motor-, ABS-, SRS- und Allradsysteme von Mitsubishi und können bei Common-Rail-Motoren Injektorcodes eingeben. Ältere Mitsubishi (vor 1997) haben einen Diagnosestecker mit Blinkcodes, die mit Voltmeter oder LED gelesen werden (siehe Fahrzeughandbuch).
+
+?? Im Motorcode 4M41 bedeutet die erste Ziffer „4“:
++ Vier Zylinder
+- Vierte Generation
+- 4,1 Liter
+- Allradantrieb
+= Mitsubishi-Codes beginnen mit der Zylinderzahl.
+?? Der Buchstabe „G“ in 6G74 bedeutet:
++ Eine Benzinmotorenfamilie
+- Steuertrieb mit Zahnrädern
+- Generation G
+- Einen Diesel
+= Die Familien D und M/N sind Diesel.
+?? Was beschreibt 6G75?
++ Einen Sechszylinder-Benzin-V6 (3,8 L)
+- Ein 6-Gang-Getriebe
+- Einen Vierzylinder-Diesel
+- Eine Lkw-Achse
+= Verwendet im Pajero der 3./4. Generation.
+?? Welche Software ist das Händler-Diagnosegerät von Mitsubishi?
++ MUT-III
+- Techstream
+- Xentry
+- Consult
+= Techstream = Toyota, Xentry = Mercedes, Consult = Nissan.
+?? Der Motor 4N15 steckt im:
++ L200/Triton der 5. Generation und Pajero Sport der 3. Generation
+- Pajero der 1. Generation
+- Canter der 1990er
+- Lancer 1995
+= Diesel der neuen Generation mit 2,4 L und Steuerkette.
+?? Warum Teile nach Modellcode und FIN bestellen und nicht nur nach „L200“?
++ Motoren, Bremsen und Teile unterscheiden sich zwischen Generationen und Versionen desselben Modellnamens
+- Nur wegen der Farbe
+- Es ist steuerlich vorgeschrieben
+- Es spielt keine Rolle
+= Z. B. haben K74T und KB4T verschiedene Motoren und Fahrwerksteile.
+?? Mitsubishi Fuso baut:
++ Leichte und mittelschwere Lkw und Busse wie Canter und Rosa
+- Nur Motorräder
+- Nur Limousinen
+- Nur Bagger
+= Fuso ist die Lkw- und Bussparte (heute bei Daimler Truck).
+?? 4D56 bedeutet:
++ Vierzylinder-Diesel der D-Familie (2,5 L)
+- 4 Türen, 56 kW
+- Allrad, 56. Modell
+- Benzin-V6
+= Sehr verbreitet in L200, Pajero Sport, L300 und älteren Pajero.
+
+# MIT-02 | Mitsubishi | Mitsubishi-Dieselmotoren: 4D56, 4M40, 4M41, 4N15 und Fuso-Motoren
+@practical An einem 4D56 oder 4M41 den Zustand von Zahn-/Ausgleichswellenriemen oder Kette laut Handbuch prüfen, den Wasserabscheider entleeren, Glühkerzen prüfen und bei einer Common-Rail-Version die Injektorkorrekturwerte aufzeichnen.
+| Motor | Hubraum / Typ | Fahrzeuge | Steuertrieb | Bekannte Probleme, zuerst prüfen |
+|---|---|---|---|---|
+| **4D56 (Sauger / Turbo, Wirbelkammer)** | 2,5 L, Verteilerpumpe | L200 K14–K74, L300, Pajero V20/V40, Pajero Sport K90 | **Zahnriemen + separater Ausgleichswellenriemen** | Kopfrisse nach Überhitzung; **beide Riemen müssen im Intervall gemeinsam ersetzt werden** – ein reißender Ausgleichswellenriemen kann in den Zahnriementrieb geraten und ihn zerstören; undichte Einspritzpumpen; Ventilspieleinstellung |
+| **4D56 DI-D / CRDi (Common Rail, „HP“ Hochleistung)** | 2,5 L | L200/Triton KB4T, Pajero Sport KH | **Zahnriemen + Ausgleichswellenriemen** | Undichte Injektordichtscheiben und Verkokung um die Injektoren; Injektorverschleiß durch schlechten Kraftstoff; Verkokung von AGR/Ansaugung; festsitzende VGT-Schaufeln bei HP-Versionen; ZMS bei Schaltgetrieben |
+| **4M40** | 2,8 L Wirbelkammer-Turbo | Pajero V40/V60 (manche), Delica, Canter (manche) | **Steuerkette** | Kopfrisse bei Überhitzung (bekannte Schwachstelle); Verschleiß von Kette und Spanner; elektronische Pumpe bei späteren Versionen |
+| **4M41 / 4M41 CRDi** | 3,2 L Direkteinspritzer (mechanische/elektronische Pumpe, später Common Rail) | Pajero V60/V70/V80/V90, Pajero Sport (manche), Triton (manche Märkte) | **Kette** | Undichte Injektorsitze/-scheiben und Verkokung („Chuffing“) bei CR-Versionen; Injektorverschleiß; Ventilspiel (wo einstellbar); AGR |
+| **4N15 / 4N14** | 2,4 / 2,3 L CR, variable Ventilsteuerung MIVEC | L200/Triton KL (ab 2015), Pajero Sport KS (ab 2015), Outlander/ASX Diesel (4N14) | **Kette** | Verkokung von AGR und Ansaugung; DPF bei DPF-Versionen (Euro-Märkte); Kraftstoffempfindlichkeit der Injektoren; bei DPF vorgeschriebenes aschearmes Öl |
+| **4D33 / 4D34 / 4D34T / 4D35 (Fuso)** | 4,2 / 3,9 / 4,6 L Direkteinspritzer | Canter (älter), Rosa-Bus | Zahnräder | Überhitzung bei Überladung, Düsenverschleiß, Wartung der Einspritzpumpe; sonst robust |
+| **4M50 / 4M51 (Fuso)** | 4,9 / 5,2 L | Canter (2000er), Rosa | Zahnräder | Einspritzsystem (elektronisch/CR bei späteren), Turbo, AGR |
+| **4P10 (Fuso)** | 3,0 L CR | Canter (ab 2010), Rosa (manche) | Kette | DPF/SCR bei Euro-Versionen, Injektoren, AdBlue, wo vorhanden |
+
+## Das Wichtigste bei der Wartung von Mitsubishi-Dieseln
+- **Riemen des 4D56**: Zahnriemen **und** Ausgleichswellenriemen und beide Spanner gemeinsam erneuern (oft alle 90 000–100 000 km; bei staubigem, schwer beladenem Einsatz den kürzeren Wert für erschwerte Bedingungen befolgen). Auf Ölverschmutzung prüfen (undichte Kurbel- oder Nockenwellendichtringe).
+- Wirbelkammer-4D56/4M40: das Kühlsystem perfekt halten – Kopfrisse zwischen Ventilsitzen und Vorkammern nach Überhitzung sind der teuerste häufige Schaden.
+- Common Rail (4D56 DI-D, 4M41 CR, 4N15): absolute Sauberkeit, neue Injektorscheiben und Spannpratzenschrauben wie vorgeschrieben, nach dem Ersatz die Injektorcodes eingeben, Kraftstofffilter und Wasserabscheider oft prüfen.
+- Öl: dem Handbuch folgen (ältere Motoren oft API CF-4/CH-4 15W-40; neuere DPF-Motoren Low-SAPS 5W-30). Unter erschwerten Bedingungen Ölwechsel alle 5 000 km.
+
+?? Warum muss beim 4D56 der Ausgleichswellenriemen zusammen mit dem Zahnriemen ersetzt werden?
++ Ein reißender Ausgleichswellenriemen kann sich im Zahnriementrieb verfangen und den Zahnriemen versagen lassen
+- Er ist Zierde
+- Er treibt das Radio an
+- Er wird nie ersetzt
+= Beide Riemen und Spanner als Satz erneuern.
+?? Welcher Mitsubishi-Diesel hat eine Steuerkette statt eines Riemens?
++ 4M41
+- 4D56
+- 4D56 DI-D
+- Keiner von ihnen
+= Die Familien 4M40/4M41 und 4N verwenden Ketten.
+?? Eine bekannte Schwachstelle des 4M40 ist:
++ Ein gerissener Zylinderkopf nach Überhitzung
+- Ausfall der Luftfederung
+- Nur DPF-Verstopfung
+- Ausfall von Benzineinspritzventilen
+= Kühlmittel und Temperatur genau überwachen.
+?? Kohleablagerungen um die CR-Injektoren eines 4M41 bedeuten meist:
++ Undichte Injektordichtscheiben
+- Einen normalen sauberen Motor
+- Zu viel Kühlmittel
+- Ein Bremsflüssigkeitsleck
+= Reparieren, bevor sich der Injektor in seinem Schacht festsetzt.
+?? Der Motor 4N15 hat:
++ Common-Rail-Einspritzung, Steuerkette und variable Ventilsteuerung MIVEC
+- Einen Vergaser
+- Zahnriemen mit Ausgleichswellenriemen
+- Eine mechanische Reihenpumpe
+= Verwendet in den neuesten L200/Triton und Pajero Sport.
+?? Welchen Steuertrieb haben Fuso-4D34T-Motoren?
++ Zahnräder
+- Gummiriemen
+- Nur Kette
+- Keinen Steuertrieb
+= Typisch für Lkw-Diesel.
+?? Was muss nach dem Ersatz eines Common-Rail-Injektors am 4D56 DI-D getan werden?
++ Den Korrekturcode des Injektors ins Steuergerät eingeben
+- Nichts
+- Den Ausgleichswellenriemen ersetzen
+- Reifen wechseln
+= Uncodierte Injektoren verursachen unrunden Lauf und Rauch.
+?? Unter erschwerten Bedingungen (Staub, Hitze, Lasten) sollte das Öl bei Mitsubishi-Dieseln etwa gewechselt werden alle:
++ 5 000 km
+- 40 000 km
+- 100 000 km
+- Nie
+= Den Plan für erschwerte Bedingungen im Handbuch prüfen.
+
+# MIT-03 | Mitsubishi | Mitsubishi-Benzinmotoren und Pkw: Familien 4G, 6G, 4B, 4A
+@practical An einem V6 6G72/6G74 Zündkerzen ersetzen und den Zustand des Zahnriemens prüfen; an einem 4B11 die Drosselklappe reinigen und den Leerlauf anlernen.
+| Motor | Hubraum | Fahrzeuge | Steuertrieb | Bekannte Probleme |
+|---|---|---|---|---|
+| **4G13 / 4G15 / 4G18** | 1,3 / 1,5 / 1,6 L | Lancer, Colt, Mirage | Riemen | Robust; Öllecks mit dem Alter; Riemenintervall |
+| **4G63 / 4G64** | 2,0 / 2,4 L | L200 Benziner, L300, Galant, Space Wagon, Outlander 1. Generation | Riemen + Ausgleichswellenriemen (die meisten) | Ausgleichs- und Zahnriemen gemeinsam; Tickern der Hydrostößel bei altem Öl |
+| **4G93 / 4G94** | 1,8 / 2,0 L (manche GDI) | Lancer, Space Star, Pajero iO/Pinin | Riemen | GDI-Versionen (Direkteinspritzung): Verkokung der Ansaugung, Hochdruckpumpe |
+| **6G72** | 3,0 L V6 | Pajero V20/V40, L200 (manche), Galant | Riemen | Riemenintervall kritisch; Ventilschaftdichtungen (blauer Rauch beim Start) |
+| **6G74 / 6G75** | 3,5 / 3,8 L V6 | Pajero V60/V70/V80, Pajero Sport (manche), Challenger | Riemen | Riemenintervall kritisch; Verkokung der Ansaugung bei GDI-6G74; Zündspulen |
+| **4B11 / 4B12** | 2,0 / 2,4 L | Lancer (ab 2007), Outlander 2./3. Generation, ASX | Kette | CVT-Ölpflege (Jatco) bei Autos mit CVT; Ölverbrauch bei manchen 4B12 |
+| **4A92** | 1,6 L | ASX, Lancer (manche) | Kette | Allgemein zuverlässig |
+| **Plug-in-Hybrid (PHEV)** | 2,0/2,4 L + Elektromotoren | Outlander PHEV | Kette | Hochvoltsystem – Hybridschulung nötig |
+
+## Mitsubishi-Pkw und -SUV im Einsatz
+- **Lancer (CK/CS/CY)** und **Galant**: häufig als Taxi und Privatwagen; Fahrwerksbuchsen, CVT bei späteren Lancer.
+- **Outlander (CU/CW/GF)** und **ASX**: bedarfsgesteuerter Allrad mit elektronischer Kupplung; gleiche Reifen verwenden; CVT-Ölwechsel.
+- **Space Wagon / Grandis, Colt**: weniger verbreitet.
+
+?? Welchen Steuertrieb hat der V6 6G72?
++ Zahnriemen
+- Kette
+- Zahnräder
+- Keinen
+= Das Riemenintervall einhalten.
+?? Bei einem 4G63/4G64 mit Ausgleichswellen sollte man beim Zahnriemenwechsel auch:
++ Ausgleichswellenriemen und Spanner ersetzen
+- Das Getriebe ersetzen
+- Den Ausgleichswellenriemen für immer lassen
+- Die Ausgleichswellen ausbauen
+= Gleiches Prinzip wie beim 4D56.
+?? GDI-Benzinmotoren (z. B. manche 4G93, 6G74) neigen zu:
++ Kohleablagerungen an den Einlassventilen
+- Undichten Dieselinjektoren
+- Ausfall der Druckluftbremse
+- DPF-Verstopfung
+= Direkteinspritzung wäscht die Einlassventile nicht.
+?? Warum braucht ein Outlander mit bedarfsgesteuertem Allrad gleiche Reifen?
++ Unterschiedliche Abrollumfänge lassen die Kupplung ständig schlupfen und überhitzen
+- Wegen des Aussehens
+- Um Geräusche zu verringern
+- Es spielt keine Rolle
+= Gleiche Größe, Marke und gleicher Verschleiß an allen vier.
+?? Welche Mitsubishi-Familie hat eine Steuerkette?
++ 4B11/4B12
+- 4G63
+- 6G72
+- 4G15
+= Die neuere B-Familie verwendet Ketten.
+?? Blauer Rauch beim Start eines alten 6G72 deutet auf:
++ Verschlissene Ventilschaftdichtungen
+- Verbrennendes Kühlmittel
+- Fettes Gemisch
+- Sauberen Motor
+= Beim Parken sickert Öl an den Dichtungen vorbei.
+?? Der Outlander PHEV erfordert:
++ Hochvolt-Sicherheitsschulung (Hybrid/Elektro) für HV-Arbeiten
+- Keine Vorsichtsmaßnahmen
+- Dieselkraftstoff
+- Druckluftbremsen
+= Orange Kabel = Hochvolt.
+?? Ein Lancer mit CVT-Getriebe braucht:
++ Den Wechsel des vorgeschriebenen CVT-Öls nach Plan (bei erschwerten Bedingungen öfter)
+- Motoröl im Getriebe
+- Nie Wartung
+- Bremsflüssigkeit im Getriebe
+= Gealtertes CVT-Öl verursacht Rupfen und Rutschen.
+
+# MIT-04 | Mitsubishi | Mitsubishi-Allradsysteme: Easy Select, Super Select, AWC und Fuso-Antriebsstränge
+@practical An einem L200 oder Pajero die richtige Nutzung von 2H, 4H, 4HLc und 4LLc (Super Select) oder 2H/4H/4L (Easy Select) vorführen; Funktion von Verteilergetriebe und vorderem Nabensteller prüfen; die Funktion der (unterdruckbetätigten) Freilaufkupplung prüfen.
+| System | Fahrzeuge | Modi | Hinweise |
+|---|---|---|---|
+| **Zuschaltbarer Allrad (manuelle Naben)** | Ältere L200 (K14/K34), Pajero V20 (manche) | 2H, 4H, 4L mit manuell gesperrten Naben | Kein Mitteldifferenzial: kein Allrad auf trockenem Asphalt |
+| **Easy-Select-Allrad** | L200 K74/KB4T Basisversionen, Pajero Sport (manche) | 2H, 4H, 4L; Schalten 2H↔4H während der Fahrt bis ~100 km/h (laut Handbuch) | Kein Mitteldifferenzial: **4H nur auf losem Untergrund**; Vorderachse über unterdruck-/elektrisch betätigte **Freilaufkupplung** zugeschaltet |
+| **Super-Select-Allrad (SS4 / SS4-II)** | Pajero V40–V90, L200 KB4T/KL höhere Ausstattungen, Pajero Sport (höhere Ausstattungen) | **2H, 4H (Mitteldifferenzial offen – auf Asphalt nutzbar), 4HLc (Mitteldifferenzial gesperrt), 4LLc (Untersetzung, gesperrt)** | Mitteldifferenzial mit Visco-Kupplung oder Torsen; bei vielen Hinterachssperre; das vielseitigste System |
+| **AWC / S-AWC** | Outlander, ASX, Lancer Evolution | Elektronisch bedarfsgesteuert / Torque Vectoring | Kupplung oder aktives Mitteldifferenzial; gleiche Reifen unbedingt nötig |
+| **Fuso Canter 4×4** | Allradversionen des Canter | Zuschaltbar mit Verteilergetriebe | Lkw-Bauart |
+
+## Typische Fehler
+- **Allradleuchte blinkt / Vorderachse greift nicht**: Unterdruckschläuche oder Magnetventile der vorderen Freilaufkupplung, Steller oder Schaltmotor/Positionsschalter; bei Super Select ein defekter Positionsschalter oder Steller des Verteilergetriebes.
+- **Geräusch aus dem Verteilergetriebe**: zu wenig oder verunreinigtes Öl; gelängte Kette.
+- **Klonks**: Kreuzgelenke und Schiebestücke der Kardanwelle (regelmäßig abschmieren), Mittellager bei L200-Doppelkabinen mit langem Radstand.
+- **Hintere Blattfedern und Federböcke des L200**: Bruch durch Überladung, verschlissene Laschenbuchsen; Rahmenrisse hinter dem Fahrerhaus bei starker Überladung.
+- **Selbsttragende Karosserie mit integriertem Rahmen der Pajero V60–V90**: sehr stabil, aber nicht überladen; hintere Fahrwerksbuchsen und vordere untere Querlenker prüfen.
+- **Canter**: Achsschenkelbolzen, Blattfedern, je nach Version druckluftunterstützte Hydraulik- oder reine Druckluftbremsen (siehe Stufe 4 Nutzfahrzeuge).
+
+?? Welches Mitsubishi-System erlaubt Allrad (4H) auf trockenem Asphalt?
++ Super Select (Mitteldifferenzial in 4H offen)
+- Easy Select
+- Zuschaltbar mit manuellen Naben
+- Keines
+= Easy Select hat kein Mitteldifferenzial.
+?? Bei Easy Select sollte 4H verwendet werden:
++ Nur auf losem oder rutschigem Untergrund
+- Immer auf trockenen Schnellstraßen
+- Nur im Stand
+- Nie
+= Sonst verspannt der Antriebsstrang.
+?? 4HLc bei Super Select bedeutet:
++ Schnellgang mit gesperrtem Mitteldifferenzial
+- Untersetzung ungesperrt
+- Zweiradantrieb
+- Licht an
+= Für Schlamm, Sand, Schotter mit wenig Haftung.
+?? Eine blinkende Allradanzeige ohne Vorderradantrieb bei einem L200 wird häufig verursacht durch:
++ Fehler an Unterdruckschläuchen/Magnetventilen der vorderen Freilaufkupplung
+- Luftfilter
+- Kühler
+- Zündkerzen
+= Unterdruckversorgung und Steller prüfen.
+?? Welcher Mitsubishi verwendet die elektronische Allradregelung S-AWC?
++ Outlander (und Lancer Evolution)
+- Canter
+- L300
+- Rosa
+= Elektronisches bedarfsgesteuertes System.
+?? Überladung eines L200 beschädigt typischerweise:
++ Hintere Blattfedern, Federböcke und den Rahmen hinter dem Fahrerhaus
+- Das Radio
+- Nur den Lack
+- Die Wischer
+= Die Nutzlast einhalten.
+?? Klonks der Kardanwelle bei einem L200 mit Doppelkabine kommen oft von:
++ Verschlissenen Kreuzgelenken, Schiebestück oder Mittellager
+- Motorlagern
+- Bremsflüssigkeit
+- Kühlmittel
+= Regelmäßig abschmieren.
+?? Canter-Lkw können haben:
++ Je nach Version druckluftunterstützte Hydraulik- oder reine Druckluftbremsen
+- Keine Bremsen
+- Fahrradbremsen
+- Nur Motorbremse
+= Die genaue Version prüfen.
+
+# MIT-05 | Mitsubishi | Mitsubishi-Wartungspläne und bekannte Fehler nach Modell
+@practical Einen Wartungsplan für erschwerte Bedingungen für einen L200 KB4T 4D56 DI-D und einen Pajero V80 4M41 erstellen; die Prüfpunkte zu bekannten Fehlern vor dem Kauf auflisten.
+## Beispiel eines Plans für erschwerte Bedingungen (allgemeiner Richtwert – das Heft des Fahrzeugs prüfen)
+| Punkt | L200 / Pajero / Pajero Sport Diesel | Canter / Rosa |
+|---|---|---|
+| Motoröl und Filter | 5 000 km | 5 000 km oder nach Stunden/Heft |
+| Kraftstofffilter / Wasser ablassen | Bei jeder Wartung ablassen; bei 10 000–20 000 km ersetzen | Ebenso; Vorfilter empfohlen |
+| Luftfilter | Alle 2 500–5 000 km prüfen | Bei jeder Wartung prüfen |
+| Zahn- + Ausgleichswellenriemen (4D56, 4G6x, 6G7x) | Laut Heft (oft ~90 000–100 000 km); bei erschwerten Bedingungen früher | – (Zahnräder) |
+| Ventilspiel | Laut Heft (4D56 einstellbar) | Laut Heft |
+| Getriebe-/Verteilergetriebe-/Achsöl | 20 000–40 000 km; nach Wasserdurchfahrten | Laut Heft |
+| Fahrgestell abschmieren | Bei jeder Wartung | Bei jeder Wartung |
+| Bremsflüssigkeit | 2 Jahre | 2 Jahre / tägliche Kontrolle der Druckluftanlage |
+| Kühlmittel | Laut Heft (Langzeit) | Laut Heft |
+
+## Bekannte Fehler nach Modell (zuerst prüfen)
+- **L200 3. Generation (K74T, 4D56 Wirbelkammer)**: Kopfrisse nach Überhitzung, Riemen, undichte Einspritzpumpe, Blattfedern, Rost in Küstengebieten.
+- **L200/Triton 4. Generation (KB4T, 4D56 DI-D/HP)**: undichte Injektorscheiben und Injektorverschleiß, AGR-Verkokung, festsitzende VGT-Schaufeln (HP), ZMS/Kupplung, Stellerfehler Easy/Super Select, hintere Federn.
+- **L200/Triton 5. Generation (KL, 4N15)**: AGR-Verkokung, DPF bei DPF-Versionen, Kraftstoffempfindlichkeit der Injektoren; allgemein robustes Fahrgestell.
+- **Pajero 2. Generation (V20/V40, 4D56/4M40/6G72)**: Kopfrisse beim 4M40; Riemen beim 6G72; alternde Verkabelung.
+- **Pajero 3./4. Generation (V60–V90, 4M41/6G75)**: Injektorscheiben und Injektoren beim 4M41; Steller/Schalter Super Select; hintere Fahrwerksbuchsen.
+- **Pajero Sport (K90 / KH / KS)**: K90 4D56 Wirbelkammer: Kopf und Riemen; KH 4D56 DI-D: Injektoren; KS 4N15: AGR/DPF.
+- **L300 (4D56 / 4G63)**: Überladungsschäden (Federn, Kupplung), Riemen.
+- **Canter (4D33/4D34/4M50/4P10)**: Überladung (Federn, Achsschenkelbolzen, Bremsen), Injektoren/Einspritzpumpe, Überhitzung in hügeligem Gelände unter Last.
+- **Rosa-Bus**: Bremsen (hohe Beanspruchung), Fahrwerk, Kühlung.
+- **Lancer / Outlander / ASX**: CVT-Öl, Fahrwerksbuchsen, Allradkupplung bei unterschiedlichen Reifen.
+Auch prüfen: offene Rückrufe per FIN (z. B. Airbag-Gasgenerator-Rückrufe bei manchen Modellen der 2000er), Hochwasserschäden und Tachomanipulation bei Importen.
+
+?? Vor dem Kauf eines gebrauchten L200 K74T mit 4D56-Wirbelkammermotor ist eine Schlüsselprüfung:
++ Anzeichen von Überhitzung/Kopfrissen und wann Zahn- und Ausgleichswellenriemen zuletzt ersetzt wurden
+- Die Radiomarke
+- Die Sitzfarbe
+- Nur die Anzahl der Schlüssel
+= Riemenriss und Kopfrisse sind die teuren Risiken.
+?? Ein Pajero V80 4M41 mit schwarzem Rauch und unrundem Leerlauf sollte zuerst geprüft werden auf:
++ Undichte Injektorscheiben und den Zustand der Injektoren
+- Radiofehler
+- Reifenfarbe
+- Scheibentönung
+= Common-Rail-Injektorprobleme sind das klassische 4M41-Problem.
+?? Canter-Lkw in hügeligem Gelände unter schwerer Last neigen zu:
++ Überhitzung und Verschleiß von Bremsen, Achsschenkelbolzen und Federn durch Überladung
+- Zu wenig Gewicht
+- Besserem Verbrauch
+- Keinem Verschleiß
+= Die Nutzlast einhalten und die Motorbremse nutzen.
+?? Ein Pajero Sport KS mit 4N15-Diesel braucht häufig Aufmerksamkeit bei:
++ AGR-Verkokung und (bei DPF-Versionen) DPF-Regeneration
+- Vergasereinstellung
+- Ausgleichswellenriemen
+- Druckluftbremsen
+= Der 4N15 hat Kette, Common Rail und AGR.
+?? Das allgemeine Ölwechselintervall unter erschwerten Bedingungen für einen L200-Diesel ist etwa:
++ 5 000 km
+- 30 000 km
+- 60 000 km
+- Nie
+= Immer das Heft prüfen.
+?? Warum nach einer tiefen Wasserdurchfahrt mit einem Pajero Achs- und Verteilergetriebeöl prüfen?
++ Wasser kann über Entlüftungen eindringen und Lager zerstören
+- Um die Farbe zu ändern
+- Es ist nicht nötig
+- Um Kraftstoff nachzufüllen
+= Milchiges Öl muss ersetzt werden.
+?? CVT-Getriebe von Lancer und Outlander brauchen:
++ Wechsel des richtigen CVT-Öls in den vorgeschriebenen Intervallen
+- Keine Wartung
+- Motoröl
+- Diesel
+= Überhitztes Öl führt zu Rupfen und Rutschen.
+?? Welche Prüfungen gelten bei importierten Mitsubishi unabhängig vom Modell?
++ Offene Rückrufe per FIN, Hochwasserschäden und Tachomanipulation
+- Nur die Lackfarbe
+- Nur das Radio
+- Keine
+= Dieselben Regeln wie bei allen Importen.

@@ -1,0 +1,351 @@
+%LEVEL MIT | Module spécialiste Mitsubishi | Véhicules Mitsubishi et Mitsubishi Fuso vendus au Cameroun de 1995 à 2025 : identification, moteurs, systèmes 4×4, entretien et pannes connues. Terminer d'abord les niveaux 0–2 pour de meilleurs résultats.
+
+# MIT-01 | Mitsubishi | Mitsubishi au Cameroun et identification du véhicule et du moteur
+@practical Trouver le VIN, le code modèle, le code moteur et le code couleur sur deux véhicules Mitsubishi (p. ex. un L200 et un Pajero ou un Canter) et décoder le code moteur.
+Les pick-up Mitsubishi (L200/Triton), les SUV (Pajero, Pajero Sport, Outlander) et les camions légers et bus de **Mitsubishi Fuso** (Canter, Rosa – Fuso appartient à Daimler Truck depuis les années 2000, mais pièces et moteurs restent d'origine Mitsubishi) sont courants au Cameroun, neufs chez les distributeurs comme en occasion importée. Beaucoup de L200 et Pajero roulent dans les flottes des ONG, des mines, de l'exploitation forestière et de l'administration.
+
+## Les codes moteur Mitsubishi
+Les codes Mitsubishi sont faciles à lire : **premier chiffre = nombre de cylindres**, **lettre = type de moteur**, **chiffres = famille/cylindrée**.
+| Lettre | Signification | Exemples |
+|---|---|---|
+| **G** | Essence, anciennes familles | 4G63, 4G64, 4G93, 4G15, 6G72, 6G74, 6G75 |
+| **D** | Diesel, anciennes familles | 4D56 (2,5 L), 4D33, 4D34, 4D35 (Fuso) |
+| **M** | Famille diesel plus récente | 4M40 (2,8 L), 4M41 (3,2 L), 4M42, 4M50, 4M51 (Fuso) |
+| **B / A** | Familles essence plus récentes | 4B11, 4B12 (Lancer, Outlander, ASX), 4A92 |
+| **N** | Famille diesel la plus récente | 4N14 (2,3 L), 4N15 (2,4 L) – L200 KL/Triton, Pajero Sport KS |
+| **P** | Diesel de camion Fuso | 4P10 (3,0 L, Canter depuis ~2010) |
+Donc **4M41** = 4 cylindres, diesel de la famille M, 3,2 L ; **6G75** = 6 cylindres, essence, V6 de 3,8 L.
+
+## Codes modèle
+Les codes modèle Mitsubishi sur la plaque d'identification indiquent aussi la gamme, la génération et la transmission : p. ex. **K74T** (L200 3e génération, 4×4, 2,5 diesel, « T » utilitaire), **KB4T** (Triton/L200 4e génération 4×4), **KL1T/KL2T** (L200 5e génération), **V46W/V26W** (Pajero 2e génération), **V68W/V78W** (Pajero 3e génération), **V88W/V98W** (Pajero 4e génération), **KH4W** (Pajero Sport 2e génération), **KS1W** (Pajero Sport 3e génération), **FE/FB** (Canter). Toujours commander les pièces avec le code modèle complet et le VIN/numéro de châssis – les variantes de moteur et de freins diffèrent sous le même nom de modèle.
+
+## Accès au diagnostic
+Le logiciel concessionnaire Mitsubishi est le **MUT-III** (Mitsubishi Universal Tester) ; Fuso a ses propres outils. La plupart des valises multimarques professionnelles lisent les systèmes moteur, ABS, SRS et 4×4 Mitsubishi et peuvent entrer les codes d'injecteurs sur les moteurs common rail. Les anciennes Mitsubishi (avant 1997) ont un connecteur de diagnostic avec des codes clignotants lus au voltmètre ou avec une LED (voir le manuel du véhicule).
+
+?? Dans le code moteur 4M41, le premier chiffre « 4 » signifie :
++ Quatre cylindres
+- Quatrième génération
+- 4,1 litres
+- Quatre roues motrices
+= Les codes Mitsubishi commencent par le nombre de cylindres.
+?? La lettre « G » dans 6G74 indique :
++ Une famille de moteurs essence
+- Une distribution par pignons
+- La génération G
+- Un diesel
+= Les familles D et M/N sont diesel.
+?? Que décrit 6G75 ?
++ Un V6 essence à six cylindres (3,8 L)
+- Une boîte à 6 rapports
+- Un diesel à quatre cylindres
+- Un pont de camion
+= Utilisé dans le Pajero 3e/4e génération.
+?? Quel logiciel est l'outil de diagnostic concessionnaire de Mitsubishi ?
++ Le MUT-III
+- Techstream
+- Xentry
+- Consult
+= Techstream = Toyota, Xentry = Mercedes, Consult = Nissan.
+?? Le moteur 4N15 équipe :
++ Le L200/Triton 5e génération et le Pajero Sport 3e génération
+- Le Pajero 1re génération
+- Le Canter des années 1990
+- La Lancer 1995
+= Diesel 2,4 L de nouvelle génération à chaîne de distribution.
+?? Pourquoi commander les pièces par code modèle et VIN, et pas seulement « L200 » ?
++ Les moteurs, freins et pièces diffèrent entre générations et versions du même nom de modèle
+- Seulement pour la couleur
+- C'est exigé par le fisc
+- Cela n'a pas d'importance
+= P. ex. K74T et KB4T ont des moteurs et des pièces de châssis différents.
+?? Mitsubishi Fuso construit :
++ Des camions légers et moyens et des bus comme le Canter et le Rosa
+- Seulement des motos
+- Seulement des berlines
+- Seulement des pelles
+= Fuso est la branche camions et bus (aujourd'hui chez Daimler Truck).
+?? 4D56 signifie :
++ Diesel à 4 cylindres de la famille D (2,5 L)
+- 4 portes, 56 kW
+- 4×4, 56e modèle
+- V6 essence
+= Très courant dans les L200, Pajero Sport, L300 et anciens Pajero.
+
+# MIT-02 | Mitsubishi | Moteurs diesel Mitsubishi : 4D56, 4M40, 4M41, 4N15 et moteurs Fuso
+@practical Sur un 4D56 ou un 4M41, inspecter l'état de la courroie de distribution/d'équilibrage ou de la chaîne selon le manuel, purger le séparateur d'eau, contrôler les bougies de préchauffage, et relever les valeurs de correction des injecteurs sur une version common rail.
+| Moteur | Cylindrée / type | Véhicules | Distribution | Problèmes connus à vérifier d'abord |
+|---|---|---|---|---|
+| **4D56 (atmosphérique / turbo, injection indirecte)** | 2,5 L, pompe rotative | L200 K14–K74, L300, Pajero V20/V40, Pajero Sport K90 | **Courroie de distribution + courroie séparée d'arbres d'équilibrage** | Culasse fissurée après surchauffe ; **les deux courroies doivent être remplacées ensemble à l'échéance** – une courroie d'équilibrage qui lâche peut sauter dans la courroie de distribution et la détruire ; fuites de pompe d'injection ; réglage du jeu aux soupapes |
+| **4D56 DI-D / CRDi (common rail, « HP » haute puissance)** | 2,5 L | L200/Triton KB4T, Pajero Sport KH | **Courroie de distribution + courroie d'équilibrage** | Fuites des rondelles d'injecteurs et calamine autour des injecteurs ; usure des injecteurs par mauvais carburant ; calamine EGR/admission ; ailettes VGT du turbo qui grippent sur les versions HP ; volant bimasse sur les manuelles |
+| **4M40** | 2,8 L injection indirecte turbo | Pajero V40/V60 (certains), Delica, Canter (certains) | **Chaîne de distribution** | Culasse qui se fissure en cas de surchauffe (point faible connu) ; usure de la chaîne et du tendeur ; pompe électronique sur les versions récentes |
+| **4M41 / 4M41 CRDi** | 3,2 L injection directe (pompe mécanique/électronique, puis common rail) | Pajero V60/V70/V80/V90, Pajero Sport (certains), Triton (certains marchés) | **Chaîne** | Fuites au siège/aux rondelles d'injecteurs et calamine (« chuffing ») sur les versions CR ; usure des injecteurs ; jeu aux soupapes (si réglable) ; EGR |
+| **4N15 / 4N14** | 2,4 / 2,3 L CR, distribution variable MIVEC | L200/Triton KL (depuis 2015), Pajero Sport KS (depuis 2015), Outlander/ASX diesel (4N14) | **Chaîne** | Calamine EGR et admission ; FAP sur les versions à FAP (marchés Euro) ; sensibilité des injecteurs à la qualité du carburant ; huile pauvre en cendres prescrite avec FAP |
+| **4D33 / 4D34 / 4D34T / 4D35 (Fuso)** | 4,2 / 3,9 / 4,6 L injection directe | Canter (anciens), bus Rosa | Pignons | Surchauffe en surcharge, usure des injecteurs, entretien de la pompe d'injection ; robustes par ailleurs |
+| **4M50 / 4M51 (Fuso)** | 4,9 / 5,2 L | Canter (années 2000), Rosa | Pignons | Système d'injection (électronique/CR sur les récents), turbo, EGR |
+| **4P10 (Fuso)** | 3,0 L CR | Canter (depuis 2010), Rosa (certains) | Chaîne | FAP/SCR sur les versions Euro, injecteurs, AdBlue s'il y en a |
+
+## L'essentiel de l'entretien des diesels Mitsubishi
+- **Courroies du 4D56** : remplacer la courroie de distribution **et** la courroie d'arbres d'équilibrage et les deux tendeurs ensemble (souvent tous les 90 000–100 000 km ; suivre la valeur plus courte du plan sévère en usage poussiéreux et chargé). Rechercher une souillure d'huile (fuites de joints de vilebrequin ou d'arbre à cames).
+- 4D56/4M40 à injection indirecte : garder le refroidissement parfait – les fissures de culasse entre sièges de soupape et préchambres après surchauffe sont la panne courante la plus coûteuse.
+- Common rail (4D56 DI-D, 4M41 CR, 4N15) : propreté absolue, rondelles d'injecteurs et vis de bride neuves selon la prescription, entrer les codes d'injecteurs après remplacement, contrôler souvent le filtre à gasoil et le séparateur d'eau.
+- Huile : suivre le manuel (anciens moteurs souvent API CF-4/CH-4 15W-40 ; moteurs récents à FAP low-SAPS 5W-30). En usage sévère, vidanges tous les 5 000 km.
+
+?? Sur un 4D56, pourquoi faut-il remplacer la courroie d'arbres d'équilibrage en même temps que la courroie de distribution ?
++ Une courroie d'équilibrage qui lâche peut se prendre dans l'entraînement de la distribution et faire casser la courroie de distribution
+- Elle est décorative
+- Elle entraîne la radio
+- Elle ne se remplace jamais
+= Remplacer les deux courroies et les tendeurs en kit.
+?? Quel diesel Mitsubishi utilise une chaîne de distribution plutôt qu'une courroie ?
++ Le 4M41
+- Le 4D56
+- Le 4D56 DI-D
+- Aucun d'eux
+= Les familles 4M40/4M41 et 4N utilisent des chaînes.
+?? Un point faible connu du 4M40 est :
++ La fissure de la culasse après surchauffe
+- La panne de suspension pneumatique
+- Seulement le colmatage du FAP
+- La panne d'injecteur essence
+= Surveiller de près le liquide et la température.
+?? Des dépôts de calamine autour des injecteurs CR d'un 4M41 signifient en général :
++ Des rondelles d'étanchéité d'injecteurs qui fuient
+- Un moteur propre normal
+- Trop de liquide de refroidissement
+- Une fuite de liquide de frein
+= Réparer avant que l'injecteur ne se grippe dans son puits.
+?? Le moteur 4N15 se caractérise par :
++ L'injection common rail, une chaîne de distribution et la distribution variable MIVEC
+- Un carburateur
+- Une courroie de distribution avec courroie d'équilibrage
+- Une pompe en ligne mécanique
+= Utilisé dans les L200/Triton et Pajero Sport les plus récents.
+?? Quelle distribution utilisent les moteurs Fuso 4D34T ?
++ Des pignons
+- Une courroie en caoutchouc
+- Seulement une chaîne
+- Aucune distribution
+= Typique des diesels de camion.
+?? Que faut-il faire après avoir remplacé un injecteur common rail sur un 4D56 DI-D ?
++ Entrer le code de correction de l'injecteur dans le calculateur
+- Rien
+- Remplacer la courroie d'équilibrage
+- Changer les pneus
+= Des injecteurs non codés provoquent un fonctionnement irrégulier et de la fumée.
+?? En usage sévère (poussière, chaleur, charges), les vidanges des diesels Mitsubishi doivent se faire environ tous les :
++ 5 000 km
+- 40 000 km
+- 100 000 km
+- Jamais
+= Vérifier le plan sévère du manuel.
+
+# MIT-03 | Mitsubishi | Moteurs essence et voitures Mitsubishi : familles 4G, 6G, 4B, 4A
+@practical Remplacer les bougies et contrôler l'état de la courroie de distribution sur un V6 6G72/6G74 ; nettoyer le boîtier papillon et faire l'apprentissage du ralenti sur un 4B11.
+| Moteur | Cylindrée | Véhicules | Distribution | Problèmes connus |
+|---|---|---|---|---|
+| **4G13 / 4G15 / 4G18** | 1,3 / 1,5 / 1,6 L | Lancer, Colt, Mirage | Courroie | Robustes ; fuites d'huile avec l'âge ; échéance de courroie |
+| **4G63 / 4G64** | 2,0 / 2,4 L | L200 essence, L300, Galant, Space Wagon, Outlander 1re génération | Courroie + courroie d'équilibrage (la plupart) | Courroies d'équilibrage et de distribution ensemble ; claquement des poussoirs hydrauliques avec une vieille huile |
+| **4G93 / 4G94** | 1,8 / 2,0 L (certains GDI) | Lancer, Space Star, Pajero iO/Pinin | Courroie | Versions GDI (injection directe) : calamine à l'admission, pompe haute pression |
+| **6G72** | 3,0 L V6 | Pajero V20/V40, L200 (certains), Galant | Courroie | Échéance de courroie critique ; joints de queue de soupape (fumée bleue au démarrage) |
+| **6G74 / 6G75** | 3,5 / 3,8 L V6 | Pajero V60/V70/V80, Pajero Sport (certains), Challenger | Courroie | Échéance de courroie critique ; calamine à l'admission sur les 6G74 GDI ; bobines d'allumage |
+| **4B11 / 4B12** | 2,0 / 2,4 L | Lancer (depuis 2007), Outlander 2e/3e génération, ASX | Chaîne | Soin de l'huile de CVT (Jatco) sur les voitures à CVT ; consommation d'huile sur certains 4B12 |
+| **4A92** | 1,6 L | ASX, Lancer (certains) | Chaîne | En général fiable |
+| **Hybride rechargeable (PHEV)** | 2,0/2,4 L + moteurs électriques | Outlander PHEV | Chaîne | Système haute tension – formation hybride nécessaire |
+
+## Voitures et SUV Mitsubishi en circulation
+- **Lancer (CK/CS/CY)** et **Galant** : taxis et voitures particulières courants ; silentblocs de suspension, CVT sur les Lancer récentes.
+- **Outlander (CU/CW/GF)** et **ASX** : 4×4/transmission intégrale à la demande avec coupleur électronique ; pneus identiques obligatoires ; vidanges de l'huile CVT.
+- **Space Wagon / Grandis, Colt** : moins courants.
+
+?? Quelle distribution utilise le V6 6G72 ?
++ Une courroie de distribution
+- Une chaîne
+- Des pignons
+- Aucune
+= Respecter l'échéance de la courroie.
+?? Sur un 4G63/4G64 à arbres d'équilibrage, en remplaçant la courroie de distribution, il faut aussi :
++ Remplacer la courroie d'arbres d'équilibrage et les tendeurs
+- Remplacer la boîte de vitesses
+- Laisser la courroie d'équilibrage pour toujours
+- Retirer les arbres d'équilibrage
+= Même principe que sur le 4D56.
+?? Les moteurs essence GDI (p. ex. certains 4G93, 6G74) sont sujets :
++ Aux dépôts de calamine sur les soupapes d'admission
+- Aux fuites d'injecteurs diesel
+- À la panne de freinage pneumatique
+- Au colmatage du FAP
+= L'injection directe ne lave pas les soupapes d'admission.
+?? Pourquoi un Outlander à transmission intégrale à la demande doit-il avoir des pneus identiques ?
++ Des tailles de roulement différentes font patiner le coupleur en permanence et le font surchauffer
+- Pour l'apparence
+- Pour réduire le bruit
+- Cela n'a pas d'importance
+= Même taille, même marque et même usure sur les quatre.
+?? Quelle famille Mitsubishi utilise une chaîne de distribution ?
++ Les 4B11/4B12
+- Le 4G63
+- Le 6G72
+- Le 4G15
+= La famille B plus récente utilise des chaînes.
+?? Une fumée bleue au démarrage sur un vieux 6G72 fait penser à :
++ Des joints de queue de soupape usés
+- Du liquide de refroidissement qui brûle
+- Un mélange riche
+- Un moteur propre
+= L'huile s'infiltre par les joints pendant le stationnement.
+?? L'Outlander PHEV demande :
++ Une formation à la sécurité haute tension (hybride/électrique) pour le travail sur la HT
+- Aucune précaution
+- Du gasoil
+- Un freinage pneumatique
+= Câbles orange = haute tension.
+?? Une Lancer à boîte CVT a besoin :
++ Que l'huile CVT prescrite soit changée selon le plan (plus souvent en usage sévère)
+- D'huile moteur dans la boîte
+- D'aucun entretien
+- De liquide de frein dans la boîte
+= La dégradation de l'huile CVT provoque broutement et patinage.
+
+# MIT-04 | Mitsubishi | Systèmes 4×4 Mitsubishi : Easy Select, Super Select, AWC et transmissions Fuso
+@practical Sur un L200 ou un Pajero, démontrer la bonne utilisation de 2H, 4H, 4HLc et 4LLc (Super Select) ou 2H/4H/4L (Easy Select) ; contrôler le fonctionnement de la boîte de transfert et de l'actionneur de moyeu avant ; inspecter le fonctionnement de l'embrayage de roue libre (à dépression).
+| Système | Véhicules | Modes | Remarques |
+|---|---|---|---|
+| **4×4 non permanent (moyeux manuels)** | Anciens L200 (K14/K34), Pajero V20 (certains) | 2H, 4H, 4L avec blocage manuel des moyeux | Pas de différentiel central : pas de 4×4 sur goudron sec |
+| **4×4 Easy Select** | L200 K74/KB4T versions de base, Pajero Sport (certains) | 2H, 4H, 4L ; passage 2H↔4H en roulant jusqu'à ~100 km/h (selon le manuel) | Pas de différentiel central : **4H seulement sur sol meuble** ; essieu avant engagé par un **embrayage de roue libre** à dépression/électrique |
+| **4×4 Super Select (SS4 / SS4-II)** | Pajero V40–V90, L200 KB4T/KL finitions supérieures, Pajero Sport (finitions supérieures) | **2H, 4H (différentiel central libre – utilisable sur goudron), 4HLc (différentiel central bloqué), 4LLc (gamme courte, bloqué)** | Différentiel central à viscocoupleur ou Torsen ; blocage arrière sur beaucoup ; le système le plus polyvalent |
+| **AWC / S-AWC** | Outlander, ASX, Lancer Evolution | Transmission intégrale électronique à la demande / répartition vectorielle du couple | Coupleur ou différentiel central actif ; pneus identiques indispensables |
+| **Fuso Canter 4×4** | Versions 4×4 du Canter | Non permanent avec boîte de transfert | De type camion |
+
+## Pannes typiques
+- **Voyant 4×4 qui clignote / avant qui ne s'engage pas** : durites de dépression ou électrovannes de l'embrayage de roue libre avant, actionneur, ou moteur de passage/contacteur de position ; sur le Super Select, contacteur de position ou actionneur de boîte de transfert défectueux.
+- **Bruit de boîte de transfert** : huile insuffisante ou contaminée ; chaîne allongée.
+- **Claquements** : croisillons et coulisseaux d'arbre de transmission (graisser régulièrement), palier central sur les L200 double cabine à empattement long.
+- **Ressorts à lames et mains de ressort arrière du L200** : casse par surcharge, silentblocs de jumelle usés ; fissures du châssis derrière la cabine en forte surcharge.
+- **Caisse autoporteuse à châssis intégré des Pajero V60–V90** : très solide mais ne pas surcharger ; contrôler les silentblocs de suspension arrière et les triangles inférieurs avant.
+- **Canter** : pivots de fusée, ressorts à lames, freinage hydraulique assisté par air ou tout pneumatique selon la version (voir niveau 4 poids lourds).
+
+?? Quel système Mitsubishi permet le 4×4 (4H) sur goudron sec ?
++ Le Super Select (différentiel central libre en 4H)
+- L'Easy Select
+- Les moyeux manuels non permanents
+- Aucun
+= L'Easy Select n'a pas de différentiel central.
+?? Sur l'Easy Select, le 4H doit être utilisé :
++ Seulement sur sol meuble ou glissant
+- Toujours sur route sèche
+- Seulement à l'arrêt
+- Jamais
+= Sinon la transmission se contraint.
+?? 4HLc sur le Super Select signifie :
++ Gamme haute avec différentiel central bloqué
+- Gamme courte non bloquée
+- Deux roues motrices
+- Feux allumés
+= Pour la boue, le sable, le gravier à faible adhérence.
+?? Un voyant 4×4 clignotant sans entraînement avant sur un L200 est souvent causé par :
++ Des défauts de durite/d'électrovanne à dépression de l'embrayage de roue libre avant
+- Le filtre à air
+- Le radiateur
+- Les bougies
+= Contrôler l'alimentation en dépression et l'actionneur.
+?? Quelle Mitsubishi utilise la transmission intégrale électronique S-AWC ?
++ L'Outlander (et la Lancer Evolution)
+- Le Canter
+- Le L300
+- Le Rosa
+= Système électronique à la demande.
+?? Surcharger un L200 abîme typiquement :
++ Les ressorts à lames arrière, les mains de ressort et le châssis derrière la cabine
+- La radio
+- Seulement la peinture
+- Les essuie-glaces
+= Respecter la charge utile.
+?? Des claquements d'arbre de transmission sur un L200 double cabine sont souvent dus :
++ À des croisillons, un coulisseau ou un palier central usés
+- Aux coussinets moteur
+- Au liquide de frein
+- Au liquide de refroidissement
+= Graisser régulièrement.
+?? Les camions Canter peuvent avoir :
++ Un freinage hydraulique assisté par air ou tout pneumatique selon la version
+- Aucun frein
+- Des freins de vélo
+- Seulement le frein moteur
+= Vérifier la version exacte.
+
+# MIT-05 | Mitsubishi | Plans d'entretien Mitsubishi et pannes connues par modèle
+@practical Préparer un plan d'entretien en usage sévère pour un L200 KB4T 4D56 DI-D et un Pajero V80 4M41 ; lister les contrôles des pannes connues avant achat.
+## Exemple de plan en usage sévère (repère général – vérifier le carnet du véhicule)
+| Élément | L200 / Pajero / Pajero Sport diesel | Canter / Rosa |
+|---|---|---|
+| Huile moteur et filtre | 5 000 km | 5 000 km ou selon heures/carnet |
+| Filtre à gasoil / purge d'eau | Purger à chaque révision ; remplacer à 10 000–20 000 km | Idem ; préfiltre recommandé |
+| Filtre à air | Inspecter tous les 2 500–5 000 km | Inspecter à chaque révision |
+| Courroies de distribution + d'équilibrage (4D56, 4G6x, 6G7x) | Selon le carnet (souvent ~90 000–100 000 km) ; plus tôt en usage sévère | – (pignons) |
+| Jeu aux soupapes | Selon le carnet (4D56 réglable) | Selon le carnet |
+| Huiles de boîte/transfert/pont | 20 000–40 000 km ; après des passages à gué | Selon le carnet |
+| Graissage du châssis | À chaque révision | À chaque révision |
+| Liquide de frein | 2 ans | 2 ans / contrôles du circuit d'air chaque jour |
+| Liquide de refroidissement | Selon le carnet (longue durée) | Selon le carnet |
+
+## Pannes connues par modèle (à vérifier d'abord)
+- **L200 3e génération (K74T, 4D56 à injection indirecte)** : fissure de culasse après surchauffe, courroies, fuites de pompe d'injection, ressorts à lames, rouille en zone côtière.
+- **L200/Triton 4e génération (KB4T, 4D56 DI-D/HP)** : fuites des rondelles et usure des injecteurs, calamine EGR, ailettes VGT du turbo qui grippent (HP), bimasse/embrayage, pannes d'actionneur Easy/Super Select, ressorts arrière.
+- **L200/Triton 5e génération (KL, 4N15)** : calamine EGR, FAP sur les versions à FAP, sensibilité des injecteurs au carburant ; châssis en général robuste.
+- **Pajero 2e génération (V20/V40, 4D56/4M40/6G72)** : fissures de culasse du 4M40 ; courroie du 6G72 ; câblage vieillissant.
+- **Pajero 3e/4e génération (V60–V90, 4M41/6G75)** : rondelles et injecteurs du 4M41 ; actionneurs/contacteurs Super Select ; silentblocs de suspension arrière.
+- **Pajero Sport (K90 / KH / KS)** : K90 4D56 à injection indirecte : culasse et courroies ; KH 4D56 DI-D : injecteurs ; KS 4N15 : EGR/FAP.
+- **L300 (4D56 / 4G63)** : dégâts de surcharge (ressorts, embrayage), courroies.
+- **Canter (4D33/4D34/4M50/4P10)** : surcharge (ressorts, pivots, freins), injecteurs/pompe d'injection, surchauffe en terrain vallonné sous charge.
+- **Bus Rosa** : freins (usage intensif), suspension, refroidissement.
+- **Lancer / Outlander / ASX** : huile CVT, silentblocs de suspension, coupleur de transmission intégrale avec pneus dépareillés.
+Vérifier aussi : les rappels en cours par le VIN (p. ex. rappels de générateurs d'airbags sur certains modèles des années 2000), les dégâts d'inondation et le compteur trafiqué sur les importations.
+
+?? Avant d'acheter un L200 K74T d'occasion avec moteur 4D56 à injection indirecte, un contrôle clé est :
++ Les signes de surchauffe/fissure de culasse et la date du dernier remplacement des courroies de distribution et d'équilibrage
+- La marque de la radio
+- La couleur des sièges
+- Seulement le nombre de clés
+= La rupture de courroie et les fissures de culasse sont les risques coûteux.
+?? Un Pajero V80 4M41 qui fait de la fumée noire et a un ralenti irrégulier doit être contrôlé d'abord pour :
++ Des fuites aux rondelles d'injecteurs et l'état des injecteurs
+- Une panne de radio
+- La couleur des pneus
+- La teinte des vitres
+= Les problèmes d'injecteurs common rail sont le problème classique du 4M41.
+?? En terrain vallonné et sous forte charge, les camions Canter sont sujets :
++ À la surchauffe et à l'usure des freins, pivots et ressorts due à la surcharge
+- À un poids trop faible
+- À une meilleure consommation
+- À aucune usure
+= Respecter la charge utile et utiliser le frein moteur.
+?? Un Pajero Sport KS à diesel 4N15 demande couramment de l'attention pour :
++ La calamine EGR et (sur les versions à FAP) la régénération du FAP
+- Le réglage du carburateur
+- Les courroies d'équilibrage
+- Le freinage pneumatique
+= Le 4N15 a une chaîne, le common rail et l'EGR.
+?? L'intervalle de vidange général en usage sévère pour un L200 diesel est d'environ :
++ 5 000 km
+- 30 000 km
+- 60 000 km
+- Jamais
+= Toujours vérifier le carnet.
+?? Pourquoi contrôler les huiles de pont et de transfert après un passage à gué profond avec un Pajero ?
++ L'eau peut entrer par les reniflards et détruire les roulements
+- Pour changer la couleur
+- Ce n'est pas nécessaire
+- Pour ajouter du carburant
+= Une huile laiteuse doit être remplacée.
+?? Les boîtes CVT des Lancer et Outlander ont besoin :
++ De vidanges de la bonne huile CVT aux intervalles prescrits
+- D'aucun entretien
+- D'huile moteur
+- De gasoil
+= Une huile surchauffée mène au broutement et au patinage.
+?? Sur les Mitsubishi importées, quels contrôles s'appliquent quel que soit le modèle ?
++ Rappels en cours par le VIN, dégâts d'inondation et compteur trafiqué
+- Seulement la couleur de la peinture
+- Seulement la radio
+- Aucun
+= Mêmes règles que pour toutes les importations.
