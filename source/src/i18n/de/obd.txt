@@ -61,3 +61,89 @@ U0101|Kommunikation mit Getriebesteuergerät (TCM) verloren|TCM-Versorgung, CAN-
 U0121|Kommunikation mit ABS-Modul verloren|Versorgung des ABS-Moduls, CAN
 U0155|Kommunikation mit Kombiinstrument verloren|Kombiinstrument, CAN
 C1241|Toyota: niedrige Batteriespannung (ABS/VSC)|Batterie, Ladung, Verbindungen
+P0010|Stellerkreis Einlassnockenwelle (Bank 1)|OCV/VVT-Magnetventil, Verkabelung, Stecker
+P0030|Heizungssteuerkreis Lambdasonde (Bank 1 Sonde 1)|Heizelement, Sicherung, Verkabelung
+P0045|Kreis Ladedruckregelventil|Ladedruck-/VGT-Ventil, Verkabelung, Unterdruckschlauch
+P0069|Korrelation Saugrohrdruck – Luftdruck|MAP-Sensor, Luftdrucksensor, verstopfter Schlauch
+P0089|Funktion Kraftstoffdruckregler 1|Klemmendes SCV/Zumesseinheit, verschmutzter oder wasserhaltiger Diesel, schwache Versorgung
+P0090|Steuerkreis Kraftstoffdruckregler 1|Spule SCV/Zumesseinheit, Verkabelung, Stecker
+P0102|Luftmassenmesserkreis – Signal niedrig|Luftmassenmesser, unterbrochene Verkabelung, Falschluft, Versorgung
+P0103|Luftmassenmesserkreis – Signal hoch|Luftmassenmesser, Massefehler, Verkabelung
+P0106|Saugrohr-/Luftdruck – Bereich/Funktion|Unterdruck-/Ladeluftleck, Sensor, verstopfter Schlauch
+P0107|Saugrohr-/Luftdruckkreis – Signal niedrig|Sensor, 5-V-Referenz, Verkabelung
+P0108|Saugrohr-/Luftdruckkreis – Signal hoch|Sensor, Masse, Verkabelung
+P0112|Ansauglufttemperaturkreis – Signal niedrig|Sensor kurzgeschlossen, Verkabelung
+P0113|Ansauglufttemperaturkreis – Signal hoch|Sensor unterbrochen, Stecker, Verkabelung
+P0117|Kühlmitteltemperaturkreis – Signal niedrig|Sensor kurzgeschlossen, Verkabelung
+P0118|Kühlmitteltemperaturkreis – Signal hoch|Sensor unterbrochen, Steckerkorrosion
+P0121|Drosselklappen-/Pedalsensor A – Bereich/Funktion|Verschmutzte Drosselklappe, verschlissener Sensor
+P0122|Drosselklappen-/Pedalsensor A – Signal niedrig|Sensor, 5-V-Referenz, Verkabelung
+P0123|Drosselklappen-/Pedalsensor A – Signal hoch|Sensor, Masse, Verkabelung
+P0125|Kühlmitteltemperatur zu niedrig für Lambdaregelung|Thermostat hängt offen, ECT-Sensor
+P0133|Lambdasonde reagiert langsam (Bank 1 Sonde 1)|Gealterte Sonde, Abgasleck, Verschmutzung
+P0136|Lambdasondenkreis (Bank 1 Sonde 2)|Hintere Sonde, Verkabelung
+P0141|Heizkreis Lambdasonde (Bank 1 Sonde 2)|Heizelement, Sicherung, Verkabelung
+P0174|System zu mager (Bank 2)|Falschluft, Luftmassenmesser, Kraftstoffdruck, Injektoren
+P0175|System zu fett (Bank 2)|Undichter Injektor, zu hoher Kraftstoffdruck, Luftfilter
+P0191|Raildrucksensor – Bereich/Funktion|Sensordrift, Regler, schwache Versorgung
+P0217|Kühlmittel-Übertemperatur|Wenig Kühlmittel, Lüfter, Thermostat, Kühler, Kopfdichtung
+P0219|Motor-Überdrehzahl|Falsches Herunterschalten, durchgehender Diesel
+P0230|Primärkreis Kraftstoffpumpe|Pumpenrelais, Sicherung, Verkabelung, Pumpe
+P0236|Ladedrucksensor A – Bereich/Funktion|Ladeluftleck, Sensor, klemmende VGT
+P0237|Ladedrucksensorkreis A – Signal niedrig|Sensor, 5-V-Referenz, Verkabelung
+P0238|Ladedrucksensorkreis A – Signal hoch|Sensor, Masse, Verkabelung
+P0305|Zündaussetzer Zylinder 5|Spule/Kerze, Injektor, Kompression
+P0306|Zündaussetzer Zylinder 6|Spule/Kerze, Injektor, Kompression
+P0327|Klopfsensorkreis – Signal niedrig|Sensor, Verkabelung, lockerer Sensor
+P0328|Klopfsensorkreis – Signal hoch|Sensor, Verkabelung, mechanisches Geräusch
+P0336|Kurbelwellensensor A – Bereich/Funktion|Luftspalt, Geberrad, Störung der Verkabelung
+P0341|Nockenwellensensor – Bereich/Funktion|Sensor, Geberrad, gelängte Steuerkette
+P0403|Steuerkreis AGR|Spule des AGR-Ventils, Verkabelung
+P0404|Steuerkreis AGR – Bereich/Funktion|Klemmendes AGR-Ventil, Ruß
+P0405|AGR-Positionssensor A – Signal niedrig|Sensor, Verkabelung
+P0430|Katalysatorwirkungsgrad unter Schwelle (Bank 2)|Verschlissener Kat, frühere Aussetzer, Abgasleck, Lambdasonde
+P0442|Kleines EVAP-Leck erkannt|Tankdeckel, Schläuche, Aktivkohlebehälter
+P0443|Kreis EVAP-Spülventil|Spülventil, Verkabelung
+P0456|Sehr kleines EVAP-Leck erkannt|Tankdeckeldichtung, kleiner Schlauchriss
+P0471|Abgasdrucksensor – Bereich/Funktion|Verstopfter Sensorschlauch, Sensor
+P0480|Steuerkreis Lüfter 1|Lüfterrelais, Lüftersteuergerät, Verkabelung
+P0506|Leerlaufdrehzahl niedriger als erwartet|Verschmutzte Drosselklappe, Leerlaufsteller, Falschluft
+P0507|Leerlaufdrehzahl höher als erwartet|Falschluft, Drosselklappe nicht angelernt, Leerlaufsteller
+P0520|Kreis Öldrucksensor/-schalter|Sensor, Verkabelung, tatsächlich niedriger Druck
+P0524|Motoröldruck zu niedrig|Wenig Öl, verschlissene Pumpe, Lager, falsches Öl
+P0571|Kreis Bremsschalter A|Bremsschalter, Einstellung, Verkabelung
+P0603|Fehler im Dauerspeicher des Steuergeräts|Batterie abgeklemmt, schwache Versorgung, Steuergerät
+P0620|Steuerkreis Lichtmaschine|Lichtmaschine, Stecker, Steuerleitung
+P0627|Steuerkreis Kraftstoffpumpe unterbrochen|Pumpensteuergerät, Relais, Verkabelung
+P0641|Referenzspannungskreis A der Sensoren unterbrochen|Kurzgeschlossener Sensor an der 5-V-Leitung, Verkabelung
+P0670|Kreis Glühzeitsteuergerät|Glühsteuergerät, Sicherung, Verkabelung
+P0671|Glühkerzenkreis Zylinder 1|Glühkerze, Verkabelung
+P0672|Glühkerzenkreis Zylinder 2|Glühkerze, Verkabelung
+P0673|Glühkerzenkreis Zylinder 3|Glühkerze, Verkabelung
+P0674|Glühkerzenkreis Zylinder 4|Glühkerze, Verkabelung
+P0711|Getriebeöltemperatursensor – Bereich/Funktion|Wenig/altes Öl, Sensor, Überhitzung
+P0717|Eingangs-/Turbinendrehzahlsensor – kein Signal|Sensor, Verkabelung, Stecker
+P0720|Kreis Ausgangsdrehzahlsensor|Sensor, Verkabelung, Stecker
+P0730|Falsche Getriebeübersetzung|Wenig/verbranntes Öl, rutschende Kupplungen
+P0740|Kreis Wandlerüberbrückungskupplung|Überbrückungsmagnetventil, Verkabelung
+P0755|Schaltmagnetventil B|Magnetventil, verschmutztes Öl, Verkabelung
+P0760|Schaltmagnetventil C|Magnetventil, verschmutztes Öl, Verkabelung
+P0868|Getriebeöldruck niedrig|Wenig Öl, Pumpe, Filter, innere Leckage
+P2004|Saugrohrklappen hängen offen (Bank 1)|Festsitzende Klappe, Steller, Unterdruck, Ablagerungen
+P2008|Steuerkreis Saugrohrklappen unterbrochen (Bank 1)|Steller, Verkabelung, Stecker
+P2135|Spannungskorrelation Drosselklappen-/Pedalsensor A/B|Drosselklappe, Sensor, Verkabelung
+P2138|Spannungskorrelation Pedalsensor D/E|Pedalsensor, Verkabelung
+P2146|Versorgungskreis Injektorgruppe A unterbrochen|Injektorverkabelung, Endstufe des Steuergeräts
+P2263|Funktion Turboladersystem|Ladeluftleck, klemmende VGT, verschlissener Turbo
+P2279|Leck im Ansaugsystem|Gerissener Schlauch, lockere Schelle, Saugrohrdichtung
+P2413|Funktion AGR-System|Klemmendes AGR-Ventil, verstopfter Kühler, Ruß
+P2452|Kreis DPF-Differenzdrucksensor|Sensor, Verkabelung
+P2453|DPF-Differenzdrucksensor – Bereich/Funktion|Sensorleitungen verstopft oder vertauscht, Sensor
+P2458|Dauer der DPF-Regeneration|Abgebrochene Regenerationen, Kurzstrecken, hoher Ruß
+P2563|Positionssensor Ladedruckregelung – Bereich/Funktion|Klemmende VGT-Schaufeln, Steller, Sensor
+U0001|High-Speed-CAN-Bus|Netzverkabelung, Abschlusswiderstände, defektes Steuergerät
+U0073|Kommunikationsbus A des Steuergeräts aus|Kurzschluss an CAN-Leitungen, defektes Steuergerät, niedrige Spannung
+U0140|Kommunikation mit Karosseriesteuergerät verloren|BCM-Versorgung/-Masse, Stecker, CAN-Verkabelung
+U0151|Kommunikation mit Airbagsteuergerät verloren|Versorgung des Airbagsteuergeräts, Stecker, CAN-Verkabelung
+U0164|Kommunikation mit Klimasteuergerät verloren|Versorgung des Klimasteuergeräts, Stecker, CAN-Verkabelung
+U0401|Ungültige Daten vom Motorsteuergerät empfangen|Fehler im Motorsteuergerät, Software, niedrige Spannung

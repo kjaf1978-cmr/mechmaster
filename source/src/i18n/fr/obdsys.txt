@@ -1,0 +1,120 @@
+S camtiming | Le calage variable des soupapes (VVT) fait tourner l'arbre à cames par rapport au vilebrequin grâce à la pression d'huile, commandée par une électrovanne d'huile (OCV). Le calculateur (ECU) compare l'angle d'arbre à cames demandé avec l'angle mesuré par le capteur d'arbre à cames. | Contrôler d'abord niveau et état de l'huile, puis la résistance de l'OCV (en général 6 à 13 Ω) et son filtre ; commander l'OCV avec l'outil et observer la variation d'angle ; vérifier les repères de distribution si le défaut persiste.
+S crankcam | Les capteurs de vilebrequin et d'arbre à cames doivent garder une relation fixe. Si les signaux se décalent, la chaîne ou la courroie s'est allongée ou a sauté une dent, ou un capteur/une cible est endommagé. | Comparer les deux signaux à l'oscilloscope ou lire la valeur de corrélation ; contrôler repères, allongement de chaîne et tendeur ; vérifier entrefer et câblage des capteurs.
+S railpress | Sur les diesels common rail et les essence à injection directe, une pompe haute pression remplit la rampe ; un régulateur (SCV/doseur ou vanne de régulation de pression) maintient la pression voulue par le calculateur. Le calculateur compare pression demandée et pression réelle. | Lire pression demandée et réelle au démarreur et au ralenti ; contrôler l'alimentation basse pression (filtre, eau, air, pompe de gavage), le courant de la SCV/du doseur et le débit de retour des injecteurs.
+S fuelleakhp | Le calculateur calcule la quantité de gasoil qui doit être dans la rampe ; une chute rapide de pression signifie une grosse fuite (injecteur bloqué ouvert, fuite de retour, tuyau cassé ou limiteur de pression). | Chercher les fuites extérieures de gasoil ; faire un test de retour des injecteurs ; contrôler le limiteur de pression.
+S maf | Le débitmètre d'air (MAF) mesure l'air qui entre dans le moteur (en g/s). Le calculateur le compare avec l'air attendu selon le régime, le papillon et la suralimentation. | Lire les g/s du débitmètre au ralenti (environ 2 à 4 g/s par litre de cylindrée en essence ; variable en diesel) et à pleine charge ; chercher les prises d'air après le capteur, l'élément encrassé, le câblage et l'alimentation 5 V/12 V.
+S map | Le capteur de pression absolue (MAP) ou de suralimentation mesure la pression dans l'admission. Contact mis, moteur arrêté, il doit indiquer la même valeur que la pression atmosphérique, environ 100 kPa au niveau de la mer. | Comparer MAP et pression atmosphérique contact mis ; contrôler le tuyau, la référence 5 V, la masse et la tension de signal ; en diesel contrôler les durites de suralimentation et l'échangeur.
+S iat | Le capteur de température d'air d'admission (IAT) est une thermistance (sa résistance varie avec la température). Le calculateur l'utilise pour calculer la densité de l'air. | Comparer l'IAT avec la température extérieure après un long arrêt à froid ; mesurer la résistance et la référence 5 V ; contrôler la corrosion du connecteur.
+S ect | Le capteur de température de liquide de refroidissement (ECT) est une thermistance ; le calculateur s'en sert pour l'injection, le ralenti, le ventilateur et l'indicateur. | Comparer l'ECT avec un thermomètre ou avec l'IAT moteur froid ; contrôler câblage, référence 5 V et corrosion du connecteur ; vérifier le niveau de liquide (de l'air au capteur fausse la mesure).
+S tps | Les capteurs de position de papillon et de pédale d'accélérateur vont normalement par paires (A/B) dont les signaux doivent concorder. Le calculateur contrôle chaque tension et leur concordance pour la sécurité. | Lire les deux signaux en appuyant lentement sur la pédale ou en ouvrant le papillon – ils doivent varier ensemble sans à-coups ; contrôler connecteurs, références 5 V et encrassement du boîtier papillon.
+S thermostat | Le calculateur attend que le liquide atteigne la température de fonctionnement (environ 80 à 95 °C) dans un temps donné. S'il reste froid, le thermostat est probablement bloqué ouvert. | Suivre la montée en température avec l'outil ; toucher la durite de radiateur (chaude trop tôt = thermostat ouvert) ; contrôler le capteur ECT avant de remplacer le thermostat.
+S o2up | La sonde à oxygène amont (avant le catalyseur) mesure l'oxygène restant dans l'échappement pour que le calculateur garde le bon mélange air-carburant. Une sonde à bande étroite oscille entre 0,1 et 0,9 V ; une sonde large bande (air-carburant) donne un courant ou une valeur lambda. | Observer le signal au ralenti chaud et à 2 500 tr/min (la sonde à bande étroite doit osciller vite) ; contrôler les fuites d'échappement avant la sonde, le chauffage et le câblage.
+S o2heat | Les sondes à oxygène ont un chauffage électrique pour fonctionner vite après un démarrage à froid. Le calculateur contrôle le courant de chauffage. | Mesurer la résistance de chauffage (en général 2 à 15 Ω, voir données), le fusible et l'alimentation 12 V.
+S o2down | La sonde à oxygène aval (après le catalyseur) vérifie si le catalyseur stocke bien l'oxygène ; son signal doit être stable. | Vérifier que le signal reste stable vers 0,6–0,7 V en roulant moteur chaud ; contrôler les fuites d'échappement et le câblage.
+S trim | La correction de richesse est ce que le calculateur ajoute ou retire pour garder le bon mélange. Pauvre = trop d'air ou pas assez de carburant ; riche = pas assez d'air ou trop de carburant. | Lire les corrections court et long terme au ralenti et à 2 500 tr/min : pauvre seulement au ralenti = prise d'air ; pauvre à tous les régimes = pression d'essence ou débitmètre. Riche : injecteur qui fuit, pression trop forte, filtre à air bouché.
+S railsensor | Le capteur de pression de rampe envoie une tension qui monte avec la pression (environ 0,5 V à 0 bar). Le calculateur vérifie que la tension reste dans les limites et qu'elle est plausible. | Contact mis, moteur arrêté, la tension doit être proche de 0,5 V ; contrôler référence 5 V, masse et connecteur ; comparer avec un manomètre si possible.
+S injcircuit | Chaque injecteur est commandé par le calculateur, qui surveille le courant dans chaque circuit. | Mesurer la résistance des injecteurs (essence 11 à 16 Ω ; diesel à électrovanne 0,2 à 1 Ω ; piézo : utiliser l'outil), contrôler câblage et connecteurs ; permuter les injecteurs pour voir si le défaut suit.
+S boost | La pression du turbo est réglée par une soupape de décharge (wastegate) ou des ailettes variables (VGT). Le calculateur compare pression demandée et réelle. | Lire pression demandée et réelle en charge ; chercher les fuites aux durites et à l'échangeur, contrôler l'actionneur à dépression ou électrique, les ailettes VGT grippées par la suie et le capteur de pression.
+S misfire | Le calculateur mesure de minuscules variations de vitesse du vilebrequin ; un cylindre qui ne brûle pas ralentit le vilebrequin et est compté comme raté. | Lire les compteurs de ratés par cylindre ; permuter bobine et bougie sur un autre cylindre pour voir si le défaut suit ; faire un test de compression ; en diesel contrôler les valeurs d'équilibrage des injecteurs.
+S knock | Le capteur de cliquetis est un microphone sur le bloc qui entend la détonation ; le calculateur retarde l'allumage quand il l'entend. | Contrôler le couple de serrage du capteur (souvent 20 N·m) et le câblage ; utiliser le bon indice d'octane ; écouter les bruits mécaniques que le capteur peut capter.
+S cranksensor | Le capteur de position du vilebrequin donne le régime et la position du moteur ; sans lui la plupart des moteurs ne démarrent pas. | Contrôler le signal au démarreur (régime lu sur l'outil ou oscilloscope), l'entrefer, la cible, le câblage et son blindage.
+S camsensor | Le capteur de position d'arbre à cames indique au calculateur dans quel temps se trouve chaque cylindre (nécessaire pour l'injection et le VVT). | Contrôler le signal à l'oscilloscope, le câblage et la cible ; vérifier la distribution si des codes de corrélation vilebrequin/arbre à cames apparaissent aussi.
+S glow | Les bougies de préchauffage chauffent la chambre de combustion d'un diesel pour les démarrages à froid ; un relais ou un boîtier de préchauffage les alimente. | Mesurer la résistance de chaque bougie (en général 0,5 à 2 Ω) ou son courant ; contrôler le relais/boîtier et son fusible.
+S egr | La recirculation des gaz d'échappement (EGR) renvoie une partie des gaz vers l'admission pour baisser la température de combustion (moins de NOx). Le calculateur surveille la position de la vanne et/ou la variation du débit d'air. | Commander la vanne EGR avec l'outil et observer la position ou le débit d'air ; nettoyer la suie de la vanne et des conduits ; contrôler la commande (dépression ou électrique) et les fuites du refroidisseur EGR.
+S catalyst | Le catalyseur dépollue l'échappement. Le calculateur compare les sondes amont et aval : un bon catalyseur rend le signal aval stable. | Réparer d'abord les ratés et défauts de mélange ; chercher les fuites d'échappement ; comparer les deux signaux de sondes ; vérifier si le catalyseur est endommagé ou supprimé.
+S evap | Le système EVAP stocke les vapeurs d'essence du réservoir dans un canister à charbon actif et les brûle dans le moteur par une électrovanne de purge. Le calculateur teste l'étanchéité du système. | Contrôler d'abord le joint du bouchon de réservoir ; écouter les électrovannes de purge et de mise à l'air commandées ; faire un test à la fumée des conduites et du canister.
+S vss | Le capteur de vitesse du véhicule (ou les données de vitesse de roue de l'ABS) indique au calculateur, à la boîte et au compteur la vitesse du véhicule. | Comparer la vitesse sur l'outil avec la vitesse réelle ; contrôler capteur, câblage et données du calculateur ABS.
+S idle | Le ralenti est réglé par une vanne d'air de ralenti ou le papillon électronique. Le calculateur compare régime réel et régime visé. | Nettoyer le boîtier papillon et la vanne de ralenti ; chercher les prises d'air ; faire l'apprentissage du ralenti après nettoyage ou débranchement de batterie.
+S voltage | Le calculateur mesure la tension du réseau (batterie et alternateur). Normal : 12,4 à 12,7 V au repos, 13,8 à 14,7 V moteur tournant. | Tester batterie, débit d'alternateur, cosses et masses moteur/caisse ; mesurer la tension au connecteur du calculateur.
+S ecu | Le calculateur contrôle sa propre mémoire et son processeur. Ces codes signifient que le calculateur lui-même ou son alimentation peut être en défaut. | Contrôler d'abord alimentations et masses du calculateur, puis mise à jour/reprogrammation ; ne remplacer le calculateur qu'après avoir confirmé les alimentations.
+S tcm | Le calculateur de boîte (TCM) commande les électrovannes de la boîte automatique et lit ses capteurs ; un défaut général met la boîte en mode dégradé. | Lire la mémoire du TCM pour les codes détaillés ; contrôler niveau et état de l'huile, connecteurs sur la boîte, tension batterie.
+S transrange | Le contacteur de position (contacteur multifonction) indique au TCM la position du levier (P, R, N, D). | Contrôler le réglage du contacteur et de la tringlerie, le connecteur et le signal dans chaque position.
+S transspeed | Les capteurs de vitesse de boîte mesurent la vitesse d'entrée (turbine) et de sortie pour que le TCM calcule le patinage et le rapport. | Contrôler les signaux en roulant, le câblage et les connecteurs ; une huile basse ou un patinage interne peut aussi causer ces codes.
+S tcc | L'embrayage de convertisseur (pontage) relie directement moteur et boîte à vitesse stabilisée pour économiser du carburant. Le TCM contrôle le patinage quand le pontage est commandé. | Contrôler niveau et état de l'huile, l'électrovanne de pontage et son circuit ; un broutement entre 60 et 80 km/h oriente vers le convertisseur.
+S shiftsol | Les électrovannes de passage sont des vannes électriques du bloc hydraulique qui dirigent la pression d'huile pour changer de rapport. | Mesurer la résistance et le circuit des électrovannes ; contrôler niveau et propreté de l'huile (la saleté bloque les électrovannes) ; commander l'électrovanne avec l'outil.
+S dpf | Le filtre à particules (FAP/DPF) retient la suie et la brûle pendant la régénération. Le calculateur mesure la différence de pression à travers le filtre et calcule la charge en suie et en cendres. | Lire charge en suie, pression différentielle et historique des régénérations ; contrôler le capteur de pression et ses tuyaux ; faire une régénération forcée avec l'outil si permis ; chercher les causes de suie élevée (injecteurs, EGR, turbo, trajets courts).
+S scr | Le système SCR injecte de l'AdBlue (solution d'urée) dans l'échappement pour transformer les NOx en azote et en eau ; des capteurs NOx contrôlent le résultat. | Contrôler niveau et qualité de l'AdBlue (32,5 % d'urée, mesurer au réfractomètre), la pompe de dosage et l'injecteur, les cristaux dans la conduite, et les capteurs NOx.
+S can | Les calculateurs communiquent par le réseau CAN. Un code « perte de communication » signifie qu'un calculateur n'a plus entendu un autre pendant un moment. | Contrôler le calculateur muet : fusibles, alimentation, masse et connecteur ; mesurer la résistance CAN (environ 60 Ω entre CAN-H et CAN-L, batterie débranchée) ; contrôler la tension batterie.
+S lowvoltmodule | Le calculateur a vu une tension d'alimentation basse, souvent pendant le démarrage ou avec une batterie faible. | Tester et charger la batterie, contrôler cosses et masses, puis effacer les codes et retester.
+S fuelpump | Le calculateur commande la pompe à carburant par un relais ou un module de commande de pompe et surveille ce circuit. | Contrôler relais, fusible, câblage et courant de la pompe ; mesurer la pression de carburant.
+S oilpress | Le capteur ou mano-contact de pression d'huile indique au calculateur et au voyant si la pression d'huile est suffisante. | Arrêter le moteur si le voyant est allumé ; contrôler le niveau d'huile, puis mesurer la pression au manomètre avant de faire confiance au capteur.
+S fan | Le calculateur commande le motoventilateur par des relais ou un module de commande. | Commander le ventilateur avec l'outil ; contrôler relais, fusibles, moteur et câblage.
+S brakesw | Le contacteur de pédale de frein indique au calculateur, à la boîte et au régulateur quand on freine ; ses deux contacts doivent concorder. | Contrôler le réglage du contacteur et les deux signaux sur l'outil ; remplacer un contacteur qui colle.
+S imrc | Les volets d'admission ou de turbulence (swirl) changent la longueur d'admission ou le tourbillon d'air pour améliorer le couple ; un actionneur les déplace et un capteur donne leur position. | Commander l'actionneur et observer la position ; chercher des volets cassés ou grippés (risque de morceaux dans le moteur sur certains diesels), l'alimentation en dépression et le câblage.
+S refvolt | Le calculateur alimente plusieurs capteurs avec une référence 5 V commune. Un court-circuit dans un capteur peut faire chuter la référence et faire tomber plusieurs capteurs en même temps. | Mesurer la référence 5 V ; débrancher un à un les capteurs de ce circuit jusqu'au retour de la tension.
+S overtemp | La température du liquide a dépassé la limite de sécurité. | Arrêter le moteur ; contrôler niveau de liquide, ventilateur, thermostat, radiateur, pompe à eau et joint de culasse (gaz dans le liquide).
+S overspeed | Le moteur a dépassé son régime maximal, souvent après une mauvaise rétrogradation ou un emballement de diesel. | Rechercher les erreurs de passage et l'huile qui entre dans l'admission (joint de turbo) en diesel ; inspecter le moteur.
+S regulator | Le régulateur de pression ou la vanne de régulation d'aspiration (SCV/doseur) règle la quantité de gasoil fournie par la pompe haute pression. | Mesurer la résistance et le rapport cyclique de la vanne ; contrôler la propreté du gasoil ; nettoyer ou remplacer la vanne et le filtre ; contrôler l'alimentation basse pression.
+S trfluid | Des capteurs mesurent la température et la pression de l'huile de boîte pour la qualité des passages et la protection. | Contrôler niveau et état de l'huile ; mesurer la résistance du capteur ; rechercher les causes de surchauffe (remorquage, refroidisseur bouché).
+S gear | Le TCM compare vitesses d'entrée et de sortie : un mauvais rapport signifie des embrayages ou des freins internes qui patinent. | Contrôler niveau et état de l'huile ; lire les valeurs de patinage ; une réparation interne peut être nécessaire si l'huile est brûlée.
+S alternator | Le calculateur commande ou surveille l'excitation de l'alternateur pour gérer la charge. | Mesurer la tension de charge, contrôler le connecteur de l'alternateur, la courroie et le fil de commande.
+T circuit | Le calculateur a vu un défaut électrique dans ce circuit (coupure, court-circuit ou mauvaise tension). | Contrôler connecteur, câblage, fusible et alimentation avant de remplacer la pièce.
+T low | La tension du signal est sous la plage normale – souvent un court-circuit à la masse, une alimentation coupée ou un capteur défectueux. | Mesurer la référence 5 V, la masse et le signal ; secouer le câblage pendant la mesure.
+T high | La tension du signal est au-dessus de la plage normale – souvent une masse coupée, un court-circuit au positif ou un capteur défectueux. | Contrôler le fil de masse et le connecteur ; chercher des fils dénudés touchant la tension batterie.
+T range | Le signal est électriquement possible mais incohérent avec les autres données (hors plage ou non plausible). | Comparer avec les capteurs liés sur l'outil ; chercher les causes mécaniques (fuites, obstructions) avant de remplacer le capteur.
+T corr | Deux signaux qui devraient concorder ne concordent pas. | Comparer les deux signaux en direct ; contrôler les deux capteurs, leur câblage et les pièces mécaniques entre eux.
+T vlow | La valeur mesurée est plus basse que ce que veut le calculateur (problème mécanique ou d'alimentation plutôt que de câblage). | Mesurer la valeur réelle avec un manomètre ou un appareil ; chercher fuites, obstructions ou alimentation faible.
+T vhigh | La valeur mesurée est plus haute que ce que veut le calculateur. | Mesurer la valeur réelle ; contrôler la vanne de commande ou le régulateur.
+T perf | Le système ne fonctionne pas comme prévu (rendement, débit ou réponse insuffisants). | Contrôler le système dans son ensemble : fuites, obstructions, pièces usées ; réparer d'abord les causes de fond.
+T lean | Le mélange est trop pauvre : trop d'air ou pas assez de carburant. | Chercher prises d'air, pression de carburant basse, débitmètre encrassé, injecteurs bouchés.
+T rich | Le mélange est trop riche : trop de carburant ou pas assez d'air. | Chercher injecteurs qui fuient, pression de carburant trop forte, filtre à air bouché, capteurs défectueux.
+T lost | Un calculateur n'entend plus un autre calculateur sur le réseau. | Contrôler alimentation, masse et connecteur du calculateur muet et le câblage du réseau.
+T miss | La combustion a échoué dans un ou plusieurs cylindres. | Trouver le cylindre, puis contrôler allumage/injection, compression et mélange dans cet ordre.
+T internal | Défaut interne du calculateur. | Contrôler alimentations et masses, mettre à jour le logiciel ; ne remplacer le calculateur qu'ensuite.
+F 0 | Donnée valide mais au-dessus de la plage normale – niveau le plus grave
+F 1 | Donnée valide mais sous la plage normale – niveau le plus grave
+F 2 | Donnée erratique, intermittente ou incorrecte
+F 3 | Tension au-dessus de la normale ou court-circuit au positif
+F 4 | Tension sous la normale ou court-circuit à la masse
+F 5 | Courant sous la normale ou circuit ouvert
+F 6 | Courant au-dessus de la normale ou circuit à la masse
+F 7 | Système mécanique qui ne répond pas ou déréglé
+F 8 | Fréquence, largeur d'impulsion ou période anormale
+F 9 | Fréquence de mise à jour anormale
+F 10 | Vitesse de variation anormale
+F 11 | Cause inconnue
+F 12 | Appareil ou composant intelligent défectueux
+F 13 | Hors étalonnage
+F 14 | Instructions spéciales
+F 15 | Donnée valide mais au-dessus de la plage normale – niveau le moins grave
+F 16 | Donnée valide mais au-dessus de la plage normale – niveau moyennement grave
+F 17 | Donnée valide mais sous la plage normale – niveau le moins grave
+F 18 | Donnée valide mais sous la plage normale – niveau moyennement grave
+F 19 | Donnée reçue du réseau erronée
+F 20 | Donnée qui dérive vers le haut
+F 21 | Donnée qui dérive vers le bas
+F 31 | Condition présente
+N 51 | Position du papillon
+N 84 | Vitesse du véhicule (roues)
+N 91 | Position de la pédale d'accélérateur
+N 94 | Pression d'alimentation en carburant
+N 97 | Indicateur d'eau dans le gasoil
+N 98 | Niveau d'huile moteur
+N 100 | Pression d'huile moteur
+N 102 | Pression de suralimentation (collecteur d'admission)
+N 105 | Température du collecteur d'admission
+N 107 | Pression différentielle du filtre à air
+N 108 | Pression atmosphérique
+N 110 | Température du liquide de refroidissement
+N 111 | Niveau du liquide de refroidissement
+N 157 | Pression de rampe d'injection (rampe 1)
+N 158 | Tension batterie (contacteur)
+N 168 | Tension batterie (alimentation)
+N 174 | Température du carburant
+N 175 | Température de l'huile moteur
+N 190 | Régime moteur
+N 597 | Contacteur de frein
+N 636 | Capteur de position moteur (arbre à cames)
+N 639 | Réseau J1939 n° 1 (bus CAN)
+N 651 | Injecteur cylindre 1
+N 652 | Injecteur cylindre 2
+N 653 | Injecteur cylindre 3
+N 654 | Injecteur cylindre 4
+N 655 | Injecteur cylindre 5
+N 656 | Injecteur cylindre 6
+N 723 | Capteur de régime moteur 2 (arbre à cames)
+N 1761 | Niveau du réservoir d'AdBlue
+N 3216 | Capteur NOx avant le catalyseur SCR (entrée)
+N 3226 | Capteur NOx après le catalyseur SCR (sortie)
+N 3251 | Pression différentielle du FAP
+N 4364 | Rendement de conversion SCR

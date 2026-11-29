@@ -2,7 +2,7 @@ import json, re, os, sys, shutil, html
 ROOT = "/home/claude"
 SRC = ROOT + "/src"
 DIST = ROOT + "/dist"
-VERSION = "1.12.0"
+VERSION = "1.13.0"
 
 def inline(s):
     s = html.escape(s, quote=False)
@@ -110,6 +110,17 @@ def lesson_sections(l, suffix=""):
 
 LANGS = {"fr": 1, "de": 2}
 
+def parse_obdsys(path):
+    out = {"S": {}, "T": {}, "F": {}, "N": {}}
+    for ln in open(path, encoding="utf-8"):
+        if not ln.strip() or ln.startswith("#"): continue
+        k, rest = ln[0], ln[2:]
+        p = [x.strip() for x in rest.split("|")]
+        key = p[0]
+        out[k][key] = p[1:] if k in "ST" else p[1]
+        if k in "ST": assert len(p) == 3, ("obdsys needs 3 fields", ln)
+    return out
+
 def build_lang(code, data, allless):
     """Build window.APPLANG for one language; every part is checked against the English data so nothing silently mismatches."""
     I = f"{SRC}/i18n"
@@ -161,7 +172,7 @@ def build_lang(code, data, allless):
     sections = []
     # full lesson translations: any i18n/<code>/<FILE>.txt that uses the lesson format
     for fn in sorted(os.listdir(f"{I}/{code}")):
-        if fn in ("causes.txt", "syms.txt", "titles.txt", "synonyms.txt", "obd.txt", "fixes.txt", "models.txt", "diagrams.txt") or not fn.endswith(".txt"): continue
+        if fn in ("causes.txt", "syms.txt", "titles.txt", "synonyms.txt", "obd.txt", "fixes.txt", "models.txt", "diagrams.txt", "obdsys.txt") or not fn.endswith(".txt"): continue
         lv = parse_lessons(f"{I}/{code}/{fn}")
         for l in lv["lessons"]:
             e = en_by_id[l["id"]]
@@ -204,7 +215,9 @@ def build_lang(code, data, allless):
     import subprocess
     r = subprocess.run(["node", ROOT + "/tools/dgcheck.js", code], capture_output=True, text=True)
     assert r.returncode == 0, (code, "diagram labels", r.stdout[-800:])
-    pack = {"code": code, "dg": dgd, "models": mdl, "mrules": rules, "ui": {"exact": exact, "rx": rx}, "cats": cats, "syms": syms, "causes": causes, "levels": levels, "lessons": lessons, "obd": obd, "syn": syn, "sections": sections}
+    osys = parse_obdsys(f"{I}/{code}/obdsys.txt")
+    for k in "STFN": assert set(osys[k]) == set(data["obdsys"][k]), (code, "obdsys keys differ", k, set(osys[k]) ^ set(data["obdsys"][k]))
+    pack = {"osys": osys, "code": code, "dg": dgd, "models": mdl, "mrules": rules, "ui": {"exact": exact, "rx": rx}, "cats": cats, "syms": syms, "causes": causes, "levels": levels, "lessons": lessons, "obd": obd, "syn": syn, "sections": sections}
     with open(f"{DIST}/lang.{code}.js", "w", encoding="utf-8") as f:
         f.write("window.APPLANG=" + json.dumps(pack, ensure_ascii=False, separators=(",", ":")) + ";")
     full = sum(1 for v in lessons.values() if "html" in v)
@@ -230,10 +243,14 @@ def main():
         if c["id"] in FX: c["x"] = FX[c["id"]]
     assert set(FX) == cids, ("causes without a repair procedure", sorted(cids - set(FX)))
     print(f"procedures: {len(FX)}/{len(cids)} causes")
-    obd = [dict(zip(["c", "d", "x", "k"], l.split("|"))) for l in open(f"{SRC}/content/obd.txt", encoding="utf-8").read().splitlines() if l.strip()]
+    obd = [dict(zip(["c", "d", "x", "k", "s", "t"], l.split("|"))) for l in open(f"{SRC}/content/obd.txt", encoding="utf-8").read().splitlines() if l.strip()]
     for o in obd:
         o["k"] = o.get("k", "").split()
         for k in o["k"]: assert k in {c["id"] for c in diag["causes"]}, ("obd links unknown cause", o["c"], k)
+    obdsys = parse_obdsys(f"{SRC}/content/obdsys.txt")
+    for o in obd:
+        assert o.get("s") in obdsys["S"] and o.get("t") in obdsys["T"], ("obd code without system/type explanation", o["c"])
+    assert len({o["c"] for o in obd}) == len(obd), "duplicate obd code"
     photos = {}
     pj = ROOT + "/photos/photos.json"
     if os.path.exists(pj):
@@ -285,7 +302,7 @@ def main():
             for vv in o: _srcs(vv)
     _srcs({k: v for k, v in stats.items() if k != "sources"})
     for vv in stats["cause_src"].values(): assert vv in srcs
-    data = {"v": VERSION, "stats": stats, "ptopics": ptopics, "sections": sections, "syn": syn, "levels": levels, "driver": driver, "brands": brands, "diag": diag, "obd": obd,
+    data = {"v": VERSION, "stats": stats, "ptopics": ptopics, "sections": sections, "syn": syn, "levels": levels, "driver": driver, "brands": brands, "diag": diag, "obd": obd, "obdsys": obdsys,
             "photos": {k: {kk: v[kk] for kk in ("file", "artist", "license", "source", "title")} for k, v in photos.items()}}
     if os.path.exists(DIST): shutil.rmtree(DIST)
     os.makedirs(DIST + "/img")

@@ -61,3 +61,89 @@ U0101|Perte de communication avec le calculateur de boîte (TCM)|Alimentation du
 U0121|Perte de communication avec le module ABS|Alimentation du module ABS, CAN
 U0155|Perte de communication avec le combiné d'instruments|Combiné, CAN
 C1241|Toyota : tension batterie basse (ABS/VSC)|Batterie, charge, connexions
+P0010|Circuit de l'actionneur d'arbre à cames d'admission (rangée 1)|Électrovanne OCV/VVT, câblage, connecteur
+P0030|Circuit de commande du chauffage de sonde O2 (rangée 1 sonde 1)|Élément chauffant, fusible, câblage
+P0045|Circuit de l'électrovanne de régulation de suralimentation|Électrovanne de suralimentation/VGT, câblage, tuyau de dépression
+P0069|Corrélation pression collecteur – pression atmosphérique|Capteur MAP, capteur baro, tuyau bouché
+P0089|Performance du régulateur de pression de carburant 1|SCV/doseur qui colle, gasoil sale ou humide, alimentation faible
+P0090|Circuit de commande du régulateur de pression de carburant 1|Bobine SCV/doseur, câblage, connecteur
+P0102|Circuit du débitmètre d'air – signal bas|Débitmètre, câblage coupé, prise d'air, alimentation
+P0103|Circuit du débitmètre d'air – signal haut|Débitmètre, défaut de masse, câblage
+P0106|Pression collecteur/atmosphérique – plage/performance|Fuite de dépression/suralimentation, capteur, tuyau bouché
+P0107|Circuit de pression collecteur/atmosphérique – signal bas|Capteur, référence 5 V, câblage
+P0108|Circuit de pression collecteur/atmosphérique – signal haut|Capteur, masse, câblage
+P0112|Circuit de température d'air d'admission – signal bas|Capteur en court-circuit, câblage
+P0113|Circuit de température d'air d'admission – signal haut|Capteur coupé, connecteur, câblage
+P0117|Circuit de température du liquide de refroidissement – signal bas|Capteur en court-circuit, câblage
+P0118|Circuit de température du liquide de refroidissement – signal haut|Capteur coupé, connecteur corrodé
+P0121|Capteur de position papillon/pédale A – plage/performance|Boîtier papillon encrassé, capteur usé
+P0122|Capteur de position papillon/pédale A – signal bas|Capteur, référence 5 V, câblage
+P0123|Capteur de position papillon/pédale A – signal haut|Capteur, masse, câblage
+P0125|Température de liquide insuffisante pour la régulation en boucle fermée|Thermostat bloqué ouvert, capteur ECT
+P0133|Réponse lente de la sonde O2 (rangée 1 sonde 1)|Sonde vieillie, fuite d'échappement, contamination
+P0136|Circuit de sonde O2 (rangée 1 sonde 2)|Sonde aval, câblage
+P0141|Circuit de chauffage de sonde O2 (rangée 1 sonde 2)|Élément chauffant, fusible, câblage
+P0174|Mélange trop pauvre (rangée 2)|Prise d'air, débitmètre, pression de carburant, injecteurs
+P0175|Mélange trop riche (rangée 2)|Injecteur qui fuit, pression trop forte, filtre à air
+P0191|Capteur de pression de rampe – plage/performance|Dérive du capteur, régulateur, alimentation faible
+P0217|Surchauffe du liquide de refroidissement|Liquide bas, ventilateur, thermostat, radiateur, joint de culasse
+P0219|Surrégime moteur|Mauvaise rétrogradation, emballement du diesel
+P0230|Circuit primaire de la pompe à carburant|Relais de pompe, fusible, câblage, pompe
+P0236|Capteur de suralimentation A – plage/performance|Fuite de suralimentation, capteur, VGT grippée
+P0237|Circuit du capteur de suralimentation A – signal bas|Capteur, référence 5 V, câblage
+P0238|Circuit du capteur de suralimentation A – signal haut|Capteur, masse, câblage
+P0305|Ratés d'allumage cylindre 5|Bobine/bougie, injecteur, compression
+P0306|Ratés d'allumage cylindre 6|Bobine/bougie, injecteur, compression
+P0327|Circuit du capteur de cliquetis – signal bas|Capteur, câblage, capteur desserré
+P0328|Circuit du capteur de cliquetis – signal haut|Capteur, câblage, bruit mécanique
+P0336|Capteur de position vilebrequin A – plage/performance|Entrefer, cible, perturbation du câblage
+P0341|Capteur de position d'arbre à cames – plage/performance|Capteur, cible, distribution allongée
+P0403|Circuit de commande EGR|Bobine de vanne EGR, câblage
+P0404|Circuit de commande EGR – plage/performance|Vanne EGR qui colle, suie
+P0405|Capteur de position EGR A – signal bas|Capteur, câblage
+P0430|Rendement du catalyseur sous le seuil (rangée 2)|Catalyseur usé, ratés passés, fuite d'échappement, sonde O2
+P0442|Petite fuite EVAP détectée|Bouchon de réservoir, durites, canister
+P0443|Circuit de l'électrovanne de purge EVAP|Électrovanne de purge, câblage
+P0456|Très petite fuite EVAP détectée|Joint du bouchon, petite fissure de durite
+P0471|Capteur de pression d'échappement – plage/performance|Tuyau du capteur bouché, capteur
+P0480|Circuit de commande du ventilateur 1|Relais, module de ventilateur, câblage
+P0506|Régime de ralenti plus bas que prévu|Papillon encrassé, vanne de ralenti, prise d'air
+P0507|Régime de ralenti plus haut que prévu|Prise d'air, papillon non appris, vanne de ralenti
+P0520|Circuit du capteur/mano-contact de pression d'huile|Capteur, câblage, vraie pression basse
+P0524|Pression d'huile moteur trop basse|Huile basse, pompe usée, coussinets, mauvaise huile
+P0571|Circuit du contacteur de frein A|Contacteur de frein, réglage, câblage
+P0603|Erreur de mémoire permanente du calculateur|Batterie débranchée, alimentation faible, calculateur
+P0620|Circuit de commande de l'alternateur|Alternateur, connecteur, fil de commande
+P0627|Circuit de commande de la pompe à carburant ouvert|Module de commande de pompe, relais, câblage
+P0641|Circuit de tension de référence A des capteurs ouvert|Capteur en court-circuit sur la ligne 5 V, câblage
+P0670|Circuit du boîtier de préchauffage|Boîtier de préchauffage, fusible, câblage
+P0671|Circuit de bougie de préchauffage cylindre 1|Bougie de préchauffage, câblage
+P0672|Circuit de bougie de préchauffage cylindre 2|Bougie de préchauffage, câblage
+P0673|Circuit de bougie de préchauffage cylindre 3|Bougie de préchauffage, câblage
+P0674|Circuit de bougie de préchauffage cylindre 4|Bougie de préchauffage, câblage
+P0711|Capteur de température d'huile de boîte – plage/performance|Huile basse/vieille, capteur, surchauffe
+P0717|Capteur de vitesse d'entrée/turbine – pas de signal|Capteur, câblage, connecteur
+P0720|Circuit du capteur de vitesse de sortie|Capteur, câblage, connecteur
+P0730|Rapport de boîte incorrect|Huile basse/brûlée, embrayages qui patinent
+P0740|Circuit de l'embrayage de convertisseur|Électrovanne de pontage, câblage
+P0755|Électrovanne de passage B|Électrovanne, huile sale, câblage
+P0760|Électrovanne de passage C|Électrovanne, huile sale, câblage
+P0868|Pression d'huile de boîte basse|Huile basse, pompe, filtre, fuite interne
+P2004|Volets d'admission bloqués ouverts (rangée 1)|Volet grippé, actionneur, dépression, calamine
+P2008|Circuit de commande des volets d'admission ouvert (rangée 1)|Actionneur, câblage, connecteur
+P2135|Corrélation des tensions des capteurs papillon/pédale A/B|Boîtier papillon, capteur, câblage
+P2138|Corrélation des tensions des capteurs de pédale D/E|Capteur de pédale, câblage
+P2146|Circuit d'alimentation du groupe d'injecteurs A ouvert|Câblage des injecteurs, étage de commande du calculateur
+P2263|Performance du système de suralimentation|Fuite de suralimentation, VGT grippée, turbo usé
+P2279|Fuite du système d'admission d'air|Durite fendue, collier desserré, joint d'admission
+P2413|Performance du système EGR|Vanne EGR qui colle, refroidisseur bouché, suie
+P2452|Circuit du capteur de pression différentielle du FAP|Capteur, câblage
+P2453|Capteur de pression différentielle du FAP – plage/performance|Tuyaux du capteur bouchés ou inversés, capteur
+P2458|Durée de régénération du FAP|Régénérations interrompues, trajets courts, suie élevée
+P2563|Capteur de position de régulation de suralimentation – plage/performance|Ailettes VGT grippées, actionneur, capteur
+U0001|Bus de communication CAN haute vitesse|Câblage réseau, résistances de terminaison, calculateur défectueux
+U0073|Bus de communication A du calculateur hors service|Court-circuit sur les fils CAN, calculateur défectueux, tension basse
+U0140|Perte de communication avec le calculateur habitacle|Alimentation/masse du BCM, connecteur, câblage CAN
+U0151|Perte de communication avec le calculateur d'airbags|Alimentation du calculateur d'airbags, connecteur, câblage CAN
+U0164|Perte de communication avec le calculateur de climatisation|Alimentation du calculateur de clim, connecteur, câblage CAN
+U0401|Données invalides reçues du calculateur moteur|Défaut du calculateur moteur, logiciel, tension basse

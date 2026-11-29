@@ -1,0 +1,123 @@
+# OBD explanations. S key | what the part does and how the engine computer (ECU) watches it | how to test it
+# T key | what this kind of fault means | first checks
+S camtiming | The variable valve timing (VVT) turns the camshaft relative to the crankshaft with engine oil pressure, controlled by an oil control valve (OCV). The ECU compares the camshaft angle it asked for with the angle measured by the camshaft sensor. | Check oil level and condition first, then the OCV resistance (typically 6–13 Ω) and its filter screen; command the OCV with the scan tool and watch the cam angle change; check the timing chain marks if the error stays.
+S crankcam | The crankshaft and camshaft sensors must show a fixed relationship. If the signals drift apart the timing chain or belt has stretched or jumped, or a sensor/reluctor ring is damaged. | Compare both signals with an oscilloscope or read the correlation value; inspect timing marks, chain stretch and tensioner; check sensor gaps and wiring.
+S railpress | On common-rail diesels and direct-injection petrol engines a high-pressure pump fills the rail; a regulator (SCV/metering valve or pressure control valve) holds the pressure the ECU wants. The ECU compares desired and actual rail pressure. | Read desired and actual rail pressure while cranking and at idle; check low-pressure supply (filter, water, air, lift pump), the SCV/metering valve current and injector return (leak-off) quantity.
+S fuelleakhp | The ECU calculates how much fuel should be in the rail; a fast pressure drop means a large leak (injector stuck open, return leak, broken pipe or pressure relief valve). | Look for external diesel leaks; do an injector leak-off (return) test; check the pressure relief valve.
+S maf | The mass air flow (MAF) sensor measures the air entering the engine (in g/s). The ECU compares it with the air it expects from rpm, throttle and boost. | Read MAF g/s at idle (about 2–4 g/s per litre of engine size on petrol; diesels vary) and at full load; check for air leaks after the sensor, dirty element, wiring and the 5 V/12 V supply.
+S map | The manifold absolute pressure (MAP) or boost sensor measures pressure in the intake. Key on/engine off it must read the same as the barometric (outside) pressure, about 100 kPa at sea level. | Compare MAP with barometric pressure key on; check the hose, the 5 V reference, ground and signal voltage; on diesels check boost hoses and intercooler.
+S iat | The intake air temperature (IAT) sensor is a thermistor (resistance changes with temperature). The ECU uses it to calculate air density. | Compare IAT with outside temperature after the car has stood cold; measure resistance and the 5 V reference; check the connector for corrosion.
+S ect | The engine coolant temperature (ECT) sensor is a thermistor; the ECU uses it for fuel, idle speed, cooling fan and the gauge. | Compare ECT with a thermometer or with IAT on a cold engine; check wiring, 5 V reference and connector corrosion; check coolant level (air at the sensor reads wrong).
+S tps | Throttle position and accelerator pedal sensors normally come in pairs (A/B) whose signals must agree. The ECU checks each voltage and their agreement for safety. | Read both signals while slowly pressing the pedal or opening the throttle – they must change smoothly together; check connectors, 5 V references and the throttle body for dirt.
+S thermostat | The ECU expects the coolant to reach working temperature (about 80–95 °C) within a set time. If it stays cold the thermostat is probably stuck open. | Watch coolant temperature warm-up on the scan tool; feel the radiator hose (hot early = thermostat open); check the ECT sensor before replacing the thermostat.
+S o2up | The upstream oxygen sensor (before the catalytic converter) measures oxygen left in the exhaust so the ECU can keep the air-fuel mixture correct. A narrow-band sensor switches 0.1–0.9 V; a wide-band (air-fuel) sensor reports a current or lambda value. | Watch the sensor signal at warm idle and at 2,500 rpm (narrow-band must switch quickly); check exhaust leaks before the sensor, heater and wiring.
+S o2heat | Oxygen sensors have an electric heater so they work quickly after a cold start. The ECU checks the heater current. | Measure heater resistance (typically 2–15 Ω, see data), heater fuse and 12 V supply.
+S o2down | The downstream oxygen sensor (after the catalytic converter) checks how well the catalyst stores oxygen; its signal should be steady. | Check the signal is steady around 0.6–0.7 V at warm cruise; check for exhaust leaks and wiring.
+S trim | Fuel trim is the correction the ECU adds or removes to keep the mixture correct. Lean = too much air or too little fuel; rich = too little air or too much fuel. | Read short- and long-term fuel trims at idle and 2,500 rpm: if lean only at idle, suspect a vacuum leak; if lean at all speeds, suspect fuel pressure or MAF. Rich: leaking injector, high fuel pressure, dirty air filter.
+S railsensor | The rail pressure sensor sends a voltage that rises with pressure (about 0.5 V at 0 bar). The ECU checks that the voltage stays within limits and is plausible. | Key on/engine off the voltage should be near 0.5 V; check the 5 V reference, ground and connector; compare with a mechanical gauge if available.
+S injcircuit | Each injector is switched by the ECU; the ECU watches the current in each injector circuit. | Measure injector resistance (petrol 11–16 Ω; diesel solenoid 0.2–1 Ω; piezo: use the tool), check wiring and connectors; swap injectors to see if the fault follows.
+S boost | The turbocharger pressure is controlled by a wastegate or variable vanes (VGT). The ECU compares desired and actual boost. | Read desired and actual boost under load; check boost hoses and intercooler for leaks, the vacuum or electric actuator, VGT vanes sticking from soot, and the boost sensor.
+S misfire | The ECU measures tiny speed changes of the crankshaft; a cylinder that does not burn slows the crank and is counted as a misfire. | Read misfire counters per cylinder; swap coil and plug to another cylinder to see if the fault follows; do a compression test; on diesels check injector balance values.
+S knock | The knock sensor is a microphone on the block that hears detonation (pinging); the ECU retards the ignition when it hears knock. | Check the sensor tightening torque (often 20 N·m) and wiring; use the correct fuel octane; listen for mechanical noises that the sensor may pick up.
+S cranksensor | The crankshaft position sensor gives engine speed and position; without it most engines do not start. | Check the signal while cranking (tachometer reading on the scan tool or oscilloscope), the air gap, the reluctor ring, wiring and shielding.
+S camsensor | The camshaft position sensor tells the ECU which stroke each cylinder is on (needed for injection timing and VVT). | Check the signal with an oscilloscope, the wiring and the cam reluctor; check timing if crank/cam correlation codes also appear.
+S glow | Glow plugs heat the combustion chamber of a diesel for cold starts; a relay or glow control module supplies them. | Measure each plug resistance (typically 0.5–2 Ω) or current draw; check the relay/module and its fuse.
+S egr | Exhaust gas recirculation (EGR) sends some exhaust back into the intake to lower combustion temperature (less NOx). The ECU watches valve position and/or the MAF change. | Command the EGR valve with the scan tool and watch position or MAF change; clean soot from the valve and passages; check vacuum or electric control and the EGR cooler for leaks.
+S catalyst | The catalytic converter cleans the exhaust. The ECU compares upstream and downstream oxygen sensors: a good catalyst makes the downstream signal steady. | First repair misfires and mixture faults; check for exhaust leaks; compare both O2 signals; check for a damaged or removed catalyst.
+S evap | The EVAP system stores fuel vapour from the tank in a charcoal canister and burns it in the engine through a purge valve. The ECU tests the system for leaks. | Check the fuel cap seal first; listen to the purge and vent valves when commanded; smoke-test the lines and canister.
+S vss | The vehicle speed sensor (or ABS wheel speed data) tells the ECU, gearbox and speedometer how fast the vehicle moves. | Compare speed on the scan tool with real speed; check the sensor, wiring and the ABS module data.
+S idle | Idle speed is controlled by an idle air valve or the electronic throttle. The ECU compares actual and target idle rpm. | Clean the throttle body and idle valve; check for vacuum leaks; do the idle relearn procedure after cleaning or battery disconnection.
+S voltage | The ECU measures the system voltage (battery and alternator). Normal: 12.4–12.7 V at rest, 13.8–14.7 V with engine running. | Test battery, alternator output, battery terminals and engine/body grounds; measure voltage at the ECU connector.
+S ecu | The ECU checks its own memory and processor. Such codes mean the computer itself or its supply may be faulty. | Check ECU supplies and grounds first, then software update/reprogramming; replace the ECU only after confirming supplies.
+S tcm | The transmission control module (TCM) controls automatic gearbox solenoids and reads its sensors; a general fault puts the gearbox in limp mode. | Read the TCM fault memory for detailed codes; check fluid level and condition, connectors at the gearbox, battery voltage.
+S transrange | The range sensor (inhibitor switch) tells the TCM which lever position (P, R, N, D) is selected. | Check the adjustment of the switch and linkage, the connector and the signal in each lever position.
+S transspeed | Gearbox speed sensors measure input (turbine) and output shaft speed so the TCM can calculate slip and gear ratio. | Check sensor signals while driving, wiring and connectors; low fluid or internal slip can also cause these codes.
+S tcc | The torque converter clutch (lock-up) connects engine and gearbox directly at cruise to save fuel. The TCM checks the slip when lock-up is commanded. | Check fluid level and condition, the lock-up solenoid and its circuit; shudder at 60–80 km/h points to the converter.
+S shiftsol | Shift solenoids are electric valves in the gearbox valve body that direct oil pressure to change gears. | Measure solenoid resistance and circuit; check fluid level and cleanliness (dirt blocks solenoids); command the solenoid with the tool.
+S dpf | The diesel particulate filter (DPF) traps soot and burns it during regeneration. The ECU measures the pressure difference across the filter and calculates soot and ash load. | Read soot load, differential pressure and regeneration history; check the pressure sensor and its pipes; do a forced regeneration with the tool if allowed; check for causes of high soot (injectors, EGR, turbo, short trips).
+S scr | The SCR system injects AdBlue (DEF, urea solution) into the exhaust to turn NOx into nitrogen and water; NOx sensors check the result. | Check AdBlue level and quality (32.5 % urea, use a refractometer), the dosing pump and injector, crystals in the line, and the NOx sensors.
+S can | Control modules talk over the CAN network. A "lost communication" code means one module did not hear another for a while. | Check the module that is not heard: its fuses, supply, ground and connector; measure CAN resistance (about 60 Ω between CAN-H and CAN-L with battery disconnected); check battery voltage.
+S lowvoltmodule | The module saw low supply voltage, often during starting or with a weak battery. | Test and charge the battery, check terminals and grounds, then clear codes and test again.
+S fuelpump | The ECU switches the fuel pump through a relay or a pump control module and watches this circuit. | Check pump relay, fuse, wiring and pump current; measure fuel pressure.
+S oilpress | The oil pressure sensor or switch tells the ECU and the warning lamp if the oil pressure is sufficient. | Stop the engine if the warning is on; check oil level, then measure pressure with a mechanical gauge before trusting the sensor.
+S fan | The ECU switches the electric cooling fan through relays or a fan control module. | Command the fan with the scan tool; check relays, fuses, the fan motor and wiring.
+S brakesw | The brake pedal switch tells the ECU, gearbox and cruise control when the brake is pressed; two contacts must agree. | Check the switch adjustment and both signals in the scan tool; replace a sticky switch.
+S imrc | Intake manifold runner or swirl flaps change the intake length or air swirl to improve torque; an actuator moves them and a sensor reports their position. | Command the actuator and watch its position; check for broken or seized flaps (risk of parts entering the engine on some diesels), vacuum supply and wiring.
+S refvolt | The ECU feeds several sensors with a common 5 V reference. A short in one sensor can pull down the reference and make several sensors fail together. | Measure the 5 V reference; unplug sensors on that circuit one by one until the voltage returns.
+S overtemp | The coolant temperature went above the safe limit. | Stop the engine; check coolant level, fan, thermostat, radiator, water pump and head gasket (gas in coolant).
+S overspeed | The engine exceeded its maximum speed, often from a wrong downshift or a diesel runaway. | Check for mis-shifts and for oil entering the intake (turbo seal) on diesels; inspect the engine for damage.
+S regulator | The fuel pressure regulator or suction control valve (SCV/metering unit) controls how much fuel the high-pressure pump delivers. | Measure the valve resistance and duty cycle; check fuel cleanliness; clean or replace the valve and filter; check low-pressure supply.
+S trfluid | Sensors measure gearbox fluid temperature and pressure for shift quality and protection. | Check fluid level and condition; measure sensor resistance; look for overheating causes (towing, cooler blocked).
+S gear | The TCM compares input and output speeds: a wrong ratio means slipping clutches or bands. | Check fluid level and condition; read slip values; internal repair may be needed if the fluid is burnt.
+S alternator | The ECU controls or monitors the alternator (generator) field to manage charging. | Measure charging voltage, check the alternator connector, belt and the control wire.
+T circuit | The computer saw an electrical fault in this circuit (open, short or wrong voltage). | Check connector, wiring, fuse and supply before replacing the part.
+T low | The signal voltage is below the normal range – often a short to ground, an open supply or a failed sensor. | Measure the 5 V reference, ground and signal; wiggle-test the wiring.
+T high | The signal voltage is above the normal range – often an open ground, a short to voltage or a failed sensor. | Check the ground wire and connector; look for chafed wires touching battery voltage.
+T range | The signal is electrically possible but does not make sense compared with other data (out of range or not plausible). | Compare with related sensors on the scan tool; look for mechanical causes (leaks, blockage) before replacing the sensor.
+T corr | Two signals that should agree do not agree. | Compare both signals live; check both sensors, their wiring and mechanical parts between them.
+T vlow | The measured value is lower than the computer wants (a mechanical or supply problem rather than a wiring fault). | Measure the real value with a gauge; look for leaks, blockages or weak supply.
+T vhigh | The measured value is higher than the computer wants. | Measure the real value with a gauge; check the control valve or regulator.
+T perf | The system does not perform as expected (efficiency, flow or response too poor). | Check the system as a whole: leaks, blockages, worn parts; repair root causes first.
+T lean | The mixture is too lean: too much air or too little fuel. | Look for vacuum/air leaks, low fuel pressure, dirty MAF, clogged injectors.
+T rich | The mixture is too rich: too much fuel or too little air. | Look for leaking injectors, high fuel pressure, blocked air filter, faulty sensors.
+T lost | A control module stopped hearing another module on the network. | Check supply, ground and connector of the silent module and the network wiring.
+T miss | Combustion failed in one or more cylinders. | Find the cylinder, then check spark/injection, compression and mixture in that order.
+T internal | An internal fault of the control unit. | Check supplies and grounds, update software; replace the unit only after that.
+# J1939 (trucks, buses, machines): F fmi | failure mode meaning ; N spn | parameter name
+F 0 | Data valid but above normal operating range – most severe level
+F 1 | Data valid but below normal operating range – most severe level
+F 2 | Data erratic, intermittent or incorrect
+F 3 | Voltage above normal, or shorted to high source
+F 4 | Voltage below normal, or shorted to low source
+F 5 | Current below normal or open circuit
+F 6 | Current above normal or grounded circuit
+F 7 | Mechanical system not responding or out of adjustment
+F 8 | Abnormal frequency, pulse width or period
+F 9 | Abnormal update rate
+F 10 | Abnormal rate of change
+F 11 | Root cause not known
+F 12 | Bad intelligent device or component
+F 13 | Out of calibration
+F 14 | Special instructions
+F 15 | Data valid but above normal operating range – least severe level
+F 16 | Data valid but above normal operating range – moderately severe level
+F 17 | Data valid but below normal operating range – least severe level
+F 18 | Data valid but below normal operating range – moderately severe level
+F 19 | Received network data in error
+F 20 | Data drifted high
+F 21 | Data drifted low
+F 31 | Condition exists
+N 51 | Throttle position
+N 84 | Wheel-based vehicle speed
+N 91 | Accelerator pedal position
+N 94 | Fuel delivery (supply) pressure
+N 97 | Water in fuel indicator
+N 98 | Engine oil level
+N 100 | Engine oil pressure
+N 102 | Boost pressure (intake manifold pressure)
+N 105 | Intake manifold temperature
+N 107 | Air filter differential pressure
+N 108 | Barometric pressure
+N 110 | Engine coolant temperature
+N 111 | Coolant level
+N 157 | Fuel rail pressure (injector metering rail 1)
+N 158 | Battery potential (key switch)
+N 168 | Battery potential (power input)
+N 174 | Fuel temperature
+N 175 | Engine oil temperature
+N 190 | Engine speed
+N 597 | Brake switch
+N 636 | Engine position sensor (camshaft)
+N 639 | J1939 network 1 (CAN bus)
+N 651 | Injector cylinder 1
+N 652 | Injector cylinder 2
+N 653 | Injector cylinder 3
+N 654 | Injector cylinder 4
+N 655 | Injector cylinder 5
+N 656 | Injector cylinder 6
+N 723 | Engine speed sensor 2 (camshaft)
+N 1761 | AdBlue (DEF) tank level
+N 3216 | NOx sensor before SCR catalyst (inlet)
+N 3226 | NOx sensor after SCR catalyst (outlet)
+N 3251 | DPF differential pressure
+N 4364 | SCR conversion efficiency

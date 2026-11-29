@@ -1,4 +1,4 @@
-const CACHE='mechmaster-1.12.0';
+const CACHE='mechmaster-1.13.0';
 const PHOTOS='mechmaster-photos';
 const FILES=["./", "index.html", "data.js", "diagrams.js", "diagrams2.js", "diagrams3.js", "search.js", "stats.js", "stats.json", "manifest.webmanifest", "icon-192.png", "icon-512.png", "lang.fr.js", "lang.de.js"];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting()))});

@@ -390,3 +390,32 @@ Statistics updated || Statistiques mises à jour || Statistik aktualisiert
 Could not download the statistics – using the stored ones || Téléchargement impossible – statistiques enregistrées utilisées || Download nicht möglich – gespeicherte Statistik wird verwendet
 Thank you – the app has learnt from this case || Merci – l'application a appris de ce cas || Danke – die App hat aus diesem Fall gelernt
 Learning reset || Apprentissage réinitialisé || Lernen zurückgesetzt
+(e.g. P0301, P0087, U0100, or a truck code like SPN 110 FMI 0) || (ex. P0301, P0087, U0100, ou un code camion comme SPN 110 FMI 0) || (z. B. P0301, P0087, U0100 oder ein Lkw-Code wie SPN 110 FMI 0)
+Offline list: || Liste hors ligne : || Offline-Liste:
+codes with detailed explanations, plus a decoder for any other code and for truck codes (J1939). A code tells you what the computer detected, not which part failed – test before replacing. || codes avec explications détaillées, plus un décodeur pour tout autre code et pour les codes camions (J1939). Un code dit ce que le calculateur a détecté, pas quelle pièce est en panne – tester avant de remplacer. || Codes mit ausführlichen Erklärungen, dazu ein Decoder für alle anderen Codes und für Lkw-Codes (J1939). Ein Code sagt, was das Steuergerät erkannt hat, nicht welches Teil defekt ist – vor dem Ersetzen prüfen.
+What the system does || Ce que fait le système || Was das System macht
+Type of fault || Type de défaut || Art des Fehlers
+How to test || Comment tester || So wird geprüft
+Code structure || Structure du code || Aufbau des Codes
+Powertrain (engine, gearbox) || Groupe motopropulseur (moteur, boîte) || Antriebsstrang (Motor, Getriebe)
+Chassis (brakes, steering, suspension) || Châssis (freins, direction, suspension) || Fahrwerk (Bremsen, Lenkung, Federung)
+Body (airbags, comfort, lights) || Carrosserie (airbags, confort, éclairage) || Karosserie (Airbags, Komfort, Licht)
+Network (communication between modules) || Réseau (communication entre calculateurs) || Netzwerk (Kommunikation zwischen Steuergeräten)
+Generic code (same meaning on all brands, SAE J2012) || Code générique (même signification pour toutes les marques, SAE J2012) || Generischer Code (gleiche Bedeutung bei allen Marken, SAE J2012)
+Manufacturer-specific code – meaning depends on the brand: use the brand tool or workshop manual || Code spécifique constructeur – la signification dépend de la marque : utiliser l'outil ou le manuel d'atelier de la marque || Herstellerspezifischer Code – Bedeutung hängt von der Marke ab: Markengerät oder Werkstatthandbuch verwenden
+Fuel and air metering, auxiliary emission controls || Dosage carburant et air, dépollution auxiliaire || Kraftstoff- und Luftzumessung, Zusatz-Abgasregelung
+Fuel and air metering || Dosage carburant et air || Kraftstoff- und Luftzumessung
+Fuel and air metering (injector circuits) || Dosage carburant et air (circuits d'injecteurs) || Kraftstoff- und Luftzumessung (Injektorkreise)
+Ignition system or misfire || Allumage ou ratés || Zündsystem oder Aussetzer
+Auxiliary emission controls || Dépollution auxiliaire || Zusatz-Abgasregelung
+Vehicle speed, idle control and auxiliary inputs || Vitesse du véhicule, ralenti et entrées auxiliaires || Fahrzeuggeschwindigkeit, Leerlaufregelung und Zusatzeingänge
+Computer and output circuits || Calculateur et circuits de sortie || Steuergerät und Ausgangskreise
+Transmission || Transmission || Getriebe
+Hybrid propulsion || Propulsion hybride || Hybridantrieb
+This exact code is not in the offline list. Note it with the vehicle brand and model and check it in the manufacturer information. || Ce code exact n'est pas dans la liste hors ligne. Le noter avec la marque et le modèle du véhicule et le vérifier dans la documentation du constructeur. || Genau dieser Code ist nicht in der Offline-Liste. Mit Marke und Modell des Fahrzeugs notieren und in den Herstellerinformationen prüfen.
+Truck code (J1939) || Code camion (J1939) || Lkw-Code (J1939)
+parameter || paramètre || Parameter
+failure mode || mode de défaillance || Fehlerart
+Unknown SPN – look it up in the engine maker's list || SPN inconnu – le chercher dans la liste du motoriste || Unbekannte SPN – in der Liste des Motorherstellers nachsehen
+Not a standard FMI number || Pas un numéro FMI standard || Keine Standard-FMI-Nummer
+No match in the offline list. The first letter shows the system (P powertrain, C chassis, B body, U network); a second digit 1 means manufacturer-specific. || Aucun résultat dans la liste hors ligne. La première lettre indique le système (P motopropulseur, C châssis, B carrosserie, U réseau) ; un deuxième chiffre 1 signifie spécifique constructeur. || Kein Treffer in der Offline-Liste. Der erste Buchstabe zeigt das System (P Antrieb, C Fahrwerk, B Karosserie, U Netzwerk); eine 1 an zweiter Stelle bedeutet herstellerspezifisch.

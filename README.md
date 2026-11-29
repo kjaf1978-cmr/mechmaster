@@ -49,6 +49,9 @@ The OBD-II fault code lookup links each of its 63 codes to the matching causes a
 
 Procedures live in `source/src/content/fixes.txt` (English) and `source/src/i18n/{fr,de}/fixes.txt`. The build stops if any cause has no procedure, or if a translation has a different number of lines in any section.
 
+## Fault codes (since v1.13.0)
+149 codes with a detailed explanation in EN/FR/DE: what the system does and how the computer watches it, what the type of fault means (circuit, low/high signal, range/performance, correlation, value too low/high, lost communication…), how to test, typical causes and linked repair procedures. Any other code is decoded by its SAE J2012 structure (letter = system, 2nd digit = generic or manufacturer-specific, 3rd digit = subsystem). Truck codes (J1939) are decoded as SPN (parameter, 35 common ones) + FMI (failure mode, full standard table). Data: `source/src/content/obd.txt` and `obdsys.txt`.
+
 ## Brands (20 since v1.12.0)
 Toyota, Mitsubishi, Mercedes-Benz, Honda, Volkswagen, Hyundai, BMW, Nissan, MAN, Caterpillar, and since v1.12.0 **Peugeot, Renault Trucks, Suzuki, Kia, Isuzu, Mazda, Ford, Sinotruk (HOWO), Shacman** and **Chery/Jetour/Geely/Changan/JAC/Great Wall** – each with model database (EN/FR/DE), specialist lesson and exam. Dealer facts come from public sources (CFAO/CAMI, Tractafric Motors, Alpha Motors, Renault Trucks Africa).
 

@@ -1,63 +1,149 @@
-P0011|Intake camshaft timing over-advanced (bank 1)|Low/dirty oil, VVT oil control valve, VVT actuator, timing chain stretch|lowoil timingchain
-P0012|Intake camshaft timing over-retarded (bank 1)|Oil condition, OCV filter blocked, VVT actuator|lowoil timingchain
-P0014|Exhaust camshaft timing over-advanced (bank 1)|Oil condition, exhaust OCV, chain|lowoil timingchain
-P0016|Crank/cam position correlation (bank 1)|Timing chain/belt jumped or stretched, sensor, reluctor|timingchain timingbelt crank-sensor
-P0087|Fuel rail/system pressure too low|Clogged filter, air in fuel, weak lift/HP pump, SCV, injector back-leak|scv dieselair dieselwater nofuel
-P0088|Fuel rail/system pressure too high|Pressure regulator/SCV stuck, sensor|scv
-P0093|Fuel system large leak detected|External high-pressure leak, injector back-leak, pressure limiter|fuelleak injectorwear scv
-P0100|Mass air flow circuit|MAF sensor, wiring, connector|maf shortcircuit
-P0101|Mass air flow range/performance|Dirty MAF, air leak after MAF, clogged filter, boost leak|maf vacuumleak airfilter boostleak
-P0105|MAP/barometric pressure circuit|MAP sensor, hose, wiring|vacuumleak shortcircuit
-P0110|Intake air temperature circuit|IAT sensor, wiring|shortcircuit badground
-P0115|Engine coolant temperature circuit|ECT sensor, wiring|ect
-P0116|Engine coolant temperature range/performance|Thermostat, ECT sensor|thermostat ect
-P0120|Throttle/pedal position sensor A circuit|TPS/APP sensor, wiring, 5 V reference|throttle shortcircuit
-P0128|Coolant below thermostat regulating temperature|Thermostat stuck open, ECT sensor|thermostat ect
-P0130|O2 sensor circuit (bank 1 sensor 1)|O2 sensor, wiring, exhaust leak|o2 manifold
-P0135|O2 sensor heater circuit (bank 1 sensor 1)|Sensor heater, fuse, wiring|o2
-P0171|System too lean (bank 1)|Vacuum leak, weak fuel pump/filter, dirty MAF, exhaust leak before O2|vacuumleak maf nofuel manifold
-P0172|System too rich (bank 1)|Leaking injector, high fuel pressure, faulty MAF/ECT, EVAP purge stuck|injectorwear maf ect
-P0190|Fuel rail pressure sensor circuit|Sensor, wiring, 5 V reference|scv shortcircuit
-P0200|Injector circuit|Injector coil, wiring, driver/EDU|injectorwear shortcircuit
-P0201|Injector circuit cylinder 1|Injector 1, wiring|injectorwear shortcircuit
-P0234|Turbo overboost|Wastegate/VGT stuck, actuator, boost sensor|turbo
-P0299|Turbo underboost|Boost leak, VGT stuck, turbo failure, EGR open|boostleak turbo egr
-P0300|Random/multiple cylinder misfire|Ignition, fuel pressure, vacuum leak, compression, fuel quality|coil vacuumleak nofuel rings
-P0301|Cylinder 1 misfire|Coil/plug, injector, compression on cylinder 1|coil injectorwear rings
-P0302|Cylinder 2 misfire|Coil/plug, injector, compression on cylinder 2|coil injectorwear rings
-P0303|Cylinder 3 misfire|Coil/plug, injector, compression on cylinder 3|coil injectorwear rings
-P0304|Cylinder 4 misfire|Coil/plug, injector, compression on cylinder 4|coil injectorwear rings
-P0325|Knock sensor circuit|Knock sensor, wiring|knockfuel shortcircuit
-P0335|Crankshaft position sensor A circuit|CKP sensor, wiring, reluctor|crank-sensor
-P0340|Camshaft position sensor circuit|CMP sensor, wiring, timing|crank-sensor timingchain timingbelt
-P0380|Glow plug circuit|Glow plugs, relay, controller|glowplugs
-P0400|EGR flow malfunction|Clogged EGR valve/passages, actuator|egr
-P0401|EGR flow insufficient|Carbon-blocked EGR passages/valve|egr
-P0402|EGR flow excessive|EGR valve stuck open|egr
-P0420|Catalyst efficiency below threshold (bank 1)|Catalyst worn, exhaust leak, O2 sensor, misfire history|catalyst o2 manifold
-P0440|EVAP system malfunction|Fuel cap, purge valve, canister, hoses|vacuumleak fuelleak
-P0455|EVAP large leak|Loose fuel cap, hose, canister|vacuumleak fuelleak
-P0500|Vehicle speed sensor|VSS, ABS signal, wiring|speedsensor abssensor
-P0505|Idle control system|Dirty throttle, idle valve, vacuum leak|throttle vacuumleak
-P0562|System voltage low|Charging system, battery, grounds|alternator battery badground
-P0563|System voltage high|Regulator, alternator|alternator
-P0601|ECU memory checksum error|ECU internal fault, reprogramming|canbus
-P0606|ECU processor fault|ECU, power/ground supply|canbus badground
-P0700|Transmission control system malfunction|Read TCM codes|autointernal atflow
-P0705|Transmission range sensor circuit|Inhibitor switch, adjustment, wiring|autonodrive autointernal
-P0715|Input/turbine speed sensor|Sensor, wiring|autointernal
-P0741|Torque converter clutch performance/stuck off|ATF condition, lock-up solenoid, converter|converter atflow
-P0750|Shift solenoid A|Solenoid, wiring, ATF|autointernal atflow
-P0770|Shift solenoid E|Solenoid, wiring|autointernal
-P2002|DPF efficiency below threshold|Damaged/removed DPF, sensor|dpf
-P2463|DPF soot accumulation|Short trips, failed regenerations, injectors, sensors|dpf injectorwear egr
-P242F|DPF restriction – ash accumulation|Ash-loaded DPF, high-ash oil|dpf
-P2BAD|NOx exceedence – root cause unknown|SCR/AdBlue system, NOx sensor|adblue
-P20EE|SCR catalyst efficiency below threshold|AdBlue quality, doser, catalyst|adblue
-P1229|Toyota: fuel pump system (common rail)|SCV, HP pump, fuel contamination, low supply|scv dieselwater dieselair
-P1251|Toyota: turbo/VGT step motor or boost control|VGT actuator, vanes sticking|turbo
-U0100|Lost communication with ECM/PCM|ECM power/ground, CAN wiring|canbus badground
-U0101|Lost communication with TCM|TCM power, CAN wiring|canbus
-U0121|Lost communication with ABS module|ABS module power, CAN|canbus abssensor
-U0155|Lost communication with instrument cluster|Cluster, CAN|clusterfault canbus
-C1241|Toyota: low battery voltage (ABS/VSC)|Battery, charging, connections|battery alternator terminals
+C1241|Toyota: low battery voltage (ABS/VSC)|Battery, charging, connections|battery alternator terminals|lowvoltmodule|vlow
+P0010|Intake camshaft position actuator circuit (bank 1)|OCV/VVT solenoid, wiring, connector|timingchain|camtiming|circuit
+P0011|Intake camshaft timing over-advanced (bank 1)|Low/dirty oil, VVT oil control valve, VVT actuator, timing chain stretch|lowoil timingchain|camtiming|vhigh
+P0012|Intake camshaft timing over-retarded (bank 1)|Oil condition, OCV filter blocked, VVT actuator|lowoil timingchain|camtiming|vlow
+P0014|Exhaust camshaft timing over-advanced (bank 1)|Oil condition, exhaust OCV, chain|lowoil timingchain|camtiming|vhigh
+P0016|Crank/cam position correlation (bank 1)|Timing chain/belt jumped or stretched, sensor, reluctor|timingchain timingbelt crank-sensor|crankcam|corr
+P0030|O2 sensor heater control circuit (bank 1 sensor 1)|Heater element, fuse, wiring|o2|o2heat|circuit
+P0045|Turbo boost control solenoid circuit|Boost/VGT solenoid, wiring, vacuum hose|turbo boostleak|boost|circuit
+P0069|MAP – barometric pressure correlation|MAP sensor, baro sensor, blocked hose|boostleak|map|corr
+P0087|Fuel rail/system pressure too low|Clogged filter, air in fuel, weak lift/HP pump, SCV, injector back-leak|scv dieselair dieselwater nofuel|railpress|vlow
+P0088|Fuel rail/system pressure too high|Pressure regulator/SCV stuck, sensor|scv|railpress|vhigh
+P0089|Fuel pressure regulator 1 performance|SCV/metering valve sticking, dirty or wet diesel, low supply|scv dieselwater dieselair|regulator|perf
+P0090|Fuel pressure regulator 1 control circuit|SCV/metering valve coil, wiring, connector|scv|regulator|circuit
+P0093|Fuel system large leak detected|External high-pressure leak, injector back-leak, pressure limiter|fuelleak injectorwear scv|fuelleakhp|perf
+P0100|Mass air flow circuit|MAF sensor, wiring, connector|maf shortcircuit|maf|circuit
+P0101|Mass air flow range/performance|Dirty MAF, air leak after MAF, clogged filter, boost leak|maf vacuumleak airfilter boostleak|maf|range
+P0102|Mass air flow circuit low|MAF sensor, wiring open, air leak, supply|maf|maf|low
+P0103|Mass air flow circuit high|MAF sensor, ground fault, wiring|maf|maf|high
+P0105|MAP/barometric pressure circuit|MAP sensor, hose, wiring|vacuumleak shortcircuit|map|circuit
+P0106|MAP/barometric pressure range/performance|Vacuum/boost leak, sensor, blocked hose|boostleak vacuumleak|map|range
+P0107|MAP/barometric pressure circuit low|Sensor, 5 V reference, wiring|boostleak|map|low
+P0108|MAP/barometric pressure circuit high|Sensor, ground, wiring|boostleak|map|high
+P0110|Intake air temperature circuit|IAT sensor, wiring|shortcircuit badground|iat|circuit
+P0112|Intake air temperature circuit low|Sensor shorted, wiring|maf|iat|low
+P0113|Intake air temperature circuit high|Sensor open, connector, wiring|maf|iat|high
+P0115|Engine coolant temperature circuit|ECT sensor, wiring|ect|ect|circuit
+P0116|Engine coolant temperature range/performance|Thermostat, ECT sensor|thermostat ect|ect|range
+P0117|Engine coolant temperature circuit low|Sensor shorted, wiring|ect|ect|low
+P0118|Engine coolant temperature circuit high|Sensor open, connector corrosion|ect|ect|high
+P0120|Throttle/pedal position sensor A circuit|TPS/APP sensor, wiring, 5 V reference|throttle shortcircuit|tps|circuit
+P0121|Throttle/pedal position sensor A range/performance|Throttle body dirt, worn sensor|throttle|tps|range
+P0122|Throttle/pedal position sensor A circuit low|Sensor, 5 V reference, wiring|throttle|tps|low
+P0123|Throttle/pedal position sensor A circuit high|Sensor, ground, wiring|throttle|tps|high
+P0125|Insufficient coolant temperature for closed-loop fuel control|Thermostat stuck open, ECT sensor|thermostat ect|thermostat|vlow
+P0128|Coolant below thermostat regulating temperature|Thermostat stuck open, ECT sensor|thermostat ect|thermostat|vlow
+P0130|O2 sensor circuit (bank 1 sensor 1)|O2 sensor, wiring, exhaust leak|o2 manifold|o2up|circuit
+P0133|O2 sensor slow response (bank 1 sensor 1)|Aged sensor, exhaust leak, contamination|o2|o2up|perf
+P0135|O2 sensor heater circuit (bank 1 sensor 1)|Sensor heater, fuse, wiring|o2|o2heat|circuit
+P0136|O2 sensor circuit (bank 1 sensor 2)|Downstream sensor, wiring|o2|o2down|circuit
+P0141|O2 sensor heater circuit (bank 1 sensor 2)|Heater element, fuse, wiring|o2|o2heat|circuit
+P0171|System too lean (bank 1)|Vacuum leak, weak fuel pump/filter, dirty MAF, exhaust leak before O2|vacuumleak maf nofuel manifold|trim|lean
+P0172|System too rich (bank 1)|Leaking injector, high fuel pressure, faulty MAF/ECT, EVAP purge stuck|injectorwear maf ect|trim|rich
+P0174|System too lean (bank 2)|Vacuum leak, MAF, fuel pressure, injectors|vacuumleak maf nofuel|trim|lean
+P0175|System too rich (bank 2)|Leaking injector, high fuel pressure, air filter|injectorwear airfilter|trim|rich
+P0190|Fuel rail pressure sensor circuit|Sensor, wiring, 5 V reference|scv shortcircuit|railsensor|circuit
+P0191|Fuel rail pressure sensor range/performance|Sensor drift, regulator, low supply|scv dieselair|railsensor|range
+P0200|Injector circuit|Injector coil, wiring, driver/EDU|injectorwear shortcircuit|injcircuit|circuit
+P0201|Injector circuit cylinder 1|Injector 1, wiring|injectorwear shortcircuit|injcircuit|circuit
+P0217|Engine coolant over-temperature|Low coolant, fan, thermostat, radiator, head gasket|radiator fan thermostat waterpump headgasket|overtemp|vhigh
+P0219|Engine overspeed condition|Wrong downshift, diesel runaway|turboseal|overspeed|vhigh
+P0230|Fuel pump primary circuit|Pump relay, fuse, wiring, pump|nofuel|fuelpump|circuit
+P0234|Turbo overboost|Wastegate/VGT stuck, actuator, boost sensor|turbo|boost|vhigh
+P0236|Turbo boost sensor A range/performance|Boost leak, sensor, VGT stuck|boostleak turbo|boost|range
+P0237|Turbo boost sensor A circuit low|Sensor, 5 V reference, wiring|boostleak|map|low
+P0238|Turbo boost sensor A circuit high|Sensor, ground, wiring|turbo|map|high
+P0299|Turbo underboost|Boost leak, VGT stuck, turbo failure, EGR open|boostleak turbo egr|boost|vlow
+P0300|Random/multiple cylinder misfire|Ignition, fuel pressure, vacuum leak, compression, fuel quality|coil vacuumleak nofuel rings|misfire|miss
+P0301|Cylinder 1 misfire|Coil/plug, injector, compression on cylinder 1|coil injectorwear rings|misfire|miss
+P0302|Cylinder 2 misfire|Coil/plug, injector, compression on cylinder 2|coil injectorwear rings|misfire|miss
+P0303|Cylinder 3 misfire|Coil/plug, injector, compression on cylinder 3|coil injectorwear rings|misfire|miss
+P0304|Cylinder 4 misfire|Coil/plug, injector, compression on cylinder 4|coil injectorwear rings|misfire|miss
+P0305|Cylinder 5 misfire|Coil/plug, injector, compression|coil injectorwear valveclear|misfire|miss
+P0306|Cylinder 6 misfire|Coil/plug, injector, compression|coil injectorwear valveclear|misfire|miss
+P0325|Knock sensor circuit|Knock sensor, wiring|knockfuel shortcircuit|knock|circuit
+P0327|Knock sensor circuit low|Sensor, wiring, loose sensor|knockfuel|knock|low
+P0328|Knock sensor circuit high|Sensor, wiring, mechanical noise|knockfuel bearings|knock|high
+P0335|Crankshaft position sensor A circuit|CKP sensor, wiring, reluctor|crank-sensor|cranksensor|circuit
+P0336|Crankshaft position sensor A range/performance|Sensor gap, reluctor ring, wiring interference|crank-sensor|cranksensor|range
+P0340|Camshaft position sensor circuit|CMP sensor, wiring, timing|crank-sensor timingchain timingbelt|camsensor|circuit
+P0341|Camshaft position sensor range/performance|Sensor, reluctor, timing stretched|crank-sensor timingchain|camsensor|range
+P0380|Glow plug circuit|Glow plugs, relay, controller|glowplugs|glow|circuit
+P0400|EGR flow malfunction|Clogged EGR valve/passages, actuator|egr|egr|perf
+P0401|EGR flow insufficient|Carbon-blocked EGR passages/valve|egr|egr|vlow
+P0402|EGR flow excessive|EGR valve stuck open|egr|egr|vhigh
+P0403|EGR control circuit|EGR valve coil, wiring|egr|egr|circuit
+P0404|EGR control circuit range/performance|Sticking EGR valve, soot|egr|egr|range
+P0405|EGR position sensor A circuit low|Sensor, wiring|egr|egr|low
+P0420|Catalyst efficiency below threshold (bank 1)|Catalyst worn, exhaust leak, O2 sensor, misfire history|catalyst o2 manifold|catalyst|perf
+P0430|Catalyst efficiency below threshold (bank 2)|Catalyst worn, misfire history, exhaust leak, O2 sensor|catalyst o2|catalyst|perf
+P0440|EVAP system malfunction|Fuel cap, purge valve, canister, hoses|vacuumleak fuelleak|evap|perf
+P0442|EVAP small leak detected|Fuel cap, hoses, canister|fuelleak|evap|perf
+P0443|EVAP purge valve circuit|Purge valve, wiring|fuelleak|evap|circuit
+P0455|EVAP large leak|Loose fuel cap, hose, canister|vacuumleak fuelleak|evap|perf
+P0456|EVAP very small leak detected|Fuel cap seal, small hose crack|fuelleak|evap|perf
+P0471|Exhaust pressure sensor range/performance|Sensor hose blocked, sensor|dpf|dpf|range
+P0480|Cooling fan 1 control circuit|Fan relay, fan module, wiring|fan|fan|circuit
+P0500|Vehicle speed sensor|VSS, ABS signal, wiring|speedsensor abssensor|vss|circuit
+P0505|Idle control system|Dirty throttle, idle valve, vacuum leak|throttle vacuumleak|idle|perf
+P0506|Idle rpm lower than expected|Dirty throttle, idle valve, vacuum leak|throttle vacuumleak|idle|vlow
+P0507|Idle rpm higher than expected|Vacuum leak, throttle not learnt, idle valve|vacuumleak throttle|idle|vhigh
+P0520|Engine oil pressure sensor/switch circuit|Sensor, wiring, real low pressure|lowoil oilpump|oilpress|circuit
+P0524|Engine oil pressure too low|Low oil, worn pump, bearings, wrong oil|lowoil oilpump bearings|oilpress|vlow
+P0562|System voltage low|Charging system, battery, grounds|alternator battery badground|voltage|vlow
+P0563|System voltage high|Regulator, alternator|alternator|voltage|vhigh
+P0571|Brake switch A circuit|Brake switch, adjustment, wiring|shortcircuit|brakesw|circuit
+P0601|ECU memory checksum error|ECU internal fault, reprogramming|canbus|ecu|internal
+P0603|ECU keep-alive memory error|Battery disconnected, poor supply, ECU|battery terminals|ecu|internal
+P0606|ECU processor fault|ECU, power/ground supply|canbus badground|ecu|internal
+P0620|Generator (alternator) control circuit|Alternator, connector, control wire|alternator|alternator|circuit
+P0627|Fuel pump control circuit open|Pump control module, relay, wiring|nofuel|fuelpump|circuit
+P0641|Sensor reference voltage A circuit open|A shorted sensor on the 5 V line, wiring|shortcircuit|refvolt|circuit
+P0670|Glow plug control module circuit|Glow module, fuse, wiring|glowplugs|glow|circuit
+P0671|Cylinder 1 glow plug circuit|Glow plug, wiring|glowplugs|glow|circuit
+P0672|Cylinder 2 glow plug circuit|Glow plug, wiring|glowplugs|glow|circuit
+P0673|Cylinder 3 glow plug circuit|Glow plug, wiring|glowplugs|glow|circuit
+P0674|Cylinder 4 glow plug circuit|Glow plug, wiring|glowplugs|glow|circuit
+P0700|Transmission control system malfunction|Read TCM codes|autointernal atflow|tcm|circuit
+P0705|Transmission range sensor circuit|Inhibitor switch, adjustment, wiring|autonodrive autointernal|transrange|circuit
+P0711|Transmission fluid temperature sensor range/performance|Low/old fluid, sensor, overheating|atflow|trfluid|range
+P0715|Input/turbine speed sensor|Sensor, wiring|autointernal|transspeed|circuit
+P0717|Input/turbine speed sensor no signal|Sensor, wiring, connector|atflow autointernal|transspeed|circuit
+P0720|Output speed sensor circuit|Sensor, wiring, connector|speedsensor|transspeed|circuit
+P0730|Incorrect gear ratio|Low/burnt fluid, slipping clutches|atflow autointernal|gear|perf
+P0740|Torque converter clutch circuit|TCC solenoid, wiring|converter|tcc|circuit
+P0741|Torque converter clutch performance/stuck off|ATF condition, lock-up solenoid, converter|converter atflow|tcc|perf
+P0750|Shift solenoid A|Solenoid, wiring, ATF|autointernal atflow|shiftsol|circuit
+P0755|Shift solenoid B|Solenoid, dirty fluid, wiring|atflow autointernal|shiftsol|circuit
+P0760|Shift solenoid C|Solenoid, dirty fluid, wiring|atflow autointernal|shiftsol|circuit
+P0770|Shift solenoid E|Solenoid, wiring|autointernal|shiftsol|circuit
+P0868|Transmission fluid pressure low|Low fluid, pump, filter, internal leak|atflow autointernal|trfluid|vlow
+P1229|Toyota: fuel pump system (common rail)|SCV, HP pump, fuel contamination, low supply|scv dieselwater dieselair|regulator|perf
+P1251|Toyota: turbo/VGT step motor or boost control|VGT actuator, vanes sticking|turbo|boost|perf
+P2002|DPF efficiency below threshold|Damaged/removed DPF, sensor|dpf|dpf|perf
+P2004|Intake manifold runner stuck open (bank 1)|Flap seized, actuator, vacuum, carbon|vacuumleak|imrc|perf
+P2008|Intake manifold runner control circuit open (bank 1)|Actuator, wiring, connector|vacuumleak|imrc|circuit
+P20EE|SCR catalyst efficiency below threshold|AdBlue quality, doser, catalyst|adblue|scr|perf
+P2135|Throttle/pedal position sensor A/B voltage correlation|Throttle body, sensor, wiring|throttle|tps|corr
+P2138|Pedal position sensor D/E voltage correlation|Pedal sensor, wiring|throttle|tps|corr
+P2146|Fuel injector group A supply voltage circuit open|Injector wiring, ECU driver|injectorwear|injcircuit|circuit
+P2263|Turbo boost system performance|Boost leak, VGT stuck, turbo worn|boostleak turbo|boost|perf
+P2279|Intake air system leak|Cracked hose, loose clamp, intake gasket|vacuumleak boostleak|trim|lean
+P2413|EGR system performance|EGR valve sticking, cooler blocked, soot|egr egrcooler|egr|perf
+P242F|DPF restriction – ash accumulation|Ash-loaded DPF, high-ash oil|dpf|dpf|vhigh
+P2452|DPF differential pressure sensor circuit|Sensor, wiring|dpf|dpf|circuit
+P2453|DPF differential pressure sensor range/performance|Sensor pipes blocked or reversed, sensor|dpf|dpf|range
+P2458|DPF regeneration duration|Regenerations interrupted, short trips, high soot|dpf|dpf|perf
+P2463|DPF soot accumulation|Short trips, failed regenerations, injectors, sensors|dpf injectorwear egr|dpf|vhigh
+P2563|Turbo boost control position sensor range/performance|VGT vanes sticking, actuator, sensor|turbo|boost|range
+P2BAD|NOx exceedence – root cause unknown|SCR/AdBlue system, NOx sensor|adblue|scr|perf
+U0001|High-speed CAN communication bus|Network wiring, terminating resistors, a faulty module|canbus|can|circuit
+U0073|Control module communication bus A off|Short on CAN wires, faulty module, low voltage|canbus battery|can|circuit
+U0100|Lost communication with ECM/PCM|ECM power/ground, CAN wiring|canbus badground|can|lost
+U0101|Lost communication with TCM|TCM power, CAN wiring|canbus|can|lost
+U0121|Lost communication with ABS module|ABS module power, CAN|canbus abssensor|can|lost
+U0140|Lost communication with body control module|BCM supply/ground, connector, CAN wiring|canbus|can|lost
+U0151|Lost communication with restraints (airbag) module|Airbag module supply, connector, CAN wiring|srs canbus|can|lost
+U0155|Lost communication with instrument cluster|Cluster, CAN|clusterfault canbus|can|lost
+U0164|Lost communication with HVAC control module|HVAC module supply, connector, CAN wiring|canbus|can|lost
+U0401|Invalid data received from ECM/PCM|ECM fault, software, low voltage|canbus battery|can|range

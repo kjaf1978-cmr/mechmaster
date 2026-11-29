@@ -1,0 +1,120 @@
+S camtiming | Die variable Ventilsteuerung (VVT) verdreht die Nockenwelle gegenüber der Kurbelwelle mit Öldruck, gesteuert von einem Ölsteuerventil (OCV). Das Motorsteuergerät (ECU) vergleicht den gewünschten Nockenwellenwinkel mit dem vom Nockenwellensensor gemessenen. | Zuerst Ölstand und -zustand prüfen, dann den OCV-Widerstand (meist 6–13 Ω) und sein Sieb; OCV mit dem Diagnosegerät ansteuern und die Winkeländerung beobachten; bei bleibendem Fehler die Steuerzeitenmarken prüfen.
+S crankcam | Kurbelwellen- und Nockenwellensensor müssen in fester Beziehung stehen. Verschieben sich die Signale, ist die Kette oder der Riemen gelängt oder übersprungen oder ein Sensor/Geberrad beschädigt. | Beide Signale mit dem Oszilloskop vergleichen oder den Korrelationswert lesen; Marken, Kettenlängung und Spanner prüfen; Sensorabstand und Verkabelung prüfen.
+S railpress | Bei Common-Rail-Dieseln und Benzin-Direkteinspritzern füllt eine Hochdruckpumpe das Rail; ein Regler (SCV/Zumesseinheit oder Druckregelventil) hält den vom Steuergerät gewünschten Druck. Das Steuergerät vergleicht Soll- und Istdruck. | Soll- und Istraildruck beim Starten und im Leerlauf lesen; Niederdruckversorgung prüfen (Filter, Wasser, Luft, Vorförderpumpe), SCV-/Zumesseinheitsstrom und Rücklaufmenge der Injektoren.
+S fuelleakhp | Das Steuergerät berechnet die Kraftstoffmenge im Rail; ein schneller Druckabfall bedeutet ein großes Leck (offen hängender Injektor, Rücklaufleck, gebrochene Leitung oder Druckbegrenzungsventil). | Äußere Dieselleckagen suchen; Rücklaufmengentest der Injektoren durchführen; Druckbegrenzungsventil prüfen.
+S maf | Der Luftmassenmesser (MAF) misst die in den Motor strömende Luft (in g/s). Das Steuergerät vergleicht sie mit der aus Drehzahl, Drosselklappe und Ladedruck erwarteten Luft. | MAF-Wert in g/s im Leerlauf (etwa 2–4 g/s je Liter Hubraum beim Benziner; Diesel unterschiedlich) und unter Volllast lesen; Falschluft hinter dem Sensor, verschmutztes Element, Verkabelung und 5-V/12-V-Versorgung prüfen.
+S map | Der Saugrohrdruck- (MAP) bzw. Ladedrucksensor misst den Druck im Ansaugtrakt. Bei Zündung an und Motor aus muss er dem Luftdruck entsprechen, etwa 100 kPa auf Meereshöhe. | MAP mit Luftdruck bei Zündung an vergleichen; Schlauch, 5-V-Referenz, Masse und Signalspannung prüfen; beim Diesel Ladeluftschläuche und Ladeluftkühler prüfen.
+S iat | Der Ansauglufttemperatursensor (IAT) ist ein Thermistor (Widerstand ändert sich mit der Temperatur). Das Steuergerät berechnet damit die Luftdichte. | IAT nach langem Stillstand mit der Außentemperatur vergleichen; Widerstand und 5-V-Referenz messen; Stecker auf Korrosion prüfen.
+S ect | Der Kühlmitteltemperatursensor (ECT) ist ein Thermistor; das Steuergerät nutzt ihn für Einspritzung, Leerlauf, Kühlerlüfter und Anzeige. | ECT bei kaltem Motor mit einem Thermometer oder mit IAT vergleichen; Verkabelung, 5-V-Referenz und Steckerkorrosion prüfen; Kühlmittelstand prüfen (Luft am Sensor verfälscht die Messung).
+S tps | Drosselklappen- und Fahrpedalsensoren sind meist paarweise (A/B) vorhanden; ihre Signale müssen übereinstimmen. Das Steuergerät prüft aus Sicherheitsgründen jede Spannung und ihre Übereinstimmung. | Beide Signale beim langsamen Durchtreten des Pedals oder Öffnen der Klappe lesen – sie müssen sich gleichmäßig zusammen ändern; Stecker, 5-V-Referenzen und Verschmutzung der Drosselklappe prüfen.
+S thermostat | Das Steuergerät erwartet, dass das Kühlmittel in einer bestimmten Zeit Betriebstemperatur (etwa 80–95 °C) erreicht. Bleibt es kalt, hängt der Thermostat wahrscheinlich offen. | Aufwärmen mit dem Diagnosegerät verfolgen; Kühlerschlauch fühlen (früh heiß = Thermostat offen); ECT-Sensor prüfen, bevor der Thermostat ersetzt wird.
+S o2up | Die Lambdasonde vor dem Katalysator misst den Restsauerstoff im Abgas, damit das Steuergerät das Gemisch richtig hält. Eine Sprungsonde schaltet zwischen 0,1 und 0,9 V; eine Breitbandsonde liefert einen Strom oder Lambdawert. | Signal im warmen Leerlauf und bei 2.500 1/min beobachten (Sprungsonde muss schnell schalten); Abgaslecks vor der Sonde, Heizung und Verkabelung prüfen.
+S o2heat | Lambdasonden haben eine elektrische Heizung, damit sie nach einem Kaltstart schnell arbeiten. Das Steuergerät prüft den Heizstrom. | Heizwiderstand messen (meist 2–15 Ω, siehe Daten), Heizungssicherung und 12-V-Versorgung prüfen.
+S o2down | Die Lambdasonde nach dem Katalysator prüft, wie gut der Katalysator Sauerstoff speichert; ihr Signal sollte ruhig sein. | Prüfen, dass das Signal bei warmer Fahrt ruhig um 0,6–0,7 V liegt; Abgaslecks und Verkabelung prüfen.
+S trim | Die Gemischadaption ist die Korrektur, die das Steuergerät hinzufügt oder wegnimmt, um das Gemisch richtig zu halten. Mager = zu viel Luft oder zu wenig Kraftstoff; fett = zu wenig Luft oder zu viel Kraftstoff. | Kurz- und Langzeitadaption im Leerlauf und bei 2.500 1/min lesen: nur im Leerlauf mager = Falschluft; überall mager = Kraftstoffdruck oder MAF. Fett: undichter Injektor, zu hoher Druck, verstopfter Luftfilter.
+S railsensor | Der Raildrucksensor liefert eine mit dem Druck steigende Spannung (etwa 0,5 V bei 0 bar). Das Steuergerät prüft, ob die Spannung in den Grenzen liegt und plausibel ist. | Bei Zündung an und Motor aus sollte die Spannung nahe 0,5 V liegen; 5-V-Referenz, Masse und Stecker prüfen; wenn möglich mit einem Manometer vergleichen.
+S injcircuit | Jeder Injektor wird vom Steuergerät geschaltet, das den Strom in jedem Injektorkreis überwacht. | Injektorwiderstand messen (Benzin 11–16 Ω; Diesel-Magnetventil 0,2–1 Ω; Piezo: mit dem Gerät prüfen), Verkabelung und Stecker prüfen; Injektoren tauschen, um zu sehen, ob der Fehler mitwandert.
+S boost | Der Ladedruck wird über ein Wastegate oder variable Leitschaufeln (VGT) geregelt. Das Steuergerät vergleicht Soll- und Istladedruck. | Soll- und Istladedruck unter Last lesen; Ladeluftschläuche und Ladeluftkühler auf Lecks prüfen, Unterdruck- oder Elektrosteller, durch Ruß klemmende VGT-Schaufeln und den Ladedrucksensor prüfen.
+S misfire | Das Steuergerät misst winzige Drehzahlschwankungen der Kurbelwelle; ein Zylinder ohne Verbrennung bremst die Kurbelwelle und wird als Aussetzer gezählt. | Aussetzerzähler je Zylinder lesen; Spule und Kerze auf einen anderen Zylinder tauschen, um zu sehen, ob der Fehler mitwandert; Kompressionstest; beim Diesel Laufruhewerte der Injektoren prüfen.
+S knock | Der Klopfsensor ist ein Mikrofon am Block, das Klopfen hört; das Steuergerät nimmt dann die Zündung zurück. | Anzugsdrehmoment des Sensors (oft 20 N·m) und Verkabelung prüfen; richtige Oktanzahl tanken; auf mechanische Geräusche achten, die der Sensor aufnehmen kann.
+S cranksensor | Der Kurbelwellensensor liefert Drehzahl und Position des Motors; ohne ihn springen die meisten Motoren nicht an. | Signal beim Starten prüfen (Drehzahl im Diagnosegerät oder Oszilloskop), Luftspalt, Geberrad, Verkabelung und Abschirmung.
+S camsensor | Der Nockenwellensensor teilt dem Steuergerät mit, in welchem Takt jeder Zylinder ist (nötig für Einspritzzeitpunkt und VVT). | Signal mit dem Oszilloskop, Verkabelung und Geberrad prüfen; Steuerzeiten prüfen, wenn auch Korrelationscodes Kurbel-/Nockenwelle auftreten.
+S glow | Glühkerzen heizen den Brennraum eines Diesels für Kaltstarts; ein Relais oder Glühzeitsteuergerät versorgt sie. | Widerstand jeder Kerze (meist 0,5–2 Ω) oder Stromaufnahme messen; Relais/Steuergerät und Sicherung prüfen.
+S egr | Die Abgasrückführung (AGR/EGR) leitet einen Teil des Abgases zurück in den Ansaugtrakt, um die Verbrennungstemperatur zu senken (weniger NOx). Das Steuergerät überwacht die Ventilstellung und/oder die Änderung der Luftmasse. | AGR-Ventil mit dem Gerät ansteuern und Stellung oder Luftmassenänderung beobachten; Ruß aus Ventil und Kanälen entfernen; Ansteuerung (Unterdruck oder elektrisch) und AGR-Kühler auf Lecks prüfen.
+S catalyst | Der Katalysator reinigt das Abgas. Das Steuergerät vergleicht die Lambdasonden vor und nach dem Kat: ein guter Katalysator macht das hintere Signal ruhig. | Zuerst Aussetzer und Gemischfehler beheben; Abgaslecks suchen; beide Sondensignale vergleichen; prüfen, ob der Katalysator beschädigt oder entfernt ist.
+S evap | Das EVAP-System speichert Kraftstoffdampf aus dem Tank in einem Aktivkohlebehälter und verbrennt ihn über ein Spülventil im Motor. Das Steuergerät prüft das System auf Dichtheit. | Zuerst die Tankdeckeldichtung prüfen; Spül- und Belüftungsventil beim Ansteuern abhören; Leitungen und Behälter mit Rauch prüfen.
+S vss | Der Geschwindigkeitssensor (oder ABS-Raddrehzahldaten) teilt Steuergerät, Getriebe und Tacho die Fahrzeuggeschwindigkeit mit. | Geschwindigkeit im Diagnosegerät mit der echten vergleichen; Sensor, Verkabelung und ABS-Daten prüfen.
+S idle | Die Leerlaufdrehzahl wird von einem Leerlaufsteller oder der elektronischen Drosselklappe geregelt. Das Steuergerät vergleicht Ist- und Solldrehzahl. | Drosselklappe und Leerlaufsteller reinigen; Falschluft suchen; nach Reinigung oder Batterietrennung den Leerlauf anlernen.
+S voltage | Das Steuergerät misst die Bordnetzspannung (Batterie und Lichtmaschine). Normal: 12,4–12,7 V in Ruhe, 13,8–14,7 V bei laufendem Motor. | Batterie, Lichtmaschinenleistung, Batteriepole und Motor-/Karosseriemassen prüfen; Spannung am Steuergerätestecker messen.
+S ecu | Das Steuergerät prüft seinen eigenen Speicher und Prozessor. Solche Codes bedeuten, dass das Steuergerät selbst oder seine Versorgung defekt sein kann. | Zuerst Versorgungen und Massen prüfen, dann Software-Update/Neuprogrammierung; das Steuergerät erst nach Bestätigung der Versorgung ersetzen.
+S tcm | Das Getriebesteuergerät (TCM) steuert die Magnetventile der Automatik und liest ihre Sensoren; ein allgemeiner Fehler versetzt das Getriebe ins Notprogramm. | TCM-Fehlerspeicher für Detailcodes lesen; Ölstand und -zustand, Stecker am Getriebe und Batteriespannung prüfen.
+S transrange | Der Wählhebelschalter (Anlasssperrschalter) meldet dem TCM die Wählhebelstellung (P, R, N, D). | Einstellung von Schalter und Gestänge, Stecker und Signal in jeder Stellung prüfen.
+S transspeed | Getriebedrehzahlsensoren messen Eingangs- (Turbinen-) und Ausgangsdrehzahl, damit das TCM Schlupf und Übersetzung berechnen kann. | Signale während der Fahrt, Verkabelung und Stecker prüfen; auch zu wenig Öl oder innerer Schlupf kann diese Codes auslösen.
+S tcc | Die Wandlerüberbrückungskupplung verbindet Motor und Getriebe bei Konstantfahrt direkt, um Kraftstoff zu sparen. Das TCM prüft den Schlupf bei angesteuerter Überbrückung. | Ölstand und -zustand, Überbrückungsmagnetventil und seinen Kreis prüfen; Rubbeln bei 60–80 km/h deutet auf den Wandler.
+S shiftsol | Schaltmagnetventile sind elektrische Ventile im Schieberkasten, die den Öldruck zum Gangwechsel lenken. | Widerstand und Kreis der Ventile messen; Ölstand und Sauberkeit prüfen (Schmutz blockiert Ventile); Ventil mit dem Gerät ansteuern.
+S dpf | Der Dieselpartikelfilter (DPF) fängt Ruß und verbrennt ihn bei der Regeneration. Das Steuergerät misst den Differenzdruck über dem Filter und berechnet Ruß- und Aschebeladung. | Rußbeladung, Differenzdruck und Regenerationsverlauf lesen; Drucksensor und Leitungen prüfen; wenn zulässig Zwangsregeneration mit dem Gerät; Ursachen für hohen Ruß suchen (Injektoren, AGR, Turbo, Kurzstrecken).
+S scr | Das SCR-System spritzt AdBlue (Harnstofflösung) ins Abgas, um NOx in Stickstoff und Wasser umzuwandeln; NOx-Sensoren prüfen das Ergebnis. | AdBlue-Stand und -Qualität prüfen (32,5 % Harnstoff, mit Refraktometer), Dosierpumpe und -ventil, Kristalle in der Leitung und NOx-Sensoren.
+S can | Steuergeräte kommunizieren über das CAN-Netz. Ein Code „Kommunikation verloren“ bedeutet, dass ein Steuergerät ein anderes eine Zeit lang nicht gehört hat. | Das stumme Steuergerät prüfen: Sicherungen, Versorgung, Masse und Stecker; CAN-Widerstand messen (etwa 60 Ω zwischen CAN-H und CAN-L bei abgeklemmter Batterie); Batteriespannung prüfen.
+S lowvoltmodule | Das Steuergerät hat eine zu niedrige Versorgungsspannung erkannt, oft beim Starten oder bei schwacher Batterie. | Batterie prüfen und laden, Pole und Massen prüfen, dann Codes löschen und erneut testen.
+S fuelpump | Das Steuergerät schaltet die Kraftstoffpumpe über ein Relais oder ein Pumpensteuergerät und überwacht diesen Kreis. | Pumpenrelais, Sicherung, Verkabelung und Pumpenstrom prüfen; Kraftstoffdruck messen.
+S oilpress | Öldrucksensor oder -schalter meldet Steuergerät und Warnleuchte, ob der Öldruck ausreicht. | Bei leuchtender Warnung den Motor abstellen; Ölstand prüfen, dann den Druck mit einem mechanischen Manometer messen, bevor man dem Sensor vertraut.
+S fan | Das Steuergerät schaltet den elektrischen Kühlerlüfter über Relais oder ein Lüftersteuergerät. | Lüfter mit dem Diagnosegerät ansteuern; Relais, Sicherungen, Lüftermotor und Verkabelung prüfen.
+S brakesw | Der Bremslichtschalter meldet Steuergerät, Getriebe und Tempomat, wann gebremst wird; zwei Kontakte müssen übereinstimmen. | Einstellung des Schalters und beide Signale im Diagnosegerät prüfen; klemmenden Schalter ersetzen.
+S imrc | Saugrohrklappen oder Drallklappen ändern die Saugrohrlänge oder den Luftdrall für mehr Drehmoment; ein Steller bewegt sie und ein Sensor meldet ihre Stellung. | Steller ansteuern und Stellung beobachten; gebrochene oder festsitzende Klappen suchen (bei manchen Dieseln Gefahr, dass Teile in den Motor fallen), Unterdruckversorgung und Verkabelung prüfen.
+S refvolt | Das Steuergerät versorgt mehrere Sensoren mit einer gemeinsamen 5-V-Referenz. Ein Kurzschluss in einem Sensor kann die Referenz absenken und mehrere Sensoren gleichzeitig ausfallen lassen. | 5-V-Referenz messen; Sensoren dieses Kreises einzeln abziehen, bis die Spannung zurückkommt.
+S overtemp | Die Kühlmitteltemperatur hat die Sicherheitsgrenze überschritten. | Motor abstellen; Kühlmittelstand, Lüfter, Thermostat, Kühler, Wasserpumpe und Kopfdichtung (Gas im Kühlmittel) prüfen.
+S overspeed | Der Motor hat seine Höchstdrehzahl überschritten, oft durch falsches Herunterschalten oder Durchgehen eines Diesels. | Fehlschaltungen und Öl im Ansaugtrakt (Turbodichtung) beim Diesel prüfen; Motor auf Schäden untersuchen.
+S regulator | Der Kraftstoffdruckregler oder das Saugdrosselventil (SCV/Zumesseinheit) regelt die Fördermenge der Hochdruckpumpe. | Widerstand und Tastverhältnis des Ventils messen; Kraftstoffsauberkeit prüfen; Ventil und Filter reinigen oder ersetzen; Niederdruckversorgung prüfen.
+S trfluid | Sensoren messen Temperatur und Druck des Getriebeöls für Schaltqualität und Schutz. | Ölstand und -zustand prüfen; Sensorwiderstand messen; Ursachen für Überhitzung suchen (Anhängerbetrieb, verstopfter Kühler).
+S gear | Das TCM vergleicht Eingangs- und Ausgangsdrehzahl: eine falsche Übersetzung bedeutet rutschende Kupplungen oder Bremsbänder. | Ölstand und -zustand prüfen; Schlupfwerte lesen; bei verbranntem Öl kann eine Getriebeinstandsetzung nötig sein.
+S alternator | Das Steuergerät steuert oder überwacht die Erregung der Lichtmaschine, um die Ladung zu regeln. | Ladespannung messen, Lichtmaschinenstecker, Riemen und Steuerleitung prüfen.
+T circuit | Das Steuergerät hat einen elektrischen Fehler in diesem Kreis erkannt (Unterbrechung, Kurzschluss oder falsche Spannung). | Stecker, Verkabelung, Sicherung und Versorgung prüfen, bevor das Teil ersetzt wird.
+T low | Die Signalspannung liegt unter dem Normalbereich – oft Kurzschluss nach Masse, unterbrochene Versorgung oder defekter Sensor. | 5-V-Referenz, Masse und Signal messen; Wackeltest an der Verkabelung.
+T high | Die Signalspannung liegt über dem Normalbereich – oft unterbrochene Masse, Kurzschluss nach Plus oder defekter Sensor. | Massekabel und Stecker prüfen; nach scheuernden Kabeln mit Kontakt zu Batteriespannung suchen.
+T range | Das Signal ist elektrisch möglich, passt aber nicht zu anderen Daten (außerhalb des Bereichs oder nicht plausibel). | Mit zugehörigen Sensoren im Diagnosegerät vergleichen; mechanische Ursachen (Lecks, Verstopfungen) suchen, bevor der Sensor ersetzt wird.
+T corr | Zwei Signale, die übereinstimmen sollten, stimmen nicht überein. | Beide Signale live vergleichen; beide Sensoren, ihre Verkabelung und die mechanischen Teile dazwischen prüfen.
+T vlow | Der gemessene Wert ist niedriger als vom Steuergerät gewünscht (eher ein mechanisches oder Versorgungsproblem als ein Kabelfehler). | Den echten Wert mit einem Messgerät messen; Lecks, Verstopfungen oder schwache Versorgung suchen.
+T vhigh | Der gemessene Wert ist höher als vom Steuergerät gewünscht. | Den echten Wert messen; Steuerventil oder Regler prüfen.
+T perf | Das System arbeitet nicht wie erwartet (Wirkungsgrad, Durchfluss oder Ansprechen zu schlecht). | Das System als Ganzes prüfen: Lecks, Verstopfungen, Verschleißteile; zuerst die Grundursachen beheben.
+T lean | Das Gemisch ist zu mager: zu viel Luft oder zu wenig Kraftstoff. | Falschluft, zu niedrigen Kraftstoffdruck, verschmutzten MAF, verstopfte Injektoren suchen.
+T rich | Das Gemisch ist zu fett: zu viel Kraftstoff oder zu wenig Luft. | Undichte Injektoren, zu hohen Kraftstoffdruck, verstopften Luftfilter, defekte Sensoren suchen.
+T lost | Ein Steuergerät hört ein anderes Steuergerät im Netz nicht mehr. | Versorgung, Masse und Stecker des stummen Steuergeräts sowie die Netzverkabelung prüfen.
+T miss | In einem oder mehreren Zylindern ist die Verbrennung ausgefallen. | Zylinder bestimmen, dann Zündung/Einspritzung, Kompression und Gemisch in dieser Reihenfolge prüfen.
+T internal | Interner Fehler des Steuergeräts. | Versorgungen und Massen prüfen, Software aktualisieren; das Steuergerät erst danach ersetzen.
+F 0 | Daten gültig, aber über dem normalen Betriebsbereich – höchste Schwere
+F 1 | Daten gültig, aber unter dem normalen Betriebsbereich – höchste Schwere
+F 2 | Daten sprunghaft, zeitweise oder falsch
+F 3 | Spannung über normal oder Kurzschluss nach Plus
+F 4 | Spannung unter normal oder Kurzschluss nach Masse
+F 5 | Strom unter normal oder Leitungsunterbrechung
+F 6 | Strom über normal oder Masseschluss
+F 7 | Mechanisches System reagiert nicht oder ist verstellt
+F 8 | Unnormale Frequenz, Pulsbreite oder Periode
+F 9 | Unnormale Aktualisierungsrate
+F 10 | Unnormale Änderungsgeschwindigkeit
+F 11 | Ursache unbekannt
+F 12 | Defektes intelligentes Gerät oder Bauteil
+F 13 | Außerhalb der Kalibrierung
+F 14 | Besondere Anweisungen
+F 15 | Daten gültig, aber über dem normalen Betriebsbereich – geringste Schwere
+F 16 | Daten gültig, aber über dem normalen Betriebsbereich – mittlere Schwere
+F 17 | Daten gültig, aber unter dem normalen Betriebsbereich – geringste Schwere
+F 18 | Daten gültig, aber unter dem normalen Betriebsbereich – mittlere Schwere
+F 19 | Fehlerhafte Daten vom Netzwerk empfangen
+F 20 | Daten nach oben gedriftet
+F 21 | Daten nach unten gedriftet
+F 31 | Zustand liegt vor
+N 51 | Drosselklappenstellung
+N 84 | Fahrzeuggeschwindigkeit (Räder)
+N 91 | Fahrpedalstellung
+N 94 | Kraftstoffförderdruck
+N 97 | Anzeige Wasser im Kraftstoff
+N 98 | Motorölstand
+N 100 | Motoröldruck
+N 102 | Ladedruck (Saugrohrdruck)
+N 105 | Saugrohrtemperatur
+N 107 | Luftfilter-Differenzdruck
+N 108 | Luftdruck
+N 110 | Kühlmitteltemperatur
+N 111 | Kühlmittelstand
+N 157 | Raildruck (Einspritzrail 1)
+N 158 | Batteriespannung (Zündschalter)
+N 168 | Batteriespannung (Versorgung)
+N 174 | Kraftstofftemperatur
+N 175 | Motoröltemperatur
+N 190 | Motordrehzahl
+N 597 | Bremsschalter
+N 636 | Motorpositionssensor (Nockenwelle)
+N 639 | J1939-Netz 1 (CAN-Bus)
+N 651 | Injektor Zylinder 1
+N 652 | Injektor Zylinder 2
+N 653 | Injektor Zylinder 3
+N 654 | Injektor Zylinder 4
+N 655 | Injektor Zylinder 5
+N 656 | Injektor Zylinder 6
+N 723 | Motordrehzahlsensor 2 (Nockenwelle)
+N 1761 | AdBlue-Tankfüllstand
+N 3216 | NOx-Sensor vor SCR-Katalysator (Eingang)
+N 3226 | NOx-Sensor nach SCR-Katalysator (Ausgang)
+N 3251 | DPF-Differenzdruck
+N 4364 | SCR-Umwandlungswirkungsgrad

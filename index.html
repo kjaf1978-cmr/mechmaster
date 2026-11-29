@@ -100,7 +100,7 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.12.0</span><button class="hsearch" id="hsearch" aria-label="Search: describe the situation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button><select id="langsel" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="de">DE</option></select><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
+<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.13.0</span><button class="hsearch" id="hsearch" aria-label="Search: describe the situation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button><select id="langsel" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="de">DE</option></select><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
 <main id="app"><p>Loading…</p></main>
 <nav class="tabs" id="tabs">
 <button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l9-4 9 4-9 4z"/><path d="M7 8v5c0 2 10 2 10 0V8"/></svg>Learn</button>
@@ -109,13 +109,13 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <button data-tab="driver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M3.5 10h17M12 14v7"/></svg>Driver</button>
 <button data-tab="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Progress</button>
 </nav>
-<script src="diagrams.js?v=1.12.0"></script>
-<script src="diagrams2.js?v=1.12.0"></script>
-<script src="diagrams3.js?v=1.12.0"></script>
-<script src="data.js?v=1.12.0"></script>
-<script src="search.js?v=1.12.0"></script>
-<script src="stats.js?v=1.12.0"></script>
-<script>(function(){var L;try{L=(JSON.parse(localStorage.getItem('mechmaster.v1'))||{}).lang;}catch(e){}if(!L){var n=(navigator.language||'en').slice(0,2).toLowerCase();L=(n==='fr'||n==='de')?n:'en';}window.APPLANGCODE=L;document.documentElement.lang=L;if(L!=='en')document.write('<script src="lang.'+L+'.js?v=1.12.0"><\/script>');})();</script>
+<script src="diagrams.js?v=1.13.0"></script>
+<script src="diagrams2.js?v=1.13.0"></script>
+<script src="diagrams3.js?v=1.13.0"></script>
+<script src="data.js?v=1.13.0"></script>
+<script src="search.js?v=1.13.0"></script>
+<script src="stats.js?v=1.13.0"></script>
+<script>(function(){var L;try{L=(JSON.parse(localStorage.getItem('mechmaster.v1'))||{}).lang;}catch(e){}if(!L){var n=(navigator.language||'en').slice(0,2).toLowerCase();L=(n==='fr'||n==='de')?n:'en';}window.APPLANGCODE=L;document.documentElement.lang=L;if(L!=='en')document.write('<script src="lang.'+L+'.js?v=1.13.0"><\/script>');})();</script>
 <script>
 {
 const D = window.APPDATA;
@@ -468,6 +468,24 @@ function rank(){ const sel=[...DX.sel]; if(!sel.length) return []; const pf=prio
     const cover=hit/sel.length; const score=(base+cond)*(0.55+0.45*cover)*(0.85+0.075*c.pr)*pf(c.id);
     res.push({c,score,hit}); }
   res.sort((a,b)=>b.score-a.score); const top=res[0]?.score||1; res.forEach(r=>r.pct=Math.max(5,Math.round(r.score/top*100))); return res.slice(0,8); }
+
+// ---- fault code explanation (SAE J2012 structure, J1939 SPN/FMI for trucks) ----
+const OSYS=()=> (PACK&&PACK.osys)||D.obdsys;
+const OLET={P:'Powertrain (engine, gearbox)',C:'Chassis (brakes, steering, suspension)',B:'Body (airbags, comfort, lights)',U:'Network (communication between modules)'};
+const OSUB={'0':'Fuel and air metering, auxiliary emission controls','1':'Fuel and air metering','2':'Fuel and air metering (injector circuits)','3':'Ignition system or misfire','4':'Auxiliary emission controls','5':'Vehicle speed, idle control and auxiliary inputs','6':'Computer and output circuits','7':'Transmission','8':'Transmission','9':'Transmission','A':'Hybrid propulsion'};
+function obdExplain(x){ const O=OSYS(); const sy=O.S[x.s], ty=O.T[x.t]; if(!sy||!ty) return '';
+  return `<div class="small" style="margin-top:6px"><b>What the system does</b><p style="margin:.2em 0 .5em">${esc(sy[0])}</p><b>Type of fault</b><p style="margin:.2em 0 .5em">${esc(ty[0])}</p><b>How to test</b><ol style="margin:.2em 0"><li>${esc(ty[1])}</li><li>${esc(sy[1])}</li></ol></div>`; }
+function obdDecode(c){ const L=c[0], d2=c[1], d3=c[2];
+  const gen = L==='U' ? (d2==='0'||d2==='3') : (d2==='0'||d2==='2'||(L==='P'&&d2==='3'&&d3>='4'));
+  return `<div class="card flat" style="margin:8px 0"><b>${esc(c)}</b> – <span>Code structure</span><ul class="small" style="margin:.3em 0"><li><b>${esc(L)}</b> = <span>${OLET[L]}</span></li><li><b>${esc(d2)}</b> = <span>${gen?'Generic code (same meaning on all brands, SAE J2012)':'Manufacturer-specific code – meaning depends on the brand: use the brand tool or workshop manual'}</span></li>${L==='P'&&OSUB[d3]?`<li><b>${esc(d3)}</b> = <span>${OSUB[d3]}</span></li>`:''}</ul><p class="small muted"><span>This exact code is not in the offline list. Note it with the vehicle brand and model and check it in the manufacturer information.</span></p></div>`; }
+function j1939HTML(v){ const m=v.match(/SPN\s*(\d{1,6})\D+FMI\s*(\d{1,2})/i)||v.match(/^(\d{2,6})\s*[\/\-: ]\s*(\d{1,2})$/); if(!m) return '';
+  const O=OSYS(), spn=m[1], fmi=String(+m[2]); const sn=O.N[spn], fm=O.F[fmi];
+  return `<div class="card flat" style="margin:8px 0"><b>SPN ${esc(spn)} · FMI ${esc(fmi)}</b> – <span>Truck code (J1939)</span><ul class="small" style="margin:.3em 0"><li><b>SPN</b> (<span>parameter</span>): ${sn?esc(sn):'<span>Unknown SPN – look it up in the engine maker\'s list</span>'}</li><li><b>FMI</b> (<span>failure mode</span>): ${fm?esc(fm):'<span>Not a standard FMI number</span>'}</li></ul></div>`; }
+function obdMatches(v){ const V=v.toUpperCase(); return V.length<2?[]:D.obd.filter(x=>x.c.startsWith(V)||x.d.toUpperCase().includes(V)).slice(0,8); }
+function obdHTML(v){ v=(v||'').trim(); if(v.length<2) return ''; const j=j1939HTML(v); if(j) return j; const V=v.toUpperCase(); const m=obdMatches(v);
+  let h=m.map(x=>`<div class="card flat" style="margin:8px 0"><b>${esc(x.c)}</b> – ${esc(x.d)}${obdExplain(x)}<span class="small muted"><span>Typical causes:</span> ${esc(x.x)}</span>${(x.k||[]).map(causeById).filter(Boolean).map(c=>`<details class="obdc"><summary><b>${esc(c.n)}</b></summary><details><summary>How to confirm (tests)</summary><ol>${c.t.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></details>${fixHTML(c,false)}</details>`).join('')}</div>`).join('');
+  if(/^[PCBU][0-9A-F]{4}$/.test(V) && !m.some(x=>x.c===V)) h=obdDecode(V)+h;
+  return h || '<p class="small muted">No match in the offline list. The first letter shows the system (P powertrain, C chassis, B body, U network); a second digit 1 means manufacturer-specific.</p>'; }
 const URG=[['ok','Usually safe to drive carefully – plan repair'],['warn','Repair soon – drive gently'],['stop','Stop / do not drive until checked']];
 function vDiag(){
   const b=brandById(S.brand); const er=DX.text?engine().search(DX.text,{brand:S.brand,prior:priorFn()}):null; const sugg=er?er.syms.map(x=>x.id).filter(id=>!DX.sel.has(id)):[];
@@ -496,11 +514,10 @@ function vDiag(){
        ${LESSON[c.l]?`<button class="btn sec small" data-act="lesson" data-v="${c.l}">Learn the principle: ${esc(c.l)} ${esc(LESSON[c.l].title)}</button>`:''}</div>`; }).join('');
     h+=`<p class="small muted">Ranking is a guide based on typical cause–symptom links. Always confirm with the listed tests before replacing parts. If a red "stop" item is possible, do not drive until it is ruled out.</p>`;
   } else h+=`<div class="card flat"><p class="muted" style="margin:0">Select at least one symptom to see likely causes.</p></div>`;
-  h+=`<h2>Fault code lookup (OBD-II)</h2><div class="card"><label for="obd" class="small"><b>Enter a code</b> (e.g. P0301, P0087, U0100)</label><input id="obd" type="search" placeholder="P0…" autocomplete="off"><div id="obdres"></div><p class="small muted">${D.obd.length} common generic and brand codes. A code tells you what the computer detected, not which part failed – test before replacing.</p></div>`;
+  h+=`<h2>Fault code lookup (OBD-II)</h2><div class="card"><label for="obd" class="small"><b>Enter a code</b> <span>(e.g. P0301, P0087, U0100, or a truck code like SPN 110 FMI 0)</span></label><input id="obd" type="search" placeholder="P0…" autocomplete="off"><div id="obdres"></div><p class="small muted"><span>Offline list:</span> ${D.obd.length} <span>codes with detailed explanations, plus a decoder for any other code and for truck codes (J1939). A code tells you what the computer detected, not which part failed – test before replacing.</span></p></div>`;
   after=()=>{ const t=$('#dtext'); t.addEventListener('input',()=>{ DX.text=t.value; clearTimeout(t._d); t._d=setTimeout(()=>{ const pos=t.selectionStart; render(); const n=$('#dtext'); n.focus(); try{n.setSelectionRange(pos,pos);}catch(e){} },450); });
     bindPicker();
-    const o=$('#obd'); o.addEventListener('input',()=>{ const v=o.value.trim().toUpperCase(); const m=v.length<2?[]:D.obd.filter(x=>x.c.startsWith(v)||x.d.toUpperCase().includes(v)).slice(0,12);
-      $('#obdres').innerHTML=m.map(x=>`<div class="card flat" style="margin:8px 0"><b>${esc(x.c)}</b> – ${esc(x.d)}<br><span class="small muted"><span>Typical causes:</span> ${esc(x.x)}</span>${(x.k||[]).map(causeById).filter(Boolean).map(c=>`<details class="obdc"><summary><b>${esc(c.n)}</b></summary><details><summary>How to confirm (tests)</summary><ol>${c.t.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></details>${fixHTML(c,false)}</details>`).join('')}</div>`).join('') || (v.length>=2?'<p class="small muted">No match in the offline list. The first letter shows the system (P powertrain, C chassis, B body, U network); a second digit 1 means manufacturer-specific.</p>':''); }); };
+    const o=$('#obd'); if(DX.obd) o.value=DX.obd; const show=()=>{ DX.obd=o.value.trim(); $('#obdres').innerHTML=obdHTML(DX.obd); }; o.addEventListener('input',show); if(DX.obd) show(); };
   return h;
 }
 
