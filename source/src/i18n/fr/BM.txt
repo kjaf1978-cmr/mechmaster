@@ -1,0 +1,152 @@
+%LEVEL BMW | Module spécialiste BMW | Voitures et SUV BMW au Cameroun de 1995 à 2025 : identification, moteurs, refroidissement, électronique et pannes connues.
+
+# BMW-01 | BMW | Identifier les véhicules et moteurs BMW
+@practical Lire le VIN (les 7 derniers caractères servent à la recherche de pièces), identifier le code châssis (E/F/G) et le code moteur (M/N/B/S) ; faire un diagnostic complet et lire l'historique d'entretien à partir de la clé/des données CBS.
+Les BMW au Cameroun sont surtout des importations d'occasion d'Europe : **Série 3** (E36, E46, E90, F30, G20), **Série 5** (E39, E60, F10, G30), **X3** (E83, F25, G01), **X5** (E53, E70, F15, G05), **X1, X6, Série 7**.
+
+## Codes châssis
+- **Série E** (jusqu'à ~2013), **série F** (2010–2019), **série G** (2017+). Exemple : **E46** = Série 3 1998–2006 ; **F10** = Série 5 2010–2017 ; **E70** = X5 2006–2013.
+- Les catalogues de pièces BMW utilisent les **7 derniers caractères du VIN**.
+
+## Codes moteur
+| Code | Type | Monté sur | Problèmes connus |
+|---|---|---|---|
+| **M52/M54** | 6 cylindres en ligne essence 2,0–3,0 | E39, E46, E53, E60 | Pièces plastique du circuit de refroidissement, joints du VANOS, soupape de dégazage du carter (CCV), joint du support de filtre à huile |
+| **N42/N46** | 4 cylindres essence 1,8/2,0 | E46, E90 | Usure de la chaîne/des guides de distribution, moteur Valvetronic, consommation d'huile |
+| **N52/N53/N54/N55** | 6 cylindres 3,0 (N54/N55 turbo) | E90, E60, F10, E70 | Panne de la pompe à eau électrique, joint du support de filtre à huile, pompe haute pression et injecteurs du N54, claquement de wastegate |
+| **N20/B48/B58** | 2,0 / 3,0 turbo | F30, F10, G20, G30, X3/X5 | Guides de chaîne du N20 (premiers), refroidissement, tube de suralimentation (B58) |
+| **M57/N57** | 6 cylindres diesel 3,0 | E39, E46, E60, E70, F10, X5 | Volets de turbulence (M57, peuvent tomber dans le moteur), EGR, injecteurs, FAP, turbo |
+| **M47/N47** | 4 cylindres diesel 2,0 | E46, E90, F30, X3 | **N47 : chaîne de distribution à l'arrière du moteur – usure/casse de la chaîne (claquement), très coûteux** |
+| **B47/B57** | Diesel 2,0 / 3,0 | Séries F/G | Généralement amélioré ; rappel du refroidisseur EGR sur certains marchés |
+
+## Diagnostic
+Systèmes concessionnaire BMW : **ISTA** (diagnostic) et **ISTA/P / E-sys** (programmation et codage). Les indépendants utilisent des outils multimarques compatibles BMW. Le **CBS** (Condition Based Service – entretien selon l'état) calcule les intervalles à partir de la qualité de l'huile, des capteurs d'usure des freins, etc. ; à remettre à zéro après l'entretien. Le remplacement de la batterie doit être **enregistré** (et codé si le type/la capacité change), sinon la stratégie de charge de l'alternateur abîme la batterie neuve.
+
+?? Dans les codes châssis BMW, l'E46 est :
++ La Série 3 1998–2006
+- La Série 5 2010
+- Le X5 2018
+- Un camion
+= E = séries de l'ancienne génération.
+?? La recherche de pièces BMW utilise en général :
++ Les 7 derniers caractères du VIN
+- La taille des pneus
+- Seulement le code peinture
+- Le numéro de série de la radio
+= Unique pour chaque véhicule.
+?? Un problème grave connu des diesels N47 est :
++ L'usure/la casse de la chaîne de distribution à l'arrière du moteur
+- La panne du freinage pneumatique
+- La casse des ressorts à lames
+- Le givrage du carburateur
+= Un claquement côté boîte est un signe d'alerte.
+?? Les volets de turbulence du diesel M57 peuvent :
++ Casser et tomber dans le moteur, causant de gros dégâts
+- Améliorer la puissance pour toujours
+- Nettoyer le FAP
+- Charger la batterie
+= Beaucoup de propriétaires les remplacent ou les obturent sur conseil d'un spécialiste (vérifier la légalité/les émissions).
+?? Après le remplacement de la batterie sur une BMW, il faut :
++ Enregistrer (et éventuellement coder) la nouvelle batterie
+- Rien
+- Remplacer l'alternateur
+- Purger les freins
+= Sinon la charge est incorrecte.
+?? Les moteurs N54 sont connus pour des problèmes de :
++ Pompe à carburant haute pression et d'injecteurs
+- Ressorts à lames
+- Seulement de suspension pneumatique
+- Sellette
+= Moteur bi-turbo à injection directe.
+?? Le CBS de BMW signifie :
++ Condition Based Service – intervalles basés sur les données d'état réelles
+- Système de freinage central
+- Capteur de dérivation du refroidissement
+- Économiseur de batterie
+= Remettre à zéro après chaque opération d'entretien.
+?? Le logiciel de diagnostic concessionnaire BMW est :
++ ISTA
+- GDS
+- MUT-III
+- HDS
+= E-sys/ISTA-P pour le codage et la programmation.
+
+# BMW-02 | BMW | Refroidissement, électronique, xDrive et pannes connues BMW
+@practical Faire un test de pression du circuit de refroidissement d'une BMW et le purger avec la procédure de purge par pompe à eau électrique ; contrôler le joint du support de filtre à huile ; diagnostiquer une panne du servomoteur de boîte de transfert xDrive.
+## Refroidissement – le point faible des BMW en climat chaud
+Les BMW utilisent beaucoup de pièces de refroidissement en **plastique** (boîtes à eau du radiateur, vase d'expansion, boîtier de thermostat, raccords de durites) et, sur les moteurs essence de la série N, une **pompe à eau électrique**. Avec la chaleur et l'âge, le plastique devient cassant et se fissure → perte soudaine de liquide et surchauffe. Les culasses en aluminium se voilent vite en cas de surchauffe.
+- Remplacer les pièces plastique à titre préventif à fort kilométrage/âge.
+- Procédure de purge : beaucoup de modèles se purgent automatiquement par une routine contact mis (la pompe électrique fait des cycles) – suivre exactement la procédure ; les poches d'air provoquent des surchauffes.
+- Les fuites du **joint du support de filtre à huile** et du **joint de couvre-culasse** font couler de l'huile sur l'échappement chaud/les courroies (risque d'incendie ; sur certains moteurs, la courroie peut être rongée et aspirée dans le joint spi avant du moteur).
+
+## Électronique
+- Beaucoup de calculateurs sur K-CAN, PT-CAN, FlexRay (récents).
+- Les pannes du **module de plancher (FRM)** touchent l'éclairage et les vitres, souvent après une tension de batterie basse.
+- Une **infiltration d'eau** dans le coffre (feux arrière/antennes) peut abîmer les calculateurs placés là (E60, E90, X5).
+- Codage obligatoire après le remplacement de nombreuses pièces (phares, batteries, calculateurs).
+
+## Transmission
+- Transmission intégrale **xDrive** : boîte de transfert avec servomoteur électrique ; le pignon en plastique du servomoteur s'use → alertes « 4×4 / xDrive » ; l'huile de boîte de transfert doit être changée (elle est souvent dite « à vie ») ; des pneus différents abîment la boîte de transfert.
+- Boîtes automatiques **ZF 5HP/6HP/8HP** : fuites de la douille du mécatronique, vidanges recommandées (ZF conseille des vidanges périodiques malgré la mention « à vie »).
+- L'usure du différentiel arrière et du palier central/flector (guibo) de l'arbre de transmission provoque des vibrations.
+
+## Suspension
+Silentblocs des bras avant (silentblocs de tirant), silentblocs du berceau arrière, confort ferme des pneus runflat, ressorts pneumatiques des X5 E53/E70.
+
+## Pannes connues par modèle
+| Modèle | Problèmes connus |
+|---|---|
+| **E39/E46/E53 (M54/M57)** | Plastiques du refroidissement, soupape CCV, joints du VANOS, volets de turbulence (M57), lève-vitres |
+| **E60/E90 (N52/N47/N53)** | Pompe à eau électrique, chaîne du N47, joint du support de filtre à huile, module FRM, infiltration d'eau dans le coffre |
+| **F10/F30 (N20/N47/N57/B47)** | Guides de chaîne du N20, chaîne du N47, rappel du refroidisseur EGR (certains), servomoteur xDrive |
+| **X5 E53/E70** | Ressorts pneumatiques, boîte de transfert/servomoteur, refroidissement, EGR/FAP des M57/N57 |
+| **Série G** | Récentes : suivre les rappels/notes techniques ; réparations demandant beaucoup de programmation |
+
+?? Pourquoi le refroidissement est-il un point faible des BMW en climat chaud ?
++ Beaucoup de pièces plastique deviennent cassantes et se fissurent ; la surchauffe voile les culasses en aluminium
+- Elles n'ont pas de liquide de refroidissement
+- Elles utilisent le freinage pneumatique
+- Elles sont en bois
+= Remplacer les plastiques à titre préventif.
+?? Beaucoup de moteurs essence BMW de la série N ont :
++ Une pompe à eau électrique
+- Aucune pompe à eau
+- Seulement une pompe entraînée par pignons
+- Une pompe diesel
+= Elle demande une procédure de purge spéciale.
+?? Les fuites du joint de support de filtre à huile BMW sont dangereuses car :
++ L'huile peut couler sur des pièces chaudes ou détériorer la courroie d'accessoires
+- Elles améliorent la lubrification
+- Elles refroidissent le moteur
+- Elles n'ont aucun effet
+= Risque d'incendie et de rupture de courroie.
+?? Les alertes xDrive sur les SUV BMW viennent souvent :
++ D'un pignon usé du servomoteur de boîte de transfert
+- Des bougies
+- De la radio
+- Des balais d'essuie-glace
+= Contrôler aussi l'huile de transfert et les tailles de pneus.
+?? Une infiltration d'eau dans le coffre d'une E60/E90 peut abîmer :
++ Les calculateurs placés dans le coffre
+- Les bougies
+- Les pneus
+- Les plaquettes de frein
+= Contrôler les joints des feux arrière et les évacuations.
+?? ZF recommande que l'huile « à vie » des boîtes automatiques BMW soit :
++ Changée périodiquement
+- Jamais changée
+- Mélangée à l'huile moteur
+- Remplacée par de l'eau
+= L'huile se dégrade, surtout dans la chaleur.
+?? Des vibrations d'arbre de transmission sur une BMW peuvent venir :
++ D'un flector (guibo) ou d'un palier central usé
+- D'un manque de lave-glace
+- De filtres propres
+- Du codage de la batterie
+= Inspecter les pièces en caoutchouc à la recherche de fissures.
+?? Après le remplacement des phares ou de calculateurs sur les BMW récentes, il faut souvent :
++ Un codage/une programmation avec un logiciel de niveau concessionnaire
+- Rien
+- Des pneus neufs
+- Une vidange du liquide de refroidissement
+= Beaucoup de composants sont appairés par logiciel.

@@ -1,0 +1,151 @@
+%LEVEL HYU | Hyundai-Spezialmodul | Hyundai-Pkw, SUV, Transporter und leichte Lkw in Kamerun 1995–2025: Identifikation, CRDi- und Benzinmotoren, Getriebe und bekannte Fehler.
+
+# HYU-01 | Hyundai | Hyundai-Fahrzeuge und Motoren identifizieren
+@practical FIN und Motorcode finden (am Block eingeschlagen, oft nahe dem Getriebeflansch); die Motorfamilie bestimmen; Codes mit einem Diagnosegerät (GDS-kompatibel) lesen.
+In Kamerun verbreitete Hyundai-Modelle: **Accent**, **Elantra**, **Sonata**, **i10/i20/i30**, **Tucson** (JM, LM/ix35, TL, NX4), **Santa Fe** (SM, CM, DM, TM), **Creta**, **H-1/Starex**-Transporter, leichte Lkw **Porter (H-100)**, Lkw **HD65/HD72/HD78**, **Galloper/Terracan** (ältere 4×4) sowie die Kia-Schwestermodelle (Sportage, Sorento, Rio, Cerato, K2700), die Motoren und Teile teilen.
+
+## Hyundai-Motorfamilien
+| Familie | Beispiele | Bauart | Verbaut in | Steuertrieb |
+|---|---|---|---|---|
+| **D4BA/D4BB/D4BF/D4BH** | 2.5 TCI | Diesel mit Vorkammer (vom Mitsubishi 4D56 abgeleitet) | H-100/Porter, Galloper, Starex, Terracan | Riemen + Ausgleichswellenriemen |
+| **D4CB** (A-Motor) | 2.5 CRDi | Common Rail | H-1/Starex, Porter II, Sorento, Terracan | **Kette** |
+| **D4EA / D4EB** | 2.0 / 2.2 CRDi | Common Rail | Santa Fe SM/CM, Tucson JM | Riemen (D4EA) / Kette (D4EB) |
+| **D4HA/D4HB** (R-Motor) | 2.0 / 2.2 CRDi | Common Rail | Tucson LM/TL, Santa Fe DM/TM, Sorento | Kette |
+| **D4FB/D4FC** (U-Motor) | 1.6 / 1.4 CRDi | Common Rail | Accent, i20, i30, Creta | Kette |
+| **D4DD/D4DB/D4GA** | 3.9 / 3.3 | Lkw-Diesel | HD65/HD72/HD78, County-Bus | Zahnräder |
+| **G4EC/G4EE** (Alpha) | 1.5 / 1.4 | Benziner | Accent (älter) | Riemen |
+| **G4FA/G4FC/G4FG** (Gamma) | 1.4 / 1.6 | Benziner | Accent, i20, i30, Elantra, Creta | Kette |
+| **G4GC** (Beta) | 2.0 | Benziner | Elantra, Tucson JM, Coupé | Riemen |
+| **G4KD/G4KE/G4KJ** (Theta II) | 2.0 / 2.4 | Benziner (MPI/GDI) | Sonata, Santa Fe, Tucson ix35 | Kette |
+| **G6EA/G6BA** | 2.7 V6 | Benziner | Santa Fe, Tucson, Sonata | Riemen |
+
+## Diagnose
+Hyundai/Kia-Händlersoftware: **GDS** (Global Diagnostic System). Viele Mehrmarken-Diagnosegeräte unterstützen Hyundai, einschließlich Eingabe der Injektorcodes (CRDi), DPF-Regeneration und Wegfahrsperrenfunktionen.
+
+?? Welcher Hyundai-Diesel hat eine Steuerkette?
++ D4CB 2.5 CRDi
+- D4BH 2.5 TCI
+- G4EC
+- G6BA
+= Die D4B-Familie hat Riemen wie der Mitsubishi 4D56, von dem sie abstammt.
+?? Der Hyundai D4BH ist abgeleitet von:
++ Der Konstruktion des Mitsubishi 4D56
+- Toyota 1HZ
+- Mercedes OM651
+- Caterpillar C9
+= Gleiche Anordnung Riemen + Ausgleichswellenriemen.
+?? Die Hyundai-Händler-Diagnosesoftware ist:
++ GDS
+- HDS
+- Xentry
+- ODIS
+= Global Diagnostic System.
+?? Der Theta-II-Benziner G4KE 2.4 steckt in:
++ Sonata, Santa Fe, Tucson ix35
+- HD72-Lkw
+- Nur Porter-Diesel
+- Galloper-Diesel
+= 2,4-L-Benziner mit Kette (MPI oder GDI).
+?? Kia-Modelle teilen oft Motoren mit Hyundai, daher:
++ Sind Teile und Verfahren nach Motorcode häufig austauschbar
+- Wird nichts geteilt
+- Verwendet Kia nur Toyota-Motoren
+- Wird nur der Lack geteilt
+= Z. B. teilen Sorento und Santa Fe die R-Motoren.
+?? Welche Motorfamilie verwenden HD72/HD78-Lkw?
++ Lkw-Diesel D4DB/D4DD/D4GA
+- G4FA-Benziner
+- D4FB 1.6
+- G6EA V6
+= Schwere Diesel mit Zahnradsteuertrieb.
+?? Wo ist der Hyundai-Motorcode meist eingeschlagen?
++ Am Motorblock, oft nahe dem Getriebeflansch
+- Auf dem Dach
+- Auf einem Reifen
+- Auf dem Sicherheitsgurt
+= Manchmal auch auf dem FIN-/Datenschild.
+?? Der D4HB (R-Motor) verwendet:
++ Common Rail und eine Steuerkette
+- Mechanische Pumpe und Riemen
+- Vergaser
+- Nur Elektroantrieb
+= Verbaut in Santa Fe DM/TM und Tucson TL.
+
+# HYU-02 | Hyundai | Bekannte Hyundai-Fehler, Getriebe und Wartung
+@practical An einem D4CB oder D4EA die Injektordichtungen prüfen und eine Rücklaufmengenmessung der Injektoren durchführen; an einem Theta-II-Motor den Ölstand prüfen und auf Lagerklopfen hören; den Rückrufstatus per FIN prüfen.
+## Bekannte Fehler nach Motor
+- **D4BH/D4BF (2.5 TCI)**: Riemen (Steuer- und Ausgleichswellenriemen) – zusammen ersetzen; Zylinderkopfrisse nach Überhitzung; undichte Einspritzpumpe; Glühkerzen.
+- **D4CB 2.5 CRDi**: **Verschleiß von Steuerkette und Spanner** (Rasseln – früh beheben), undichte Injektordichtungen, Injektorverschleiß, AGR, Zweimassenschwungrad bei Schaltgetrieben, klemmender VGT-Turbo (spätere Versionen).
+- **D4EA 2.0 CRDi**: Zahnriemenintervall, Injektoren, Drallklappen, AGR.
+- **D4HA/D4HB**: AGR und DPF (bei DPF-Versionen), Injektoren; Kette im Allgemeinen zuverlässig.
+- **Theta II G4KD/G4KJ (2.0/2.4 GDI, ~2011–2019)**: **Pleuellagerschaden** (Klopfen, Motorfresser, Brandgefahr) führte in mehreren Märkten zu großen Rückrufen und verlängerten Garantien (Software-Update des Klopfsensors + Motortausch bei Schaden) – FIN prüfen und auf Klopfen hören; Ölverbrauch.
+- **Gamma 1.4/1.6**: im Allgemeinen zuverlässig; Kettenrasseln bei manchen mit hoher Laufleistung.
+- **G6EA/G6BA 2.7 V6**: Zahnriemenintervall; Öllecks.
+
+## Getriebe
+- 4- und 5-Gang-Automatik (A4CF, F4A, A5SR) und 6-Gang (A6MF/A6LF): Ölzustand (SP-III / SP-IV), Magnetventilfehler; Hyundai bezeichnet das Öl oft als „Lebensdauerfüllung“ – bei erschwertem Einsatz trotzdem wechseln.
+- **DCT** (7-Gang-Trockenkupplung, neuere i30/Tucson/Creta): Rupfen bei niedriger Geschwindigkeit, Kupplungsverschleiß – Software-Updates.
+- **Allrad**: Bedarfskupplung (Magna/Dymos) bei Tucson/Santa Fe; identische Reifen Pflicht; zuschaltbare Verteilergetriebe bei Galloper/Terracan.
+
+## Bekannte Fehler nach Modell
+| Modell | Bekannte Probleme |
+|---|---|
+| **Accent** | Vordere Fahrwerksbuchsen, Zündspulen, Klimakompressor |
+| **Elantra** | Geräusch der Lenksäulenkupplung (elektrische Servolenkung), Klima |
+| **Tucson JM/LM** | D4EA-Injektoren/-Riemen, Hinterachskupplung, Klima, hintere Fahrwerksbuchsen |
+| **Santa Fe SM/CM/DM** | Injektoren D4EA/D4EB/D4HB, Steuertrieb (Riemen beim D4EA), Riemen des 2.7 V6, Theta-II-Klopfen (Benzinversionen 2.4 GDI) |
+| **H-1/Starex** | D4CB-Steuerkette, Injektoren, Zweimassenschwungrad, hintere Federn bei Überladung |
+| **Porter/H-100** | Überladung (Federn, Kupplung, Bremsen), Probleme der D4BH/D4CB |
+| **HD65/HD72** | Überladung, Bremsen (bei manchen luftunterstützte Hydraulik), Kühlung an Steigungen |
+
+## Wartungsregeln
+Das vorgeschriebene Öl verwenden (API/ACEA-Klassen laut Handbuch; Low-SAPS für Diesel mit DPF), Intervalle bei erschwertem Einsatz verkürzen, Zahnriemen der D4B- und D4EA-Motoren im Intervall ersetzen, bei CRDi-Motoren auf ausgezeichnete Kraftstofffilterung achten.
+
+?? Ein bekanntes ernstes Problem der Hyundai-Theta-II-2.0/2.4-GDI-Motoren ist:
++ Pleuellagerschaden mit Klopfen und Motorfresser (Rückrufe/verlängerte Garantien)
+- Undichte Luftfederung
+- Kettenspannung
+- Blattfederbruch
+= FIN prüfen und auf Klopfen hören.
+?? Ein Rasseln vorne an einem D4CB-Motor sollte geprüft werden auf:
++ Verschleiß von Steuerkette und Spanner
+- Nur ein lockeres Nummernschild
+- Normalen Betrieb
+- Zu wenig Scheibenwaschwasser
+= Früh beheben, um Motorschaden zu vermeiden.
+?? Bei D4BH-Motoren muss der Riemenservice umfassen:
++ Zahnriemen und Ausgleichswellenriemen zusammen mit den Spannern
+- Nur den Lichtmaschinenriemen
+- Keine Riemen
+- Kettenwechsel
+= Gleiches Prinzip wie beim Mitsubishi 4D56.
+?? Hyundai-Automatiköle sind oft als „Lebensdauerfüllung“ bezeichnet. Bei erschwertem Einsatz sollte man:
++ Das Öl trotzdem regelmäßig wechseln, mit dem vorgeschriebenen Typ (SP-III/SP-IV)
+- Es nie wechseln
+- Motoröl verwenden
+- Es komplett ablassen und fahren
+= Hitze und Staub verkürzen die Lebensdauer des Öls.
+?? Porter-/H-100-Lkw leiden häufig unter:
++ Überladungsschäden an Federn, Kupplung und Bremsen
+- Keinen Problemen
+- Ausfällen von Benzin-Turbos
+- Luftfederung
+= Nutzlast einhalten.
+?? Hyundai-DCT-Getriebe können zeigen:
++ Rupfen bei niedriger Geschwindigkeit und Kupplungsverschleiß
+- Diesellecks
+- Wasser in den Luftbehältern
+- Kettenverschleiß am Laufwerk
+= Software-Updates helfen.
+?? Ein Tucson/Santa Fe mit Allrad und unterschiedlichen Reifen riskiert:
++ Überhitzung und Schaden an der Kupplung
+- Bessere Traktion
+- Keine Wirkung
+- Geringeren Verbrauch
+= Identische Reifen rundum.
+?? Was sollte bei jedem importierten Hyundai geprüft werden?
++ Offene Rückrufe per FIN (z. B. Theta-II-Motoren)
+- Sitzfarbe
+- Gespeicherte Radiosender
+- Nur Fußmatten
+= Rückrufe können kostenlose Reparaturen bedeuten.

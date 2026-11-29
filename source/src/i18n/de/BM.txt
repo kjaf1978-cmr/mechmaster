@@ -1,0 +1,152 @@
+%LEVEL BMW | BMW-Spezialmodul | BMW-Pkw und SUV in Kamerun 1995–2025: Identifikation, Motoren, Kühlung, Elektronik und bekannte Fehler.
+
+# BMW-01 | BMW | BMW-Fahrzeuge und Motoren identifizieren
+@practical Die FIN lesen (die letzten 7 Zeichen dienen der Teilesuche), Baureihencode (E/F/G) und Motorcode (M/N/B/S) bestimmen; einen vollständigen Scan durchführen und die Wartungshistorie aus den Schlüssel-/CBS-Daten lesen.
+BMW-Fahrzeuge in Kamerun sind meist Gebrauchtimporte aus Europa: **3er** (E36, E46, E90, F30, G20), **5er** (E39, E60, F10, G30), **X3** (E83, F25, G01), **X5** (E53, E70, F15, G05), **X1, X6, 7er**.
+
+## Baureihencodes
+- **E-Baureihen** (bis ~2013), **F-Baureihen** (2010–2019), **G-Baureihen** (ab 2017). Beispiel: **E46** = 3er 1998–2006; **F10** = 5er 2010–2017; **E70** = X5 2006–2013.
+- BMW-Teilekataloge verwenden die **letzten 7 Zeichen der FIN**.
+
+## Motorcodes
+| Code | Bauart | Verbaut in | Bekannte Probleme |
+|---|---|---|---|
+| **M52/M54** | 2,0–3,0-Reihensechszylinder Benzin | E39, E46, E53, E60 | Kunststoffteile der Kühlung, VANOS-Dichtungen, Kurbelgehäuseentlüftungsventil (KGE/CCV), Dichtung des Ölfiltergehäuses |
+| **N42/N46** | 1,8/2,0-Vierzylinder Benzin | E46, E90 | Verschleiß von Steuerkette/Führungen, Valvetronic-Motor, Ölverbrauch |
+| **N52/N53/N54/N55** | 3,0-Sechszylinder (N54/N55 Turbo) | E90, E60, F10, E70 | Ausfall der elektrischen Wasserpumpe, Dichtung des Ölfiltergehäuses, Hochdruckpumpe und Injektoren beim N54, Wastegate-Rasseln |
+| **N20/B48/B58** | 2,0 / 3,0 Turbo | F30, F10, G20, G30, X3/X5 | Kettenführungen beim N20 (frühe), Kühlung, Ladeluftrohr (B58) |
+| **M57/N57** | 3,0-Reihensechszylinder Diesel | E39, E46, E60, E70, F10, X5 | Drallklappen (M57, können in den Motor fallen), AGR, Injektoren, DPF, Turbo |
+| **M47/N47** | 2,0-Vierzylinder Diesel | E46, E90, F30, X3 | **N47: Steuerkette an der Motorrückseite – Kettenverschleiß/-riss (Rasseln), sehr teuer** |
+| **B47/B57** | 2,0 / 3,0 Diesel | F-/G-Baureihen | Im Allgemeinen verbessert; Rückruf des AGR-Kühlers in einigen Märkten |
+
+## Diagnose
+BMW-Händlersysteme: **ISTA** (Diagnose) und **ISTA/P / E-sys** (Programmierung und Codierung). Freie Werkstätten nutzen BMW-fähige Mehrmarkengeräte. **CBS** (Condition Based Service – zustandsabhängige Wartung) berechnet die Intervalle aus Ölqualität, Bremsverschleißsensoren usw.; nach der Wartung zurücksetzen. Ein Batteriewechsel muss **angemeldet** werden (und bei geändertem Typ/geänderter Kapazität codiert), sonst schädigt die Ladestrategie der Lichtmaschine die neue Batterie.
+
+?? In den BMW-Baureihencodes ist der E46:
++ 3er 1998–2006
+- 5er 2010
+- X5 2018
+- Ein Lkw
+= E = Baureihen der älteren Generation.
+?? Die BMW-Teilesuche verwendet typischerweise:
++ Die letzten 7 Zeichen der FIN
+- Die Reifengröße
+- Nur den Farbcode
+- Die Seriennummer des Radios
+= Für jedes Fahrzeug eindeutig.
+?? Ein ernstes bekanntes Problem der N47-Diesel ist:
++ Verschleiß/Riss der Steuerkette an der Motorrückseite
+- Ausfall der Druckluftbremse
+- Blattfederbruch
+- Vergaservereisung
+= Rasseln von der Getriebeseite ist ein Warnzeichen.
+?? Die Drallklappen des M57-Diesels können:
++ Abbrechen und in den Motor fallen und schwere Schäden verursachen
+- Die Leistung für immer verbessern
+- Den DPF reinigen
+- Die Batterie laden
+= Viele Besitzer ersetzen oder verschließen sie auf Rat eines Spezialisten (Zulässigkeit/Abgaswerte prüfen).
+?? Nach einem Batteriewechsel an einem BMW muss man:
++ Die neue Batterie anmelden (und ggf. codieren)
+- Nichts
+- Die Lichtmaschine ersetzen
+- Die Bremsen entlüften
+= Sonst wird falsch geladen.
+?? N54-Motoren sind bekannt für Probleme mit:
++ Hochdruck-Kraftstoffpumpe und Injektoren
+- Blattfedern
+- Nur Luftfederung
+- Sattelkupplung
+= Biturbo-Motor mit Direkteinspritzung.
+?? BMW CBS bedeutet:
++ Condition Based Service – Intervalle auf Basis tatsächlicher Zustandsdaten
+- Zentrales Bremssystem
+- Kühlungs-Bypass-Sensor
+- Batteriesparer
+= Nach jedem Wartungspunkt zurücksetzen.
+?? Die BMW-Händler-Diagnosesoftware ist:
++ ISTA
+- GDS
+- MUT-III
+- HDS
+= E-sys/ISTA-P für Codierung und Programmierung.
+
+# BMW-02 | BMW | BMW-Kühlsysteme, Elektronik, xDrive und bekannte Fehler
+@practical Ein BMW-Kühlsystem abdrücken und mit dem Entlüftungsverfahren der elektrischen Wasserpumpe entlüften; die Dichtung des Ölfiltergehäuses prüfen; einen Fehler des xDrive-Verteilergetriebe-Stellmotors diagnostizieren.
+## Kühlung – die BMW-Schwachstelle in heißem Klima
+BMW verwendet viele **Kunststoff**-Kühlungsteile (Wasserkästen des Kühlers, Ausgleichsbehälter, Thermostatgehäuse, Schlauchverbinder) und bei Benzinmotoren der N-Reihe eine **elektrische Wasserpumpe**. Bei Hitze und mit dem Alter wird Kunststoff spröde und reißt → plötzlicher Kühlmittelverlust und Überhitzung. Aluminium-Zylinderköpfe verziehen sich bei Überhitzung schnell.
+- Kunststoffteile bei hoher Laufleistung/hohem Alter vorbeugend ersetzen.
+- Entlüftungsverfahren: viele Modelle entlüften automatisch über eine Routine bei eingeschalteter Zündung (die elektrische Pumpe läuft in Zyklen) – das Verfahren genau einhalten; Lufteinschlüsse verursachen Überhitzung.
+- Undichte **Ölfiltergehäusedichtungen** und **Ventildeckeldichtungen** tropfen Öl auf den heißen Auspuff/die Riemen (Brandgefahr; bei manchen Motoren kann der Riemen zersetzt und in den vorderen Wellendichtring gezogen werden).
+
+## Elektronik
+- Viele Steuergeräte an K-CAN, PT-CAN, FlexRay (neuere).
+- Fehler des **Fußraummoduls (FRM)** betreffen Licht und Fenster, oft nach niedriger Batteriespannung.
+- **Wassereintritt** in den Kofferraum (Rückleuchten/Antennen) kann dort sitzende Steuergeräte beschädigen (E60, E90, X5).
+- Nach dem Ersatz vieler Teile (Scheinwerfer, Batterien, Steuergeräte) ist Codierung nötig.
+
+## Antriebsstrang
+- **xDrive**-Allrad: Verteilergetriebe mit elektrischem Stellmotor; das Kunststoffzahnrad des Stellmotors verschleißt → Warnungen „4×4 / xDrive“; das Verteilergetriebeöl muss gewechselt werden (es wird oft als „Lebensdauerfüllung“ bezeichnet); unterschiedliche Reifen beschädigen das Verteilergetriebe.
+- Automatikgetriebe **ZF 5HP/6HP/8HP**: undichte Mechatronik-Steckerhülse, Ölwechsel empfohlen (ZF rät trotz „Lebensdauer“-Angabe zu regelmäßigen Wechseln).
+- Verschleiß von Hinterachsdifferential sowie Mittellager/Hardyscheibe (Gelenkscheibe) der Kardanwelle verursacht Vibrationen.
+
+## Fahrwerk
+Buchsen der vorderen Querlenker (Zugstrebenlager), Buchsen des Hinterachsträgers, hartes Abrollen der Runflat-Reifen, Luftfedern beim X5 E53/E70.
+
+## Bekannte Fehler nach Modell
+| Modell | Bekannte Probleme |
+|---|---|
+| **E39/E46/E53 (M54/M57)** | Kunststoffteile der Kühlung, KGE-Ventil, VANOS-Dichtungen, Drallklappen (M57), Fensterheber |
+| **E60/E90 (N52/N47/N53)** | Elektrische Wasserpumpe, N47-Kette, Ölfiltergehäusedichtung, FRM-Modul, Wassereintritt im Kofferraum |
+| **F10/F30 (N20/N47/N57/B47)** | N20-Kettenführungen, N47-Kette, Rückruf AGR-Kühler (bei manchen), xDrive-Stellmotor |
+| **X5 E53/E70** | Luftfedern, Verteilergetriebe/Stellmotor, Kühlung, AGR/DPF der M57/N57 |
+| **G-Baureihen** | Neuer: Rückrufen/technischen Mitteilungen folgen; programmierintensive Reparaturen |
+
+?? Warum ist die Kühlung bei BMW in heißem Klima eine Schwachstelle?
++ Viele Kunststoffteile werden spröde und reißen; Überhitzung verzieht Aluminium-Zylinderköpfe
+- Sie haben kein Kühlmittel
+- Sie nutzen Druckluftbremsen
+- Sie sind aus Holz
+= Kunststoffteile vorbeugend ersetzen.
+?? Viele BMW-Benzinmotoren der N-Reihe haben:
++ Eine elektrische Wasserpumpe
+- Keine Wasserpumpe
+- Nur eine zahnradgetriebene Pumpe
+- Eine Dieselpumpe
+= Erfordert ein spezielles Entlüftungsverfahren.
+?? Undichte BMW-Ölfiltergehäusedichtungen sind gefährlich, weil:
++ Öl auf heiße Teile tropfen oder den Antriebsriemen zersetzen kann
+- Sie die Schmierung verbessern
+- Sie den Motor kühlen
+- Sie keine Wirkung haben
+= Brandgefahr und Riemenriss.
+?? xDrive-Warnungen bei BMW-SUV werden oft verursacht durch:
++ Ein verschlissenes Zahnrad im Stellmotor des Verteilergetriebes
+- Zündkerzen
+- Radio
+- Wischerblätter
+= Auch Verteilergetriebeöl und Reifengrößen prüfen.
+?? Wassereintritt in den Kofferraum eines E60/E90 kann beschädigen:
++ Im Kofferraum sitzende Steuergeräte
+- Zündkerzen
+- Reifen
+- Bremsbeläge
+= Dichtungen der Rückleuchten und Abläufe prüfen.
+?? ZF empfiehlt, das „Lebensdauer“-Automatiköl in BMW-Getrieben:
++ Regelmäßig zu wechseln
+- Nie zu wechseln
+- Mit Motoröl zu mischen
+- Durch Wasser zu ersetzen
+= Öl altert, besonders bei Hitze.
+?? Kardanwellenvibrationen bei BMW können kommen von:
++ Verschlissener Hardyscheibe oder Mittellager
+- Zu wenig Scheibenwaschwasser
+- Sauberen Filtern
+- Batteriecodierung
+= Gummiteile auf Risse prüfen.
+?? Nach dem Ersatz von Scheinwerfern oder Steuergeräten bei modernen BMW braucht man oft:
++ Codierung/Programmierung mit Software auf Händlerniveau
+- Nichts
+- Neue Reifen
+- Kühlmittelwechsel
+= Viele Bauteile sind per Software abgeglichen.

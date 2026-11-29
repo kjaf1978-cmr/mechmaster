@@ -1,0 +1,151 @@
+%LEVEL HYU | Module spécialiste Hyundai | Voitures, SUV, fourgons et camions légers Hyundai au Cameroun de 1995 à 2025 : identification, moteurs CRDi et essence, boîtes et pannes connues.
+
+# HYU-01 | Hyundai | Identifier les véhicules et moteurs Hyundai
+@practical Trouver le VIN et le code moteur (frappé sur le bloc, souvent près de la bride de boîte) ; identifier la famille du moteur ; lire les codes avec une valise (compatible GDS).
+Modèles Hyundai courants au Cameroun : **Accent**, **Elantra**, **Sonata**, **i10/i20/i30**, **Tucson** (JM, LM/ix35, TL, NX4), **Santa Fe** (SM, CM, DM, TM), **Creta**, fourgons **H-1/Starex**, camions légers **Porter (H-100)**, camions **HD65/HD72/HD78**, **Galloper/Terracan** (anciens 4×4), et les modèles cousins Kia (Sportage, Sorento, Rio, Cerato, K2700) qui partagent moteurs et pièces.
+
+## Familles de moteurs Hyundai
+| Famille | Exemples | Type | Monté sur | Distribution |
+|---|---|---|---|---|
+| **D4BA/D4BB/D4BF/D4BH** | 2.5 TCI | Diesel à injection indirecte (dérivé du Mitsubishi 4D56) | H-100/Porter, Galloper, Starex, Terracan | Courroie + courroie d'équilibrage |
+| **D4CB** (moteur A) | 2.5 CRDi | Common rail | H-1/Starex, Porter II, Sorento, Terracan | **Chaîne** |
+| **D4EA / D4EB** | 2.0 / 2.2 CRDi | Common rail | Santa Fe SM/CM, Tucson JM | Courroie (D4EA) / chaîne (D4EB) |
+| **D4HA/D4HB** (moteur R) | 2.0 / 2.2 CRDi | Common rail | Tucson LM/TL, Santa Fe DM/TM, Sorento | Chaîne |
+| **D4FB/D4FC** (moteur U) | 1.6 / 1.4 CRDi | Common rail | Accent, i20, i30, Creta | Chaîne |
+| **D4DD/D4DB/D4GA** | 3.9 / 3.3 | Diesel camion | HD65/HD72/HD78, bus County | Pignons |
+| **G4EC/G4EE** (Alpha) | 1.5 / 1.4 | Essence | Accent (anciennes) | Courroie |
+| **G4FA/G4FC/G4FG** (Gamma) | 1.4 / 1.6 | Essence | Accent, i20, i30, Elantra, Creta | Chaîne |
+| **G4GC** (Beta) | 2.0 | Essence | Elantra, Tucson JM, Coupé | Courroie |
+| **G4KD/G4KE/G4KJ** (Theta II) | 2.0 / 2.4 | Essence (MPI/GDI) | Sonata, Santa Fe, Tucson ix35 | Chaîne |
+| **G6EA/G6BA** | 2.7 V6 | Essence | Santa Fe, Tucson, Sonata | Courroie |
+
+## Diagnostic
+Logiciel concessionnaire Hyundai/Kia : **GDS** (Global Diagnostic System). Beaucoup de valises multimarques prennent en charge Hyundai, y compris la saisie des codes d'injecteurs (CRDi), la régénération du FAP et les fonctions d'antidémarrage.
+
+?? Quel diesel Hyundai utilise une chaîne de distribution ?
++ Le D4CB 2.5 CRDi
+- Le D4BH 2.5 TCI
+- Le G4EC
+- Le G6BA
+= La famille D4B utilise des courroies comme le Mitsubishi 4D56 dont elle dérive.
+?? Le Hyundai D4BH est dérivé :
++ De la conception du Mitsubishi 4D56
+- Du Toyota 1HZ
+- Du Mercedes OM651
+- Du Caterpillar C9
+= Même disposition courroie + courroie d'équilibrage.
+?? Le logiciel de diagnostic concessionnaire Hyundai est :
++ GDS
+- HDS
+- Xentry
+- ODIS
+= Global Diagnostic System.
+?? Le moteur essence Theta II G4KE 2.4 équipe :
++ Les Sonata, Santa Fe, Tucson ix35
+- Les camions HD72
+- Seulement le Porter diesel
+- Le Galloper diesel
+= Moteur essence 2,4 L à chaîne (MPI ou GDI).
+?? Les modèles Kia partagent souvent leurs moteurs avec Hyundai, donc :
++ Pièces et procédures sont souvent interchangeables selon le code moteur
+- Rien n'est partagé
+- Kia n'utilise que des moteurs Toyota
+- Seule la peinture est partagée
+= P. ex. Sorento et Santa Fe partagent les moteurs R.
+?? Quelle famille de moteurs équipe les camions HD72/HD78 ?
++ Les diesels camion D4DB/D4DD/D4GA
+- Le G4FA essence
+- Le D4FB 1.6
+- Le G6EA V6
+= Diesels lourds à distribution par pignons.
+?? Où le code moteur Hyundai est-il en général frappé ?
++ Sur le bloc moteur, souvent près de la bride de boîte
+- Sur le toit
+- Sur un pneu
+- Sur la ceinture de sécurité
+= Parfois aussi sur l'étiquette VIN/de données.
+?? Le D4HB (moteur R) utilise :
++ Le common rail et une chaîne de distribution
+- Une pompe mécanique et une courroie
+- Un carburateur
+- Seulement l'électricité
+= Monté sur les Santa Fe DM/TM et Tucson TL.
+
+# HYU-02 | Hyundai | Pannes connues, boîtes et entretien Hyundai
+@practical Sur un D4CB ou un D4EA, inspecter les joints d'injecteurs et faire un test de retour (fuite de retour) des injecteurs ; sur un moteur Theta II, contrôler le niveau d'huile et écouter un éventuel cognement de coussinets ; vérifier les rappels par le VIN.
+## Pannes connues par moteur
+- **D4BH/D4BF (2.5 TCI)** : courroies (distribution et équilibrage) – remplacer ensemble ; fissure de culasse après surchauffe ; fuites de pompe d'injection ; bougies de préchauffage.
+- **D4CB 2.5 CRDi** : **usure de la chaîne de distribution et du tendeur** (claquement – à traiter tôt), fuites des joints d'injecteurs, usure des injecteurs, EGR, volant bimasse sur les boîtes manuelles, turbo VGT qui grippe (versions récentes).
+- **D4EA 2.0 CRDi** : intervalle de la courroie de distribution, injecteurs, volets de turbulence, EGR.
+- **D4HA/D4HB** : EGR et FAP (versions avec FAP), injecteurs ; chaîne généralement fiable.
+- **Theta II G4KD/G4KJ (2.0/2.4 GDI, ~2011–2019)** : **casse des coussinets de bielle** (cognement, serrage moteur, risque d'incendie) ayant conduit à de grands rappels et des garanties prolongées sur plusieurs marchés (mise à jour logicielle du capteur de cliquetis + remplacement du moteur s'il est endommagé) – vérifier le VIN et écouter un cognement ; consommation d'huile.
+- **Gamma 1.4/1.6** : généralement fiable ; bruit de chaîne sur certains à fort kilométrage.
+- **G6EA/G6BA 2.7 V6** : intervalle de la courroie de distribution ; fuites d'huile.
+
+## Boîtes de vitesses
+- Automatiques 4 et 5 rapports (A4CF, F4A, A5SR) et 6 rapports (A6MF/A6LF) : état de l'huile (SP-III / SP-IV), pannes d'électrovannes ; Hyundai déclare souvent l'huile « à vie » – la changer en usage sévère.
+- **DCT** (double embrayage à sec 7 rapports, i30/Tucson/Creta récents) : broutement à basse vitesse, usure de l'embrayage – mises à jour logicielles.
+- **4×4** : coupleur à la demande (Magna/Dymos) sur Tucson/Santa Fe ; pneus identiques obligatoires ; boîtes de transfert enclenchables sur Galloper/Terracan.
+
+## Pannes connues par modèle
+| Modèle | Problèmes connus |
+|---|---|
+| **Accent** | Silentblocs de suspension avant, bobines d'allumage, compresseur de climatisation |
+| **Elantra** | Bruit de l'accouplement de colonne de direction (direction assistée électrique), climatisation |
+| **Tucson JM/LM** | Injecteurs/courroie du D4EA, coupleur arrière, climatisation, silentblocs de suspension arrière |
+| **Santa Fe SM/CM/DM** | Injecteurs D4EA/D4EB/D4HB, distribution (courroie du D4EA), courroie du 2.7 V6, cognement Theta II (versions essence 2.4 GDI) |
+| **H-1/Starex** | Chaîne de distribution du D4CB, injecteurs, volant bimasse, ressorts arrière en surcharge |
+| **Porter/H-100** | Surcharge (ressorts, embrayage, freins), problèmes des D4BH/D4CB |
+| **HD65/HD72** | Surcharge, freins (hydraulique assisté par air sur certains), refroidissement dans les côtes |
+
+## Règles d'entretien
+Utiliser l'huile prescrite (normes API/ACEA du manuel ; low-SAPS pour les diesels à FAP), raccourcir les intervalles en usage sévère, remplacer les courroies de distribution des D4B et D4EA à l'intervalle, garder une excellente filtration du carburant sur les moteurs CRDi.
+
+?? Un problème grave connu des moteurs Hyundai Theta II 2.0/2.4 GDI est :
++ La casse des coussinets de bielle provoquant cognement et serrage (rappels/garanties prolongées)
+- Des fuites de suspension pneumatique
+- La tension des chenilles
+- La casse des ressorts à lames
+= Vérifier le VIN et écouter un cognement.
+?? Un claquement à l'avant d'un moteur D4CB doit faire contrôler :
++ L'usure de la chaîne de distribution et du tendeur
+- Seulement une plaque d'immatriculation desserrée
+- Un fonctionnement normal
+- Un manque de lave-glace
+= Traiter tôt pour éviter la casse moteur.
+?? Sur les moteurs D4BH, l'entretien des courroies doit comprendre :
++ La courroie de distribution et la courroie d'arbre d'équilibrage ensemble, avec les tendeurs
+- Seulement la courroie d'alternateur
+- Aucune courroie
+- Le remplacement de la chaîne
+= Même principe que sur le Mitsubishi 4D56.
+?? Les huiles de boîte automatique Hyundai sont souvent dites « à vie ». En usage sévère, il faut :
++ Quand même la changer périodiquement, avec le type prescrit (SP-III/SP-IV)
+- Ne jamais la changer
+- Utiliser de l'huile moteur
+- La vidanger complètement et rouler
+= La chaleur et la poussière raccourcissent la durée de vie de l'huile.
+?? Les camions Porter / H-100 souffrent souvent :
++ De dégâts de surcharge aux ressorts, à l'embrayage et aux freins
+- D'aucun problème
+- De pannes de turbo essence
+- De la suspension pneumatique
+= Respecter la charge utile.
+?? Les boîtes DCT Hyundai peuvent présenter :
++ Un broutement à basse vitesse et une usure de l'embrayage
+- Des fuites de gasoil
+- De l'eau dans les réservoirs d'air
+- Une usure des chenilles
+= Les mises à jour logicielles aident.
+?? Un Tucson/Santa Fe 4×4 avec des pneus différents risque :
++ Une surchauffe et un endommagement du coupleur
+- Une meilleure adhérence
+- Aucun effet
+- Une consommation plus faible
+= Pneus identiques sur les quatre roues.
+?? Que faut-il vérifier sur toute Hyundai importée ?
++ Les rappels ouverts par le VIN (p. ex. moteurs Theta II)
+- La couleur des sièges
+- Les stations radio enregistrées
+- Seulement les tapis de sol
+= Un rappel peut signifier une réparation gratuite.
