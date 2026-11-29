@@ -1,0 +1,713 @@
+%LEVEL L4 | Niveau 4 – Technicien confirmé | Diagnostic électronique, réseaux, émissions, climatisation, carrosserie et peinture, électronique de sécurité, poids lourds, engins de chantier et hybrides.
+
+# L4-01 | Diagnostic | OBD-II, valises de diagnostic et stratégie de diagnostic professionnelle
+@practical Brancher une valise, lire et noter les codes et les données figées, effacer les codes, effectuer un cycle de conduite et confirmer la réparation grâce à l'état des moniteurs de disponibilité. Rédiger un rapport de diagnostic selon la stratégie en 7 étapes.
+## OBD – diagnostic embarqué
+Depuis 1996 (États-Unis), 2001 (UE essence), 2004 (UE diesel), les véhicules ont une **prise de diagnostic normalisée à 16 broches (DLC)** sous le tableau de bord et des codes normalisés. Beaucoup de véhicules vendus en Afrique (Hilux, Land Cruiser 70 marchés généraux) n'ont qu'un OBD partiel ou des protocoles constructeur ; une valise multimarque professionnelle ou le logiciel de la marque (Toyota Techstream, Mercedes Xentry/DAS, MAN-cats, Hyundai GDS, Nissan Consult, Honda HDS, Caterpillar ET) donne l'accès complet.
+## Structure d'un code : P0301
+- Première lettre : **P** groupe motopropulseur, **C** châssis (ABS etc.), **B** carrosserie (airbags, confort), **U** communication réseau.
+- Deuxième chiffre : **0** générique (même signification pour toutes les marques), **1** spécifique constructeur (p. ex. Toyota P1229).
+- Troisième chiffre : domaine – 1/2 dosage carburant et air, 3 allumage/ratés, 4 dépollution (EGR, catalyseur, EVAP), 5 vitesse/ralenti, 6 calculateur/sorties, 7/8 boîte de vitesses.
+- Deux derniers chiffres : défaut précis.
+**Données figées (freeze frame)** : un instantané des conditions (régime, température, charge, vitesse) au moment où le code s'est enregistré – indispensable pour reproduire la panne.
+**En attente ou confirmé** : un code en attente est apparu une fois ; un code confirmé a échoué sur des cycles de conduite consécutifs.
+**Moniteurs de disponibilité (readiness)** : autotests (catalyseur, sonde lambda, EVAP, EGR, ratés…) qui affichent « terminé » ou « incomplet » – servent à vérifier les réparations.
+
+## Un code n'est pas un diagnostic
+« P0171 – système trop pauvre » ne veut pas dire « remplacer la sonde lambda ». Cela veut dire que le calculateur a détecté un mélange pauvre. La cause peut être une prise d'air, une pompe à carburant faible, un débitmètre sale, un filtre bouché ou une fuite d'échappement avant la sonde. Ceux qui changent des pièces au hasard perdent argent et clients ; les diagnosticiens testent.
+
+## La stratégie de diagnostic en 7 étapes
+1. **Comprendre et vérifier la plainte** (entretien avec le client, essai routier, reproduction).
+2. **Rassembler les informations** : codes, données figées, données en direct, historique d'entretien, notes techniques, pannes connues du modèle.
+3. **Inspection visuelle** : connecteurs, câblage, durites, fuites, réparations antérieures.
+4. **Analyser** : lister les causes possibles par système, classées par probabilité et facilité de test.
+5. **Tester** – ne pas deviner : mesurer (tension, résistance, pressions, oscillogrammes), comparer aux spécifications ou à un véhicule sain.
+6. **Réparer la cause première** (et se demander pourquoi c'est arrivé – p. ex. un relais de pompe à carburant brûlé peut venir d'une pompe grippée).
+7. **Vérifier** : effacer les codes, essai routier, contrôler les moniteurs, confirmer que la plainte a disparu. Documenter.
+
+## Les données en direct : l'œil du professionnel
+Apprenez les valeurs normales de chaque véhicule : liquide de refroidissement qui atteint 85–95 °C, débit d'air en g/s au ralenti (~2–4 g/s sur un 1,8 L essence), corrections de richesse dans ±10 %, sonde lambda qui oscille entre 0,1 et 0,9 V, pression rail au ralenti (souvent 25–40 MPa sur les diesels Toyota – rappel : 1 MPa = 10 bar), suralimentation consigne/réelle, corrections d'injecteurs dans ±3 mm³ (ou limites propres à la marque). Faites des graphiques et enregistrez une **référence de véhicule sain** dans votre propre bibliothèque.
+
+?? Dans le code P0420, la lettre P indique :
++ Le groupe motopropulseur
+- La pression
+- Le stationnement
+- Le passager
+= P groupe motopropulseur, C châssis, B carrosserie, U réseau.
+?? Un deuxième chiffre « 1 » dans un code (p. ex. P1229) signifie :
++ Code spécifique au constructeur
+- Code générique
+- Premier cylindre
+- Une heure
+= Sa signification dépend de la marque.
+?? Les données figées montrent :
++ Les conditions au moment où le code défaut s'est enregistré
+- Le liquide de refroidissement gelé
+- Le niveau d'huile
+- La température des pneus
+= Elles aident à reproduire la panne.
+?? Face à P0171 « système trop pauvre », il faut :
++ Diagnostiquer la cause du mélange pauvre (prise d'air, alimentation en carburant, débitmètre, fuite d'échappement) avant de remplacer des pièces
+- Remplacer immédiatement la sonde lambda
+- Remplacer le calculateur
+- L'ignorer
+= Un code décrit un symptôme détecté par le calculateur, pas la pièce défectueuse.
+?? Les moniteurs de disponibilité servent à :
++ Confirmer que les autotests du calculateur ont été exécutés et réussis après une réparation
+- Contrôler la pression des pneus
+- Charger la batterie
+- Lire le code radio
+= Des moniteurs incomplets signifient que le système n'a pas encore été entièrement testé.
+?? Quelle famille de codes concerne les défauts de communication du bus CAN ?
++ Les codes U
+- Les codes P
+- Les codes C
+- Les codes B
+= U = réseau (communication).
+?? La dernière étape de la stratégie de diagnostic est :
++ Vérifier la réparation et la documenter
+- Donner la facture
+- Commander plus de pièces
+- Effacer tous les codes sans tester
+= La vérification prouve que la cause première a été corrigée.
+?? Une pression rail de 30 MPa vaut :
++ 300 bar
+- 30 bar
+- 3 000 bar
+- 3 bar
+= 1 MPa = 10 bar.
+
+# L4-02 | Électronique | Test des capteurs, oscilloscope et réseaux CAN
+@practical Relever à l'oscilloscope un capteur de vilebrequin, un injecteur et le primaire d'une bobine d'allumage ; mesurer la résistance (60 Ω) et les tensions du bus CAN ; localiser un défaut réseau en débranchant les calculateurs un par un.
+## Types de capteurs et comment les tester
+- **Thermistances (CTN)** : leur résistance baisse quand la température monte (température d'eau, d'air, de carburant). Tester la résistance à des températures connues selon le tableau du manuel (p. ex. ~2–3 kΩ à 20 °C, ~0,2–0,4 kΩ à 80 °C typiquement).
+- **Potentiomètres** (position papillon, pédale, EGR, jauge de carburant) : 3 fils – référence 5 V, masse, signal qui varie régulièrement de 0,5 à 4,5 V. Chercher les coupures en bougeant lentement.
+- **Capteurs inductifs (magnétiques)** (anciens capteurs de vilebrequin, ABS) : 2 fils, produisent une tension alternative qui augmente avec la vitesse.
+- **Capteurs à effet Hall / MRE** (capteurs modernes de vilebrequin, d'arbre à cames, capteurs ABS actifs) : 3 fils (alimentation, masse, signal) ou 2 fils de type courant ; produisent des signaux numériques carrés.
+- **Capteurs de pression** (MAP, pression rail, suralimentation) : référence 5 V, signal proportionnel à la pression.
+- **Sonde O2 zircone** : oscille entre 0,1 et 0,9 V ; **sondes A/F à large bande** (Toyota) : fonctionnent en courant, se lisent dans les données de la valise (valeur λ, rapport A/F).
+**Les circuits de référence 5 V sont partagés** : un capteur en court-circuit peut faire chuter la référence et créer des codes pour plusieurs capteurs à la fois. Débrancher les capteurs un par un pour trouver le coupable.
+
+## L'oscilloscope
+Un oscilloscope trace la tension en fonction du temps – il montre ce qu'un multimètre ne voit pas : parasites, dents manquantes, ouvertures d'injecteurs, lignes d'étincelle des bobines, ondulation d'alternateur. Le diagnostic professionnel des pannes intermittentes est impossible sans lui. Des oscilloscopes USB abordables (type PicoScope, Hantek) sont la norme dans les ateliers modernes.
+
+## Réseaux – bus CAN
+Les calculateurs partagent les informations sur un **bus CAN** (réseau de contrôleurs) : deux fils torsadés, **CAN-High** et **CAN-Low**. Au repos, les deux sont à environ 2,5 V ; en activité, CAN-H monte vers 3,5 V et CAN-L descend vers 1,5 V. **Deux résistances de terminaison de 120 Ω** sont placées aux extrémités du bus : mesuré entre CAN-H et CAN-L batterie débranchée, on doit lire **environ 60 Ω** (deux 120 Ω en parallèle). 120 Ω signifie qu'une terminaison ou une branche est coupée ; près de 0 Ω signifie un court-circuit entre les lignes.
+Autres réseaux : LIN (un seul fil, lent – commandes de vitres, capteurs), ligne K (ancien diagnostic), MOST/FlexRay/Ethernet sur les voitures haut de gamme ; J1939 (basé sur le CAN) sur les camions et les engins Caterpillar.
+### Diagnostic des défauts réseau
+- « Pas de communication » ou beaucoup de codes U → contrôler d'abord les alimentations et masses du calculateur, puis la résistance et les tensions du bus.
+- Un calculateur qui met le bus en court-circuit peut faire tomber tout le réseau → débrancher les calculateurs un par un jusqu'au retour de la communication.
+- L'entrée d'eau dans les connecteurs (calculateurs au plancher après une inondation) est une cause classique.
+
+?? La résistance d'une sonde de température d'eau CTN, quand le moteur chauffe :
++ Diminue
+- Augmente
+- Reste la même
+- Devient infinie
+= CTN = coefficient de température négatif.
+?? La résistance entre CAN-H et CAN-L sur un bus sain (batterie débranchée) est d'environ :
++ 60 Ω
+- 120 Ω
+- 0 Ω
+- 10 000 Ω
+= Deux terminaisons de 120 Ω en parallèle.
+?? Plusieurs codes capteurs apparaissent ensemble (papillon, MAP, pression rail). Une cause commune probable est :
++ Un court-circuit sur un circuit de référence 5 V partagé
+- Tous les capteurs ont lâché en même temps par hasard
+- Une pression de pneus basse
+- Une mauvaise viscosité d'huile
+= Débrancher les capteurs un par un pour voir si la référence revient.
+?? Un capteur de vilebrequin à effet Hall produit :
++ Un signal numérique carré
+- Seulement une sinusoïde alternative régulière
+- 230 V
+- Aucun signal
+= Une commutation marche/arrêt au passage des dents.
+?? Que peut montrer un oscilloscope qu'un multimètre ne montre pas ?
++ Les variations rapides et les parasites d'un signal au cours du temps
+- La tension de batterie
+- La résistance
+- Rien
+= Les multimètres font une moyenne ; les oscilloscopes tracent la forme d'onde.
+?? Quel protocole est utilisé sur la plupart des camions modernes et des engins Caterpillar ?
++ SAE J1939 (basé sur le CAN)
+- Uniquement le Bluetooth
+- Le Wi-Fi
+- La radio AM
+= Le J1939 définit les messages et les codes défaut (SPN/FMI).
+?? Beaucoup de codes U et aucune communication avec plusieurs calculateurs : il faut d'abord contrôler :
++ L'alimentation et la masse des calculateurs, puis le câblage du bus
+- Les pressions des pneus
+- L'huile moteur
+- La peinture
+= Un calculateur sans alimentation ne peut pas communiquer.
+?? Le signal d'un capteur de position papillon doit varier :
++ Régulièrement d'environ 0,5 V à 4,5 V sans coupure
+- De 0 à 12 V par paliers
+- Rester à 5 V
+- Rester à 0 V
+= Les coupures provoquent des à-coups.
+
+# L4-03 | Émissions | EGR, FAP, SCR/AdBlue et catalyseurs
+@practical Déposer et nettoyer une vanne EGR et un collecteur d'admission sur un diesel ; lire la charge de suie du FAP et faire une régénération forcée à la valise en respectant les règles de sécurité ; tester une sonde lambda avant et après le catalyseur.
+## EGR – recirculation des gaz d'échappement
+Renvoie une quantité contrôlée de gaz d'échappement dans l'admission pour abaisser la température de combustion et les **NOx**. Les diesels ont souvent un **refroidisseur EGR**. Problèmes : la suie + les vapeurs d'huile du reniflard forment une épaisse « goudronnée » de calamine qui bouche la vanne EGR et le collecteur d'admission (très fréquent sur Toyota 1KD/2KD, 1GD, Hyundai D4CB, Nissan YD25, Mercedes OM651). Symptômes : perte de puissance, fumée noire, ralenti irrégulier, codes EGR (P0400–P0409). Des refroidisseurs EGR qui fuient provoquent fumée blanche et perte de liquide.
+**À propos de la suppression de l'EGR** : neutraliser un équipement de dépollution est illégal dans beaucoup de pays et annule les garanties ; la pratique professionnelle consiste à nettoyer, réparer ou remplacer et à corriger les causes premières (qualité du carburant, injecteurs usés, gaz de carter excessifs, trajets courts).
+
+## FAP – filtre à particules
+Un nid d'abeille en céramique qui retient la suie. Il doit **se régénérer** (brûler la suie à 550–650 °C) : passivement (pendant de longs trajets rapides), activement (le calculateur élève la température d'échappement par post-injection) ou de façon forcée (atelier, valise). Les Toyota 1GD/2GD (Hilux Revo, Fortuner, Prado 150 pour les marchés Euro) ont un FAP avec, sur certaines versions, un **bouton FAP** pour la régénération manuelle.
+Causes de colmatage : trajets courts, capteurs défectueux (capteur de pression différentielle, sondes de température d'échappement), problèmes d'injecteurs, huile riche en cendres (utiliser une huile low-SAPS p. ex. ACEA C2/C3 ou la norme FAP de la marque), carburant soufré, fuites d'huile du turbo.
+
+## SCR – réduction catalytique sélective (AdBlue / DEF)
+Injecte de l'**AdBlue** (solution d'urée à 32,5 % dans l'eau) dans l'échappement avant un catalyseur spécial ; il transforme les NOx en azote et en eau. Utilisé sur les camions Euro 4–6 (MAN TGS/TGX Euro 5/6, Mercedes Actros BlueTec, Caterpillar Tier 4) et certaines voitures/SUV (Land Cruiser 300 sur certains marchés, Mercedes BlueTEC). Pannes : injecteur cristallisé, liquide gelé/contaminé, pompe défaillante, capteur NOx défaillant. **Si l'AdBlue est vide ou en panne, le moteur est bridé en puissance**. Ne jamais mettre de gasoil dans le réservoir d'AdBlue ni d'AdBlue dans le gasoil.
+Au Cameroun, beaucoup de camions sont importés en Euro 3 (sans SCR) ; les camions Euro 5/6 ont besoin d'un approvisionnement fiable en AdBlue.
+
+## Catalyseur (essence)
+Le catalyseur trois voies transforme CO, HC et NOx. La **sonde lambda aval** surveille son efficacité : un catalyseur sain stocke l'oxygène, donc le signal de la sonde arrière est stable (~0,6–0,7 V) pendant que la sonde avant oscille. Si la sonde arrière copie l'avant → P0420 (efficacité du catalyseur sous le seuil). Les catalyseurs meurent par ratés (surchauffe, fusion), huile brûlée ou contamination par le liquide de refroidissement, et par les chocs. Corriger d'abord la cause.
+
+?? Que réduit l'EGR ?
++ Les émissions de NOx en abaissant la température de combustion
+- Seulement le CO₂
+- La consommation d'huile
+- La poussière de frein
+= Le gaz d'échappement inerte ralentit et refroidit la combustion.
+?? Cause courante d'un collecteur d'admission diesel bouché :
++ La suie de l'EGR qui se mélange aux vapeurs d'huile du reniflard
+- Trop de liquide de refroidissement
+- Un carburant propre
+- Des pneus neufs
+= Cela forme d'épais dépôts de calamine.
+?? La régénération du FAP signifie :
++ Brûler la suie retenue à haute température d'échappement
+- Remplacer le FAP chaque semaine
+- Ajouter de l'eau dans l'échappement
+- Laver au gasoil
+= Régénération passive, active ou forcée.
+?? Qu'est-ce que l'AdBlue ?
++ Une solution d'urée à 32,5 % injectée dans l'échappement pour réduire les NOx dans un catalyseur SCR
+- Un additif pour l'essence
+- Un liquide de refroidissement bleu
+- Du lave-glace
+= Ne jamais le mélanger au carburant.
+?? Si un code P0420 apparaît, il faut d'abord contrôler :
++ Les ratés, les fuites d'échappement et le fonctionnement des sondes lambda avant de remplacer le catalyseur
+- La pression des pneus
+- Les plaquettes de frein
+- Les fusibles de la radio
+= Le catalyseur peut être bon, ou abîmé par une autre panne qu'il faut corriger d'abord.
+?? La sonde lambda aval d'un catalyseur sain affiche :
++ Une tension relativement stable pendant que la sonde amont oscille
+- Les mêmes oscillations que la sonde amont
+- 12 V en permanence
+- 0 V en permanence
+= Le stockage d'oxygène lisse le signal aval.
+?? Pourquoi les trajets courts sont-ils mauvais pour les diesels à FAP ?
++ L'échappement ne chauffe jamais assez pour régénérer, donc la suie s'accumule
+- Ils consomment trop peu de carburant
+- Ils usent plus les pneus
+- Ils surchargent la batterie
+= Des trajets plus longs réguliers à vitesse stable aident la régénération.
+?? Que se passe-t-il si un camion à SCR n'a plus d'AdBlue ?
++ La gestion moteur bride la puissance jusqu'au remplissage
+- Rien
+- Le camion va plus vite
+- Les freins se bloquent
+= Stratégie légale de contrôle des émissions.
+
+# L4-04 | Climatisation | Climatisation et chauffage
+@practical Mesurer les pressions haute et basse de climatisation avec un jeu de manomètres, contrôler la température en sortie d'aérateur, inspecter condenseur et filtre d'habitacle, faire le vide et recharger au poids avec une station agréée.
+Sous le climat du Cameroun, la climatisation est l'une des réparations les plus demandées.
+
+## Cycle frigorifique
+1. Le **compresseur** (entraîné par courroie, avec embrayage électromagnétique ou à cylindrée variable) comprime le gaz frigorigène → gaz chaud à haute pression.
+2. Le **condenseur** (devant le radiateur) évacue la chaleur → le fluide devient liquide.
+3. **Déshydrateur / accumulateur** : retire l'humidité, stocke le liquide.
+4. **Détendeur (TXV)** ou **orifice calibré** : fait chuter la pression → le fluide devient froid.
+5. **Évaporateur** (dans le tableau de bord) : absorbe la chaleur de l'air de l'habitacle → le fluide s'évapore et redevient gaz → retourne au compresseur.
+Fluides frigorigènes : **R134a** (la plupart des véhicules 1994–2017) et **R1234yf** (plus récent, légèrement inflammable). Ne jamais mélanger. L'ancien R12 (avant ~1994) est interdit. La charge se fait au **poids** (p. ex. 450 g – sur une étiquette sous le capot). Huile de compresseur (PAG, ou POE pour les hybrides/compresseurs électriques – le POE est nécessaire quand le moteur du compresseur est électrique, car le PAG peut conduire).
+**Règle environnementale** : le fluide frigorigène ne doit pas être rejeté dans l'air ; utiliser une station de récupération.
+
+## Pressions typiques (R134a, température ambiante 30–35 °C, moteur ~1 500 tr/min, ventilation au maximum)
+Basse pression environ 2–3 bar, haute pression environ 14–20 bar (consulter l'abaque). Température de l'air aux aérateurs centraux environ 4–10 °C.
+| Lecture des manomètres | Cause probable |
+|---|---|
+| Les deux basses | Sous-charge (fuite) |
+| Les deux hautes | Surcharge, condenseur bouché, ventilateur qui ne marche pas |
+| Basse pression très basse / dépression, haute pression basse | Obstruction (détendeur, déshydrateur), humidité qui gèle |
+| Basse pression haute, haute pression basse (égalisées) | Compresseur qui ne pompe pas (usé, embrayage qui patine) |
+| Basse pression haute, conduite d'aspiration froide qui « sue » | Détendeur bloqué ouvert / surcharge |
+
+## Pannes courantes
+- Fuites (condenseur touché par des cailloux, joints toriques, joint d'arbre de compresseur, évaporateur corrodé). Les trouver au traceur UV ou au détecteur électronique.
+- Embrayage du compresseur qui ne colle pas : fusible/relais, pressostat basse pression (circuit vide), entrefer de l'embrayage trop grand, bobine coupée.
+- Débit d'air faible : **filtre d'habitacle** colmaté ou évaporateur sale ; résistance de pulseur défaillante (le ventilateur ne marche qu'en vitesse maximale).
+- Mauvaise odeur : moisissures sur l'évaporateur – nettoyer avec un traitement mousse, remplacer le filtre d'habitacle, vérifier le tuyau d'évacuation.
+- Défauts d'actionneurs de volets de chauffage/mixage (clics derrière le tableau de bord).
+
+?? Où le fluide frigorigène absorbe-t-il la chaleur de l'habitacle ?
++ Dans l'évaporateur, à l'intérieur du tableau de bord
+- Dans le condenseur
+- Dans le radiateur
+- Dans le compresseur
+= L'évaporation absorbe la chaleur.
+?? Comment détermine-t-on la bonne quantité de fluide frigorigène ?
++ Au poids, selon l'étiquette sous le capot
+- À l'oreille
+- Jusqu'à ce que la bouteille soit vide
+- À la couleur
+= Les pressions varient avec la température ; le poids est exact.
+?? Les pressions haute et basse sont toutes deux basses. La cause probable est :
++ Une sous-charge due à une fuite
+- Une surcharge
+- Une panne du ventilateur de condenseur
+- Un système parfait
+= Trouver et réparer la fuite avant de recharger.
+?? Le pulseur ne marche qu'en vitesse maximale. Cause probable :
++ Une résistance de pulseur défaillante
+- Un compresseur défaillant
+- Un manque de fluide frigorigène
+- Des ratés moteur
+= En vitesse maximale, la résistance est court-circuitée.
+?? Pourquoi ne faut-il pas mélanger R134a et R1234yf ?
++ Ils ont des propriétés différentes et le circuit est conçu pour l'un d'eux ; le mélange contamine l'équipement et le circuit
+- Ils sont identiques
+- Seulement pour la couleur
+- Le mélange est obligatoire
+= Les raccords de service sont différents pour l'empêcher.
+?? Un condenseur bouché par la poussière et les insectes provoque :
++ Des pressions élevées et un mauvais refroidissement, surtout dans les embouteillages
+- Des pressions basses
+- Aucun effet
+- Un meilleur refroidissement
+= Il ne peut pas évacuer la chaleur.
+?? Une odeur de moisi aux aérateurs signifie en général :
++ Des moisissures sur l'évaporateur / une évacuation bouchée ; remplacer le filtre d'habitacle et nettoyer l'évaporateur
+- Une fuite de carburant
+- Une panne de freins
+- Une pression de pneus basse
+= L'humidité sur l'évaporateur froid fait pousser des moisissures.
+?? Pourquoi faut-il récupérer le fluide frigorigène au lieu de le rejeter ?
++ Il nuit à l'environnement (couche d'ozone/effet de serre) et le rejet est interdit dans beaucoup d'endroits
+- Il est seulement cher
+- Il sent mauvais
+- Ce n'est pas un gaz
+= Utiliser une station de récupération/recyclage.
+
+# L4-05 | Carrosserie | Carrosserie : construction, réparation des éléments et mesure de structure
+@practical Évaluer les dégâts d'accident sur un véhicule, rédiger un plan de réparation, réparer une petite bosse au marteau et au tas, et remplacer un élément boulonné (aile/porte) avec les bons jeux et le bon alignement.
+## Construction de la caisse
+- Les caisses **autoporteuses** utilisent des aciers à haute et très haute limite élastique (acier au bore dans les montants) conçus pour se déformer de façon contrôlée (**zones de déformation**) et préserver la cellule des passagers. Les pièces en acier THLE ne doivent souvent **pas être chauffées ni redressées** – elles doivent être remplacées aux lignes de découpe définies par le constructeur.
+- Véhicules à **châssis séparé** : contrôler le châssis (déformations, fissures – fréquentes sur les pick-up surchargés derrière la cabine et aux mains de ressort), et le réparer selon les méthodes approuvées par le constructeur.
+- **Éléments** : boulonnés (ailes, portes, capot, hayon) ou soudés (ailes arrière, pavillon, plancher, bas de caisse).
+## Évaluation des dégâts
+1. Regarder le long des lignes de caisse pour voir les ondulations ; mesurer les **jeux entre éléments** (porte, capot) – des jeux irréguliers révèlent des déplacements cachés de la structure.
+2. Contrôler sous le véhicule : longerons, traverses, fixations de suspension.
+3. **Mesure** : comparer les diagonales et points de référence à la fiche de cotes de caisse du constructeur (compas à pointes, ou système de mesure 3D électronique). Tolérance typique ±3 mm.
+4. Plan : réparer ou remplacer, redressage sur un **marbre (banc de redressage)** avec tours de traction, puis travail des éléments.
+## Techniques de réparation des éléments
+- **Marteau et tas** : le tas (bloc d'acier lourd) derrière l'élément ; frapper « sur le tas » relève/étire le métal, « à côté du tas » abaisse les points hauts.
+- **Débosselage sans peinture (DSP)** : repousser les bosses par l'arrière avec des tiges quand la peinture est intacte (grêle, petites bosses).
+- **Soudeuse à goujons / débosseleur** : soude de petites pointes à l'extérieur pour tirer la bosse quand il n'y a pas d'accès par l'arrière.
+- **Rétreinte** : chauffer une zone étirée et la refroidir pour rétracter le métal (pas sur les aciers haute résistance).
+- **Mastic (polyester)** : seulement une fine couche (au maximum ~2–3 mm) sur un métal bien remis en forme ; jamais pour combler de grands trous ou de la rouille.
+## Soudure sur véhicule
+Soudure MIG/MAG, soudure par points (soudure par résistance qui reproduit les assemblages d'usine), brasage (brasage MIG pour les aciers revêtus). **Avant de souder : débrancher la batterie** (ou utiliser des protections), protéger les calculateurs et les airbags, déposer les réservoirs ou conduites de carburant proches, protéger vitres et intérieur des étincelles. Rétablir ensuite la **protection anticorrosion** (apprêt soudable, cire de corps creux).
+## Vitres, portes et joints
+Les pare-brise sont collés au polyuréthane et font partie de la structure ; les remplacer avec le bon primaire et respecter le temps de séchage avant de rouler (souvent 1–2 heures minimum). Joints de porte et trous d'évacuation : des évacuations bouchées provoquent de l'eau dans l'habitacle et de la rouille.
+
+?? Pourquoi les pièces en acier à très haute limite élastique doivent-elles souvent être remplacées au lieu d'être redressées ?
++ Le chauffage ou le redressage détruit leur résistance conçue
+- Elles sont trop lourdes
+- Elles sont bon marché
+- Elles ne rouillent pas
+= Suivre le manuel de réparation carrosserie du constructeur.
+?? Des jeux de porte irréguliers après un accident peuvent révéler :
++ Une déformation cachée de la structure de la caisse
+- Une pression de pneus basse
+- Une bonne réparation
+- Seulement des dégâts moteur
+= Les jeux sont un indicateur rapide ; confirmer par des mesures.
+?? Qu'est-ce qu'un tas en réparation de carrosserie ?
++ Un bloc d'acier lourd et profilé tenu derrière l'élément pendant qu'on frappe
+- Un chariot pour roues
+- Un type de peinture
+- Un fil de soudure
+= Il sert à mettre le métal en forme par l'arrière.
+?? L'épaisseur maximale recommandée de mastic est d'environ :
++ 2–3 mm sur un métal bien remis en forme
+- 2–3 cm
+- N'importe quelle épaisseur
+- 10 cm
+= Un mastic épais se fissure et tombe.
+?? Avant de souder sur un véhicule moderne, il faut :
++ Débrancher la batterie/protéger l'électronique et supprimer les risques d'incendie
+- Remplir le réservoir
+- Gonfler les airbags
+- Retirer seulement les pneus
+= Le courant de soudure peut détruire les calculateurs.
+?? Qu'est-ce que le DSP ?
++ Le débosselage sans peinture – masser les bosses par l'arrière sans repeindre
+- La réduction essence-diesel
+- Une salle de séchage de peinture
+- Un lève-vitre électrique
+= Idéal pour la grêle et les petites bosses.
+?? La tolérance typique des points de mesure de caisse est d'environ :
++ ±3 mm
+- ±3 cm
+- ±30 cm
+- Pas mesurée
+= Mesurée au compas à pointes ou au système 3D selon la fiche du constructeur.
+?? Pourquoi le collage du pare-brise est-il important ?
++ Le pare-brise collé contribue à la rigidité de la caisse et sert d'appui aux airbags
+- Il est décoratif
+- Il réduit seulement la consommation
+- Il améliore la radio
+= Respecter le temps de séchage avant de rouler.
+
+# L4-06 | Carrosserie | Peinture, protection anticorrosion et remise en peinture
+@practical Préparer un élément réparé : grains de ponçage, mastic, apprêt, poudre de contrôle, identification du code couleur, application base/vernis en cabine, lustrage des défauts. Appliquer de la cire de corps creux dans une porte.
+## Couches de peinture (usine)
+Acier → revêtement de zinc (galvanisation) → **cataphorèse** (apprêt électrophorétique) → **apprêt garnissant** → **base** (couleur) → **vernis** (brillance, protection UV). Les véhicules anciens et utilitaires peuvent avoir une peinture monocouche.
+## Code couleur
+Il se trouve sur la plaque VIN ou l'étiquette de portière (p. ex. Toyota « 040 » = Super White II, « 1F7 » = argent, « 202 » = noir). Les fournisseurs de peinture préparent la formule ; des variantes existent – faire une **carte-test** pour comparer avant de peindre, et **fondre** la teinte dans les éléments voisins pour une réparation invisible.
+## Étapes de remise en peinture
+1. Nettoyer et dégraisser (anti-silicone).
+2. Poncer : P80–P120 pour mettre le mastic en forme, P180–P240 pour adoucir les bords, P320–P400 avant l'apprêt, P500–P800 pour l'apprêt avant la base (ponçage à l'eau ou ponceuse excentrique). Chiffre plus bas = plus grossier.
+3. Masquer soigneusement.
+4. Apprêt : époxy (protection anticorrosion sur métal nu) et apprêt garnissant 2K ; la **poudre de contrôle** (un léger voile de couleur contrastée) révèle les creux au ponçage.
+5. Pulvériser la base en couches fines avec un temps d'évaporation entre elles, puis le vernis (2K – bicomposant avec durcisseur). **Les peintures 2K contiennent des isocyanates** : masque intégral à adduction d'air ou appareil respiratoire adapté obligatoire.
+6. Cuire/sécher (cabine à 60 °C pendant 30–40 min ou séchage à l'air plus long).
+7. Défauts : coulures, peau d'orange, grains de poussière – corriger par ponçage à l'eau P1500–P3000 et lustrage.
+## Corrosion
+La rouille (oxyde de fer) se forme avec l'eau + l'oxygène, accélérée par le sel, la boue piégée dans les corps creux et la peinture abîmée. Les zones côtières de Douala, Limbe et Kribi sont très corrosives (air salé et humide). Prévention : laver le soubassement (surtout après la boue et la plage), garder les trous d'évacuation ouverts, retoucher vite les éclats, appliquer cire de corps creux et protection de soubassement. Réparation : découper le métal rouillé, souder de l'acier neuf, apprêter à l'époxy ; ne pas couvrir la rouille avec du mastic.
+
+?? La couche de couleur d'un système de peinture moderne bicouche s'appelle :
++ La base
+- Le vernis
+- La cataphorèse
+- La galvanisation
+= Le vernis vient par-dessus pour la brillance et la protection.
+?? Où trouve-t-on en général le code couleur de la peinture ?
++ Sur la plaque VIN ou l'étiquette du montant de portière
+- Sur le pneu
+- Sur la batterie
+- Sur l'essuie-glace
+= Toyota l'indique sous « C/TR » (couleur/garniture).
+?? Les grains de papier abrasif à chiffre bas (p. ex. P80) sont :
++ Plus grossiers
+- Plus fins
+- Seulement pour le lustrage
+- Pour le verre
+= Le P80 enlève vite de la matière ; le P3000 sert à préparer le lustrage.
+?? Pourquoi utiliser une poudre de contrôle ?
++ Pour révéler les creux et les bosses au ponçage
+- Pour ajouter de la couleur
+- Pour protéger durablement de la rouille
+- Pour accélérer le séchage
+= La poudre qui reste indique les zones creuses.
+?? Les peintures 2K exigent une protection respiratoire stricte parce qu'elles contiennent :
++ Des isocyanates, qui peuvent provoquer une grave sensibilisation pulmonaire
+- Seulement de l'eau
+- Du sucre
+- De l'oxygène
+= Utiliser des masques à adduction d'air dans une cabine ventilée.
+?? Pourquoi faire une carte-test avant de peindre ?
++ Pour comparer la teinte préparée avec la voiture et choisir la bonne variante
+- Pour nettoyer le pistolet
+- Pour tester le papier abrasif
+- Pour mesurer la pression
+= Les teintes d'usine varient d'un lot à l'autre.
+?? La bonne réparation d'une perforation par la rouille est :
++ Découper le métal rouillé, souder de l'acier neuf, apprêter à l'époxy et protéger
+- Couvrir d'une épaisse couche de mastic
+- Peindre par-dessus
+- Mettre du ruban adhésif
+= La rouille continue sous le mastic.
+?? Pourquoi la corrosion est-elle plus rapide près de la côte (p. ex. Limbe, Douala, Kribi) ?
++ Le sel et l'humidité accélèrent la réaction électrochimique
+- Le soleil est plus fort
+- Les routes sont plus lisses
+- Le carburant est différent
+= Laver régulièrement le soubassement et protéger les corps creux.
+
+# L4-07 | Électronique | Électronique de sécurité et de carrosserie : airbags, antidémarrage, clés, modules de carrosserie
+@practical Lire les codes SRS, débrancher et rebrancher un module d'airbag en sécurité en respectant le temps d'attente ; diagnostiquer un non-démarrage dû à l'antidémarrage (clignotement du voyant de sécurité) ; programmer une clé selon la procédure du constructeur quand elle est disponible.
+## SRS – airbags et prétensionneurs de ceinture
+Les capteurs de choc et le calculateur d'airbag décident du déclenchement en quelques millisecondes ; des allumeurs (inflammateurs) gonflent les sacs et déclenchent les prétensionneurs. Règles de sécurité :
+- Débrancher la batterie et **attendre le temps prescrit** (souvent 60–90 secondes ou plus) que le condensateur de secours se décharge avant de toucher aux pièces SRS.
+- Ne jamais mesurer la résistance d'un module d'airbag au multimètre ; utiliser des simulateurs à résistance.
+- Stocker les airbags actifs garniture vers le **haut**, loin de la chaleur.
+- Les calculateurs SRS déclenchés ou ayant enregistré un choc doivent souvent être remplacés ou réinitialisés.
+- Panne courante : **ressort spiral** (câble spiralé derrière le volant) cassé → voyant SRS, klaxon et boutons du volant hors service.
+- **Rappel Takata** : des millions de véhicules (Toyota, Honda, Nissan, Mercedes et autres) avaient des générateurs de gaz qui peuvent éclater ; les véhicules d'occasion importés n'ont peut-être jamais fait l'objet du rappel – vérifier par le VIN auprès du constructeur.
+
+## Antidémarrage
+Une puce transpondeur dans la clé communique avec une bague d'antenne autour du contacteur ; si le code n'est pas reconnu, le calculateur bloque l'injection/l'allumage. Symptômes : le moteur démarre et cale au bout de 1–2 secondes, ou tourne sans démarrer ; voyant de sécurité clignotant/fixe. Causes : clé non programmée, transpondeur abîmé, bobine d'antenne défectueuse, calculateur remplacé (doit être apparié). Clés Toyota : maîtresse (tête noire) et voiturier (grise) sur les anciens modèles ; clés intelligentes sur les récents.
+
+## Modules de carrosserie
+Verrouillage centralisé, vitres, rétroviseurs, éclairage, essuie-glaces sont commandés par un **BCM** (module de commande de carrosserie). Beaucoup de pannes viennent en réalité : d'une tension de batterie faible, de dégâts des eaux, de fils cassés dans le faisceau de charnière de porte (flexions répétées) et d'actionneurs de serrure défaillants.
+
+## Véhicules inondés
+Les véhicules importés proviennent parfois d'enchères de véhicules inondés. Signes : boue ou limon sous les moquettes et les glissières de siège, corrosion des vis de siège et des connecteurs sous les sièges, odeur de moisi, traces d'eau dans les optiques, multiples pannes électroniques. Très difficiles à réparer de façon fiable – informer les acheteurs.
+
+?? Avant de travailler sur un airbag, après avoir débranché la batterie, il faut :
++ Attendre le temps prescrit pour que le condensateur de secours SRS se décharge
+- Démarrer le moteur
+- Mesurer la résistance de l'airbag au multimètre
+- Chauffer l'airbag
+= Un déclenchement accidentel peut blesser gravement.
+?? Un ressort spiral cassé provoque typiquement :
++ Le voyant SRS et un klaxon/des boutons de volant qui ne marchent plus
+- Une surchauffe du moteur
+- Un pneu à plat
+- Une perte de liquide de frein
+= Il relie le volant qui tourne à la colonne.
+?? Un moteur qui démarre et cale au bout de 1–2 secondes avec un voyant de sécurité clignotant fait penser à :
++ Un antidémarrage qui ne reconnaît pas la clé
+- Un réservoir vide
+- Un embrayage usé
+- De mauvais pneus
+= Contrôler le transpondeur de la clé, l'antenne et l'appariement du calculateur.
+?? Les modules d'airbag actifs doivent être stockés :
++ Garniture vers le haut
+- Face contre le sol
+- Près d'un chauffage
+- Dans le réservoir
+= S'il se déclenche, il part vers le haut plutôt que dans le sol.
+?? Pourquoi vérifier le rappel Takata sur les véhicules importés ?
++ Des générateurs défectueux peuvent éclater et blesser les occupants ; les occasions importées n'ont peut-être pas été réparées
+- Pour changer la couleur
+- Pour des raisons fiscales
+- Ce n'est pas nécessaire
+= Vérifier par le VIN auprès du constructeur.
+?? Les signes d'un véhicule inondé comprennent :
++ Du limon sous les moquettes, des vis de siège et des connecteurs corrodés, une odeur de moisi
+- Des pneus neufs
+- Seulement un compartiment moteur propre
+- Un faible kilométrage
+= La corrosion cachée provoque des pannes électriques à long terme.
+?? Une vitre de porte fonctionne par intermittence quand on bouge la porte. Cause probable :
++ Des fils cassés dans le faisceau de charnière de porte
+- Des ratés moteur
+- Un manque de liquide de refroidissement
+- Un mauvais carburant
+= Les flexions répétées cassent les brins de cuivre.
+?? Que signifie BCM ?
++ Body control module (module de commande de carrosserie)
+- Moteur de commande de frein
+- Indicateur de charge de batterie
+- Mode de refroidissement de base
+= Il gère les fonctions électriques de carrosserie.
+
+# L4-08 | Poids lourds | Camions : freinage pneumatique, ralentisseurs et châssis lourds (MAN, Mercedes, autres)
+@practical Faire le contrôle du circuit d'air d'un camion avant départ : temps de remplissage, coupure/réenclenchement du régulateur, test de fuite, alerte de basse pression, test des freins à ressort ; purger les réservoirs d'air ; inspecter les leviers de réglage et les garnitures de frein.
+## Freinage pneumatique
+Les poids lourds utilisent l'air comprimé parce que l'effort nécessaire est énorme et qu'une fuite d'air est moins dangereuse qu'une perte de liquide.
+1. Le **compresseur** (entraîné par le moteur) monte la pression à environ 8–10 bar (certains systèmes jusqu'à 12,5 bar).
+2. Le **dessiccateur d'air** retire l'humidité (cartouche à remplacer périodiquement ; un dessiccateur défaillant envoie eau et huile dans les réservoirs et les valves).
+3. Le **régulateur/déchargeur** coupe à la pression maximale.
+4. La **valve de protection multicircuits** répartit l'air en circuits indépendants (freinage avant, freinage arrière, stationnement/remorque, auxiliaires).
+5. **Réservoirs d'air** – purger l'eau chaque jour s'il n'y a pas de purgeurs automatiques.
+6. **Robinet de frein au pied** → valves relais → **vases de frein**, qui poussent des tiges vers les **leviers de réglage** et les **cames en S** (freins à tambour) ou les étriers à disque (MAN TGS/TGX, Actros modernes).
+7. **Freins à ressort** (stationnement/secours) : de puissants ressorts serrent les freins ; la pression d'air les maintient desserrés. **En cas de perte d'air, les freins à ressort se serrent automatiquement** – une sécurité intrinsèque.
+8. **Valve de commande remorque** et accouplements (rouge = alimentation/secours, jaune/bleu = commande/frein de service).
+L'**EBS** (freinage électronique) et l'ABS des camions modernes utilisent une commande électronique (Knorr-Bremse, WABCO).
+### Règles de sécurité
+Caler les roues avant de desserrer les freins à ressort ; ne jamais démonter un vase à ressort (le ressort est mortel) – utiliser les vis de blocage ; purger la pression d'air avant de débrancher des conduites.
+### Contrôles
+Temps de remplissage de 5 à 7 bar en quelques minutes au régime régulé ; fuite moteur arrêté et freins desserrés : moins de ~0,2 bar/min (vérifier les normes) ; course de la tige de poussée du levier de réglage dans les limites ; l'alerte de basse pression s'allume vers 5,5 bar.
+
+## Ralentisseurs et freins moteur
+Les longues descentes (p. ex. routes Bafoussam–Douala, Dschang, falaise de Ngaoundéré) font surchauffer les freins de service → **évanouissement des freins**. Les camions utilisent des **freins sur échappement** (un volet dans l'échappement), des **freins moteur** (MAN EVBec, Mercedes Top Brake / High Performance Engine Brake – qui ouvrent les soupapes d'échappement) et des **ralentisseurs hydrauliques** (Voith, ZF Intarder). Les conducteurs doivent utiliser les petits rapports et les ralentisseurs en descente.
+
+## Particularités des châssis lourds
+- Procédure de basculement de la cabine (sécuriser et utiliser le verrou de sécurité).
+- Graissage et contrôle du verrouillage de la **sellette** (attelage du tracteur).
+- **Prise de force** pour bennes/grues.
+- Pivots de fusée, mains de ressort, brides, alignement des essieux (des remorques qui « crabent » usent les pneus).
+- Moteurs MAN : D0836 (6,9 L, TGM/TGL), D2066 (10,5 L), D2676 (12,4 L, TGS/TGX), ancien D2866. Mercedes : OM906/OM926 (Atego/Axor), OM457 (Axor/Actros MP2/MP3), OM501/502 V6/V8 (Actros), OM470/471 (nouvel Actros). Boîtes : ZF Ecosplit/AS-Tronic (TipMatic chez MAN), Mercedes série G/PowerShift.
+
+?? En cas de perte de pression d'air sur un camion, les freins à ressort :
++ Se serrent automatiquement (sécurité intrinsèque)
+- Se desserrent complètement
+- Ne font rien
+- Deviennent électriques
+= Les ressorts serrent les freins ; l'air les desserre.
+?? La pression de service typique d'un circuit d'air de camion est d'environ :
++ 8–10 bar
+- 1 bar
+- 50 bar
+- 300 bar
+= Certains systèmes modernes vont jusqu'à 12,5 bar.
+?? Qu'est-ce que le dessiccateur d'air retire ?
++ L'humidité (et un peu d'huile) de l'air comprimé
+- Le carburant
+- Le liquide de refroidissement
+- La poussière de la cabine
+= L'eau gèle, corrode les valves et détruit les joints.
+?? Pourquoi ne faut-il jamais démonter un vase de frein à ressort sans le bloquer ?
++ Le puissant ressort peut se détendre violemment et tuer
+- Il est collé
+- Il contient du liquide de refroidissement
+- Cela annule seulement la garantie
+= Le bloquer avec la vis de blocage ; remplacer les ensembles complets.
+?? Dans les longues descentes, les chauffeurs de camion doivent :
++ Utiliser les petits rapports et le frein moteur/ralentisseur pour éviter l'évanouissement des freins
+- Utiliser seulement le frein au pied en continu
+- Passer au point mort pour descendre en roue libre
+- Couper le moteur
+= L'évanouissement survient quand tambours/disques surchauffent.
+?? La conduite d'accouplement remorque rouge est en général :
++ La conduite d'alimentation (secours)
+- La conduite de commande
+- La ligne électrique
+- La conduite de carburant
+= La jaune (ou bleue) est la conduite de commande/frein de service.
+?? Un levier de réglage :
++ Transforme l'effort de la tige du vase de frein en rotation de la came en S et compense l'usure des garnitures
+- Règle la hauteur du siège
+- Commande le carburant
+- Mesure l'air
+= Contrôler régulièrement la course ; les leviers automatiques doivent aussi être inspectés.
+?? Le moteur MAN D2676 équipe principalement :
++ Les poids lourds MAN TGS/TGX
+- La Toyota Yaris
+- La Honda Civic
+- Les mini-pelles Caterpillar
+= 6 cylindres en ligne de 12,4 L à common rail.
+
+# L4-09 | Poids lourds | Engins de chantier : hydraulique et train de roulement (Caterpillar et autres)
+@practical Faire le tour de contrôle quotidien d'une pelle ou d'une chargeuse ; contrôler le niveau d'huile hydraulique et l'indicateur de filtre ; mesurer la flèche des chenilles ; graisser tous les points ; lire les codes de l'engin avec Cat ET ou équivalent ; libérer en sécurité la pression hydraulique.
+## Engins courants au Cameroun
+Pelles Caterpillar (et Komatsu, Volvo, JCB, Hitachi, Liebherr) (320, 330, 336), chargeuses sur pneus (950, 966), bouteurs (D6, D8), niveleuses (140, séries 12/14), tractopelles (416, 428, 432), compacteurs, groupes électrogènes. Moteurs : Cat 3304/3306 (mécaniques), 3116/3126 (HEUI), C4.4, C6.4, C7, C9, C13, C15, C18 (ACERT, électroniques).
+
+## Systèmes hydrauliques
+**Loi de Pascal** : pression × surface = force. Une pompe (à engrenages, à palettes ou à pistons à cylindrée variable) entraînée par le moteur envoie l'huile jusqu'à 350 bar à travers un **distributeur** vers des **vérins** (mouvement linéaire : flèche, balancier, godet) et des **moteurs hydrauliques** (rotation : translation, orientation). Les commandes pilotes (manipulateurs) envoient des signaux basse pression au distributeur principal. Des limiteurs de pression protègent contre la surpression.
+### Règles de l'hydraulique
+- **Propreté** : 70–80 % des pannes hydrauliques sont liées à la contamination. Filtrer, boucher les conduites ouvertes, utiliser des récipients propres.
+- **Ne jamais chercher une fuite avec la main** : un jet fin peut injecter de l'huile sous la peau (**blessure par injection** – urgence médicale, nécessite une chirurgie). Utiliser un carton.
+- Poser tous les équipements au sol et libérer la pression avant d'ouvrir une conduite.
+- Flexibles : contrôler l'usure par frottement, les hernies, les raccords qui fuient ; remplacer par un flexible de la bonne pression nominale.
+### Symptômes
+Mouvements lents (pompe usée, manque d'huile, filtre colmaté, limiteur), mouvements saccadés (air dans l'huile), surchauffe (refroidisseur sale, mauvaise huile, fuite interne), dérive d'un vérin (fuite interne aux joints).
+
+## Train de roulement (engins à chenilles)
+Les chenilles représentent jusqu'à 50 % du coût d'entretien d'un engin. Composants : chaînes (maillons, axes, bagues), tuiles, galets (supérieurs/porteurs et inférieurs/de roulement), roue folle, barbotin, tendeur (vérin à graisse + ressort de rappel).
+- **Flèche/tension des chenilles** : mesurer selon le manuel (p. ex. 20–40 mm de flèche sur les pelles) ; trop tendue use rapidement axes et barbotins ; trop lâche fait dérailler les chenilles. Régler en injectant de la graisse dans le tendeur ; **ne jamais détendre en retirant vite le raccord – graisse à haute pression**.
+- Pratiques de conduite : éviter la marche arrière rapide, limiter les virages sur une seule chenille, nettoyer la boue et les pierres du train de roulement.
+
+## Tour de contrôle quotidien
+Huile moteur, liquide de refroidissement, niveau d'huile hydraulique (équipements dans la position prescrite), décanteur de carburant, indicateur de filtre à air, courroies, fuites, graissage (axes et bagues toutes les 10 heures sur beaucoup d'engins – suivre le tableau de graissage), chenilles ou pneus, éclairage, alarmes, ceinture de sécurité. Noter les **heures SMU** (compteur horaire) – les entretiens se font aux heures, pas aux kilomètres (p. ex. 250 h, 500 h, 1 000 h, 2 000 h).
+
+?? Pourquoi ne faut-il jamais tâter une fuite hydraulique avec la main ?
++ L'huile à haute pression peut être injectée à travers la peau – une urgence médicale grave
+- L'huile est froide
+- Cela annule la garantie
+- C'est acceptable avec des gants
+= Utiliser un carton pour trouver les fuites en trou d'épingle.
+?? La plupart des pannes de systèmes hydrauliques sont causées par :
++ La contamination de l'huile
+- Trop de peinture
+- Une pression de pneus basse
+- Un entretien correct
+= La propreté est essentielle.
+?? Les intervalles d'entretien des engins se basent sur :
++ Les heures de fonctionnement (SMU)
+- Seulement les kilomètres
+- Le prix du carburant
+- La météo
+= P. ex. entretiens à 250 h, 500 h.
+?? Une chenille trop tendue provoque :
++ Une usure rapide des axes, bagues et barbotins et une surconsommation
+- Une meilleure motricité
+- Rien
+- Seulement des déraillements
+= Régler la flèche selon le manuel.
+?? Que faut-il faire avant de débrancher un flexible hydraulique sur une pelle ?
++ Poser les équipements au sol, arrêter le moteur et libérer la pression
+- Lever la flèche bien haut
+- Laisser tourner le moteur
+- Rien
+= La pression stockée peut faire bouger les équipements ou projeter de l'huile.
+?? Un vérin hydraulique descend lentement, moteur arrêté et manipulateur au neutre. Cause probable :
++ Une fuite interne aux joints du vérin ou du distributeur
+- Trop de carburant
+- Une pression de pneus basse
+- Un pare-brise sale
+= Tester la dérive du vérin selon le manuel.
+?? La loi de Pascal dit :
++ La pression dans un fluide enfermé se transmet de la même façon dans toutes les directions ; force = pression × surface
+- Les fluides se compriment facilement
+- La chaleur rend l'huile plus forte
+- L'air est plus lourd que l'huile
+= Plus la surface du vérin est grande, plus la force est grande à pression égale.
+?? Le logiciel de diagnostic de Caterpillar s'appelle :
++ Cat ET (Electronic Technician)
+- Techstream
+- Xentry
+- Consult
+= Techstream = Toyota, Xentry = Mercedes, Consult = Nissan.
+
+# L4-10 | Hybride | Véhicules hybrides et électrifiés – sensibilisation à la sécurité
+@practical Identifier un véhicule hybride et ses composants haute tension ; démontrer sous surveillance la procédure de retrait de la prise de service, le temps d'attente et la vérification de l'absence de tension avec un appareil de catégorie CAT III 1000 V et des gants isolants.
+Les hybrides Toyota (Prius, Aqua, Corolla Hybrid, C-HR, RAV4 Hybrid, Camry Hybrid) sont de plus en plus importés d'occasion au Cameroun.
+## Toyota Hybrid System (THS)
+Un moteur essence (cycle Atkinson, p. ex. 2ZR-FXE, 2AR-FXE, A25A-FXS), deux moteurs-générateurs (MG1, MG2), un **répartiteur de puissance** (train épicycloïdal) qui sert de CVT électronique, un **onduleur/convertisseur**, et une **batterie** haute tension (NiMH d'environ 200 V ou lithium-ion). L'onduleur élève la tension à 500–650 V.
+## Sécurité
+- Les câbles haute tension sont **orange**. Leur contact peut tuer.
+- Avant de travailler sur des pièces HT : quitter le mode READY, éloigner la clé/clé intelligente de la voiture, débrancher la batterie 12 V, retirer la **prise de service** (avec des gants isolants classe 0, 1 000 V), attendre (souvent 10 minutes) que les condensateurs se déchargent, et **vérifier l'absence de tension** avec un appareil adapté. Seuls des techniciens formés et habilités peuvent le faire.
+- L'entretien normal en 12 V (huile, freins, suspension) peut être fait par tout mécanicien avec précaution : le moteur peut démarrer tout seul quand la voiture est en mode READY.
+## Pannes hybrides courantes sur les occasions importées
+- **Dégradation de la batterie HT** (alerte, manque de puissance, moteur qui tourne en permanence) – contrôler les tensions des blocs à la valise ; un filtre de ventilateur de batterie (sous la banquette arrière) colmaté par la poussière/les poils d'animaux provoque une surchauffe.
+- Pannes de la **pompe de refroidissement de l'onduleur** (circuit de refroidissement séparé).
+- Batterie auxiliaire 12 V faible → « pas de READY » (la voiture ne démarre pas).
+- Freinage : freins à commande électronique – sur certains modèles, désactiver à la valise avant de travailler sur les freins.
+
+?? Quelle couleur identifie les câbles haute tension ?
++ Orange
+- Vert
+- Bleu
+- Noir
+= Norme internationale.
+?? Avant de toucher des composants HT, après avoir retiré la prise de service, il faut :
++ Attendre le temps prescrit et vérifier l'absence de tension avec un appareil adapté
+- Démarrer le moteur
+- Toucher les câbles pour tester
+- Rien
+= Les condensateurs peuvent garder une tension dangereuse.
+?? Un hybride qui ne passe pas en mode READY avec tous les voyants faibles a le plus souvent :
++ Une batterie auxiliaire 12 V faible
+- Un réservoir plein
+- Des pneus neufs
+- Un filtre à air bouché
+= La batterie 12 V alimente les calculateurs qui démarrent le système.
+?? Pourquoi nettoyer régulièrement le filtre du ventilateur de batterie hybride ?
++ Un filtre colmaté fait surchauffer la batterie et la dégrade prématurément
+- Seulement pour réduire le bruit
+- Pour améliorer la radio
+- Ce n'est pas important
+= Surtout en milieu poussiéreux.
+?? En mode READY, le moteur d'un hybride Toyota :
++ Peut démarrer automatiquement à tout moment
+- Est toujours arrêté
+- Ne peut pas tourner
+- Ne tourne qu'en marche arrière
+= Éloigner les mains des courroies et ventilateurs.
+?? Que fait le répartiteur de puissance ?
++ Il combine la puissance du moteur thermique et du moteur électrique par un train épicycloïdal qui sert de CVT électronique
+- Il répartit le carburant entre les cylindres
+- Il répartit l'effort de freinage
+- Il coupe la batterie en deux
+= MG1 règle le rapport ; MG2 entraîne les roues.
+?? Quelle classe de gants est couramment prescrite pour le travail HT sur hybride ?
++ Des gants isolants classe 0 (1 000 V), testés avant usage
+- Des gants en coton
+- Seulement des gants nitrile
+- Pas de gants
+= Vérifier l'absence de trous en les roulant et en les gonflant.
+?? Un mécanicien ordinaire peut-il vidanger un hybride ?
++ Oui, avec précaution et en suivant les procédures (véhicule hors mode READY)
+- Jamais
+- Seulement batterie HT déposée
+- Seulement dans l'eau
+= La formation HT n'est nécessaire que pour les composants HT.

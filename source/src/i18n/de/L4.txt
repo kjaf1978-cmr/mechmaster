@@ -1,0 +1,713 @@
+%LEVEL L4 | Stufe 4 – Erfahrener Techniker | Elektronische Diagnose, Netzwerke, Abgas, Klimaanlage, Karosserie und Lack, Sicherheitselektronik, schwere Lkw, Baumaschinen und Hybride.
+
+# L4-01 | Diagnose | OBD-II, Diagnosegeräte und eine professionelle Diagnosestrategie
+@practical Ein Diagnosegerät anschließen, Codes und Freeze-Frame-Daten lesen und notieren, Codes löschen, einen Fahrzyklus fahren und die Reparatur über den Status der Bereitschaftstests (Readiness) bestätigen. Einen Diagnosebericht nach der 7-Schritte-Strategie schreiben.
+## OBD – On-Board-Diagnose
+Seit 1996 (USA), 2001 (EU Benziner), 2004 (EU Diesel) haben Fahrzeuge eine genormte **16-polige Diagnosebuchse (DLC)** unter dem Armaturenbrett und genormte Codes. Viele in Afrika verkaufte Fahrzeuge (Hilux, Land Cruiser 70 für allgemeine Märkte) haben nur teilweise OBD oder Herstellerprotokolle; ein professionelles Mehrmarken-Diagnosegerät oder die Markensoftware (Toyota Techstream, Mercedes Xentry/DAS, MAN-cats, Hyundai GDS, Nissan Consult, Honda HDS, Caterpillar ET) gibt vollen Zugriff.
+## Aufbau eines Codes: P0301
+- Erster Buchstabe: **P** Antriebsstrang, **C** Fahrwerk (ABS usw.), **B** Karosserie (Airbags, Komfort), **U** Netzwerkkommunikation.
+- Zweite Ziffer: **0** generisch (gleiche Bedeutung bei allen Marken), **1** herstellerspezifisch (z. B. Toyota P1229).
+- Dritte Ziffer: Systembereich – 1/2 Kraftstoff- und Luftzumessung, 3 Zündung/Aussetzer, 4 Abgasreinigung (AGR, Katalysator, EVAP), 5 Geschwindigkeit/Leerlauf, 6 Steuergerät/Ausgänge, 7/8 Getriebe.
+- Letzte zwei Ziffern: konkreter Fehler.
+**Freeze Frame (Umgebungsdaten)**: eine Momentaufnahme der Bedingungen (Drehzahl, Temperatur, Last, Geschwindigkeit), als der Code gesetzt wurde – unverzichtbar, um den Fehler nachzustellen.
+**Vorläufig oder bestätigt**: ein vorläufiger Code trat einmal auf; bestätigte Codes sind in aufeinanderfolgenden Fahrzyklen fehlgeschlagen.
+**Bereitschaftstests (Readiness)**: Selbsttests (Katalysator, Lambdasonde, EVAP, AGR, Aussetzer…), die „abgeschlossen“ oder „unvollständig“ anzeigen – zum Bestätigen von Reparaturen.
+
+## Ein Code ist keine Diagnose
+„P0171 – System zu mager“ heißt nicht „Lambdasonde ersetzen“. Es heißt, dass das Steuergerät ein mageres Gemisch erkannt hat. Ursache kann Falschluft sein, eine schwache Kraftstoffpumpe, ein verschmutzter LMM, ein verstopfter Filter oder ein Abgasleck vor der Sonde. Wer auf Verdacht Teile tauscht, verliert Geld und Kunden; Diagnostiker prüfen.
+
+## Die 7-Schritte-Diagnosestrategie
+1. **Beanstandung verstehen und bestätigen** (Kundengespräch, Probefahrt, Nachstellen).
+2. **Informationen sammeln**: Codes, Freeze Frame, Live-Daten, Wartungshistorie, technische Mitteilungen, bekannte Fehler des Modells.
+3. **Sichtprüfung**: Stecker, Verkabelung, Schläuche, Lecks, frühere Reparaturen.
+4. **Analysieren**: mögliche Ursachen nach System auflisten, nach Wahrscheinlichkeit und Prüfaufwand geordnet.
+5. **Prüfen** – nicht raten: messen (Spannung, Widerstand, Drücke, Oszillogramme), mit Sollwerten oder einem bekannt guten Fahrzeug vergleichen.
+6. **Die eigentliche Ursache reparieren** (und fragen, warum es ausfiel – z. B. kann ein verbranntes Kraftstoffpumpenrelais von einer schwergängigen Pumpe kommen).
+7. **Bestätigen**: Codes löschen, Probefahrt, Bereitschaftstests prüfen, bestätigen, dass die Beanstandung behoben ist. Dokumentieren.
+
+## Live-Daten: das Auge des Profis
+Die Normalwerte jedes Fahrzeugs lernen: Kühlmitteltemperatur erreicht 85–95 °C, Luftmasse in g/s im Leerlauf (~2–4 g/s bei einem 1,8-L-Benziner), Gemischadaption innerhalb ±10 %, Lambdasonde schwingt 0,1–0,9 V, Raildruck im Leerlauf (bei Toyota-Dieseln oft 25–40 MPa – Hinweis: 1 MPa = 10 bar), Ladedruck Soll/Ist, Injektorkorrekturen innerhalb ±3 mm³ (oder markenspezifischer Grenzen). Daten grafisch darstellen und eine **Referenz eines guten Fahrzeugs** in der eigenen Bibliothek speichern.
+
+?? Im Code P0420 bedeutet der Buchstabe P:
++ Antriebsstrang (Powertrain)
+- Druck
+- Parken
+- Beifahrer
+= P Antriebsstrang, C Fahrwerk, B Karosserie, U Netzwerk.
+?? Eine „1“ als zweite Ziffer eines Codes (z. B. P1229) bedeutet:
++ Herstellerspezifischer Code
+- Generischer Code
+- Erster Zylinder
+- Eine Stunde
+= Seine Bedeutung hängt von der Marke ab.
+?? Freeze-Frame-Daten zeigen:
++ Die Bedingungen, als der Fehlercode gesetzt wurde
+- Gefrorenes Kühlmittel
+- Den Ölstand
+- Die Reifentemperatur
+= Sie helfen, den Fehler nachzustellen.
+?? Bei P0171 „System zu mager“ sollte man:
++ Die Ursache des mageren Gemischs diagnostizieren (Falschluft, Kraftstoffversorgung, LMM, Abgasleck), bevor Teile ersetzt werden
+- Sofort die Lambdasonde ersetzen
+- Das Steuergerät ersetzen
+- Ihn ignorieren
+= Ein Code beschreibt ein vom Steuergerät erkanntes Symptom, nicht das defekte Teil.
+?? Bereitschaftstests (Readiness) dienen dazu:
++ Zu bestätigen, dass die Selbsttests des Steuergeräts nach einer Reparatur gelaufen und bestanden sind
+- Den Reifendruck zu prüfen
+- Die Batterie zu laden
+- Den Radiocode zu lesen
+= Unvollständige Tests bedeuten, dass das System noch nicht vollständig geprüft wurde.
+?? Welche Codefamilie betrifft CAN-Bus-Kommunikationsfehler?
++ U-Codes
+- P-Codes
+- C-Codes
+- B-Codes
+= U = Netzwerk (Kommunikation).
+?? Der letzte Schritt der Diagnosestrategie ist:
++ Die Reparatur bestätigen und dokumentieren
+- Die Rechnung übergeben
+- Mehr Teile bestellen
+- Alle Codes ohne Prüfung löschen
+= Die Bestätigung beweist, dass die eigentliche Ursache behoben wurde.
+?? 30 MPa Raildruck entsprechen:
++ 300 bar
+- 30 bar
+- 3 000 bar
+- 3 bar
+= 1 MPa = 10 bar.
+
+# L4-02 | Elektronik | Sensorprüfung, Oszilloskop und CAN-Bus-Netzwerke
+@practical Einen Kurbelwellensensor, einen Injektor und die Primärseite einer Zündspule mit dem Oszilloskop messen; CAN-Bus-Widerstand (60 Ω) und Spannungen messen; einen Netzwerkfehler durch Abstecken der Steuergeräte nacheinander finden.
+## Sensortypen und ihre Prüfung
+- **Thermistoren (NTC)**: der Widerstand sinkt bei steigender Temperatur (Kühlmittel-, Ansaugluft-, Kraftstofftemperatur). Widerstand bei bekannten Temperaturen nach der Tabelle im Handbuch prüfen (z. B. typisch ~2–3 kΩ bei 20 °C, ~0,2–0,4 kΩ bei 80 °C).
+- **Potentiometer** (Drosselklappe, Fahrpedal, AGR-Stellung, Tankgeber): 3 Leitungen – 5-V-Referenz, Masse, Signal, das gleichmäßig von 0,5 bis 4,5 V läuft. Beim langsamen Bewegen auf Aussetzer achten.
+- **Induktivgeber (magnetisch)** (ältere Kurbelwellensensoren, ABS): 2 Leitungen, erzeugen eine mit der Drehzahl steigende Wechselspannung.
+- **Hall-/MRE-Sensoren** (moderne Kurbelwellen-, Nockenwellensensoren, aktive ABS-Sensoren): 3 Leitungen (Versorgung, Masse, Signal) oder 2-Leiter-Stromschnittstelle; erzeugen digitale Rechtecksignale.
+- **Drucksensoren** (MAP, Raildruck, Ladedruck): 5-V-Referenz, Signal proportional zum Druck.
+- **Zirkonoxid-Lambdasonde**: schwingt zwischen 0,1 und 0,9 V; **Breitband-A/F-Sonden** (Toyota): stromgesteuert, Auswertung über die Daten des Diagnosegeräts (λ-Wert, A/F-Verhältnis).
+**5-V-Referenzkreise werden gemeinsam genutzt**: ein kurzgeschlossener Sensor kann die Referenz herunterziehen und Codes für mehrere Sensoren gleichzeitig erzeugen. Sensoren nacheinander abstecken, um den Verursacher zu finden.
+
+## Das Oszilloskop
+Ein Oszilloskop zeichnet die Spannung über die Zeit – es zeigt, was ein Multimeter nicht kann: Störspitzen, fehlende Zähne, Öffnungsvorgänge von Injektoren, Brennlinien von Zündspulen, Welligkeit der Lichtmaschine. Professionelle Diagnose sporadischer Fehler ist ohne es unmöglich. Preiswerte USB-Oszilloskope (z. B. PicoScope-Typ, Hantek) sind in modernen Werkstätten Standard.
+
+## Netzwerke – CAN-Bus
+Steuergeräte tauschen Informationen über einen **CAN-Bus** (Controller Area Network) aus: zwei verdrillte Leitungen, **CAN-High** und **CAN-Low**. In Ruhe liegen beide bei etwa 2,5 V; im Betrieb steigt CAN-H auf etwa 3,5 V und CAN-L fällt auf etwa 1,5 V. **Zwei Abschlusswiderstände mit je 120 Ω** sitzen an den Enden des Busses: gemessen zwischen CAN-H und CAN-L bei abgeklemmter Batterie sollte man **etwa 60 Ω** ablesen (zwei 120 Ω parallel). 120 Ω bedeutet, dass ein Abschluss oder ein Zweig unterbrochen ist; nahe 0 Ω bedeutet einen Kurzschluss zwischen den Leitungen.
+Weitere Netzwerke: LIN (eine Leitung, langsam – Fensterheberschalter, Sensoren), K-Leitung (ältere Diagnose), MOST/FlexRay/Ethernet bei Premiumfahrzeugen; J1939 (CAN-basiert) bei Lkw und Caterpillar-Maschinen.
+### Diagnose von Netzwerkfehlern
+- „Keine Kommunikation“ oder viele U-Codes → zuerst Versorgung und Masse des Steuergeräts prüfen, dann Buswiderstand und -spannungen.
+- Ein Steuergerät, das den Bus kurzschließt, kann das ganze Netz lahmlegen → Steuergeräte nacheinander abstecken, bis die Kommunikation zurückkehrt.
+- Wassereintritt in Stecker (Steuergeräte im Fußraum nach Hochwasser) ist eine klassische Ursache.
+
+?? Der Widerstand eines NTC-Kühlmitteltemperatursensors bei warm werdendem Motor:
++ Sinkt
+- Steigt
+- Bleibt gleich
+- Wird unendlich
+= NTC = negativer Temperaturkoeffizient.
+?? Der Widerstand zwischen CAN-H und CAN-L bei einem gesunden Bus (Batterie abgeklemmt) beträgt etwa:
++ 60 Ω
+- 120 Ω
+- 0 Ω
+- 10 000 Ω
+= Zwei 120-Ω-Abschlüsse parallel.
+?? Mehrere Sensorcodes erscheinen gleichzeitig (Drosselklappe, MAP, Raildruck). Eine wahrscheinliche gemeinsame Ursache ist:
++ Ein Kurzschluss in einem gemeinsamen 5-V-Referenzkreis
+- Alle Sensoren sind zufällig gleichzeitig ausgefallen
+- Niedriger Reifendruck
+- Falsche Ölsorte
+= Sensoren nacheinander abstecken, um zu sehen, ob die Referenz zurückkommt.
+?? Ein Hall-Kurbelwellensensor erzeugt:
++ Ein digitales Rechtecksignal
+- Nur eine gleichmäßige Sinus-Wechselspannung
+- 230 V
+- Kein Signal
+= Ein/Aus-Schalten beim Vorbeilaufen der Zähne.
+?? Was kann ein Oszilloskop zeigen, was ein Multimeter nicht kann?
++ Schnelle Änderungen und Störungen eines Signals über die Zeit
+- Batteriespannung
+- Widerstand
+- Nichts
+= Multimeter mitteln; Oszilloskope zeichnen den Signalverlauf.
+?? Welches Protokoll verwenden die meisten modernen Lkw und Caterpillar-Maschinen?
++ SAE J1939 (CAN-basiert)
+- Nur Bluetooth
+- WLAN
+- Mittelwellenradio
+= J1939 legt Botschaften und Fehlercodes (SPN/FMI) fest.
+?? Viele U-Codes und keine Kommunikation mit mehreren Steuergeräten: zuerst prüfen:
++ Spannungsversorgung und Masse der Steuergeräte, dann die Busverkabelung
+- Reifendrücke
+- Motoröl
+- Lack
+= Ein Steuergerät ohne Versorgung kann nicht kommunizieren.
+?? Das Signal eines Drosselklappensensors sollte laufen:
++ Gleichmäßig von etwa 0,5 V bis 4,5 V ohne Aussetzer
+- In Stufen von 0 bis 12 V
+- Bei 5 V bleiben
+- Bei 0 V bleiben
+= Aussetzer verursachen Ruckeln.
+
+# L4-03 | Abgas | AGR, DPF, SCR/AdBlue und Katalysatoren
+@practical AGR-Ventil und Ansaugkrümmer eines Diesels ausbauen und reinigen; die Rußbeladung des DPF lesen und eine erzwungene Regeneration mit dem Diagnosegerät unter Beachtung der Sicherheitsregeln durchführen; eine Lambdasonde vor und nach dem Katalysator prüfen.
+## AGR – Abgasrückführung
+Führt eine geregelte Menge Abgas in die Ansaugung zurück, um die Verbrennungstemperatur und die **NOx** zu senken. Diesel haben oft einen **AGR-Kühler**. Probleme: Ruß + Öldampf aus der Kurbelgehäuseentlüftung bilden einen dicken Kohle-„Teer“, der AGR-Ventil und Ansaugkrümmer verstopft (sehr häufig bei Toyota 1KD/2KD, 1GD, Hyundai D4CB, Nissan YD25, Mercedes OM651). Symptome: Leistungsverlust, schwarzer Rauch, unruhiger Leerlauf, AGR-Codes (P0400–P0409). Undichte AGR-Kühler verursachen weißen Rauch und Kühlmittelverlust.
+**Hinweis zur AGR-Stilllegung**: das Abschalten von Abgasreinigungseinrichtungen ist in vielen Ländern verboten und lässt die Garantie erlöschen; professionelle Praxis ist Reinigen, Instandsetzen oder Ersetzen und das Beheben der eigentlichen Ursachen (Kraftstoffqualität, verschlissene Injektoren, zu viel Blow-by, Kurzstrecken).
+
+## DPF – Dieselpartikelfilter
+Ein keramischer Wabenkörper, der Ruß zurückhält. Er muss **regenerieren** (Ruß bei 550–650 °C abbrennen): passiv (bei langen schnellen Fahrten), aktiv (das Steuergerät erhöht die Abgastemperatur durch Nacheinspritzung) oder erzwungen (Werkstatt, Diagnosegerät). Toyota 1GD/2GD (Hilux Revo, Fortuner, Prado 150 für Euro-Märkte) haben einen DPF und bei manchen Versionen eine **DPF-Taste** für die manuelle Regeneration.
+Ursachen für Verstopfung: Kurzstrecken, defekte Sensoren (Differenzdrucksensor, Abgastemperatursensoren), Injektorprobleme, aschereiches Öl (Low-SAPS-Öl wie ACEA C2/C3 oder die DPF-Freigabe der Marke verwenden), schwefelreicher Kraftstoff, Ölleck am Turbo.
+
+## SCR – selektive katalytische Reduktion (AdBlue / DEF)
+Spritzt **AdBlue** (32,5-prozentige Harnstofflösung in Wasser) vor einem speziellen Katalysator ins Abgas; es wandelt NOx in Stickstoff und Wasser um. Verwendet bei Euro-4–6-Lkw (MAN TGS/TGX Euro 5/6, Mercedes Actros BlueTec, Caterpillar Tier 4) und manchen Pkw/SUV (Land Cruiser 300 auf manchen Märkten, Mercedes BlueTEC). Fehler: kristallisiertes Dosierventil, gefrorene/verunreinigte Flüssigkeit, Pumpenausfall, NOx-Sensorausfall. **Ist AdBlue leer oder gestört, wird die Motorleistung reduziert**. Nie Diesel in den AdBlue-Tank oder AdBlue in den Diesel geben.
+In Kamerun werden viele Lkw als Euro 3 (ohne SCR) importiert; Euro-5/6-Lkw brauchen eine zuverlässige AdBlue-Versorgung.
+
+## Katalysator (Benziner)
+Der Dreiwegekatalysator wandelt CO, HC und NOx um. Die **hintere Lambdasonde** überwacht seinen Wirkungsgrad: ein gesunder Katalysator speichert Sauerstoff, daher ist das Signal der hinteren Sonde ruhig (~0,6–0,7 V), während die vordere schwingt. Kopiert die hintere die vordere → P0420 (Katalysatorwirkungsgrad unter Schwelle). Katalysatoren sterben durch Aussetzer (Überhitzung, Schmelzen), Ölverbrennung oder Kühlmittel sowie durch Schläge. Zuerst die Ursache beheben.
+
+?? Was verringert die AGR?
++ NOx-Emissionen durch Senken der Verbrennungstemperatur
+- Nur CO₂
+- Ölverbrauch
+- Bremsstaub
+= Inertes Abgas verlangsamt und kühlt die Verbrennung.
+?? Häufige Ursache für einen verstopften Diesel-Ansaugkrümmer:
++ Ruß aus der AGR, der sich mit Öldampf aus der Kurbelgehäuseentlüftung mischt
+- Zu viel Kühlmittel
+- Sauberer Kraftstoff
+- Neue Reifen
+= Bildet dicke Kohleablagerungen.
+?? DPF-Regeneration bedeutet:
++ Zurückgehaltenen Ruß bei hoher Abgastemperatur abbrennen
+- Den DPF jede Woche ersetzen
+- Wasser in den Auspuff geben
+- Mit Diesel waschen
+= Passive, aktive oder erzwungene Regeneration.
+?? Was ist AdBlue?
++ Eine 32,5-prozentige Harnstofflösung, die ins Abgas gespritzt wird, um NOx in einem SCR-Katalysator zu verringern
+- Ein Kraftstoffzusatz für Benzin
+- Blaues Kühlmittel
+- Scheibenwaschwasser
+= Nie mit Kraftstoff mischen.
+?? Erscheint ein P0420-Code, zuerst prüfen:
++ Aussetzer, Abgaslecks und Funktion der Lambdasonden, bevor der Katalysator ersetzt wird
+- Reifendruck
+- Bremsbeläge
+- Radiosicherungen
+= Der Katalysator kann in Ordnung sein oder durch einen anderen Fehler geschädigt, der zuerst behoben werden muss.
+?? Die hintere Lambdasonde eines gesunden Katalysators zeigt:
++ Eine relativ ruhige Spannung, während die vordere schwingt
+- Das gleiche Schwingen wie die vordere
+- Ständig 12 V
+- Ständig 0 V
+= Die Sauerstoffspeicherung glättet das hintere Signal.
+?? Warum sind Kurzstrecken schlecht für Diesel mit DPF?
++ Das Abgas wird nie heiß genug für die Regeneration, also sammelt sich Ruß
+- Sie verbrauchen zu wenig Kraftstoff
+- Sie verschleißen die Reifen mehr
+- Sie überladen die Batterie
+= Regelmäßige längere Fahrten mit gleichmäßiger Geschwindigkeit helfen der Regeneration.
+?? Was passiert, wenn einem SCR-Lkw das AdBlue ausgeht?
++ Das Motormanagement reduziert die Leistung, bis nachgefüllt wird
+- Nichts
+- Der Lkw fährt schneller
+- Die Bremsen blockieren
+= Gesetzlich vorgeschriebene Strategie zur Emissionseinhaltung.
+
+# L4-04 | Klima | Klimaanlage und Heizung
+@practical Hoch- und Niederdruck der Klimaanlage mit einer Manometerbatterie messen, die Ausblastemperatur prüfen, Kondensator und Innenraumfilter prüfen, mit einem zertifizierten Servicegerät evakuieren und nach Gewicht befüllen.
+Im Klima Kameruns ist die Klimaanlage eine der am häufigsten gewünschten Reparaturen.
+
+## Kältekreislauf
+1. Der **Kompressor** (riemengetrieben, mit Magnetkupplung oder variablem Hubvolumen) verdichtet das Kältemittelgas → heißes Hochdruckgas.
+2. Der **Kondensator** (vor dem Kühler) gibt Wärme ab → das Kältemittel wird flüssig.
+3. **Trockner / Sammler**: entzieht Feuchtigkeit, speichert Flüssigkeit.
+4. **Expansionsventil (TXV)** oder **Drosselrohr**: senkt den Druck → das Kältemittel wird kalt.
+5. **Verdampfer** (im Armaturenbrett): nimmt Wärme aus der Innenraumluft auf → das Kältemittel verdampft wieder zu Gas → zurück zum Kompressor.
+Kältemittel: **R134a** (die meisten Fahrzeuge 1994–2017) und **R1234yf** (neuer, schwach entzündlich). Nie mischen. Das alte R12 (vor ~1994) ist verboten. Befüllt wird nach **Gewicht** (z. B. 450 g – auf einem Aufkleber unter der Motorhaube). Kompressoröl (PAG, oder POE bei Hybriden/Elektrokompressoren – POE ist nötig, wo der Kompressormotor elektrisch ist, weil PAG leiten kann).
+**Umweltregel**: Kältemittel darf nicht in die Luft abgelassen werden; ein Absauggerät verwenden.
+
+## Typische Drücke (R134a, Umgebung 30–35 °C, Motor ~1 500/min, Gebläse maximal)
+Niederdruck etwa 2–3 bar, Hochdruck etwa 14–20 bar (Diagramm beachten). Ausblastemperatur an den mittleren Düsen etwa 4–10 °C.
+| Manometeranzeige | Wahrscheinliche Ursache |
+|---|---|
+| Beide niedrig | Unterfüllung (Leck) |
+| Beide hoch | Überfüllung, Kondensator verstopft, Kühlerlüfter arbeitet nicht |
+| Niederdruck sehr niedrig / Unterdruck, Hochdruck niedrig | Verstopfung (Expansionsventil, Trockner), gefrierende Feuchtigkeit |
+| Niederdruck hoch, Hochdruck niedrig (ausgeglichen) | Kompressor pumpt nicht (verschlissen, Kupplung rutscht) |
+| Niederdruck hoch, kalte, beschlagene Saugleitung | Expansionsventil hängt offen / Überfüllung |
+
+## Häufige Fehler
+- Lecks (Kondensator durch Steinschlag beschädigt, O-Ringe, Wellendichtring des Kompressors, korrodierter Verdampfer). Mit UV-Kontrastmittel oder elektronischem Lecksucher finden.
+- Kompressorkupplung zieht nicht an: Sicherung/Relais, Niederdruckschalter (System leer), zu großer Luftspalt der Kupplung, Spule unterbrochen.
+- Schwacher Luftstrom: zugesetzter **Innenraumfilter** oder verschmutzter Verdampfer; defekter Gebläsewiderstand (Gebläse läuft nur auf höchster Stufe).
+- Schlechter Geruch: Schimmel auf dem Verdampfer – mit Schaumbehandlung reinigen, Innenraumfilter ersetzen, Ablaufschlauch prüfen.
+- Fehler an Stellmotoren der Heizungs-/Mischklappen (Klicken hinter dem Armaturenbrett).
+
+?? Wo nimmt das Kältemittel Wärme aus dem Innenraum auf?
++ Im Verdampfer im Armaturenbrett
+- Im Kondensator
+- Im Kühler
+- Im Kompressor
+= Verdampfen nimmt Wärme auf.
+?? Wie wird die richtige Kältemittelmenge bestimmt?
++ Nach Gewicht, wie auf dem Aufkleber unter der Motorhaube angegeben
+- Nach Gehör
+- Bis die Dose leer ist
+- Nach Farbe
+= Drücke schwanken mit der Temperatur; das Gewicht ist genau.
+?? Hoch- und Niederdruck sind beide zu niedrig. Wahrscheinliche Ursache:
++ Unterfüllung durch ein Leck
+- Überfüllung
+- Ausfall des Kondensatorlüfters
+- Perfektes System
+= Leck finden und beheben, bevor neu befüllt wird.
+?? Das Gebläse läuft nur auf höchster Stufe. Wahrscheinliche Ursache:
++ Defekter Gebläsewiderstand
+- Kompressorausfall
+- Zu wenig Kältemittel
+- Zündaussetzer
+= Auf höchster Stufe wird der Widerstand überbrückt.
+?? Warum dürfen R134a und R1234yf nicht gemischt werden?
++ Sie haben unterschiedliche Eigenschaften und die Anlage ist für eines ausgelegt; Mischen verunreinigt Geräte und Anlage
+- Sie sind identisch
+- Nur wegen der Farbe
+- Mischen ist vorgeschrieben
+= Die Serviceanschlüsse sind unterschiedlich, um das zu verhindern.
+?? Ein mit Staub und Insekten verstopfter Kondensator verursacht:
++ Hohe Drücke und schlechte Kühlung, besonders im Stau
+- Niedrige Drücke
+- Keine Wirkung
+- Bessere Kühlung
+= Er kann die Wärme nicht abgeben.
+?? Ein muffiger Geruch aus den Düsen bedeutet meist:
++ Schimmel auf dem Verdampfer / verstopfter Ablauf; Innenraumfilter ersetzen und Verdampfer reinigen
+- Kraftstoffleck
+- Bremsausfall
+- Niedrigen Reifendruck
+= Feuchtigkeit auf dem kalten Verdampfer lässt Schimmel wachsen.
+?? Warum muss Kältemittel abgesaugt statt abgelassen werden?
++ Es schadet der Umwelt (Ozonschicht/Treibhauseffekt) und Ablassen ist vielerorts verboten
+- Es ist nur teuer
+- Es riecht schlecht
+- Es ist kein Gas
+= Ein Absaug-/Recyclinggerät verwenden.
+
+# L4-05 | Karosserie | Karosserie: Aufbau, Instandsetzung von Teilen und Strukturvermessung
+@practical Unfallschäden an einem Fahrzeug beurteilen, einen Reparaturplan schreiben, eine kleine Delle mit Hammer und Gegenhalter ausbeulen und ein geschraubtes Teil (Kotflügel/Tür) mit richtigen Spaltmaßen und richtiger Ausrichtung ersetzen.
+## Aufbau der Karosserie
+- **Selbsttragende** Karosserien verwenden hochfeste und höchstfeste Stähle (Borstahl in den Säulen), die sich kontrolliert verformen (**Knautschzonen**) und die Fahrgastzelle erhalten sollen. Teile aus höchstfestem Stahl dürfen oft **nicht erwärmt oder gerichtet** werden – sie müssen an den vom Hersteller festgelegten Trennlinien ersetzt werden.
+- Fahrzeuge mit **Rahmenbauweise**: Rahmen auf Verbiegungen und Risse prüfen (häufig bei überladenen Pick-ups hinter dem Fahrerhaus und an den Federböcken) und nach vom Hersteller freigegebenen Verfahren instand setzen.
+- **Karosserieteile**: geschraubt (Kotflügel, Türen, Motorhaube, Heckklappe) oder geschweißt (Seitenwände, Dach, Boden, Schweller).
+## Schadensbeurteilung
+1. Entlang der Karosserielinien nach Wellen sehen; **Spaltmaße** messen (Tür, Haube) – ungleiche Spalte zeigen verdeckte Strukturverschiebungen.
+2. Unter dem Fahrzeug prüfen: Längsträger, Querträger, Fahrwerksaufnahmen.
+3. **Vermessen**: Diagonalen und Bezugspunkte mit dem Karosseriemaßblatt des Herstellers vergleichen (Stangenzirkel oder elektronisches 3D-Messsystem). Typische Toleranz ±3 mm.
+4. Plan: instand setzen oder ersetzen, Richten auf einer **Richtbank** mit Zugtürmen, dann Arbeit an den Teilen.
+## Ausbeultechniken
+- **Hammer und Gegenhalter (Handfaust)**: der Gegenhalter (schwerer Stahlblock) hinter dem Blech; Schlagen „auf den Gegenhalter“ hebt/streckt das Metall, „neben den Gegenhalter“ senkt hohe Stellen.
+- **Ausbeulen ohne Lackieren (PDR)**: Dellen mit Hebeln von hinten herausdrücken, wenn der Lack unbeschädigt ist (Hagel, kleine Dellen).
+- **Bolzenschweißgerät/Ausbeulzieher**: schweißt kleine Stifte außen an, um die Delle herauszuziehen, wenn es keinen Zugang von hinten gibt.
+- **Stauchen**: gestreckte Stelle erwärmen und abkühlen, um das Metall zusammenzuziehen (nicht bei hochfestem Stahl).
+- **Spachtel (Polyester)**: nur eine dünne Schicht (höchstens ~2–3 mm) auf richtig geformtem Metall; nie zum Füllen großer Löcher oder von Rost.
+## Schweißen am Fahrzeug
+MIG/MAG-Schweißen, Punktschweißen (Widerstandsschweißen, das die Werksverbindungen nachbildet), Löten (MIG-Löten für beschichtete Stähle). **Vor dem Schweißen: Batterie abklemmen** (oder Schutzgeräte verwenden), Steuergeräte und Airbagsysteme schützen, nahe Kraftstofftanks oder -leitungen ausbauen, Scheiben und Innenraum vor Funken schützen. Danach den **Korrosionsschutz** wiederherstellen (Schweißprimer, Hohlraumkonservierung).
+## Scheiben, Türen und Dichtungen
+Windschutzscheiben sind mit Polyurethankleber eingeklebt und Teil der Struktur; mit richtigem Primer ersetzen und die Aushärtezeit vor der Fahrt einhalten (oft mindestens 1–2 Stunden). Türdichtungen und Ablauflöcher: verstopfte Abläufe verursachen Wasser im Innenraum und Rost.
+
+?? Warum müssen Teile aus höchstfestem Stahl oft ersetzt statt gerichtet werden?
++ Erwärmen oder Richten zerstört ihre konstruktiv vorgesehene Festigkeit
+- Sie sind zu schwer
+- Sie sind billig
+- Sie rosten nicht
+= Das Karosseriereparaturhandbuch des Herstellers befolgen.
+?? Ungleiche Türspalte nach einem Unfall können zeigen:
++ Verdeckte Strukturverformung der Karosserie
+- Niedrigen Reifendruck
+- Gute Reparatur
+- Nur Motorschaden
+= Spaltmaße sind ein schneller Hinweis; mit Messungen bestätigen.
+?? Was ist ein Gegenhalter bei der Blechreparatur?
++ Ein schwerer, geformter Stahlblock, der beim Hämmern hinter das Blech gehalten wird
+- Ein Wagen für Räder
+- Eine Lackart
+- Ein Schweißdraht
+= Dient zum Formen des Metalls von hinten.
+?? Die empfohlene maximale Spachteldicke beträgt etwa:
++ 2–3 mm auf richtig geformtem Metall
+- 2–3 cm
+- Beliebige Dicke
+- 10 cm
+= Dicker Spachtel reißt und fällt heraus.
+?? Vor dem Schweißen an einem modernen Fahrzeug sollte man:
++ Die Batterie abklemmen/die Elektronik schützen und Brandgefahren beseitigen
+- Den Tank füllen
+- Die Airbags aufblasen
+- Nur die Reifen abnehmen
+= Schweißstrom kann Steuergeräte zerstören.
+?? Was ist PDR?
++ Paintless Dent Repair – Dellen von hinten herausmassieren, ohne neu zu lackieren
+- Benzin-Diesel-Reduktion
+- Lacktrockenraum
+- Elektrischer Fensterheber
+= Ideal bei Hagel und kleinen Dellen.
+?? Die typische Toleranz für Karosseriemesspunkte beträgt etwa:
++ ±3 mm
+- ±3 cm
+- ±30 cm
+- Wird nicht gemessen
+= Gemessen mit Stangenzirkel oder 3D-System nach dem Herstellermaßblatt.
+?? Warum ist die Verklebung der Windschutzscheibe wichtig?
++ Die eingeklebte Scheibe trägt zur Steifigkeit der Karosserie bei und stützt den Airbag
+- Sie ist Zierde
+- Sie senkt nur den Verbrauch
+- Sie verbessert das Radio
+= Die Aushärtezeit vor der Fahrt einhalten.
+
+# L4-06 | Karosserie | Lack, Korrosionsschutz und Neulackierung
+@practical Ein instand gesetztes Teil vorbereiten: Schleifkörnungen, Spachtel, Füller, Kontrollschwarz, Farbcode ermitteln, Basislack/Klarlack in der Kabine auftragen, Fehler auspolieren. Hohlraumkonservierung in eine Tür einbringen.
+## Lackschichten (Werk)
+Stahl → Zinkschicht (Verzinkung) → **KTL** (kathodische Tauchlackierung) → **Füller** → **Basislack** (Farbe) → **Klarlack** (Glanz, UV-Schutz). Ältere Fahrzeuge und Nutzfahrzeuge können einschichtigen Unilack haben.
+## Farbcode
+Steht auf dem Typschild oder dem Türaufkleber (z. B. Toyota „040“ = Super White II, „1F7“ = Silber, „202“ = Schwarz). Lacklieferanten mischen die Rezeptur; es gibt Varianten – vor dem Lackieren ein **Musterblech** spritzen, um zu vergleichen, und den Farbton in angrenzende Teile **beilackieren** für unsichtbare Reparaturen.
+## Arbeitsschritte der Neulackierung
+1. Reinigen und entfetten (Silikonentferner).
+2. Schleifen: P80–P120 zum Formen des Spachtels, P180–P240 zum Ausschleifen der Kanten, P320–P400 vor dem Füller, P500–P800 für den Füller vor dem Basislack (nass oder mit Exzenterschleifer). Niedrigere Zahl = gröber.
+3. Sorgfältig abkleben.
+4. Grundierung: Epoxid (Korrosionsschutz auf blankem Metall) und 2K-Füller; **Kontrollschwarz** (ein leichter Hauch einer Kontrastfarbe) zeigt beim Schleifen Tiefstellen.
+5. Basislack in dünnen Schichten mit Ablüftzeit dazwischen spritzen, dann Klarlack (2K – Zweikomponenten mit Härter). **2K-Lacke enthalten Isocyanate**: Vollmaske mit Fremdbelüftung oder geeigneter Atemschutz ist Pflicht.
+6. Einbrennen/aushärten (Kabine bei 60 °C für 30–40 min oder länger an der Luft trocknen).
+7. Fehler: Läufer, Orangenhaut, Staubeinschlüsse – durch Nassschleifen mit P1500–P3000 und Polieren beheben.
+## Korrosion
+Rost (Eisenoxid) entsteht mit Wasser + Sauerstoff, beschleunigt durch Salz, in Hohlräumen eingeschlossenen Schlamm und beschädigten Lack. Die Küstengebiete Douala, Limbe und Kribi sind stark korrosiv (salzige, feuchte Luft). Vorbeugung: Unterboden waschen (besonders nach Schlamm und Strand), Ablauflöcher offen halten, Steinschläge schnell ausbessern, Hohlraumkonservierung und Unterbodenschutz auftragen. Reparatur: verrostetes Metall herausschneiden, neuen Stahl einschweißen, mit Epoxid grundieren; Rost nicht mit Spachtel abdecken.
+
+?? Die Farbschicht eines modernen Zweischicht-Lacksystems heißt:
++ Basislack
+- Klarlack
+- KTL
+- Verzinkung
+= Der Klarlack kommt für Glanz und Schutz obenauf.
+?? Wo findet man meist den Farbcode des Lacks?
++ Auf dem Typschild oder dem Aufkleber an der Türsäule
+- Auf dem Reifen
+- Auf der Batterie
+- Am Scheibenwischer
+= Toyota kennzeichnet ihn mit „C/TR“ (Farbe/Ausstattung).
+?? Niedrigere Körnungszahlen beim Schleifpapier (z. B. P80) sind:
++ Gröber
+- Feiner
+- Nur zum Polieren
+- Für Glas
+= P80 trägt schnell ab; P3000 dient der Vorbereitung zum Polieren.
+?? Wozu verwendet man Kontrollschwarz?
++ Um beim Schleifen Tief- und Hochstellen sichtbar zu machen
+- Um Farbe hinzuzufügen
+- Um dauerhaft vor Rost zu schützen
+- Um das Trocknen zu beschleunigen
+= Zurückbleibendes Kontrollschwarz zeigt Tiefstellen.
+?? 2K-Lacke erfordern strengen Atemschutz, weil sie enthalten:
++ Isocyanate, die eine schwere Sensibilisierung der Lunge verursachen können
+- Nur Wasser
+- Zucker
+- Sauerstoff
+= Fremdbelüftete Masken in einer belüfteten Kabine verwenden.
+?? Warum vor dem Lackieren ein Musterblech spritzen?
++ Um den gemischten Farbton mit dem Auto zu vergleichen und die richtige Variante zu wählen
+- Um die Pistole zu reinigen
+- Um Schleifpapier zu testen
+- Um den Druck zu messen
+= Werksfarbtöne schwanken von Charge zu Charge.
+?? Die richtige Reparatur einer Durchrostung ist:
++ Verrostetes Metall herausschneiden, neuen Stahl einschweißen, mit Epoxid grundieren und schützen
+- Mit dickem Spachtel abdecken
+- Darüberlackieren
+- Mit Klebeband abkleben
+= Unter Spachtel rostet es weiter.
+?? Warum ist die Korrosion an der Küste (z. B. Limbe, Douala, Kribi) schneller?
++ Salz und Feuchtigkeit beschleunigen die elektrochemische Reaktion
+- Die Sonne ist stärker
+- Die Straßen sind glatter
+- Der Kraftstoff ist anders
+= Unterboden regelmäßig waschen und Hohlräume schützen.
+
+# L4-07 | Elektronik | Sicherheits- und Karosserieelektronik: Airbags, Wegfahrsperren, Schlüssel, Karosseriemodule
+@practical SRS-Codes lesen, ein Airbagmodul unter Einhaltung der Wartezeit sicher abstecken und wieder anstecken; ein Nichtanspringen durch die Wegfahrsperre diagnostizieren (Blinkmuster der Sicherheitsleuchte); einen Schlüssel nach Herstellerverfahren anlernen, wo verfügbar.
+## SRS – Airbags und Gurtstraffer
+Crashsensoren und das Airbagsteuergerät entscheiden in Millisekunden über die Auslösung; Zünder blasen die Säcke auf und lösen die Gurtstraffer aus. Sicherheitsregeln:
+- Batterie abklemmen und **die vorgeschriebene Zeit warten** (oft 60–90 Sekunden oder mehr), bis sich der Reservekondensator entladen hat, bevor SRS-Teile berührt werden.
+- Nie den Widerstand eines Airbagmoduls mit dem Multimeter messen; Widerstandssimulatoren verwenden.
+- Scharfe Airbags mit der Prallfläche nach **oben** lagern, fern von Hitze.
+- Ausgelöste oder unfallregistrierte SRS-Steuergeräte müssen oft ersetzt oder zurückgesetzt werden.
+- Häufiger Fehler: gebrochene **Wickelfeder** (Spiralkabel hinter dem Lenkrad) → SRS-Leuchte, Hupe und Lenkradtasten funktionieren nicht.
+- **Takata-Rückruf**: Millionen Fahrzeuge (Toyota, Honda, Nissan, Mercedes und andere) hatten Gasgeneratoren, die bersten können; importierte Gebrauchtfahrzeuge haben den Rückruf eventuell nie erhalten – per FIN beim Hersteller prüfen.
+
+## Wegfahrsperre
+Ein Transponderchip im Schlüssel kommuniziert mit einem Antennenring um das Zündschloss; wird der Code nicht erkannt, sperrt das Steuergerät Einspritzung/Zündung. Symptome: Motor springt an und geht nach 1–2 Sekunden aus, oder dreht und springt nicht an; Sicherheitsleuchte blinkt/leuchtet. Ursachen: nicht angelernter Schlüssel, beschädigter Transponder, defekte Antennenspule, getauschtes Steuergerät (muss angepasst werden). Toyota-Schlüssel: Hauptschlüssel (schwarzer Kopf) und Zweitschlüssel/Valet (grau) bei älteren Modellen; Smart-Keys bei neueren.
+
+## Karosseriesteuergeräte
+Zentralverriegelung, Fenster, Spiegel, Licht, Wischer werden von einem **BCM** (Body Control Module, Karosseriesteuergerät) gesteuert. Viele Fehler sind in Wirklichkeit: niedrige Batteriespannung, Wasserschäden, gebrochene Drähte im Kabelbaum am Türscharnier (wiederholtes Biegen) und defekte Türschlossstellmotoren.
+
+## Hochwassergeschädigte Fahrzeuge
+Importfahrzeuge kommen manchmal aus Auktionen für Hochwasserfahrzeuge. Zeichen: Schlamm oder Schlick unter Teppichen und an Sitzschienen, Korrosion an Sitzschrauben und Steckern unter den Sitzen, muffiger Geruch, Wasserränder in Leuchten, mehrere Elektronikfehler. Sehr schwer zuverlässig zu reparieren – Käufer informieren.
+
+?? Bevor man an einem Airbag arbeitet, muss man nach dem Abklemmen der Batterie:
++ Die vorgeschriebene Zeit warten, bis sich der SRS-Reservekondensator entladen hat
+- Den Motor starten
+- Den Airbagwiderstand mit dem Multimeter messen
+- Den Airbag erwärmen
+= Eine ungewollte Auslösung kann schwere Verletzungen verursachen.
+?? Eine gebrochene Wickelfeder verursacht typischerweise:
++ SRS-Warnleuchte und nicht funktionierende Hupe/Lenkradtasten
+- Motorüberhitzung
+- Platten Reifen
+- Bremsflüssigkeitsverlust
+= Sie verbindet das drehende Lenkrad mit der Lenksäule.
+?? Ein Motor, der anspringt und nach 1–2 Sekunden mit blinkender Sicherheitsleuchte ausgeht, deutet auf:
++ Die Wegfahrsperre erkennt den Schlüssel nicht
+- Leeren Tank
+- Verschlissene Kupplung
+- Schlechte Reifen
+= Schlüsseltransponder, Antenne und Steuergerätezuordnung prüfen.
+?? Scharfe Airbagmodule sollten gelagert werden:
++ Mit der Abdeckung nach oben
+- Mit der Vorderseite nach unten auf dem Boden
+- Neben einer Heizung
+- Im Kraftstofftank
+= Löst er aus, fliegt er nach oben statt in den Boden.
+?? Warum bei Importfahrzeugen den Takata-Rückruf prüfen?
++ Defekte Gasgeneratoren können bersten und Insassen verletzen; Gebrauchtimporte wurden eventuell nicht nachgerüstet
+- Um die Farbe zu ändern
+- Aus steuerlichen Gründen
+- Nicht nötig
+= Per FIN beim Hersteller prüfen.
+?? Zeichen eines Hochwasserfahrzeugs sind:
++ Schlick unter den Teppichen, korrodierte Sitzschrauben und Stecker, muffiger Geruch
+- Neue Reifen
+- Nur ein sauberer Motorraum
+- Niedriger Kilometerstand
+= Verdeckte Korrosion verursacht langfristig Elektrikfehler.
+?? Ein Türfenster funktioniert sporadisch, wenn die Tür bewegt wird. Wahrscheinliche Ursache:
++ Gebrochene Drähte im Kabelbaum am Türscharnier
+- Zündaussetzer
+- Zu wenig Kühlmittel
+- Schlechter Kraftstoff
+= Wiederholtes Biegen bricht die Kupferlitzen.
+?? Was bedeutet BCM?
++ Body Control Module (Karosseriesteuergerät)
+- Bremssteuermotor
+- Batterieladeanzeige
+- Grundkühlmodus
+= Es steuert die elektrischen Karosseriefunktionen.
+
+# L4-08 | Nutzfahrzeuge | Lkw: Druckluftbremsen, Retarder und schwere Fahrgestelle (MAN, Mercedes, andere)
+@practical Eine Abfahrtskontrolle der Druckluftanlage eines Lkw durchführen: Fülldauer, Abschalt-/Einschaltdruck des Reglers, Dichtheitsprüfung, Unterdruckwarnung, Prüfung der Federspeicherbremse; Luftbehälter entwässern; Gestängesteller und Bremsbeläge prüfen.
+## Druckluftbremsanlage
+Schwere Fahrzeuge verwenden Druckluft, weil die nötige Kraft enorm ist und Luftlecks weniger gefährlich sind als der Ausfall einer Flüssigkeitsbremse.
+1. Der **Kompressor (Luftpresser)** (vom Motor angetrieben) baut einen Druck von etwa 8–10 bar auf (manche Anlagen bis 12,5 bar).
+2. Der **Lufttrockner** entzieht Feuchtigkeit (Patrone regelmäßig wechseln; ein defekter Trockner schickt Wasser und Öl in Behälter und Ventile).
+3. Der **Druckregler** schaltet beim Höchstdruck ab.
+4. Das **Mehrkreisschutzventil** teilt die Luft auf unabhängige Kreise auf (Betriebsbremse vorne, Betriebsbremse hinten, Feststell-/Anhängerbremse, Nebenverbraucher).
+5. **Luftbehälter** – täglich entwässern, wenn keine automatischen Entwässerungsventile vorhanden sind.
+6. **Betriebsbremsventil (Fußbremsventil)** → Relaisventile → **Bremszylinder**, die Stangen auf **Gestängesteller** und **S-Nocken** (Trommelbremsen) oder Scheibenbremssättel (moderne MAN TGS/TGX, Actros) drücken.
+7. **Federspeicherbremsen** (Feststell-/Hilfsbremse): starke Federn betätigen die Bremsen; Luftdruck hält sie gelöst. **Geht die Luft verloren, bremsen die Federspeicher automatisch** – eine ausfallsichere Lösung.
+8. **Anhängersteuerventil** und Kupplungsköpfe (rot = Vorrat/Notbremse, gelb/blau = Steuerung/Betriebsbremse).
+**EBS** (elektronisches Bremssystem) und ABS moderner Lkw arbeiten mit elektronischer Steuerung (Knorr-Bremse, WABCO).
+### Sicherheitsregeln
+Räder vor dem Lösen der Federspeicherbremse mit Keilen sichern; einen Federspeicherzylinder nie zerlegen (die Feder ist tödlich) – Löseschrauben verwenden; vor dem Abklemmen von Leitungen den Luftdruck ablassen.
+### Prüfungen
+Fülldauer von 5 auf 7 bar innerhalb weniger Minuten bei geregelter Drehzahl; Undichtigkeit bei abgestelltem Motor und gelösten Bremsen: weniger als ~0,2 bar/min (Normen prüfen); Hub der Kolbenstange am Gestängesteller innerhalb der Grenzen; Unterdruckwarnung kommt bei etwa 5,5 bar.
+
+## Retarder und Motorbremsen
+Lange Gefälle (z. B. Straßen Bafoussam–Douala, Dschang, Steilstufe von Ngaoundéré) überhitzen die Betriebsbremsen → **Bremsfading**. Lkw verwenden **Auspuffklappenbremsen** (eine Klappe im Auspuff), **Motorbremsen** (MAN EVBec, Mercedes Top Brake / High Performance Engine Brake – öffnen die Auslassventile) und **hydraulische Retarder** (Voith, ZF Intarder). Fahrer müssen bergab niedrige Gänge und Retarder verwenden.
+
+## Besonderheiten schwerer Fahrgestelle
+- Kippvorgang des Fahrerhauses (sichern und die Sicherheitsverriegelung verwenden).
+- Schmierung und Verriegelungsprüfung der **Sattelkupplung**.
+- **Nebenabtrieb** für Kipper/Kräne.
+- Achsschenkelbolzen, Federböcke, Federbügel, Achsausrichtung (schräg laufende Anhänger verschleißen Reifen).
+- MAN-Motoren: D0836 (6,9 L, TGM/TGL), D2066 (10,5 L), D2676 (12,4 L, TGS/TGX), älterer D2866. Mercedes: OM906/OM926 (Atego/Axor), OM457 (Axor/Actros MP2/MP3), OM501/502 V6/V8 (Actros), OM470/471 (neuer Actros). Getriebe: ZF Ecosplit/AS-Tronic (TipMatic bei MAN), Mercedes G-Serie/PowerShift.
+
+?? Geht bei einem Lkw der Luftdruck verloren, dann:
++ Bremsen die Federspeicher automatisch (ausfallsicher)
+- Lösen sich vollständig
+- Tun nichts
+- Werden elektrisch
+= Federn betätigen die Bremsen; Luft löst sie.
+?? Der typische Betriebsdruck einer Lkw-Druckluftanlage beträgt etwa:
++ 8–10 bar
+- 1 bar
+- 50 bar
+- 300 bar
+= Manche modernen Anlagen bis 12,5 bar.
+?? Was entfernt der Lufttrockner?
++ Feuchtigkeit (und etwas Öl) aus der Druckluft
+- Kraftstoff
+- Kühlmittel
+- Staub aus dem Fahrerhaus
+= Wasser gefriert, korrodiert Ventile und zerstört Dichtungen.
+?? Warum darf man einen Federspeicherbremszylinder nie ohne Sicherung zerlegen?
++ Die starke Feder kann sich gewaltsam entspannen und töten
+- Er ist verklebt
+- Er enthält Kühlmittel
+- Nur die Garantie erlischt
+= Mit der Löseschraube sichern; komplette Einheiten ersetzen.
+?? Auf langen Gefällen sollten Lkw-Fahrer:
++ Niedrige Gänge und Motorbremse/Retarder nutzen, um Bremsfading zu vermeiden
+- Nur dauernd die Fußbremse benutzen
+- Im Leerlauf rollen
+- Den Motor abstellen
+= Fading tritt auf, wenn Trommeln/Scheiben überhitzen.
+?? Der rote Anhänger-Kupplungskopf ist meist:
++ Die Vorratsleitung (Notbremse)
+- Die Steuerleitung
+- Die elektrische Leitung
+- Die Kraftstoffleitung
+= Gelb (oder blau) ist die Steuer-/Betriebsbremsleitung.
+?? Ein Gestängesteller:
++ Wandelt die Kraft der Bremszylinderstange in eine Drehung des S-Nockens um und gleicht Belagverschleiß aus
+- Stellt die Sitzhöhe ein
+- Steuert den Kraftstoff
+- Misst die Luft
+= Hub regelmäßig prüfen; auch automatische Steller müssen kontrolliert werden.
+?? Der MAN-Motor D2676 wird hauptsächlich verwendet in:
++ Schweren Lkw MAN TGS/TGX
+- Toyota Yaris
+- Honda Civic
+- Caterpillar-Minibaggern
+= 12,4-L-Reihensechszylinder mit Common Rail.
+
+# L4-09 | Nutzfahrzeuge | Baumaschinen: Hydraulik und Fahrwerk (Caterpillar und andere)
+@practical Eine tägliche Rundumkontrolle an einem Bagger oder Lader durchführen; Hydraulikölstand und Filteranzeige prüfen; Kettendurchhang messen; alle Stellen abschmieren; Maschinencodes mit Cat ET oder Gleichwertigem lesen; den Hydraulikdruck sicher abbauen.
+## In Kamerun häufige Maschinen
+Caterpillar-Bagger (sowie Komatsu, Volvo, JCB, Hitachi, Liebherr) (320, 330, 336), Radlader (950, 966), Planierraupen (D6, D8), Grader (140, Serien 12/14), Baggerlader (416, 428, 432), Verdichter, Stromerzeuger. Motoren: Cat 3304/3306 (mechanisch), 3116/3126 (HEUI), C4.4, C6.4, C7, C9, C13, C15, C18 (ACERT, elektronisch).
+
+## Hydrauliksysteme
+**Gesetz von Pascal**: Druck × Fläche = Kraft. Eine vom Motor angetriebene Pumpe (Zahnrad-, Flügelzellen- oder Verstellkolbenpumpe) fördert Öl mit bis zu 350 bar über ein **Steuerventil** zu **Zylindern** (Linearbewegung: Ausleger, Stiel, Löffel) und **Hydromotoren** (Drehung: Fahrantrieb, Drehwerk). Vorsteuerungen (Joysticks) schicken Niederdrucksignale an das Hauptventil. Druckbegrenzungsventile schützen vor Überdruck.
+### Regeln der Hydraulik
+- **Sauberkeit**: 70–80 % der Hydraulikausfälle hängen mit Verunreinigung zusammen. Filtern, offene Leitungen verschließen, saubere Behälter verwenden.
+- **Nie mit der Hand nach einem Leck suchen**: ein feiner Strahl kann Öl unter die Haut spritzen (**Injektionsverletzung** – medizinischer Notfall, Operation nötig). Einen Karton verwenden.
+- Alle Anbaugeräte auf den Boden absenken und den Druck abbauen, bevor eine Leitung geöffnet wird.
+- Schläuche: auf Scheuerstellen, Beulen, undichte Anschlüsse prüfen; mit richtiger Druckstufe ersetzen.
+### Symptome
+Langsame Bewegungen (verschlissene Pumpe, zu wenig Öl, zugesetzter Filter, Druckbegrenzungsventil), ruckartige Bewegungen (Luft im Öl), Überhitzung (verschmutzter Kühler, falsches Öl, innere Leckage), absinkender Zylinder (innere Dichtungsleckage).
+
+## Fahrwerk (Kettenmaschinen)
+Ketten machen bis zu 50 % der Wartungskosten einer Maschine aus. Bauteile: Ketten (Glieder, Bolzen, Buchsen), Bodenplatten, Rollen (Stützrollen oben und Laufrollen unten), Leitrad, Turas (Antriebsrad), Kettenspanner (Fettspannzylinder + Rückstoßfeder).
+- **Kettendurchhang/-spannung**: laut Handbuch messen (z. B. 20–40 mm Durchhang bei Baggern); zu stramm verschleißt Bolzen und Turas schnell; zu locker springen Ketten ab. Mit Fett im Spanner einstellen; **den Spanner nie durch schnelles Herausdrehen des Ventils entspannen – Fett unter Hochdruck**.
+- Fahrweise: schnelles Rückwärtsfahren vermeiden, Drehen auf einer Kette minimieren, Schlamm und Steine aus dem Fahrwerk entfernen.
+
+## Tägliche Rundumkontrolle
+Motoröl, Kühlmittel, Hydraulikölstand (Anbaugeräte in der vorgeschriebenen Stellung), Wasserabscheider im Kraftstoff, Luftfilteranzeige, Riemen, Lecks, Abschmieren (Bolzen und Buchsen bei vielen Maschinen alle 10 Stunden – Schmierplan befolgen), Ketten oder Reifen, Beleuchtung, Warnsignale, Sicherheitsgurt. **SMU-Stunden** (Betriebsstundenzähler) notieren – Wartungen richten sich nach Stunden, nicht Kilometern (z. B. 250 h, 500 h, 1 000 h, 2 000 h).
+
+?? Warum darf man ein Hydraulikleck nie mit der Hand ertasten?
++ Öl unter Hochdruck kann durch die Haut gespritzt werden – ein ernster medizinischer Notfall
+- Das Öl ist kalt
+- Die Garantie erlischt
+- Mit Handschuhen ist es in Ordnung
+= Mit einem Karton nach feinen Lecks suchen.
+?? Die meisten Ausfälle von Hydrauliksystemen werden verursacht durch:
++ Verunreinigung des Öls
+- Zu viel Lack
+- Niedrigen Reifendruck
+- Richtige Wartung
+= Sauberkeit ist entscheidend.
+?? Wartungsintervalle von Maschinen richten sich nach:
++ Betriebsstunden (SMU)
+- Nur Kilometern
+- Kraftstoffpreis
+- Wetter
+= Z. B. Wartungen bei 250 h, 500 h.
+?? Eine zu stramm gespannte Kette verursacht:
++ Schnellen Verschleiß von Bolzen, Buchsen und Turas sowie höheren Kraftstoffverbrauch
+- Bessere Traktion
+- Nichts
+- Nur Abspringen der Kette
+= Durchhang laut Handbuch einstellen.
+?? Was muss man tun, bevor man an einem Bagger einen Hydraulikschlauch abschraubt?
++ Anbaugeräte auf den Boden absenken, Motor abstellen und Druck abbauen
+- Den Ausleger hoch anheben
+- Den Motor laufen lassen
+- Nichts
+= Gespeicherter Druck kann Anbaugeräte bewegen oder Öl spritzen lassen.
+?? Ein Hydraulikzylinder sinkt bei abgestelltem Motor und Hebel in Neutral langsam ab. Wahrscheinliche Ursache:
++ Innere Dichtungsleckage im Zylinder oder Steuerventil
+- Zu viel Kraftstoff
+- Niedriger Reifendruck
+- Schmutzige Windschutzscheibe
+= Zylinderdrift laut Handbuch prüfen.
+?? Das Gesetz von Pascal besagt:
++ Druck in einer eingeschlossenen Flüssigkeit wirkt in alle Richtungen gleich; Kraft = Druck × Fläche
+- Flüssigkeiten lassen sich leicht zusammendrücken
+- Hitze macht Öl stärker
+- Luft ist schwerer als Öl
+= Größere Zylinderfläche = mehr Kraft bei gleichem Druck.
+?? Die Diagnosesoftware von Caterpillar heißt:
++ Cat ET (Electronic Technician)
+- Techstream
+- Xentry
+- Consult
+= Techstream = Toyota, Xentry = Mercedes, Consult = Nissan.
+
+# L4-10 | Hybrid | Hybrid- und elektrifizierte Fahrzeuge – Sicherheitsbewusstsein
+@practical Ein Hybridfahrzeug und seine Hochvoltkomponenten erkennen; unter Aufsicht das Entfernen des Servicesteckers, die Wartezeit und die Prüfung der Spannungsfreiheit mit einem Messgerät der Kategorie CAT III 1000 V und isolierenden Handschuhen vorführen.
+Toyota-Hybride (Prius, Aqua, Corolla Hybrid, C-HR, RAV4 Hybrid, Camry Hybrid) werden zunehmend als Gebrauchtwagen nach Kamerun importiert.
+## Toyota Hybrid System (THS)
+Ein Benzinmotor (Atkinson-Zyklus, z. B. 2ZR-FXE, 2AR-FXE, A25A-FXS), zwei Motor-Generatoren (MG1, MG2), ein **Leistungsverzweigungsgetriebe** (Planetengetriebe) als elektronisches CVT, ein **Wechselrichter/Wandler** und eine Hochvolt-**Batterie** (NiMH etwa 200 V oder Lithium-Ionen). Der Wechselrichter erhöht auf 500–650 V.
+## Sicherheit
+- Hochvoltkabel sind **orange**. Berührung kann tödlich sein.
+- Vor Arbeiten an HV-Teilen: READY-Modus ausschalten, Schlüssel/Smart-Key vom Auto entfernen, die 12-V-Batterie abklemmen, den **Servicestecker** ziehen (mit isolierenden Handschuhen Klasse 0, 1 000 V), warten (oft 10 Minuten), bis sich die Kondensatoren entladen haben, und **die Spannungsfreiheit** mit einem geeigneten Messgerät **prüfen**. Nur geschulte und befugte Techniker dürfen das tun.
+- Normale 12-V-Arbeiten (Öl, Bremsen, Fahrwerk) kann jeder Mechaniker mit Vorsicht ausführen: der Motor kann von selbst anspringen, wenn das Auto im READY-Modus ist.
+## Häufige Hybridfehler bei Gebrauchtimporten
+- **Alterung der HV-Batterie** (Warnung, wenig Leistung, Motor läuft ständig) – Blockspannungen mit dem Diagnosegerät prüfen; ein mit Staub/Tierhaaren zugesetzter Filter des Batterielüfters (unter der Rücksitzbank) verursacht Überhitzung.
+- Ausfälle der **Kühlmittelpumpe des Wechselrichters** (eigener Kühlkreislauf).
+- Schwache 12-V-Hilfsbatterie → „kein READY“ (das Auto startet nicht).
+- Bremsanlage: elektronisch geregelte Bremsen – bei manchen Modellen vor Bremsarbeiten mit dem Diagnosegerät deaktivieren.
+
+?? Welche Farbe kennzeichnet Hochvoltkabel?
++ Orange
+- Grün
+- Blau
+- Schwarz
+= Internationaler Standard.
+?? Bevor man HV-Komponenten berührt, muss man nach dem Ziehen des Servicesteckers:
++ Die vorgeschriebene Zeit warten und die Spannungsfreiheit mit einem geeigneten Messgerät prüfen
+- Den Motor starten
+- Die Kabel zum Testen anfassen
+- Nichts
+= Kondensatoren können gefährliche Spannung halten.
+?? Ein Hybrid, der nicht in den READY-Modus geht und bei dem alle Leuchten schwach sind, hat meist:
++ Eine schwache 12-V-Hilfsbatterie
+- Einen vollen Tank
+- Neue Reifen
+- Einen verstopften Luftfilter
+= Die 12-V-Batterie versorgt die Rechner, die das System starten.
+?? Warum den Filter des Hybridbatterie-Lüfters regelmäßig reinigen?
++ Zugesetzte Filter lassen die Batterie überhitzen und früh altern
+- Nur um Geräusche zu verringern
+- Um das Radio zu verbessern
+- Es ist nicht wichtig
+= Besonders in staubiger Umgebung.
+?? Im READY-Modus kann der Motor eines Toyota-Hybrids:
++ Jederzeit automatisch anspringen
+- Ist immer aus
+- Kann nicht laufen
+- Läuft nur im Rückwärtsgang
+= Hände von Riemen und Lüftern fernhalten.
+?? Was macht das Leistungsverzweigungsgetriebe?
++ Es kombiniert die Leistung von Verbrennungsmotor und Elektromotor über ein Planetengetriebe als elektronisches CVT
+- Es verteilt Kraftstoff auf die Zylinder
+- Es teilt die Bremskraft auf
+- Es teilt die Batterie in zwei
+= MG1 regelt die Übersetzung; MG2 treibt die Räder an.
+?? Welche Handschuhklasse wird für HV-Arbeiten an Hybriden üblicherweise vorgeschrieben?
++ Isolierende Handschuhe Klasse 0 (1 000 V), vor Gebrauch geprüft
+- Baumwollhandschuhe
+- Nur Nitrilhandschuhe
+- Keine Handschuhe
+= Durch Aufrollen und Aufblasen auf Löcher prüfen.
+?? Darf ein normaler Mechaniker bei einem Hybrid das Öl wechseln?
++ Ja, mit Vorsicht und nach Verfahren (Fahrzeug nicht im READY-Modus)
+- Nie
+- Nur mit ausgebauter HV-Batterie
+- Nur im Wasser
+= HV-Schulung ist nur für HV-Komponenten nötig.
