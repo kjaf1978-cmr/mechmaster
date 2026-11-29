@@ -9,3 +9,4 @@ power | n'a pas de puissance, pas de puissance, ne tire pas, ne tire plus
 nostart | ne veut pas demarrer, demarre plus, ne demarre plus
 window | leve vitre, leve-vitre, vitre electrique
 increase | augmente avec
+slowcrank | le démarreur tourne lentement, démarreur qui tourne lentement, démarreur tourne doucement, démarreur peine, le démarreur peine, démarreur faible, le moteur tourne lentement au démarrage, moteur se lance lentement, se lance lentement, se lance mal, lancement lent, lancement faible, démarre difficilement le démarreur peine, démarreur mou, le démarreur tourne très lentement, démarreur tourne très lentement, tourne très lentement, tourne trop lentement, tourne lentement, démarreur tourne lentement, démarreur lent, démarreur très lent, se lance très lentement

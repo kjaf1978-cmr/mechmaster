@@ -10,7 +10,7 @@
 
 CAT start | No start / starting problems | Démarrage
 S st-nocrank | Engine does not crank (nothing or click when turning key) | no crank, won't turn, click, ne démarre pas, rien, clic, starter
-S st-slowcrank | Engine cranks slowly | slow crank, lent, démarreur lent, weak start
+S st-slowcrank | Engine cranks slowly | slowcrank, slow crank, lent, démarreur lent, weak start, battery weak
 S st-crank-nostart | Engine cranks normally but does not start | cranks no start, tourne mais ne démarre pas, no start
 S st-startdie | Engine starts then dies after 1–3 seconds | starts and stalls, démarre puis cale, dies
 S st-hardcold | Hard starting when cold | hard start cold, démarrage difficile à froid, morning

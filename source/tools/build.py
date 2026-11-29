@@ -2,7 +2,7 @@ import json, re, os, sys, shutil, html
 ROOT = "/home/claude"
 SRC = ROOT + "/src"
 DIST = ROOT + "/dist"
-VERSION = "1.8.0"
+VERSION = "1.8.1"
 
 def inline(s):
     s = html.escape(s, quote=False)

@@ -90,3 +90,4 @@ wear | abgefahren, abgenutzt, verschlissen, nutzt sich ab, nutzen sich ab, abnut
 wear inside | innen abgefahren, innen ab, innenseite abgefahren, innen abgenutzt
 wear outside | außen abgefahren, außen ab, außenseite abgefahren
 bouncy | wippt, wippen, wippt nach, schaukelt, schaukelt nach, schaukeln, schwingt nach, federt nach, nachschwingen, schwimmt, schwammig federt
+slowcrank | anlasser dreht langsam, anlasser dreht schwach, anlasser zieht schwach, anlasser zieht nicht richtig, anlasser schwach, anlasser quält sich, dreht langsam durch, dreht schwach durch, dreht nur langsam, motor dreht langsam durch, motor dreht schwer durch, orgelt langsam, orgelt schwach, startet zäh, startet schwerfällig, quält sich beim starten, dreht sehr langsam, dreht ganz langsam, dreht zu langsam, anlasser dreht sehr langsam, anlasser dreht zu langsam, sehr langsam durch
