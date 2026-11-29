@@ -1,0 +1,212 @@
+%LEVEL NIS | Nissan-Spezialmodul | Nissan-Pkw, Pick-ups, SUV und Transporter in Kamerun 1995–2025: Identifikation, Motoren (TD, ZD, YD, QD, QR, HR, VQ), CVT und Allrad, Wartung und bekannte Fehler.
+
+# NIS-01 | Nissan | Nissan-Fahrzeuge und Motoren identifizieren
+@practical FIN, Modellcode auf dem Typenschild (z. B. D22, D40, Y61) und die am Block eingeschlagene Motornummer finden; Codes mit einem Consult-kompatiblen Diagnosegerät lesen.
+In Kamerun verbreitete Nissan-Fahrzeuge: die Pick-ups **Hardbody / NP300 / Navara** (D21, D22, D40, D23/NP300), der **Patrol** (Y60, Y61, Y62), **Pathfinder** (R50, R51), **X-Trail** (T30, T31, T32), **Qashqai**, **Sunny / Almera / Sentra**, **Tiida**, **Note**, die Transporter und Kleinbusse **Urvan / Caravan / NV350**, der Bus **Civilian** und die leichten Lkw **Cabstar / Atlas**.
+
+## Nissan-Modellcodes
+Der Fahrgestellcode bezeichnet die Modellgeneration: **D22** (Navara/Hardbody 1997–2015 in einigen Märkten), **D40** (Navara 2005–2015), **D23** (NP300 Navara ab 2014), **Y61** (Patrol 1997–2016, für einige Märkte weiter gebaut), **Y62** (Patrol ab 2010), **T30/T31/T32** (X-Trail 1./2./3. Generation), **E25/E26** (Urvan/Caravan/NV350), **W41** (Civilian).
+
+## Nissan-Motorcodes
+Buchstaben = Familie, Zahlen = Hubraum in Dezilitern, dann Zusätze (DE = DOHC + elektronische Einspritzung; DDTi = Diesel mit Direkteinspritzung, Turbo, Ladeluftkühler; ETi = elektronisch, Turbo, Ladeluftkühler).
+| Motor | Bauart | Typische Fahrzeuge |
+|---|---|---|
+| **TD25 / TD27 / TD27T** | 2,5/2,7-L-Vorkammerdiesel, Zahnradsteuertrieb | D21/D22 Hardbody, Terrano, Urvan, Cabstar |
+| **QD32 / QD32T** | 3,2-L-Vorkammerdiesel | D22, Urvan, Atlas, Civilian |
+| **TD42 / TD42T** | 4,2-L-Reihensechszylinder-Vorkammerdiesel | Patrol Y60/Y61, Civilian |
+| **ZD30DDTi / ZD30DDTi CR** | 3,0 L Direkteinspritzung (Pumpe, später Common Rail) | Patrol Y61, Navara D22, Cabstar, Urvan |
+| **YD25DDTi** | 2,5 L Common Rail, Steuerkette | Navara D22/D40, Pathfinder R51, NP300, Urvan/NV350 |
+| **YS23DDT(T)** | 2,3 L Common Rail (Renault-Nissan) | Navara D23/NP300 (Europa) |
+| **KA24DE** | 2,4-L-Benziner | D22 Benziner, X-Trail T30 (einige Märkte) |
+| **QR20DE / QR25DE** | 2,0/2,5-L-Benziner, Kette | X-Trail T30/T31, Altima, Sentra |
+| **MR20DE / HR15DE / HR16DE** | 2,0/1,5/1,6-L-Benziner, Kette | Qashqai, Tiida, Note, Sunny, Almera |
+| **VQ35DE / VQ40DE** | 3,5/4,0-L-V6, Kette | Pathfinder R51, Murano, Navara D40 V6 |
+| **TB45E / TB48DE / VK56VD** | 4,5–5,6-L-Benziner | Patrol Y61/Y62 |
+
+## Diagnose
+Die Nissan-Händlersoftware ist **Consult (Consult III plus)**. Ältere Nissans (1990er) zeigen Blinkcodes, wenn man eine Schraube am Steuergerät dreht oder Kontakte am Diagnosestecker brückt; Steuergeräte unter dem Armaturenbrett oder Sitz zeigen Codes über rote/grüne LEDs.
+
+?? Im Nissan-Motorcode YD25DDTi bedeutet „25“:
++ 2,5 Liter Hubraum
+- 25. Version
+- 250 PS
+- 25 Ventile
+= Die Zahlen nach den Familienbuchstaben geben den Hubraum in Dezilitern an.
+?? Welcher Nissan-Diesel ist der 4,2-L-Reihensechszylinder im Patrol Y60/Y61?
++ TD42
+- YD25DDTi
+- QR25DE
+- HR16DE
+= TD42 und TD42T sind für ihre Haltbarkeit geschätzt.
+?? Die Nissan-Händler-Diagnosesoftware heißt:
++ Consult
+- Techstream
+- HDS
+- Xentry
+= Consult III plus für moderne Fahrzeuge.
+?? Der Modellcode D40 bezeichnet:
++ Navara 2005–2015
+- Patrol Y61
+- Sunny
+- Civilian-Bus
+= D22 ist der ältere Hardbody/Navara, D23 der NP300.
+?? Welchen Steuertrieb hat der YD25DDTi?
++ Steuerkette
+- Nur Gummiriemen
+- Keinen Steuertrieb
+- Nur Zahnräder
+= Verschleiß von Kette und Spanner muss überwacht werden.
+?? Der ZD30DDTi steckt in:
++ Patrol Y61, Navara D22, Cabstar, Urvan
+- Note und Micra
+- Altima V6
+- Qashqai-Benziner
+= 3,0-L-Vierzylinderdiesel.
+?? Wie zeigten viele Nissans der 1990er Fehlercodes ohne Diagnosegerät?
++ Über blinkende LEDs am Steuergerät oder die Motorkontrollleuchte, nach Aktivieren des Diagnosemodus
+- Über das Radio
+- Über Hupsignale
+- Sie hatten keinen Fehlerspeicher
+= Lange und kurze Blinkimpulse zählen.
+?? „DDTi“ im Namen eines Nissan-Diesels steht für:
++ Diesel mit Direkteinspritzung, Turbo und Ladeluftkühler
+- Doppeltes Verteilergetriebe
+- Diesel mit doppelter Steuerung
+- Getriebe mit Digitalanzeige
+= Turbodiesel mit Direkteinspritzung und Ladeluftkühlung.
+
+# NIS-02 | Nissan | Nissan-Dieselmotoren: TD, QD, ZD, YD – Wartung und bekannte Fehler
+@practical An einem YD25DDTi das Steuerkettengeräusch beim Kaltstart prüfen, Raildruck und Injektorwerte lesen; an einem ZD30 den Kühlmittelstand prüfen und nach Überhitzungsspuren suchen; an einem TD27 das Flankenspielgeräusch der Steuerräder und die Einspritzdüsen prüfen.
+| Motor | Bekannte Probleme, zuerst prüfen | Wartungshinweise |
+|---|---|---|
+| **TD25/TD27/TD27T** | Zylinderkopfrisse nach Überhitzung; undichte Einspritzpumpe; verschlissene Düsen (Nageln, Rauch); Glühkerzen | Steuertrieb über **Zahnräder** (kein Riemen) – sehr robust; Ventilspiel in den Intervallen einstellen |
+| **QD32** | Ähnlich wie TD; bei Überladung zu schwach; Überhitzung an Steigungen | Zahnradgetrieben, langlebig |
+| **TD42/TD42T** | Zylinderkopfrisse bei Überhitzung (Turboversionen laufen heißer); Einspritzpumpe; hoher Verbrauch | Sehr langlebig; Turboversionen brauchen sorgfältige Kühlung und Beachtung der Abgastemperatur (EGT) |
+| **ZD30DDTi** | **Überhitzung führt zu Kolben- und Zylinderkopfschäden (bekannte Schwäche)**, besonders bei frühen Versionen; verstopftes AGR-Ventil; Injektorprobleme bei der Common-Rail-Version; klemmender VNT-Turbo | Kühlsystem perfekt halten (Kühler, Visco-Lüfter, Kühlmittel), Temperatur genau beobachten; viele Besitzer bauen eine zusätzliche Temperaturanzeige ein |
+| **YD25DDTi** | **Verschleiß von Steuerkette und Spanner/Führungen** (Rasseln → kann Zähne überspringen); Injektorverschleiß; verstopfte AGR; klemmender VNT-Turbo (spätere); Drallklappe im Ansaugtrakt; Zweimassenschwungrad bei Schaltgetrieben | Öl oft wechseln (die Lebensdauer der Kette hängt von sauberem Öl ab); Kettensatz bei ersten Rasselzeichen ersetzen |
+| **YS23DDT** | Neuer: DPF/AGR bei Euro-Versionen, Steuerkette | Vorgeschriebenes Low-SAPS-Öl verwenden |
+
+## Kraftstoff und Wasser
+Common-Rail-Motoren (YD25, ZD30 CR, YS23) sind empfindlich gegen Wasser und Schmutz im Kraftstoff – den Wasserabscheider oft entleeren, für abgelegene Einsätze einen Vorfilter einbauen.
+
+?? Eine bekannte ernste Schwäche des ZD30DDTi ist:
++ Überhitzung, die zu Kolben- und Zylinderkopfschäden führt
+- Ausfall der Luftfederung
+- Zahnriemenriss alle 20 000 km
+- Ausfall der Druckluftbremse
+= Kühlsystem perfekt halten und Temperaturanzeige beobachten.
+?? Ein Rasseln beim Kaltstart an einem YD25DDTi sollte geprüft werden auf:
++ Verschleiß von Steuerkette, Spanner und Führungen
+- Radlager
+- Normalen Betrieb
+- Scheibenwischer
+= Eine gelängte Kette kann Zähne überspringen und schwere Schäden verursachen.
+?? Welchen Steuertrieb haben TD27-Motoren?
++ Zahnräder
+- Gummiriemen
+- Kette
+- Elektromotor
+= Sehr langlebiger Zahnradtrieb.
+?? Warum sind häufige Ölwechsel beim YD25DDTi besonders wichtig?
++ Die Lebensdauer von Steuerkette und Spanner hängt von sauberem Öl ab
+- Um die Farbe zu ändern
+- Sie sind nicht wichtig
+- Um das AdBlue zu kühlen
+= Schmutziges Öl beschleunigt den Kettenverschleiß.
+?? Starker schwarzer Rauch und Nageln an einem TD27 kommen oft von:
++ Verschlissenen Einspritzdüsen
+- Neuen Reifen
+- Sauberem Luftfilter
+- Korrekter Einstellung
+= Abspritzdruck prüfen und Düsen instandsetzen.
+?? Ein klemmender VNT-Turbo bei späteren YD25 und ZD30 verursacht:
++ Leistungsverlust oder Überladedruck, Notlauf
+- Bremsversagen
+- Radiostörungen
+- Besseren Verbrauch
+= Ruß blockiert die Leitschaufeln; reinigen oder ersetzen.
+?? Welcher Nissan-Diesel ist ein 4,2-L-Sechszylinder in Patrol und Civilian?
++ TD42
+- QD32
+- TD25
+- YS23
+= Der QD32 ist ein 3,2-L-Vierzylinder.
+?? Bei Nissan-Common-Rail-Dieseln in Regionen mit schlechtem Kraftstoff ist eine gute Praxis:
++ Den Wasserabscheider oft entleeren und einen Vorfilter einbauen
+- Den Kraftstofffilter nie wechseln
+- Benzin zugeben
+- Den Filter entfernen
+= Wasser und Schmutz zerstören Injektoren.
+
+# NIS-03 | Nissan | Nissan-CVT, Allradsysteme und bekannte Fehler nach Modell
+@practical Ölzustand des CVT und den CVT-Ölalterungszähler mit einem Diagnosegerät prüfen; 2WD/4H/4L an einem Navara und einem Patrol vorführen; die Funktion von ALL MODE 4×4 und der Hinterachskupplung beim X-Trail prüfen.
+## CVT (Xtronic)
+Nissan verwendet Jatco-CVTs in X-Trail T31/T32, Qashqai, Sentra, Tiida, Note und Altima. Sie brauchen genau das richtige Öl (**NS-2** ältere, **NS-3** neuere) und regelmäßige Wechsel, besonders bei Hitze und an Steigungen. Typische Fehler: Rupfen, Heulen, Rutschen, Überhitzung → Notlauf, besonders beim Ziehen eines Anhängers oder an langen Steigungen. Den **CVT-Ölalterungszähler** mit Consult prüfen; Software aktualisieren; Öl ersetzen. Viele CVT-Ausfälle folgen auf Jahre mit „Lebensdauer“-Öl in heißem Klima.
+
+## Allradsysteme
+- **Zuschaltbarer Allrad** (Navara D21/D22/D40, Patrol Y60/Y61, Terrano): 2H/4H/4L über Verteilergetriebe; manuelle oder automatische Freilaufnaben (D22) oder elektrische Schaltung (D40). Hinterachssperre bei einigen Patrol- und Navara-Versionen.
+- **ALL MODE 4×4 / i** (X-Trail, Qashqai, Pathfinder R51): elektronisch gesteuerte Kupplung zur Hinterachse; LOCK-Modus für rutschigen Untergrund. Identische Reifen Pflicht.
+- **Patrol Y62**: permanenter Allrad, Hydraulic Body Motion Control (hydraulische Aufbaubewegungsregelung).
+
+## Bekannte Fehler nach Modell
+| Modell | Bekannte Probleme |
+|---|---|
+| **Navara D22** | ZD30-Überhitzung, Zylinderkopfrisse bei TD/QD, Blattfedern, Freilaufnaben, Rost |
+| **Navara D40** | **Rahmenrisse/Rahmenkorrosion bei einigen frühen D40 (2005–2010)** – hinter dem Fahrerhaus und an den Federböcken prüfen; YD25-Kette; Injektoren; Kupplung/Zweimassenschwungrad; hintere Federn |
+| **NP300 D23** | AGR bei YS23/YD25, DPF (Europa), hinten Schraubenfedern (bei manchen) – Vorsicht bei Überladung |
+| **Patrol Y61** | ZD30-Überhitzung, TD42 langlebig, hintere Schraubenfedern, Lenkgetriebe, Rost |
+| **Patrol Y62** | Hoher Verbrauch des VK56-Benziners, Lecks der hydraulischen HBMC-Federung, Bremsen |
+| **Pathfinder R51** | YD25-Kette, VQ40, interne Undichtigkeit des Automatikgetriebe-Ölkühlers (im Kühler), die bei manchen Baujahren Kühlmittel und ATF mischt – ATF auf rosa-milchige Farbe prüfen |
+| **X-Trail T30/T31/T32** | CVT (T31/T32), Ölverbrauch des QR25 bei manchen, Hinterachskupplung, Klimakompressor |
+| **Sunny / Almera / Tiida / Note** | CVT (bei manchen), Zündspulen, Fahrwerksbuchsen |
+| **Urvan / NV350** | Überladung (Federn, Kupplung), Probleme der YD25/ZD30 |
+| **Civilian-Bus** | Kühlung der TD42/ZD30, Bremsen, Überladung |
+
+?? Welche Ölsorte brauchen Nissan-CVTs?
++ Das vorgeschriebene Nissan-CVT-Öl (NS-2 oder NS-3, laut Vorgabe)
+- Irgendein Automatiköl (Dexron)
+- Motoröl
+- Bremsflüssigkeit
+= Falsches Öl zerstört die Haftung des CVT-Schubgliederbands.
+?? Was sollte bei frühen Navara-D40-Pick-ups sorgfältig geprüft werden?
++ Der Rahmen auf Risse und Korrosion (hinter dem Fahrerhaus, Federböcke)
+- Nur das Radio
+- Das Schiebedach
+- Die Scheinwerferfarbe
+= Ein bekanntes Problem bei einigen frühen D40.
+?? Ein rosa-milchiges Automatiköl bei einem Pathfinder R51 deutet auf:
++ Vermischung von Kühlmittel mit ATF durch einen defekten Getriebeölkühler im Kühler
+- Normales Öl
+- Zu viel Öl
+- Verunreinigung durch Bremsflüssigkeit
+= Schnell reparieren: Kühlmittel zerstört die Getriebekupplungen.
+?? ALL MODE 4×4 beim X-Trail ist:
++ Eine elektronisch gesteuerte Kupplung, die bei Bedarf Drehmoment an die Hinterachse leitet
+- Ein manuelles zuschaltbares Verteilergetriebe
+- Luftfederung
+- Eine Dieselpumpe
+= Identische Reifen sind unverzichtbar.
+?? CVT-Überhitzung und Notlauf sind häufig, wenn:
++ Schwere Lasten gezogen oder lange Steigungen bei heißem Wetter gefahren werden
+- Das Auto über Nacht parkt
+- Das Auto gewaschen wird
+- Das Radio benutzt wird
+= Anhängelasten einhalten und Öl regelmäßig wechseln.
+?? Der CVT-Ölalterungszähler wird gelesen:
++ Mit einem Consult-kompatiblen Diagnosegerät
+- Nur an der Farbe am Peilstab
+- Am Reifen
+- Er existiert nicht
+= Er zeigt, wann das Öl gewechselt werden muss.
+?? HBMC beim Patrol Y62 ist:
++ Eine Hydraulic-Body-Motion-Control-Federung
+- Ein Getriebe
+- Ein Dieselinjektor
+- Ein Bremsbelag
+= Lecks verursachen Warnungen und Fahrverhaltensprobleme.
+?? Beim Navara D22 mit manuellen Naben müssen die Naben gestellt werden auf:
++ LOCK für Allrad
+- FREE für Allrad
+- Beliebige Stellung
+- Ausgebaut
+= FREE = Vorderräder abgekoppelt.

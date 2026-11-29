@@ -1,0 +1,212 @@
+%LEVEL NIS | Module spécialiste Nissan | Voitures, pick-up, SUV et fourgons Nissan au Cameroun de 1995 à 2025 : identification, moteurs (TD, ZD, YD, QD, QR, HR, VQ), CVT et 4×4, entretien et pannes connues.
+
+# NIS-01 | Nissan | Identifier les véhicules et moteurs Nissan
+@practical Repérer le VIN, le code modèle sur la plaque d'identification (p. ex. D22, D40, Y61) et le numéro moteur frappé sur le bloc ; lire les codes avec une valise compatible Consult.
+Véhicules Nissan courants au Cameroun : les pick-up **Hardbody / NP300 / Navara** (D21, D22, D40, D23/NP300), le **Patrol** (Y60, Y61, Y62), le **Pathfinder** (R50, R51), le **X-Trail** (T30, T31, T32), le **Qashqai**, les **Sunny / Almera / Sentra**, la **Tiida**, la **Note**, les fourgons et minibus **Urvan / Caravan / NV350**, le bus **Civilian** et les camions légers **Cabstar / Atlas**.
+
+## Codes modèle Nissan
+Le code châssis identifie la génération du modèle : **D22** (Navara/Hardbody 1997–2015 sur certains marchés), **D40** (Navara 2005–2015), **D23** (NP300 Navara 2014+), **Y61** (Patrol 1997–2016, encore construit pour certains marchés), **Y62** (Patrol 2010+), **T30/T31/T32** (X-Trail 1re/2e/3e génération), **E25/E26** (Urvan/Caravan/NV350), **W41** (Civilian).
+
+## Codes moteur Nissan
+Lettres = famille, chiffres = cylindrée en décilitres, puis suffixes (DE = DOHC + injection électronique ; DDTi = diesel à injection directe, turbo, intercooler ; ETi = électronique, turbo, intercooler).
+| Moteur | Type | Véhicules typiques |
+|---|---|---|
+| **TD25 / TD27 / TD27T** | Diesel à injection indirecte 2,5/2,7 L, distribution par pignons | D21/D22 Hardbody, Terrano, Urvan, Cabstar |
+| **QD32 / QD32T** | Diesel à injection indirecte 3,2 L | D22, Urvan, Atlas, Civilian |
+| **TD42 / TD42T** | Diesel 6 cylindres en ligne à injection indirecte 4,2 L | Patrol Y60/Y61, Civilian |
+| **ZD30DDTi / ZD30DDTi CR** | Injection directe 3,0 L (pompe, plus tard common rail) | Patrol Y61, Navara D22, Cabstar, Urvan |
+| **YD25DDTi** | Common rail 2,5 L, chaîne de distribution | Navara D22/D40, Pathfinder R51, NP300, Urvan/NV350 |
+| **YS23DDT(T)** | Common rail 2,3 L (Renault-Nissan) | Navara D23/NP300 (Europe) |
+| **KA24DE** | Essence 2,4 L | D22 essence, X-Trail T30 (certains marchés) |
+| **QR20DE / QR25DE** | Essence 2,0/2,5 L, chaîne | X-Trail T30/T31, Altima, Sentra |
+| **MR20DE / HR15DE / HR16DE** | Essence 2,0/1,5/1,6 L, chaîne | Qashqai, Tiida, Note, Sunny, Almera |
+| **VQ35DE / VQ40DE** | V6 3,5/4,0 L, chaîne | Pathfinder R51, Murano, Navara D40 V6 |
+| **TB45E / TB48DE / VK56VD** | Essence 4,5–5,6 L | Patrol Y61/Y62 |
+
+## Diagnostic
+Le logiciel concessionnaire Nissan est **Consult (Consult III plus)**. Les anciennes Nissan (années 1990) affichent des codes clignotants en tournant une vis sur le calculateur ou en pontant des bornes du connecteur de diagnostic ; les calculateurs placés sous la planche de bord ou sous un siège montrent des codes par LED rouge/verte.
+
+?? Dans le code moteur Nissan YD25DDTi, « 25 » signifie :
++ Une cylindrée de 2,5 litres
+- La 25e version
+- 250 chevaux
+- 25 soupapes
+= Les chiffres après les lettres de famille donnent la cylindrée en décilitres.
+?? Quel diesel Nissan est le 6 cylindres en ligne de 4,2 L monté sur les Patrol Y60/Y61 ?
++ Le TD42
+- Le YD25DDTi
+- Le QR25DE
+- Le HR16DE
+= Le TD42 et le TD42T sont réputés pour leur robustesse.
+?? Le logiciel de diagnostic concessionnaire Nissan s'appelle :
++ Consult
+- Techstream
+- HDS
+- Xentry
+= Consult III plus pour les véhicules récents.
+?? Le code modèle D40 désigne :
++ Le Navara 2005–2015
+- Le Patrol Y61
+- La Sunny
+- Le bus Civilian
+= Le D22 est l'ancien Hardbody/Navara, le D23 le NP300.
+?? Quelle distribution utilise le YD25DDTi ?
++ Une chaîne de distribution
+- Seulement une courroie en caoutchouc
+- Aucune distribution
+- Seulement des pignons
+= Il faut surveiller l'usure de la chaîne et du tendeur.
+?? Le ZD30DDTi équipe :
++ Le Patrol Y61, le Navara D22, le Cabstar, l'Urvan
+- La Note et la Micra
+- L'Altima V6
+- Le Qashqai essence
+= Diesel 4 cylindres de 3,0 L.
+?? Comment beaucoup de Nissan des années 1990 affichaient-elles les codes défaut sans valise ?
++ Par des LED clignotantes sur le calculateur ou le voyant moteur, après activation du mode diagnostic
+- Par la radio
+- Par des signaux du klaxon
+- Elles n'avaient pas de mémoire de défauts
+= Compter les clignotements longs et courts.
+?? « DDTi » dans le nom d'un diesel Nissan signifie :
++ Diesel à injection directe, turbo et intercooler
+- Double transfert d'entraînement
+- Diesel à double calage
+- Transmission à affichage numérique
+= Diesel turbo à injection directe avec intercooler.
+
+# NIS-02 | Nissan | Moteurs diesel Nissan : TD, QD, ZD, YD – entretien et pannes connues
+@practical Sur un YD25DDTi, écouter le bruit de la chaîne de distribution au démarrage à froid, lire la pression rail et les valeurs des injecteurs ; sur un ZD30, contrôler le niveau de liquide de refroidissement et rechercher des signes de surchauffe ; sur un TD27, contrôler le bruit de jeu des pignons de distribution et les nez d'injecteurs.
+| Moteur | Problèmes connus à vérifier d'abord | Remarques d'entretien |
+|---|---|---|
+| **TD25/TD27/TD27T** | Fissure de culasse après surchauffe ; fuites de pompe d'injection ; nez d'injecteurs usés (cognement, fumée) ; bougies de préchauffage | Distribution par **pignons** (pas de courroie) – très robuste ; régler le jeu aux soupapes aux intervalles prescrits |
+| **QD32** | Comme le TD ; manque de puissance en surcharge ; surchauffe dans les côtes | Distribution par pignons, durable |
+| **TD42/TD42T** | Fissure de culasse en cas de surchauffe (les versions turbo chauffent plus) ; pompe d'injection ; forte consommation | Très durable ; les versions turbo demandent un refroidissement soigné et une attention à la température des gaz d'échappement (EGT) |
+| **ZD30DDTi** | **La surchauffe provoque des dégâts aux pistons et à la culasse (faiblesse connue)**, surtout sur les premières versions ; encrassement de la vanne EGR ; problèmes d'injecteurs sur la version common rail ; turbo VNT qui grippe | Garder le refroidissement parfait (radiateur, visco-coupleur, liquide), surveiller de près la température ; beaucoup de propriétaires montent un indicateur de température supplémentaire |
+| **YD25DDTi** | **Usure de la chaîne de distribution et du tendeur/des guides** (claquement → peut sauter des dents) ; usure des injecteurs ; encrassement de l'EGR ; turbo VNT qui grippe (récents) ; vanne de turbulence d'admission ; volant bimasse sur les boîtes manuelles | Vidanger souvent (la durée de vie de la chaîne dépend d'une huile propre) ; remplacer le kit chaîne aux premiers signes de claquement |
+| **YS23DDT** | Récent : FAP/EGR sur les versions européennes, chaîne de distribution | Utiliser l'huile low-SAPS prescrite |
+
+## Carburant et eau
+Les moteurs common rail (YD25, ZD30 CR, YS23) sont sensibles à l'eau et à la saleté dans le carburant – purger souvent le séparateur, monter un préfiltre pour un usage en zone isolée.
+
+?? Une faiblesse grave connue du ZD30DDTi est :
++ La surchauffe qui provoque des dégâts aux pistons et à la culasse
+- La panne de la suspension pneumatique
+- La rupture de la courroie de distribution tous les 20 000 km
+- La panne du freinage pneumatique
+= Garder le refroidissement parfait et surveiller l'indicateur de température.
+?? Un claquement au démarrage à froid sur un YD25DDTi doit faire contrôler :
++ L'usure de la chaîne de distribution, du tendeur et des guides
+- Les roulements de roue
+- Un fonctionnement normal
+- Les essuie-glaces
+= Une chaîne allongée peut sauter des dents et causer de gros dégâts.
+?? Quelle distribution utilisent les moteurs TD27 ?
++ Des pignons
+- Une courroie en caoutchouc
+- Une chaîne
+- Un moteur électrique
+= Distribution par pignons très durable.
+?? Pourquoi les vidanges fréquentes sont-elles particulièrement importantes sur le YD25DDTi ?
++ La durée de vie de la chaîne de distribution et du tendeur dépend d'une huile propre
+- Pour changer la couleur
+- Elles ne sont pas importantes
+- Pour refroidir l'AdBlue
+= Une huile sale accélère l'usure de la chaîne.
+?? Une forte fumée noire et un cognement sur un TD27 viennent souvent :
++ De nez d'injecteurs usés
+- De pneus neufs
+- D'un filtre à air propre
+- D'un calage correct
+= Tester au tarage et remettre les nez en état.
+?? Un turbo VNT qui grippe sur les YD25 et ZD30 récents provoque :
++ Une perte de puissance ou une surpression, le mode dégradé
+- Une panne de freins
+- Des bruits dans la radio
+- Une meilleure consommation
+= La suie bloque les ailettes ; nettoyer ou remplacer.
+?? Quel diesel Nissan est un 6 cylindres de 4,2 L monté sur le Patrol et le Civilian ?
++ Le TD42
+- Le QD32
+- Le TD25
+- Le YS23
+= Le QD32 est un 4 cylindres de 3,2 L.
+?? Sur les diesels Nissan common rail, dans les régions où le carburant est de mauvaise qualité, une bonne pratique est :
++ De purger souvent le séparateur d'eau et de monter un préfiltre
+- De ne jamais changer le filtre à gasoil
+- D'ajouter de l'essence
+- De supprimer le filtre
+= L'eau et la saleté détruisent les injecteurs.
+
+# NIS-03 | Nissan | CVT, systèmes 4×4 Nissan et pannes connues par modèle
+@practical Contrôler l'état de l'huile de CVT et le compteur de dégradation de l'huile CVT avec une valise ; montrer les modes 2WD/4H/4L sur un Navara et un Patrol ; vérifier le fonctionnement du 4×4 ALL MODE du X-Trail et du coupleur arrière.
+## CVT (Xtronic)
+Nissan utilise des CVT Jatco sur les X-Trail T31/T32, Qashqai, Sentra, Tiida, Note et Altima. Elles demandent l'huile exacte (**NS-2** pour les anciennes, **NS-3** pour les récentes) et des vidanges périodiques, surtout par la chaleur et dans les côtes. Pannes typiques : broutement, sifflement, patinage, surchauffe → mode dégradé, surtout en tractant ou dans les longues côtes. Lire le **compteur de dégradation de l'huile CVT** avec Consult ; mettre le logiciel à jour ; remplacer l'huile. Beaucoup de pannes de CVT suivent des années d'huile « à vie » en climat chaud.
+
+## Systèmes 4×4
+- **4×4 enclenchable** (Navara D21/D22/D40, Patrol Y60/Y61, Terrano) : 2H/4H/4L par la boîte de transfert ; moyeux débrayables manuels ou automatiques (D22) ou passage électrique (D40). Blocage du différentiel arrière sur certaines versions de Patrol et de Navara.
+- **ALL MODE 4×4 / i** (X-Trail, Qashqai, Pathfinder R51) : coupleur à commande électronique vers l'essieu arrière ; mode LOCK pour les sols glissants. Pneus identiques obligatoires.
+- **Patrol Y62** : 4×4 permanent, Hydraulic Body Motion Control (contrôle hydraulique des mouvements de caisse).
+
+## Pannes connues par modèle
+| Modèle | Problèmes connus |
+|---|---|
+| **Navara D22** | Surchauffe du ZD30, fissures de culasse des TD/QD, ressorts à lames, moyeux débrayables, rouille |
+| **Navara D40** | **Fissures du châssis/corrosion du cadre sur certains premiers D40 (2005–2010)** – inspecter derrière la cabine et aux mains de ressort ; chaîne du YD25 ; injecteurs ; embrayage/volant bimasse ; ressorts arrière |
+| **NP300 D23** | EGR des YS23/YD25, FAP (Europe), ressorts hélicoïdaux à l'arrière (certains) – attention à la surcharge |
+| **Patrol Y61** | Surchauffe du ZD30, TD42 durable, ressorts hélicoïdaux arrière, boîtier de direction, rouille |
+| **Patrol Y62** | Forte consommation du VK56 essence, fuites de la suspension hydraulique HBMC, freins |
+| **Pathfinder R51** | Chaîne du YD25, VQ40, fuite interne du refroidisseur de boîte automatique (dans le radiateur) qui mélange liquide de refroidissement et ATF sur certaines années – vérifier si l'ATF est rose laiteux |
+| **X-Trail T30/T31/T32** | CVT (T31/T32), consommation d'huile du QR25 sur certains, coupleur arrière, compresseur de climatisation |
+| **Sunny / Almera / Tiida / Note** | CVT (certaines), bobines d'allumage, silentblocs de suspension |
+| **Urvan / NV350** | Surcharge (ressorts, embrayage), problèmes des YD25/ZD30 |
+| **Bus Civilian** | Refroidissement des TD42/ZD30, freins, surcharge |
+
+?? Quel type d'huile demandent les CVT Nissan ?
++ L'huile CVT Nissan prescrite (NS-2 ou NS-3, selon la prescription)
+- N'importe quelle huile de boîte automatique (Dexron)
+- De l'huile moteur
+- Du liquide de frein
+= Une mauvaise huile détruit l'adhérence de la courroie de la CVT.
+?? Que faut-il inspecter soigneusement sur les premiers pick-up Navara D40 ?
++ Le châssis à la recherche de fissures et de corrosion (derrière la cabine, mains de ressort)
+- Seulement la radio
+- Le toit ouvrant
+- La couleur des phares
+= Un problème connu sur certains premiers D40.
+?? Une huile de boîte automatique rose laiteuse sur un Pathfinder R51 indique :
++ Un mélange du liquide de refroidissement avec l'ATF par un refroidisseur de boîte défectueux dans le radiateur
+- Une huile normale
+- Trop d'huile
+- Une contamination par du liquide de frein
+= Réparer vite : le liquide de refroidissement détruit les embrayages de la boîte.
+?? Le 4×4 ALL MODE du X-Trail est :
++ Un coupleur à commande électronique qui envoie du couple à l'essieu arrière quand c'est nécessaire
+- Une boîte de transfert manuelle enclenchable
+- Une suspension pneumatique
+- Une pompe diesel
+= Des pneus identiques sont indispensables.
+?? La surchauffe et le mode dégradé de la CVT sont fréquents quand :
++ On tracte de lourdes charges ou roule dans de longues côtes par temps chaud
+- Le véhicule est stationné la nuit
+- On lave la voiture
+- On utilise la radio
+= Respecter les limites de remorquage et vidanger régulièrement.
+?? Le compteur de dégradation de l'huile CVT se lit :
++ Avec une valise compatible Consult
+- Seulement d'après la couleur sur la jauge
+- Sur le pneu
+- Il n'existe pas
+= Il indique quand l'huile doit être changée.
+?? Le HBMC du Patrol Y62 est :
++ Une suspension Hydraulic Body Motion Control
+- Une boîte de vitesses
+- Un injecteur diesel
+- Une plaquette de frein
+= Des fuites provoquent des alertes et des problèmes de comportement.
+?? Sur un Navara D22 à moyeux manuels, les moyeux doivent être mis sur :
++ LOCK pour le 4×4
+- FREE pour le 4×4
+- N'importe quelle position
+- Démontés
+= FREE = roues avant désaccouplées.
