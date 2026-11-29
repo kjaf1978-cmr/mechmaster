@@ -1,0 +1,64 @@
+%LEVEL PEU | Peugeot specialist module | Peugeot cars, vans and pickups in Cameroon 1995–2025: identification, engines, AL4 automatic, BSI electronics and known faults.
+
+# PEU-01 | Peugeot | Identifying Peugeot vehicles, engines and known faults
+@practical Read the VIN (starts VF3 for Peugeot France) and the engine code on the block or the plate (e.g. RHY = DW10 2.0 HDi, 9HZ = DV6 1.6 HDi, NFU = TU5 1.6); connect a Peugeot-capable scan tool and read the BSI and engine fault memories.
+Peugeot is sold new in Cameroon by **CAMI (CFAO Mobility)**: 301, 3008, 508 and the **Landtrek** pickup. The used market adds many **206, 307, 406, 407, Partner, Expert and Boxer** from Europe.
+
+## Identification
+- **VIN** starts with **VF3** (Peugeot, France). The engine code is a short code (3 characters) stamped on the block and printed on the plate under the bonnet or in the door frame.
+- **Diagbox** (Peugeot/Citroën dealer software, older version PP2000/Lexia) or a good multi-brand tool is needed for the body computer, the automatic gearbox and the injector coding.
+
+## Engine families
+| Code | Type | Used in | Known issues |
+|---|---|---|---|
+| **TU3 / TU5** (KFV, NFU) | 1.4 / 1.6 petrol | 206, 307, Partner | Ignition coil pack, idle valve dirt, coolant leaks at the thermostat housing |
+| **EW10** (RFN, RFJ) | 2.0 petrol | 406, 407, 307 | Coil pack, oil leaks, thermostat housing |
+| **EP6** (5FW, 5FV) | 1.6 VTi / THP petrol | 308, 3008, 508 | **Timing chain stretch**, oil consumption, carbon on intake valves (THP) |
+| **EB2** PureTech | 1.2 3-cyl petrol | 301, 308, 3008 | **Timing belt running in oil** wears and sheds particles into the oil pump strainer |
+| **DW8** (WJY) | 1.9 D non-turbo | Partner, 206 | Very robust; injection pump leaks |
+| **DV6** (9HX, 9HZ) | 1.6 HDi | 206, 307, 308, 3008, Partner | **Turbo oil-feed filter (banjo) blocks** → turbo failure; injector copper washers leak |
+| **DW10 / DW12** (RHY, RHR, 4HX) | 2.0 / 2.2 HDi | 406, 407, 508, Expert, Boxer | Injectors, high-pressure pump, EGR, dual-mass flywheel |
+
+## Typical faults in Cameroon
+- **Rear axle needle bearings** (206, 307, Partner): the rear wheels lean inwards at the top and the inner tyre edges wear. The bearings in the trailing arms wear out; the arm must be rebuilt or replaced.
+- **AL4 automatic** (206–407, Partner): goes into limp mode (stuck in 3rd gear, "Sport/Snow" lights flashing). Causes: pressure regulator solenoid, low or burnt fluid, overheating. Change the fluid with the correct level procedure and test the solenoids before condemning the gearbox.
+- **BSI** (Built-in Systems Interface = body computer): water entry (windscreen seals, drains) causes lights, wipers or central locking to act on their own. Dry and clean the connectors first.
+- **FAP** (diesel particle filter) with additive: an **additive tank** (Eolys) must be refilled about every 80,000–120,000 km; when empty the warning "antipollution fault" appears and the filter clogs.
+- **Bad roads**: front wishbone bushes, anti-roll bar links and engine mounts wear fast.
+
+?? A Peugeot VIN from France starts with:
++ VF3
+- JTD
+- WDB
+- KNA
+= VF3 identifies Peugeot (France).
+?? On a 206 or Partner the rear wheels lean inwards at the top. The likely cause is:
++ Worn needle bearings in the rear trailing arms
+- A weak battery
+- A blocked fuel filter
+- Worn front brake pads
+= The bearings wear and the arm tilts; rebuild or replace the arm.
+?? An AL4 automatic stuck in 3rd gear with flashing Sport/Snow lights is in:
++ Limp (emergency) mode
+- Economy mode
+- Four-wheel drive
+- Normal mode
+= Check fluid level and condition and test the pressure regulator solenoid first.
+?? What blocks on the DV6 1.6 HDi and destroys the turbo?
++ The oil-feed filter in the banjo bolt of the turbo oil pipe
+- The cabin filter
+- The fuel tank vent
+- The A/C drain
+= Replace the oil pipe and filter whenever the turbo is replaced, and use the correct oil.
+?? The "antipollution fault" on a Peugeot HDi with FAP and additive often means:
++ The additive tank for the particle filter is empty
+- The wipers are worn
+- The tyres are under-inflated
+- The radio code is lost
+= Refill the additive and reset the counter with the scan tool.
+?? The 1.2 PureTech (EB2) engine is known for:
++ Wear of the timing belt that runs in oil
+- Leaf spring breakage
+- Air brake failure
+- Hub-reduction leaks
+= Belt particles block the oil pump strainer; follow the updated belt interval.

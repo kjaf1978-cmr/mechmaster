@@ -1,0 +1,61 @@
+%LEVEL SUZ | Suzuki-Fachmodul | Suzuki-Kleinwagen, SUVs und Carry-Kleinlaster in Kamerun: Identifizierung, K-Motoren, AGS-Getriebe, Allrad und bekannte Störungen.
+
+# SUZ-01 | Suzuki | Suzuki-Fahrzeuge und -Motoren identifizieren und ihre bekannten Störungen
+@practical Die FIN lesen (MA3 = in Indien von Maruti Suzuki gebaut, JS = Japan), den Motorcode am Block finden (K12M, K15B, M13A …) und die Lernwerte des AGS-Getriebes mit dem Diagnosegerät prüfen.
+Suzuki wird neu von **CAMI (CFAO Mobility)** verkauft: Alto, Celerio, S-Presso, Swift, Dzire, Ciaz, Ertiga, Vitara, Jimny und der Kleinlaster **Super Carry**. Es sind leichte, einfache und sparsame Autos – beliebt als Taxi.
+
+## Motorfamilien
+| Code | Typ | Verbaut in | Bekannte Probleme |
+|---|---|---|---|
+| **K10B / K10C** | 1,0 3-Zyl. Benzin | Alto, Celerio, S-Presso | Vibrationen im Leerlauf (Motorlager), verschmutzte Drosselklappe |
+| **K12M / K12N** | 1,2 Benzin | Swift, Dzire | Zündspulen, verschmutzte Drosselklappe |
+| **K14B / K15B** | 1,4 / 1,5 Benzin | Ciaz, Ertiga, Vitara, Jimny | Meist robust; Ölstand richtig halten |
+| **M13A / M15A / M16A** | 1,3–1,6 Benzin | Ältere Swift, Jimny, SX4, Vitara | Zündspulen, Ventilspiel (Einstellplättchen) |
+| **J20A / J24B** | 2,0 / 2,4 Benzin | Grand Vitara | Rasseln des Kettenspanners beim Kaltstart |
+| **G13BB / G16A** | 1,3 / 1,6 Benzin | Carry, ältere Vitara und Jimny | Zahnriemenintervall, verschmutzter Vergaser/Drosselklappe |
+
+## AGS-Getriebe (Auto Gear Shift)
+AGS ist ein **Schaltgetriebe mit elektrohydraulischem Steller**, der Kupplung und Gangwechsel für den Fahrer übernimmt. Störungen: ruckende Schaltungen, „AGS“-Leuchte, kein Gang. Flüssigkeitsstand des Stellers und Kupplungsverschleiß prüfen und nach jeder Reparatur das **Anlernen von Kupplungs- und Gangpositionen** mit einem Diagnosegerät durchführen. Fahrer anleiten, bei langen Stopps N einzulegen.
+
+## Typische Störungen in Kamerun
+- Vorderachse (Federbeine, Koppelstangen, Lager) auf schlechten Straßen – leichte Autos spüren jedes Schlagloch.
+- **Jimny**: Starrachse vorn – verschlissene Spurstangenköpfe, Lenkungsdämpfer oder Achsschenkellager verursachen **Lenkungsflattern** bei 60–80 km/h; Rost an Rahmen und Boden.
+- **Super Carry**: Überladung bricht Blattfedern und verschleißt die Kupplung.
+- Durch Staub und Insekten verstopfte Kühler → Überhitzung kleiner Motoren.
+
+?? Eine Suzuki-FIN, die mit MA3 beginnt, bedeutet, dass das Auto gebaut wurde:
++ In Indien von Maruti Suzuki
+- In Deutschland
+- In Frankreich
+- In Korea
+= In Japan gebaute Suzuki beginnen mit JS.
+?? AGS bei Suzuki ist:
++ Ein Schaltgetriebe mit automatischem Steller für Kupplung und Gangwechsel
+- Ein Allradsystem
+- Ein Airbagsystem
+- Ein Reifentyp
+= Nach einer Reparatur müssen die Stellerpositionen mit einem Diagnosegerät neu angelernt werden.
+?? Ein Jimny flattert nach einem Schlagloch bei 70 km/h heftig in der Lenkung. Typische Ursache:
++ Verschlissene Lenkgelenke oder Dämpfer an der starren Vorderachse (Flattern)
+- Eine schwache Batterie
+- Zu wenig Motoröl
+- Ein verstopfter Innenraumfilter
+= Spurstangenköpfe, Dämpfer, Panhardstab und Achsschenkellager prüfen.
+?? Welcher Motor ist für Rasseln des Kettenspanners beim Kaltstart bekannt?
++ J20A / J24B (Grand Vitara)
+- K10B
+- K12M
+- G13BB mit Riemen
+= Das Geräusch für einige Sekunden nach dem Start ist das Warnzeichen.
+?? Warum brechen beim Super Carry die Blattfedern?
++ Er wird oft überladen
+- Die Reifen sind zu breit
+- Der Motor ist zu klein
+- Der Kraftstoff ist zu sauber
+= Die Nutzlast auf dem Typschild einhalten.
+?? Bevor ein AGS-Steller ersetzt wird, prüft man zuerst:
++ Flüssigkeitsstand des Stellers, Kupplungsverschleiß und Lernwerte
+- Die Radiosicherung
+- Nur den Reifendruck
+- Die Scheibenwaschanlage
+= Viele AGS-Störungen sind Flüssigkeits-, Verschleiß- oder Anpassungsprobleme.

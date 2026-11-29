@@ -1,0 +1,55 @@
+%LEVEL SHX | Module spécialiste Shacman | Camions Shacman F2000, F3000, H3000, X3000 et L3000 au Cameroun : identification, moteurs Weichai, boîtes Fast Gear et pannes connues.
+
+# SHX-01 | Shacman | Identifier les camions Shacman et leurs pannes connues
+@practical Lire le VIN (commence par LZG), la plaque moteur Weichai (WP10, WP12, WP13) et la plaque de boîte Fast Gear (ex. 12JSD) ; contrôler la commande pneumatique des vitesses et le niveau d'huile des moyeux.
+**Shacman** (Shaanxi Automobile) construit des poids lourds avec la technologie **MAN** (cabine F2000, ponts Hande) et des moteurs **Weichai**. Les bennes F2000 et F3000 et les tracteurs X3000 sont courants au Cameroun.
+
+## Composants principaux
+- **Moteurs** : WD615 (anciens F2000), **WP10** (≈9,7 L), **WP12**, **WP13** (Weichai). Les versions Euro II ont des pompes mécaniques ou à commande électronique, l'Euro III et suivantes un **common rail Bosch** – très sensible à l'eau dans le gasoil.
+- **Boîtes** : **Fast Gear (Shaanxi Fast)** à 9, 10 et 12 rapports et double arbre intermédiaire (technologie Eaton) – ex. 12JSD180T ; gamme et relais commandés par air.
+- **Ponts** : **Hande** (technologie MAN), simples ou à réducteurs de moyeu.
+- Cabine : F2000 = dessin MAN F2000 ; F3000/X3000 cabines plus récentes.
+
+## Pannes typiques au Cameroun
+- **Pannes de commande pneumatique** : pas de changement de gamme, la vitesse saute – contrôler la pression d'air, la valve de commande et l'eau dans les conduites.
+- **Panne d'injecteurs et de pompe** sur les versions common rail après eau ou saleté dans le gasoil.
+- **Surchauffe** due aux radiateurs et échangeurs poussiéreux, surtout sur les bennes F3000.
+- **Châssis fissurés et ressorts cassés** sur les bennes surchargées.
+- **Joints de moyeu** qui fuient sur les ponts à réducteurs.
+
+?? Un VIN Shacman commence par :
++ LZG
+- LZZ
+- VF3
+- KNA
+= LZZ correspond à Sinotruk.
+?? Les moteurs Shacman sont surtout fournis par :
++ Weichai
+- BMW
+- Peugeot
+- Suzuki
+= Moteurs WP10, WP12 et WP13.
+?? La cabine F2000 reprend le dessin du :
++ MAN F2000
+- Toyota Hilux
+- Renault Kerax
+- Isuzu NPR
+= Shacman utilise la technologie MAN pour les cabines et les ponts.
+?? Les boîtes Fast Gear 12JSD changent de gamme et de relais grâce à :
++ L'air comprimé
+- L'essence
+- Le liquide de refroidissement
+- Le lave-glace
+= L'eau ou les fuites du circuit d'air provoquent des pannes de passage.
+?? Les moteurs Weichai à common rail sont particulièrement sensibles à :
++ L'eau et la saleté dans le gasoil
+- Les interférences radio
+- La couleur des pneus
+- Les housses de siège
+= Purger les séparateurs d'eau et utiliser de bons filtres.
+?? Les ponts Hande utilisent la technologie de :
++ MAN
+- Kia
+- Suzuki
+- Ford
+= Les versions à réducteurs de moyeu exigent leurs propres contrôles d'huile de moyeu.

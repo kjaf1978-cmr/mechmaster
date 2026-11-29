@@ -1,0 +1,54 @@
+%LEVEL CHN | Modul chinesische Marken | Chery, Jetour, Geely, Changan, JAC und Great Wall in Kamerun: Identifizierung, Turbobenziner, CVT- und Doppelkupplungsgetriebe, Software und Teile.
+
+# CHN-01 | Chinesische Marken | Chinesische Autos identifizieren und sicher daran arbeiten
+@practical Die FIN lesen (LVV = Chery, L6T = Geely, LS5 = Changan, LGW = Great Wall) und den Motorcode; ein Diagnosegerät anschließen, das die Marke unterstützt (viele Mehrmarkengeräte tun das inzwischen), alle Steuergeräte lesen und vor jeder Reparatur die Softwarestände notieren.
+Chinesische Marken sind in Kamerun nach 2023 schnell gewachsen: **Chery Tiggo 2, 4, 7 und 8** (Tractafric Motors, 5 Jahre / 150.000 km Garantie), **Jetour** und **Geely** (Alpha Motors) sowie Pick-ups und SUVs von **Changan, JAC und Great Wall**.
+
+## Technik
+- **Motoren**: meist **Turbobenziner mit Direkteinspritzung** (1,5 T, 1,6 TGDI, 2,0 TGDI). Sie brauchen das **vorgeschriebene Öl** (oft API SP / ILSAC GF-6, niedrige Viskosität) und guten Kraftstoff – falsches Öl oder schlechter Kraftstoff kann Klopfen und **Vorentflammung bei niedriger Drehzahl** auslösen (plötzliche heftige Verbrennung bei niedriger Drehzahl, die Kolben brechen kann).
+- **Getriebe**: **CVT** (stufenlos, Band und Kegelscheiben) bei kleinen Modellen, **nasses 7-Gang-Doppelkupplungsgetriebe** (DCT) bei größeren SUVs. Beide mögen langen Stop-and-go-Verkehr in der Hitze nicht: Rupfen, Warnung, Notprogramm. Richtiges Öl verwenden und Software-Updates prüfen.
+- **Elektronik**: viele Steuergeräte an CAN-Netzen, Telematik und große Bildschirme. Abgestellte Autos können **die Batterie entladen**; niedrige Spannung erzeugt viele Scheinfehler. Immer zuerst Batterie und Ladung prüfen.
+- **Pick-ups** (Great Wall Wingle, JAC T6/T8): Common-Rail-Diesel – gleiche Regeln wie bei anderen Pick-ups für Wasser im Diesel und Überladung.
+
+## Arbeitsweise
+1. Batterie und Spannung prüfen (12,4–12,7 V in Ruhe, 13,8–14,7 V bei laufendem Motor).
+2. Alle Steuergeräte lesen, Bericht speichern, Softwarestände notieren.
+3. Vor dem Teiletausch nach Händler-Updates oder Aktionen suchen – viele Beanstandungen (Getriebe, Bildschirme) werden per Software behoben.
+4. Teile per FIN beim Händler bestellen; Nachbauten passen eventuell nicht.
+
+?? Eine Chery-FIN beginnt mit:
++ LVV
+- LZZ
+- VF3
+- JM1
+= Geely = L6T, Changan = LS5, Great Wall = LGW.
+?? Vorentflammung bei niedriger Drehzahl an Turbo-Direkteinspritzern hängt zusammen mit:
++ Falschem Öl und schlechtem Kraftstoff
+- Zu hohem Reifendruck
+- Sauberen Luftfiltern
+- Neuen Wischern
+= Das im Handbuch vorgeschriebene Öl verwenden.
+?? Ein Doppelkupplungsgetriebe rupft im dichten Verkehr bei Hitze. Zuerst prüfen:
++ Öl, Kupplungsadaption und Software-Updates
+- Das Radio
+- Das Reserverad
+- Die Sonnenblende
+= Viele DCT-Beanstandungen werden durch Updates und richtiges Öl behoben.
+?? Warum bei modernen chinesischen Autos zuerst die Batterie prüfen?
++ Niedrige Spannung erzeugt viele Scheinfehlercodes
+- Die Batterie steuert die Reifen
+- Sie macht das Auto leichter
+- Sie wird nie gebraucht
+= Schwache Batterie laden oder ersetzen, dann Fehler erneut lesen.
+?? Welcher Händler hat 2025 die Chery-Tiggo-Modelle in Kamerun eingeführt?
++ Tractafric Motors
+- CAMI
+- SMT
+- Sinotruk
+= Mit 5 Jahren / 150.000 km Garantie.
+?? Bevor man ein Teil an einem neuen chinesischen Auto ersetzt, sollte man:
++ Nach Software-Updates suchen und das Teil per FIN bestellen
+- Irgendein ähnlich aussehendes Teil nehmen
+- Alle Sicherungen ziehen
+- Den Airbag ausbauen
+= Nachbauten passen eventuell nicht oder werden von der Software abgelehnt.

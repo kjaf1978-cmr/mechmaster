@@ -1,0 +1,56 @@
+%LEVEL SNT | Sinotruk specialist module | Sinotruk HOWO and Sitrak trucks in Cameroon: identification, WD615 engine, HW19710 gearbox, hub-reduction axles and known faults.
+
+# SNT-01 | Sinotruk | Identifying Sinotruk HOWO trucks and their known faults
+@practical Read the VIN (starts LZZ), the engine plate (WD615.47 = 9.7 L, 336–375 hp) and the gearbox plate (HW19710); check hub oil levels on all rear wheels and drain the air tanks.
+**Sinotruk (CNHTC)** is China's largest heavy-truck exporter. The **HOWO** 6×4 and 8×4 tippers are everywhere on Cameroonian construction sites; tractors (HOWO TX/T7H, Sitrak C7H) are growing.
+
+## Main components (classic HOWO)
+- **Engine WD615** (9.7 L inline 6, Steyr design, built by Sinotruk and Weichai): mechanical **inline injection pump** on Euro II versions – robust and repairable locally. Later D10/D12 and **MC11/MC13** (MAN licence) use common rail.
+- **Gearbox HW19710**: 10 forward and 2 reverse gears; high/low range selected by **air** (range valve and cylinder).
+- **Axles**: front HF9 / HF7; rear **HC16 hub-reduction** (final reduction inside each wheel hub, own oil).
+- Steering: ZF 8098-type hydraulic box. Tipper hydraulics: PTO (power take-off) + Hyva-type cylinder.
+
+## Typical faults in Cameroon
+- **Range change does not work** (stuck in low or high): air leak at the range valve, water in the air lines, worn O-rings in the range cylinder.
+- **Overheating**: radiator and intercooler packed with laterite dust; viscous fan clutch; broken belts.
+- **Hub-reduction leaks**: oil on the inside of the wheel, brake linings soaked → poor braking.
+- **Frame and springs**: overloaded tippers crack cross-members and break leaves.
+- **Injection**: water in diesel ruins the inline pump plungers and common-rail injectors – drain the separator daily.
+- **Electrics**: corroded earth straps and connectors.
+
+?? A Sinotruk VIN starts with:
++ LZZ
+- LZG
+- VF6
+- WDB
+= LZG is Shaanxi (Shacman).
+?? The WD615 engine on Euro II HOWO trucks uses:
++ A mechanical inline injection pump
+- Petrol injection
+- AdBlue only
+- An electric motor
+= Robust and repairable with local skills.
+?? The HW19710 gearbox changes between high and low range using:
++ Compressed air
+- A cable from the roof
+- The handbrake
+- The tipper pump
+= Air leaks or water cause range-change faults.
+?? Oil on the inside of a rear wheel on an HC16 axle usually means:
++ A leaking hub-reduction seal
+- A full fuel tank
+- A good brake
+- New tyres
+= The brake linings will be contaminated – repair the seal and replace linings.
+?? A HOWO tipper overheats on long climbs. Check first:
++ Radiator and intercooler clogged with dust, fan clutch and belts
+- The radio
+- The mirror
+- The horn
+= Blow out the cores from the engine side.
+?? Sitrak trucks use engines under licence from:
++ MAN (MC11 / MC13)
+- Toyota
+- Peugeot
+- Suzuki
+= Sinotruk has a technology partnership with MAN.

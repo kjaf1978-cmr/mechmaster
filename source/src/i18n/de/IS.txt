@@ -1,0 +1,60 @@
+%LEVEL ISU | Isuzu-Fachmodul | Isuzu-D-Max-Pick-ups und Lkw der N- und F-Serie in Kamerun: Identifizierung, 4J- und 4H-Diesel, Empfindlichkeit des Common Rail und bekannte Störungen.
+
+# ISU-01 | Isuzu | Isuzu-Pick-ups und -Lkw identifizieren, Motoren und bekannte Störungen
+@practical Die FIN lesen (MPA = in Thailand gebauter D-Max, JAL = Japan) und den Motorcode (4JA1, 4JJ1, RZ4E, 4HK1); den Wasserabscheider des Dieselfilters entwässern und SCV-Strom/Raildruck mit dem Diagnosegerät prüfen.
+Isuzu baut **vor allem Dieselmotoren** – seine Pick-ups und leichten Lkw sind für robuste Motoren bekannt. In Kamerun: ältere **TF/TFR/KB**-Pick-ups, **D-Max** (drei Generationen), **MU-X** sowie Lkw der **N-Serie (NKR, NPR, NQR)** und **F-Serie (FRR, FTR, FVR)**.
+
+## Motorfamilien
+| Code | Typ | Verbaut in | Bekannte Probleme |
+|---|---|---|---|
+| **4JA1 / 4JB1** | 2,5 / 2,8 Diesel, mechanische Pumpe | TFR, frühe D-Max, NKR/NPR | Sehr robust; undichte Pumpe, Kopfdichtung nach Überhitzung |
+| **4JH1-TC** | 3,0 Diesel, elektronische Pumpe | D-Max 2002–2006 | Pumpenelektronik, Glühkerzen |
+| **4JK1 / 4JJ1** | 2,5 / 3,0 Common Rail (Denso) | D-Max, NPR | **Klemmendes SCV**, Injektorverschleiß bei verschmutztem Diesel |
+| **RZ4E** | 1,9 Common Rail | D-Max ab 2017, MU-X | DPF setzt sich bei Kurzstrecken zu |
+| **4HF1 / 4HG1 / 4HK1** | 4,3–5,2 Diesel | NPR, NQR | Injektoren (4HK1), AGR, Kupplung |
+| **6HH1 / 6HK1** | 8,0 / 7,8 Diesel | FRR, FTR, FVR | Injektoren, Druckluftbremsen |
+
+## SCV – Saugdrosselventil
+Bei Denso-Common-Rail-Pumpen dosiert das **SCV** den Kraftstoff, der in die Hochdruckpumpe gelangt. Schmutz oder Wasser lassen es klemmen: **schlechtes Anspringen, Leistungsverlust, Absterben, Raildruck-Codes**. Reinigen oder Ersetzen von SCV und Dieselfilter sowie Entwässern behebt das Problem oft ohne neue Pumpe.
+
+## Typische Störungen in Kamerun
+- Wasser und Schmutz im Diesel: bei Lkw den **Wasserabscheider** täglich entwässern; gute Filter verwenden.
+- Überladene N-Serie: Blattfedern, Rahmenrisse hinter dem Fahrerhaus, Kupplung.
+- Bremsen: die N-Serie hat hydraulische Bremsen mit **Hydrovac** (Unterdruck-Bremskraftverstärker) oder Druckluft-Hydraulik bei schwereren Modellen – Vakuumpumpe und Verstärker prüfen.
+
+?? Bei einer Denso-Common-Rail-Pumpe:
++ Dosiert das SCV den Kraftstoff in die Hochdruckpumpe
+- Steuert das SCV die Scheinwerfer
+- Öffnet das SCV die Türen
+- Verstellt das SCV die Sitze
+= Ein klemmendes SCV verursacht schlechtes Anspringen und Leistungsverlust.
+?? Eine D-Max-FIN, die mit MPA beginnt, wurde gebaut in:
++ Thailand
+- Deutschland
+- Frankreich
+- Brasilien
+= In Japan gebaute Isuzu beginnen mit J.
+?? Welcher Isuzu-Motor hat eine einfache mechanische Einspritzpumpe?
++ 4JA1 / 4JB1
+- 4JJ1
+- RZ4E
+- 4HK1
+= Robust und mit lokalen Fähigkeiten leicht zu reparieren.
+?? Ein NPR-Lkw verliert die Bremskraftverstärkung. Zuerst prüfen:
++ Vakuumpumpe und Hydrovac
+- Das Radio
+- Den Tankdeckel
+- Die Scheinwerferlampen
+= Ohne Unterdruck wird das Pedal sehr hart.
+?? Warum sollte der Wasserabscheider des Diesels oft entwässert werden?
++ Wasser im Diesel zerstört Common-Rail-Pumpen und -Injektoren
+- Es macht den Motor lauter
+- Es lädt die Batterie
+- Es kühlt das Getriebe
+= Lokaler Diesel kann Wasser enthalten.
+?? Der RZ4E-1,9-Motor kann seinen DPF zusetzen, wenn:
++ Das Fahrzeug nur Kurzstrecken fährt
+- Es lange auf der Autobahn fährt
+- Die Reifen neu sind
+- Das Radio läuft
+= Die Regeneration braucht längere Fahrten mit gleichmäßiger Geschwindigkeit.

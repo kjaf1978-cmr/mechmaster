@@ -1,0 +1,59 @@
+%LEVEL KIA | Kia specialist module | Kia cars, SUVs, vans and K-series trucks in Cameroon: identification, Hyundai-shared engines, CRDi diesels and known faults.
+
+# KIA-01 | Kia | Identifying Kia vehicles, engines and known faults
+@practical Read the VIN (KNA/KNE/KNC = Korea, U5Y = Slovakia) and the engine code (e.g. G4KE = Theta II 2.4, D4CB = A 2.5 CRDi, D4HA = R 2.0 CRDi); check for open recalls on Theta II/Nu engines.
+Kia shares **platforms, engines and electronics with Hyundai** – the Hyundai module applies to most repairs. In Cameroon Kias are mostly used imports: Picanto, Rio, Cerato/Forte, Sportage, Sorento, Carnival/Sedona and the **K2500/K2700/K3000 (Bongo)** light trucks.
+
+## Engine families
+| Family (code) | Type | Used in | Known issues |
+|---|---|---|---|
+| **Kappa** (G3LA, G4LA) | 1.0 / 1.25 petrol | Picanto, Rio | Coils, engine mounts |
+| **Gamma** (G4FA, G4FC) | 1.4 / 1.6 petrol | Rio, Cerato | Timing chain noise at high mileage |
+| **Theta II** (G4KD, G4KE) | 2.0 / 2.4 petrol | Sportage, Sorento, Optima | **Connecting-rod bearing knock** (large US recalls); oil consumption |
+| **Nu** (G4NA) | 2.0 petrol | Cerato, Sportage | Bearing knock on some, piston scuffing |
+| **A 2.5 CRDi** (D4CB) | 2.5 diesel | Sorento BL, K2500 | **Timing chain/tensioner** noise, injector washer leaks |
+| **R 2.0/2.2 CRDi** (D4HA, D4HB) | 2.0 / 2.2 diesel | Sportage, Sorento, Carnival | Injector washers, EGR, DPF on short trips |
+| **J2 / J3** | 2.7 / 2.9 diesel | K2700, K3000, older Sorento | Injection pump/injectors with poor diesel |
+
+## Typical faults in Cameroon
+- **Injector washer leak** on CRDi engines: black tar around the injector, chuffing noise, smell in cabin. Replace the copper washer and clean the seat.
+- **AWD coupling** (Sportage, Sorento later models): electronic clutch at the rear axle; check fluid and the solenoid when 4WD does not engage.
+- Steering column coupling knock (Cerato, Sportage) on bad roads.
+- Leaf springs and clutch on overloaded K2700/K3000.
+
+?? Kia engines and electronics are largely shared with:
++ Hyundai
+- BMW
+- Renault Trucks
+- Isuzu
+= The Hyundai module also applies.
+?? The Theta II 2.0/2.4 petrol engine is known for:
++ Connecting-rod bearing knock (check recalls)
+- Leaf spring breakage
+- Air dryer failure
+- Hub-reduction leaks
+= A rising knocking noise with rpm needs immediate inspection.
+?? Black tar around a diesel injector on a CRDi engine indicates:
++ A leaking injector sealing washer
+- A good engine
+- Too much coolant
+- A blocked cabin filter
+= Replace the copper washer and clean the seat.
+?? A Kia VIN starting with U5Y was built in:
++ Slovakia
+- Korea
+- Japan
+- China
+= Korean-built Kias start with KN.
+?? The D4CB 2.5 CRDi engine (Sorento BL, K2500) often shows:
++ Timing chain and tensioner noise
+- Carburettor icing
+- Air suspension leaks
+- Optidriver faults
+= Inspect chains and tensioners when rattling.
+?? When the 4WD of a later Sportage does not engage, check:
++ The electronic AWD coupling, its fluid and solenoid
+- The radio
+- The wiper motor
+- The fuel cap
+= Read the 4WD fault memory first.

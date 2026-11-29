@@ -1,0 +1,54 @@
+%LEVEL CHN | Module marques chinoises | Chery, Jetour, Geely, Changan, JAC et Great Wall au Cameroun : identification, moteurs essence turbo, boîtes CVT et double embrayage, logiciels et pièces.
+
+# CHN-01 | Marques chinoises | Identifier les voitures chinoises et y travailler en sécurité
+@practical Lire le VIN (LVV = Chery, L6T = Geely, LS5 = Changan, LGW = Great Wall) et le code moteur ; brancher un outil de diagnostic qui prend en charge la marque (beaucoup d'outils multimarques le font maintenant), lire tous les calculateurs et noter les versions logicielles avant toute réparation.
+Les marques chinoises ont progressé vite au Cameroun après 2023 : **Chery Tiggo 2, 4, 7 et 8** (Tractafric Motors, garantie 5 ans / 150 000 km), **Jetour** et **Geely** (Alpha Motors), plus des pick-up et SUV **Changan, JAC et Great Wall**.
+
+## Technologie
+- **Moteurs** : surtout **essence turbo à injection directe** (1,5 T, 1,6 TGDI, 2,0 TGDI). Ils exigent l'**huile prescrite** (souvent API SP / ILSAC GF-6, faible viscosité) et un bon carburant – une mauvaise huile ou un mauvais carburant peut provoquer cliquetis et **pré-allumage à bas régime** (combustion soudaine et violente à bas régime, qui peut casser des pistons).
+- **Boîtes** : **CVT** (variation continue, courroie et poulies) sur les petits modèles, **double embrayage humide à 7 rapports** (DCT) sur les grands SUV. Les deux supportent mal les longs bouchons par forte chaleur : broutement, alerte, mode dégradé. Utiliser le bon fluide et vérifier les mises à jour logicielles.
+- **Électronique** : nombreux calculateurs sur réseaux CAN, télématique et grands écrans. À l'arrêt, ces voitures peuvent **vider la batterie** ; une tension basse crée beaucoup de faux défauts. Toujours contrôler d'abord batterie et charge.
+- **Pick-up** (Great Wall Wingle, JAC T6/T8) : diesels common rail – mêmes règles que les autres pick-up pour l'eau dans le gasoil et la surcharge.
+
+## Méthode de travail
+1. Contrôler la batterie et la tension (12,4 à 12,7 V au repos, 13,8 à 14,7 V moteur tournant).
+2. Lire tous les calculateurs, enregistrer le rapport, noter les versions logicielles.
+3. Rechercher les mises à jour ou campagnes du concessionnaire avant de remplacer des pièces – beaucoup de plaintes (boîte, écrans) se règlent par logiciel.
+4. Commander les pièces par VIN chez le concessionnaire ; les copies peuvent ne pas convenir.
+
+?? Un VIN Chery commence par :
++ LVV
+- LZZ
+- VF3
+- JM1
+= Geely = L6T, Changan = LS5, Great Wall = LGW.
+?? Le pré-allumage à bas régime des moteurs essence turbo à injection directe est lié à :
++ Une mauvaise huile et un mauvais carburant
+- Une pression de pneus trop forte
+- Des filtres à air propres
+- Des essuie-glaces neufs
+= Utiliser l'huile prescrite dans le manuel.
+?? Une boîte à double embrayage broute dans les bouchons par forte chaleur. Contrôler d'abord :
++ Le fluide, l'adaptation d'embrayage et les mises à jour logicielles
+- La radio
+- La roue de secours
+- Le pare-soleil
+= Beaucoup de plaintes DCT se règlent par mise à jour et bon fluide.
+?? Pourquoi contrôler d'abord la batterie sur les voitures chinoises modernes ?
++ Une tension basse crée beaucoup de faux codes défaut
+- La batterie commande les pneus
+- Elle allège la voiture
+- Elle n'est jamais nécessaire
+= Charger ou remplacer une batterie faible, puis relire les défauts.
+?? Quel concessionnaire a lancé les Chery Tiggo au Cameroun en 2025 ?
++ Tractafric Motors
+- CAMI
+- SMT
+- Sinotruk
+= Avec une garantie de 5 ans / 150 000 km.
+?? Avant de remplacer une pièce sur une voiture chinoise récente, il faut :
++ Rechercher les mises à jour logicielles et commander la pièce par VIN
+- Prendre n'importe quelle pièce qui ressemble
+- Débrancher tous les fusibles
+- Démonter l'airbag
+= Les copies peuvent ne pas convenir ou être refusées par le logiciel.

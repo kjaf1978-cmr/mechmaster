@@ -1,0 +1,61 @@
+%LEVEL FOR | Module spécialiste Ford | Ford Ranger, Everest, Focus, Kuga, Explorer et Transit au Cameroun : identification, moteurs Duratorq et EcoBoost, boîtes et pannes connues.
+
+# FOR-01 | Ford | Identifier les véhicules et moteurs Ford et leurs pannes connues
+@practical Identifier la génération de Ranger (PJ/PK 2006–2011, PX 2011–2022, P703 2022+), lire le code moteur (P4AT 2,2, P5AT 3,2, WLAT/WEAT diesels Mazda) et vérifier les rappels ouverts avec le VIN sur le site de rappels Ford.
+Ford est vendu neuf au Cameroun par **Tractafric Motors** (Ranger, Territory). Le marché de l'occasion ajoute des Ranger, Everest, Explorer, Focus, Fiesta, Escape/Kuga et des fourgons Transit.
+
+## Familles de moteurs
+| Moteur | Type | Monté sur | Problèmes connus |
+|---|---|---|---|
+| **WL-C / WE-C** (Mazda) | 2,5 / 3,0 diesel | Ranger PJ/PK | Culasse fissurée après surchauffe, courroie de distribution |
+| **2,2 TDCi (P4AT)** | diesel 4 cyl. | Ranger PX, Transit (2,2 Puma) | EGR, injecteurs, volant bimasse |
+| **3,2 TDCi (P5AT)** | diesel 5 cyl. | Ranger PX, Everest | Usure de l'**entraînement de pompe à huile** → pression d'huile basse ; refroidisseur EGR |
+| **2,0 EcoBlue / bi-turbo** | diesel | Ranger 2019+, Transit | AdBlue, courroie dans l'huile sur certaines versions |
+| **1,0 EcoBoost** | essence turbo 3 cyl. | Fiesta, Focus | **Rupture de durite de refroidissement → surchauffe** (rappels) |
+| **1,5 / 1,6 EcoBoost** | essence turbo | Kuga/Escape, Focus | **Perte de liquide dans les cylindres / culasse fissurée** (rappels) |
+| **3,5 V6** | essence | Explorer | **Pompe à eau à l'intérieur du moteur** – une fuite mélange liquide et huile |
+
+## Boîtes de vitesses
+- **6R80** automatique (Ranger PX, Explorer) : broutement du convertisseur, passages brutaux – vidanger avec la bonne procédure de niveau (à chaud, moteur tournant).
+- **PowerShift DPS6** à double embrayage (Focus/Fiesta 2011–2016) : broutement, patinage ; remplacements de l'embrayage et du TCM (calculateur de boîte) fréquents sous extension de garantie.
+
+## Pannes typiques au Cameroun
+- Ressorts à lames et châssis du Ranger en cas de surcharge ; silentblocs de suspension avant.
+- Poussière et suie EGR : perte de puissance et fumée sur le Ranger PX.
+
+?? Le Ranger PX 3,2 TDCi est connu pour :
++ L'usure de l'entraînement de pompe à huile qui fait chuter la pression d'huile
+- Seulement la casse des ressorts à lames
+- Les pannes de dessiccateur
+- La panne d'actionneur AGS
+= Une alerte de pression d'huile impose d'arrêter le moteur immédiatement.
+?? La PowerShift DPS6 des Focus/Fiesta est :
++ Une boîte automatique à double embrayage connue pour broutement
+- Un moteur diesel
+- Une assistance de freinage
+- Un turbo
+= Contrôler l'adaptation d'embrayage et le logiciel, puis l'embrayage.
+?? Sur l'Explorer 3,5 V6, la pompe à eau se trouve :
++ À l'intérieur du moteur, entraînée par la chaîne de distribution
+- Dans le coffre
+- Sur le pont arrière
+- Dans le réservoir
+= Une fuite de pompe peut envoyer du liquide dans l'huile.
+?? Les moteurs EcoBoost 1,0 et 1,5/1,6 ont fait l'objet de rappels pour :
++ Perte de liquide et surchauffe pouvant fissurer la culasse
+- Les ressorts à lames
+- Les essuie-glaces
+- Les dessiccateurs
+= Vérifier les rappels par VIN avant d'acheter ou de réparer.
+?? Qui vend les Ford neuves au Cameroun ?
++ Tractafric Motors
+- CAMI
+- SMT
+- Alpha Motors
+= Tractafric vend aussi les camions Mercedes, Mitsubishi et Hyundai.
+?? Le Ranger PJ/PK (2006–2011) utilise des moteurs de :
++ Mazda (WL-C / WE-C)
+- BMW
+- Volvo
+- Weichai
+= Mêmes moteurs que le Mazda BT-50 de cette époque.

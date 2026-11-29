@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": "2026.11.29",
+ "version": "2026.11.30",
  "note": "Market and failure statistics used to pre-select systems and weight causes. Every number has a source id (src) or est=true (estimate by MechMaster, derived from the sources and Cameroon conditions). Update this file in the repository: the app downloads it when online and keeps the built-in copy offline.",
  "sources": {
   "adac25": {
@@ -38,6 +38,10 @@
   "climate": {
    "t": "Cameroon seasons: south two rainy seasons (March–June, August/September–November); coast rain April–November; north one rainy season June–September",
    "u": "https://bluegreenatlas.com/climate/cameroon_climate.html"
+  },
+  "dealers": {
+   "t": "Dealers in Cameroon: CAMI/CFAO Mobility (Toyota, Suzuki, Peugeot), Tractafric Motors (Ford, Mitsubishi, Hyundai, Mercedes trucks, Chery), Alpha Motors (Jetour, Geely)",
+   "u": "https://ecomatin.net/automobile-les-exportations-chinoises-vers-le-cameroun-multipliees-par-six-en-trois-ans"
   }
  },
  "classes": [
@@ -66,7 +70,10 @@
  ],
  "brandClass": {
   "man": "truck",
-  "caterpillar": "machine"
+  "caterpillar": "machine",
+  "renaulttrucks": "truck",
+  "sinotruk": "truck",
+  "shacman": "truck"
  },
  "sys": {
   "car": {
@@ -426,8 +433,19 @@
    "honda": 2.5,
    "man": 1.5,
    "bmw": 1,
-   "caterpillar": 0.5
-  }
+   "caterpillar": 0.5,
+   "peugeot": 3,
+   "kia": 2,
+   "ford": 1.5,
+   "suzuki": 1.5,
+   "isuzu": 1.5,
+   "sinotruk": 1.5,
+   "mazda": 1,
+   "renaulttrucks": 1,
+   "shacman": 1,
+   "chinese": 1
+  },
+  "note": "New brand shares are estimates from dealer presence (source: dealers)."
  },
  "models": {
   "est": true,
@@ -538,6 +556,86 @@
    "Motor grader",
    "Hydraulic excavator 330",
    "Compactors"
+  ],
+  "peugeot": [
+   "301",
+   "206",
+   "307",
+   "Partner",
+   "406",
+   "3008",
+   "Boxer",
+   "508",
+   "Landtrek"
+  ],
+  "renaulttrucks": [
+   "Kerax",
+   "C / CK",
+   "K",
+   "Premium",
+   "Midlum",
+   "T"
+  ],
+  "suzuki": [
+   "Swift",
+   "Alto",
+   "Super Carry",
+   "Vitara",
+   "Jimny",
+   "Ciaz"
+  ],
+  "kia": [
+   "Picanto",
+   "Sportage",
+   "Cerato",
+   "Sorento",
+   "K2500",
+   "Carnival"
+  ],
+  "isuzu": [
+   "D-Max 2nd",
+   "D-Max 1st",
+   "N-series",
+   "TF",
+   "D-Max 3rd",
+   "F-series"
+  ],
+  "mazda": [
+   "Mazda3",
+   "B-series",
+   "Mazda6",
+   "CX-5",
+   "Mazda2",
+   "BT-50"
+  ],
+  "ford": [
+   "Ranger (PX)",
+   "Ranger (PJ",
+   "Explorer",
+   "Focus",
+   "Transit",
+   "Escape",
+   "Ranger (2022"
+  ],
+  "sinotruk": [
+   "HOWO A7",
+   "HOWO TX",
+   "HOWO light",
+   "Sitrak"
+  ],
+  "shacman": [
+   "F3000",
+   "F2000",
+   "H3000",
+   "L3000"
+  ],
+  "chinese": [
+   "Chery Tiggo 2",
+   "Chery Tiggo 7",
+   "Jetour",
+   "Geely",
+   "Changan",
+   "Great Wall"
   ]
  }
 }

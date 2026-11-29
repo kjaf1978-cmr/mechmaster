@@ -1,0 +1,56 @@
+%LEVEL SNT | Sinotruk-Fachmodul | Sinotruk HOWO und Sitrak in Kamerun: Identifizierung, Motor WD615, Getriebe HW19710, Außenplanetenachsen und bekannte Störungen.
+
+# SNT-01 | Sinotruk | Sinotruk-HOWO-Lkw und ihre bekannten Störungen identifizieren
+@practical Die FIN lesen (beginnt mit LZZ), das Motorschild (WD615.47 = 9,7 L, 336–375 PS) und das Getriebeschild (HW19710); den Nabenölstand an allen Hinterrädern prüfen und die Luftbehälter entwässern.
+**Sinotruk (CNHTC)** ist Chinas größter Exporteur schwerer Lkw. Die **HOWO**-Kipper 6×4 und 8×4 sind überall auf kamerunischen Baustellen; Sattelzugmaschinen (HOWO TX/T7H, Sitrak C7H) nehmen zu.
+
+## Hauptkomponenten (klassischer HOWO)
+- **Motor WD615** (9,7-L-Reihensechszylinder, Steyr-Konstruktion, gebaut von Sinotruk und Weichai): mechanische **Reiheneinspritzpumpe** bei Euro-II-Versionen – robust und vor Ort reparierbar. Neuere D10/D12 und **MC11/MC13** (MAN-Lizenz) haben Common Rail.
+- **Getriebe HW19710**: 10 Vorwärts- und 2 Rückwärtsgänge; hohe/niedrige Gruppe wird per **Druckluft** gewählt (Gruppenventil und -zylinder).
+- **Achsen**: vorn HF9 / HF7; hinten **HC16 mit Außenplanetenantrieb** (Endübersetzung in jeder Radnabe, eigenes Öl).
+- Lenkung: hydraulisches Lenkgetriebe Bauart ZF 8098. Kipperhydraulik: Nebenabtrieb + Zylinder Bauart Hyva.
+
+## Typische Störungen in Kamerun
+- **Gruppenschaltung funktioniert nicht** (bleibt in niedrig oder hoch): Luftleck am Gruppenventil, Wasser in den Leitungen, verschlissene O-Ringe im Gruppenzylinder.
+- **Überhitzung**: Kühler und Ladeluftkühler mit Lateritstaub zugesetzt; Visco-Lüfterkupplung; gerissene Riemen.
+- **Undichte Außenplanetennaben**: Öl an der Radinnenseite, getränkte Bremsbeläge → schwache Bremse.
+- **Rahmen und Federn**: überladene Kipper reißen Querträger und brechen Federlagen.
+- **Einspritzung**: Wasser im Diesel zerstört die Pumpenelemente der Reihenpumpe und Common-Rail-Injektoren – Abscheider täglich entwässern.
+- **Elektrik**: korrodierte Massebänder und Stecker.
+
+?? Eine Sinotruk-FIN beginnt mit:
++ LZZ
+- LZG
+- VF6
+- WDB
+= LZG steht für Shaanxi (Shacman).
+?? Der Motor WD615 bei Euro-II-HOWO verwendet:
++ Eine mechanische Reiheneinspritzpumpe
+- Benzineinspritzung
+- Nur AdBlue
+- Einen Elektromotor
+= Robust und mit lokalen Fähigkeiten reparierbar.
+?? Das Getriebe HW19710 schaltet zwischen hoher und niedriger Gruppe mit:
++ Druckluft
+- Einem Seilzug vom Dach
+- Der Handbremse
+- Der Kipperpumpe
+= Luftlecks oder Wasser verursachen Störungen der Gruppenschaltung.
+?? Öl an der Innenseite eines Hinterrads an einer HC16-Achse bedeutet meist:
++ Einen undichten Dichtring des Außenplanetenantriebs
+- Einen vollen Tank
+- Eine gute Bremse
+- Neue Reifen
+= Die Bremsbeläge werden verschmutzt – Dichtring reparieren und Beläge ersetzen.
+?? Ein HOWO-Kipper überhitzt an langen Steigungen. Zuerst prüfen:
++ Mit Staub zugesetzte Kühler und Ladeluftkühler, Lüfterkupplung und Riemen
+- Das Radio
+- Den Spiegel
+- Die Hupe
+= Die Netze von der Motorseite her ausblasen.
+?? Sitrak-Lkw verwenden Motoren in Lizenz von:
++ MAN (MC11 / MC13)
+- Toyota
+- Peugeot
+- Suzuki
+= Sinotruk hat eine Technologiepartnerschaft mit MAN.

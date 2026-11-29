@@ -49,6 +49,12 @@ The OBD-II fault code lookup links each of its 63 codes to the matching causes a
 
 Procedures live in `source/src/content/fixes.txt` (English) and `source/src/i18n/{fr,de}/fixes.txt`. The build stops if any cause has no procedure, or if a translation has a different number of lines in any section.
 
+## Brands (20 since v1.12.0)
+Toyota, Mitsubishi, Mercedes-Benz, Honda, Volkswagen, Hyundai, BMW, Nissan, MAN, Caterpillar, and since v1.12.0 **Peugeot, Renault Trucks, Suzuki, Kia, Isuzu, Mazda, Ford, Sinotruk (HOWO), Shacman** and **Chery/Jetour/Geely/Changan/JAC/Great Wall** – each with model database (EN/FR/DE), specialist lesson and exam. Dealer facts come from public sources (CFAO/CAMI, Tractafric Motors, Alpha Motors, Renault Trucks Africa).
+
+## Non-crash test (since v1.12.0)
+`tests/nocrash.js` opens every tab, lesson, quiz, brand, model list, diagnosis category and fault code in English, French and German (about 420 screens per language) and blocks publication on any JavaScript error or empty screen.
+
 ## Statistics and pre-selection (since v1.11.0)
 Diagnose pre-selects the most likely system ("Pick by system") and sorts systems and symptoms by probability. Cause ranking, search results, brand/model lists and the "Recommended for your vehicle" lessons use the same statistics.
 

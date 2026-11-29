@@ -1,0 +1,59 @@
+%LEVEL KIA | Module spécialiste Kia | Voitures, SUV, monospaces et camionnettes série K Kia au Cameroun : identification, moteurs partagés avec Hyundai, diesels CRDi et pannes connues.
+
+# KIA-01 | Kia | Identifier les véhicules et moteurs Kia et leurs pannes connues
+@practical Lire le VIN (KNA/KNE/KNC = Corée, U5Y = Slovaquie) et le code moteur (ex. G4KE = Theta II 2,4, D4CB = A 2,5 CRDi, D4HA = R 2,0 CRDi) ; vérifier les rappels ouverts sur les moteurs Theta II/Nu.
+Kia partage **plateformes, moteurs et électronique avec Hyundai** – le module Hyundai s'applique à la plupart des réparations. Au Cameroun, les Kia sont surtout des occasions importées : Picanto, Rio, Cerato/Forte, Sportage, Sorento, Carnival/Sedona et les camionnettes **K2500/K2700/K3000 (Bongo)**.
+
+## Familles de moteurs
+| Famille (code) | Type | Monté sur | Problèmes connus |
+|---|---|---|---|
+| **Kappa** (G3LA, G4LA) | 1,0 / 1,25 essence | Picanto, Rio | Bobines, supports moteur |
+| **Gamma** (G4FA, G4FC) | 1,4 / 1,6 essence | Rio, Cerato | Bruit de chaîne de distribution à fort kilométrage |
+| **Theta II** (G4KD, G4KE) | 2,0 / 2,4 essence | Sportage, Sorento, Optima | **Cognement des coussinets de bielle** (grands rappels aux États-Unis) ; consommation d'huile |
+| **Nu** (G4NA) | 2,0 essence | Cerato, Sportage | Cognement de coussinets sur certains, rayures de pistons |
+| **A 2,5 CRDi** (D4CB) | 2,5 diesel | Sorento BL, K2500 | Bruit de **chaîne/tendeur de distribution**, fuites aux rondelles d'injecteurs |
+| **R 2,0/2,2 CRDi** (D4HA, D4HB) | 2,0 / 2,2 diesel | Sportage, Sorento, Carnival | Rondelles d'injecteurs, EGR, FAP sur trajets courts |
+| **J2 / J3** | 2,7 / 2,9 diesel | K2700, K3000, anciens Sorento | Pompe d'injection/injecteurs avec un mauvais gasoil |
+
+## Pannes typiques au Cameroun
+- **Fuite à la rondelle d'injecteur** sur les CRDi : goudron noir autour de l'injecteur, bruit de soufflement, odeur dans l'habitacle. Remplacer la rondelle cuivre et nettoyer le logement.
+- **Coupleur 4×4** (Sportage, Sorento récents) : embrayage électronique au pont arrière ; contrôler l'huile et l'électrovanne quand le 4×4 ne s'enclenche pas.
+- Cognement du cardan de colonne de direction (Cerato, Sportage) sur mauvaises routes.
+- Ressorts à lames et embrayage sur les K2700/K3000 surchargés.
+
+?? Les moteurs et l'électronique Kia sont largement partagés avec :
++ Hyundai
+- BMW
+- Renault Trucks
+- Isuzu
+= Le module Hyundai s'applique aussi.
+?? Le moteur essence Theta II 2,0/2,4 est connu pour :
++ Le cognement des coussinets de bielle (vérifier les rappels)
+- La casse des ressorts à lames
+- La panne du dessiccateur
+- Les fuites de réducteurs de moyeu
+= Un cognement qui augmente avec le régime exige une inspection immédiate.
+?? Du goudron noir autour d'un injecteur sur un moteur CRDi indique :
++ Une rondelle d'étanchéité d'injecteur qui fuit
+- Un bon moteur
+- Trop de liquide de refroidissement
+- Un filtre d'habitacle bouché
+= Remplacer la rondelle cuivre et nettoyer le logement.
+?? Un VIN Kia commençant par U5Y a été fabriqué en :
++ Slovaquie
+- Corée
+- Japon
+- Chine
+= Les Kia fabriquées en Corée commencent par KN.
+?? Le moteur D4CB 2,5 CRDi (Sorento BL, K2500) présente souvent :
++ Un bruit de chaîne et de tendeur de distribution
+- Le givrage du carburateur
+- Des fuites de suspension pneumatique
+- Des pannes d'Optidriver
+= Inspecter chaînes et tendeurs en cas de claquement.
+?? Quand le 4×4 d'un Sportage récent ne s'enclenche pas, contrôler :
++ Le coupleur 4×4 électronique, son huile et son électrovanne
+- La radio
+- Le moteur d'essuie-glace
+- Le bouchon de réservoir
+= Lire d'abord la mémoire de défauts du 4×4.

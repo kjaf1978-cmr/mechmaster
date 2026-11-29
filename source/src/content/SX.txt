@@ -1,0 +1,55 @@
+%LEVEL SHX | Shacman specialist module | Shacman F2000, F3000, H3000, X3000 and L3000 trucks in Cameroon: identification, Weichai engines, Fast Gear gearboxes and known faults.
+
+# SHX-01 | Shacman | Identifying Shacman trucks and their known faults
+@practical Read the VIN (starts LZG), the Weichai engine plate (WP10, WP12, WP13) and the Fast Gear gearbox plate (e.g. 12JSD); check air-shift function and hub oil levels.
+**Shacman** (Shaanxi Automobile) builds heavy trucks with technology from **MAN** (F2000 cab, Hande axles) and engines from **Weichai**. F2000 and F3000 tippers and X3000 tractors are common in Cameroon.
+
+## Main components
+- **Engines**: WD615 (older F2000), **WP10** (≈9.7 L), **WP12**, **WP13** (Weichai). Euro II versions use mechanical or electronically controlled pumps, Euro III and later use **Bosch common rail** – very sensitive to water in diesel.
+- **Gearboxes**: **Fast Gear (Shaanxi Fast)** 9-, 10- and 12-speed twin-countershaft boxes (Eaton technology) – e.g. 12JSD180T; range and splitter selected by air.
+- **Axles**: **Hande** (MAN technology) single or hub-reduction rear axles.
+- Cab: F2000 = MAN F2000 design; F3000/X3000 newer cabs.
+
+## Typical faults in Cameroon
+- **Air-shift faults**: no range change, gear jumps out – check air pressure, the shift valve and water in the lines.
+- **Injector and pump failure** on common-rail versions after water or dirt in diesel.
+- **Overheating** from dusty radiators and intercoolers, especially on F3000 tippers.
+- **Frame cracks and broken springs** on overloaded tippers.
+- **Hub seals** leaking on hub-reduction axles.
+
+?? A Shacman VIN starts with:
++ LZG
+- LZZ
+- VF3
+- KNA
+= LZZ is Sinotruk.
+?? Shacman engines are mostly supplied by:
++ Weichai
+- BMW
+- Peugeot
+- Suzuki
+= WP10, WP12 and WP13 engines.
+?? The F2000 cab is based on the design of:
++ MAN F2000
+- Toyota Hilux
+- Renault Kerax
+- Isuzu NPR
+= Shacman uses MAN technology for cabs and axles.
+?? Fast Gear 12JSD gearboxes change range and splitter using:
++ Compressed air
+- Petrol
+- Coolant
+- The windscreen washer
+= Water or leaks in the air system cause shift faults.
+?? Common-rail Weichai engines are especially sensitive to:
++ Water and dirt in the diesel
+- Radio interference
+- Tyre colour
+- Seat covers
+= Drain water separators and use good filters.
+?? Hande axles use technology from:
++ MAN
+- Kia
+- Suzuki
+- Ford
+= Hub-reduction versions need their own hub oil checks.

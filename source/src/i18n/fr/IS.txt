@@ -1,0 +1,60 @@
+%LEVEL ISU | Module spécialiste Isuzu | Pick-up D-Max et camions séries N et F Isuzu au Cameroun : identification, diesels 4J et 4H, sensibilité du common rail et pannes connues.
+
+# ISU-01 | Isuzu | Identifier les pick-up et camions Isuzu, leurs moteurs et pannes connues
+@practical Lire le VIN (MPA = D-Max fabriqué en Thaïlande, JAL = Japon) et le code moteur (4JA1, 4JJ1, RZ4E, 4HK1) ; purger le séparateur d'eau du gasoil et contrôler le courant de la SCV/la pression de rampe avec l'outil de diagnostic.
+Isuzu est avant tout un **motoriste diesel** – ses pick-up et camions légers sont réputés pour leurs moteurs solides. Au Cameroun : anciens pick-up **TF/TFR/KB**, **D-Max** (trois générations), **MU-X**, et les camions **série N (NKR, NPR, NQR)** et **série F (FRR, FTR, FVR)**.
+
+## Familles de moteurs
+| Code | Type | Monté sur | Problèmes connus |
+|---|---|---|---|
+| **4JA1 / 4JB1** | 2,5 / 2,8 diesel, pompe mécanique | TFR, premiers D-Max, NKR/NPR | Très robustes ; fuites de pompe, joint de culasse après surchauffe |
+| **4JH1-TC** | 3,0 diesel, pompe électronique | D-Max 2002–2006 | Électronique de pompe, bougies de préchauffage |
+| **4JK1 / 4JJ1** | 2,5 / 3,0 common rail (Denso) | D-Max, NPR | **SCV qui colle**, usure des injecteurs avec un gasoil sale |
+| **RZ4E** | 1,9 common rail | D-Max 2017+, MU-X | Colmatage du FAP sur trajets courts |
+| **4HF1 / 4HG1 / 4HK1** | 4,3 à 5,2 diesel | NPR, NQR | Injecteurs (4HK1), EGR, embrayage |
+| **6HH1 / 6HK1** | 8,0 / 7,8 diesel | FRR, FTR, FVR | Injecteurs, freins pneumatiques |
+
+## SCV – vanne de régulation d'aspiration
+Sur les pompes common rail Denso, la **SCV** dose le gasoil qui entre dans la pompe haute pression. La saleté ou l'eau la font coller : **démarrage difficile, perte de puissance, calage, codes de pression de rampe**. Nettoyer ou remplacer la SCV et le filtre à gasoil, et purger l'eau, règle souvent le problème sans pompe neuve.
+
+## Pannes typiques au Cameroun
+- Eau et saleté dans le gasoil : purger le **séparateur d'eau** chaque jour sur les camions ; utiliser de bons filtres.
+- Série N surchargée : ressorts à lames, fissures de châssis derrière la cabine, embrayage.
+- Freins : la série N utilise des freins hydrauliques avec **hydrovac** (assistance par dépression) ou hydropneumatiques sur les modèles lourds – contrôler la pompe à vide et l'assistance.
+
+?? Sur une pompe common rail Denso, la SCV :
++ Dose le gasoil qui entre dans la pompe haute pression
+- Commande les phares
+- Ouvre les portes
+- Règle les sièges
+= Une SCV qui colle provoque démarrage difficile et perte de puissance.
+?? Un VIN de D-Max commençant par MPA a été fabriqué en :
++ Thaïlande
+- Allemagne
+- France
+- Brésil
+= Les Isuzu fabriqués au Japon commencent par J.
+?? Quel moteur Isuzu utilise une simple pompe d'injection mécanique ?
++ 4JA1 / 4JB1
+- 4JJ1
+- RZ4E
+- 4HK1
+= Robuste et facile à réparer avec les compétences locales.
+?? Un camion NPR perd l'assistance de freinage. Contrôler d'abord :
++ La pompe à vide et l'hydrovac
+- La radio
+- Le bouchon de réservoir
+- Les ampoules de phares
+= Sans dépression, la pédale devient très dure.
+?? Pourquoi purger souvent le séparateur d'eau du gasoil ?
++ L'eau dans le gasoil détruit pompes et injecteurs common rail
+- Cela rend le moteur plus bruyant
+- Cela charge la batterie
+- Cela refroidit la boîte
+= Le gasoil local peut contenir de l'eau.
+?? Le moteur RZ4E 1,9 peut colmater son FAP quand :
++ Le véhicule ne fait que des trajets courts
+- Il roule longtemps sur autoroute
+- Les pneus sont neufs
+- La radio est allumée
+= La régénération exige des trajets plus longs à vitesse régulière.

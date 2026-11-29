@@ -1,0 +1,58 @@
+%LEVEL RTK | Renault Trucks specialist module | Renault Trucks Kerax, Premium, Midlum, C, K and T in Cameroon: identification, DXi engines, Optidriver, air system and known faults.
+
+# RTK-01 | Renault Trucks | Identifying Renault Trucks and diagnosing them
+@practical Read the VIN (starts VF6 for Renault Trucks) and the engine plate (DXi 11 or DXi 13); drain the air tanks and check the air-dryer cartridge date; read faults with the Volvo/Renault Trucks diagnostic tool.
+Renault Trucks belongs to the **Volvo Group** since 2001. In Cameroon you find the older **Kerax** (construction, 1997–2013), **Premium / Premium Lander**, **Midlum** (medium) and the newer **C, K and T** ranges (from 2013). For Africa the C and K are sold with **Euro 3** engines (DXi 11 and DXi 13), which tolerate local diesel better than Euro 6.
+
+## Identification
+- **VIN** starts with **VF6**. The type plate in the door frame gives axle configuration (4×2, 6×4, 8×4) and permitted weights.
+- **DXi** engines are Volvo-based (DXi 11 ≈ Volvo D11, DXi 13 ≈ Volvo D13) with **unit injectors** (one pump-injector per cylinder driven by the camshaft).
+- Gearboxes: manual ZF or **Optidriver** (automated manual based on Volvo I-Shift; the clutch and shifts are moved by air).
+
+## Typical faults in Cameroon
+- **Air system**: water in the tanks, a saturated **air-dryer cartridge**, leaking couplings. Dirty or wet air damages the Optidriver actuators and the EBS (electronic brake system) modulators. Drain the tanks daily and change the cartridge at least yearly.
+- **Optidriver**: "clutch overload", no gear, slow shifts. Check air pressure and quality first, then the clutch wear value and the actuator with the tool. Calibrate after any repair.
+- **Dust**: radiator and intercooler fins clog on laterite roads → overheating and loss of power. Blow out from the engine side.
+- **Hub-reduction axles** (Kerax, K, 6×4 construction): each wheel hub holds its own oil. Check the level at every service; a leaking hub seal ruins the brake linings.
+- **Leaf springs** and frame: overload on tippers breaks spring leaves and cracks cross-members.
+- **Electrics**: corroded connectors at the chassis and lights after washing.
+
+## Diagnostics
+Dealer tool: **Tech Tool** (Volvo Group). Fault codes use MID/PID/SID or SPN/FMI numbers (J1939 standard). Many multi-brand truck tools can read them.
+
+?? A Renault Trucks VIN starts with:
++ VF6
+- VF3
+- WDB
+- LZZ
+= VF6 identifies Renault Trucks.
+?? Renault Trucks has been part of which group since 2001?
++ Volvo Group
+- Daimler Truck
+- Toyota
+- Sinotruk
+= The DXi engines and electronics are Volvo-based.
+?? Optidriver is:
++ An automated manual gearbox moved by compressed air
+- A brake pad brand
+- A tyre pressure system
+- A seat adjuster
+= It depends on clean, dry air.
+?? Why must the air tanks be drained daily?
++ Water in the air damages valves, the gearbox actuators and brake modulators
+- To make the engine start faster
+- To cool the tyres
+- To charge the battery
+= Also replace the air-dryer cartridge regularly.
+?? On a hub-reduction axle, each wheel hub:
++ Has its own oil that must be checked
+- Uses engine oil from the sump
+- Needs no lubrication
+- Contains the battery
+= A leaking hub seal contaminates the brakes.
+?? Euro 3 engines are used in Africa mainly because:
++ They tolerate local diesel quality and need no AdBlue
+- They are louder
+- They use petrol
+- They have no injectors
+= Euro 6 systems need low-sulphur diesel and AdBlue.

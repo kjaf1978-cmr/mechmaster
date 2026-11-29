@@ -1,0 +1,64 @@
+%LEVEL PEU | Peugeot-Fachmodul | Peugeot-Pkw, Transporter und Pick-ups in Kamerun 1995–2025: Identifizierung, Motoren, AL4-Automatik, BSI-Elektronik und bekannte Störungen.
+
+# PEU-01 | Peugeot | Peugeot-Fahrzeuge und -Motoren identifizieren und ihre bekannten Störungen
+@practical Die FIN lesen (beginnt mit VF3 für Peugeot Frankreich) und den Motorcode am Block oder auf dem Typschild (z. B. RHY = DW10 2.0 HDi, 9HZ = DV6 1.6 HDi, NFU = TU5 1.6); ein Peugeot-fähiges Diagnosegerät anschließen und die Fehlerspeicher von BSI und Motor lesen.
+Peugeot wird in Kamerun neu von **CAMI (CFAO Mobility)** verkauft: 301, 3008, 508 und der Pick-up **Landtrek**. Der Gebrauchtmarkt bringt viele **206, 307, 406, 407, Partner, Expert und Boxer** aus Europa.
+
+## Identifizierung
+- Die **FIN** beginnt mit **VF3** (Peugeot, Frankreich). Der Motorcode ist ein kurzer Code (3 Zeichen), eingeschlagen am Block und gedruckt auf dem Schild unter der Haube oder im Türrahmen.
+- **Diagbox** (Händlersoftware Peugeot/Citroën, ältere Version PP2000/Lexia) oder ein gutes Mehrmarkengerät wird für das Bordnetzsteuergerät, die Automatik und die Injektorcodierung benötigt.
+
+## Motorfamilien
+| Code | Typ | Verbaut in | Bekannte Probleme |
+|---|---|---|---|
+| **TU3 / TU5** (KFV, NFU) | 1,4 / 1,6 Benzin | 206, 307, Partner | Zündspulenblock, verschmutztes Leerlaufventil, Kühlmittelverlust am Thermostatgehäuse |
+| **EW10** (RFN, RFJ) | 2,0 Benzin | 406, 407, 307 | Zündspulenblock, Ölverlust, Thermostatgehäuse |
+| **EP6** (5FW, 5FV) | 1,6 VTi / THP Benzin | 308, 3008, 508 | **Längung der Steuerkette**, Ölverbrauch, Ablagerungen an den Einlassventilen (THP) |
+| **EB2** PureTech | 1,2 3-Zyl. Benzin | 301, 308, 3008 | **Im Öl laufender Zahnriemen** verschleißt und gibt Partikel an das Ölpumpensieb ab |
+| **DW8** (WJY) | 1,9 D Saugdiesel | Partner, 206 | Sehr robust; undichte Einspritzpumpe |
+| **DV6** (9HX, 9HZ) | 1,6 HDi | 206, 307, 308, 3008, Partner | **Ölzulauf-Sieb des Turbos (Hohlschraube) verstopft** → Turboschaden; Kupferdichtringe der Injektoren undicht |
+| **DW10 / DW12** (RHY, RHR, 4HX) | 2,0 / 2,2 HDi | 406, 407, 508, Expert, Boxer | Injektoren, Hochdruckpumpe, AGR, Zweimassenschwungrad |
+
+## Typische Störungen in Kamerun
+- **Nadellager der Hinterachse** (206, 307, Partner): die Hinterräder stehen oben nach innen geneigt, die inneren Reifenkanten verschleißen. Die Lager in den Längslenkern verschleißen; der Lenker muss instand gesetzt oder ersetzt werden.
+- **AL4-Automatik** (206 bis 407, Partner): geht ins Notprogramm (fest im 3. Gang, Leuchten „Sport/Schnee“ blinken). Ursachen: Druckregel-Magnetventil, zu wenig oder verbranntes Öl, Überhitzung. Öl mit dem richtigen Füllstandsverfahren wechseln und die Magnetventile prüfen, bevor das Getriebe verurteilt wird.
+- **BSI** (Built-in Systems Interface = Bordnetzsteuergerät): Wassereintritt (Scheibendichtungen, Abläufe) lässt Licht, Wischer oder Zentralverriegelung von selbst schalten. Zuerst die Stecker trocknen und reinigen.
+- **FAP** (Dieselpartikelfilter) mit Additiv: ein **Additivtank** (Eolys) muss etwa alle 80.000–120.000 km nachgefüllt werden; leer erscheint „Abgasreinigungsfehler“ und der Filter setzt sich zu.
+- **Schlechte Straßen**: Querlenkerlager vorn, Koppelstangen und Motorlager verschleißen schnell.
+
+?? Eine FIN von Peugeot aus Frankreich beginnt mit:
++ VF3
+- JTD
+- WDB
+- KNA
+= VF3 kennzeichnet Peugeot (Frankreich).
+?? Bei einem 206 oder Partner stehen die Hinterräder oben nach innen. Wahrscheinliche Ursache:
++ Verschlissene Nadellager in den hinteren Längslenkern
+- Eine schwache Batterie
+- Ein verstopfter Dieselfilter
+- Verschlissene vordere Bremsbeläge
+= Die Lager verschleißen und der Lenker kippt; instand setzen oder ersetzen.
+?? Eine AL4-Automatik, die im 3. Gang bleibt und deren Sport/Schnee-Leuchten blinken, ist im:
++ Notprogramm
+- Sparmodus
+- Allradmodus
+- Normalbetrieb
+= Zuerst Ölstand und -zustand prüfen und das Druckregel-Magnetventil testen.
+?? Was verstopft beim DV6 1,6 HDi und zerstört den Turbo?
++ Das Ölzulauf-Sieb in der Hohlschraube der Turbo-Ölleitung
+- Der Innenraumfilter
+- Die Tankentlüftung
+- Der Klimaanlagenablauf
+= Bei jedem Turbotausch Ölleitung mit Sieb erneuern und das richtige Öl verwenden.
+?? Der „Abgasreinigungsfehler“ bei einem Peugeot HDi mit FAP und Additiv bedeutet oft:
++ Der Additivtank des Partikelfilters ist leer
+- Die Wischer sind verschlissen
+- Der Reifendruck ist zu niedrig
+- Der Radiocode ist verloren
+= Additiv nachfüllen und den Zähler mit dem Diagnosegerät zurücksetzen.
+?? Der 1,2 PureTech (EB2) ist bekannt für:
++ Verschleiß des im Öl laufenden Zahnriemens
+- Blattfederbruch
+- Ausfall der Druckluftbremse
+- Undichte Außenplanetenachsen
+= Riemenpartikel verstopfen das Ölpumpensieb; das aktualisierte Riemenintervall einhalten.

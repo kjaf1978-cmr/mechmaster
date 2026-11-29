@@ -1,0 +1,61 @@
+%LEVEL SUZ | Module spécialiste Suzuki | Petites voitures, SUV et camionnettes Carry Suzuki au Cameroun : identification, moteurs série K, boîte AGS, 4×4 et pannes connues.
+
+# SUZ-01 | Suzuki | Identifier les véhicules et moteurs Suzuki et leurs pannes connues
+@practical Lire le VIN (MA3 = fabriqué en Inde par Maruti Suzuki, JS = Japon), trouver le code moteur sur le bloc (K12M, K15B, M13A…) et contrôler les valeurs d'apprentissage de la boîte AGS avec l'outil de diagnostic.
+Suzuki est vendu neuf par **CAMI (CFAO Mobility)** : Alto, Celerio, S-Presso, Swift, Dzire, Ciaz, Ertiga, Vitara, Jimny et la camionnette **Super Carry**. Ce sont des voitures légères et simples, sobres – très utilisées en taxi.
+
+## Familles de moteurs
+| Code | Type | Monté sur | Problèmes connus |
+|---|---|---|---|
+| **K10B / K10C** | 1,0 3 cyl. essence | Alto, Celerio, S-Presso | Vibrations au ralenti (supports moteur), boîtier papillon encrassé |
+| **K12M / K12N** | 1,2 essence | Swift, Dzire | Bobines d'allumage, boîtier papillon encrassé |
+| **K14B / K15B** | 1,4 / 1,5 essence | Ciaz, Ertiga, Vitara, Jimny | Plutôt robustes ; garder le bon niveau d'huile |
+| **M13A / M15A / M16A** | 1,3 à 1,6 essence | Anciennes Swift, Jimny, SX4, Vitara | Bobines d'allumage, jeu aux soupapes (pastilles) |
+| **J20A / J24B** | 2,0 / 2,4 essence | Grand Vitara | Claquement du tendeur de chaîne au démarrage à froid |
+| **G13BB / G16A** | 1,3 / 1,6 essence | Carry, anciens Vitara et Jimny | Intervalle de courroie, carburateur/boîtier papillon encrassé |
+
+## Boîte AGS (Auto Gear Shift)
+L'AGS est une **boîte manuelle avec un actionneur électro-hydraulique** qui manœuvre l'embrayage et passe les vitesses à la place du conducteur. Pannes : passages saccadés, voyant « AGS », pas de rapport. Contrôler le niveau de fluide de l'actionneur, l'usure d'embrayage et faire l'**apprentissage embrayage/positions** avec un outil de diagnostic après toute réparation. Apprendre aux chauffeurs à passer au point mort lors des longs arrêts.
+
+## Pannes typiques au Cameroun
+- Suspension avant (amortisseurs, biellettes, silentblocs) sur mauvaises routes – les voitures légères sentent chaque nid-de-poule.
+- **Jimny** : essieu avant rigide – rotules de direction, amortisseur de direction ou roulements de pivot usés provoquent le **shimmy de direction** entre 60 et 80 km/h ; rouille du châssis et du plancher.
+- **Super Carry** : la surcharge casse les ressorts à lames et use l'embrayage.
+- Radiateurs bouchés par la poussière et les insectes → surchauffe des petits moteurs.
+
+?? Un VIN Suzuki commençant par MA3 signifie que la voiture a été fabriquée :
++ En Inde par Maruti Suzuki
+- En Allemagne
+- En France
+- En Corée
+= Les Suzuki fabriquées au Japon commencent par JS.
+?? L'AGS sur une Suzuki est :
++ Une boîte manuelle avec un actionneur automatique pour l'embrayage et les passages
+- Un système quatre roues motrices
+- Un système d'airbags
+- Un type de pneu
+= Après réparation, les positions de l'actionneur doivent être réapprises avec un outil de diagnostic.
+?? Un Jimny tremble violemment dans la direction à 70 km/h après un nid-de-poule. Cause typique :
++ Articulations de direction ou amortisseur usés sur l'essieu avant rigide (shimmy)
+- Une batterie faible
+- Un niveau d'huile moteur bas
+- Un filtre d'habitacle bouché
+= Contrôler rotules, amortisseur, barre Panhard et roulements de pivot.
+?? Quel moteur est connu pour le claquement du tendeur de chaîne au démarrage à froid ?
++ J20A / J24B (Grand Vitara)
+- K10B
+- K12M
+- G13BB à courroie
+= Le bruit pendant quelques secondes après le démarrage est le signe d'alerte.
+?? Pourquoi les Super Carry cassent-ils leurs ressorts à lames ?
++ Ils sont souvent surchargés
+- Les pneus sont trop larges
+- Le moteur est trop petit
+- Le carburant est trop propre
+= Respecter la charge utile inscrite sur la plaque.
+?? Avant de remplacer un actionneur AGS, il faut d'abord contrôler :
++ Le niveau de fluide de l'actionneur, l'usure d'embrayage et les valeurs d'apprentissage
+- Le fusible de la radio
+- Seulement la pression des pneus
+- Le lave-glace
+= Beaucoup de pannes AGS sont des problèmes de fluide, d'usure ou d'adaptation.

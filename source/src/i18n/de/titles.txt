@@ -102,3 +102,23 @@ MAN-02 | MAN | MAN-Systeme: TipMatic, EBS, Luftfederung, Retarder und bekannte F
 %CAT | Caterpillar-Spezialmodul | Caterpillar-Maschinen, Motoren und Stromerzeuger in Kamerun: Identifikation, Motorfamilien, Hydraulik, Fahrwerk, Elektronik und Wartung nach Betriebsstunden. Zuerst L4-09 abschließen.
 CAT-01 | Caterpillar | Caterpillar-Maschinen und Motoren identifizieren und das Wartungssystem
 CAT-02 | Caterpillar | Cat-Maschinensysteme: Hydraulik, Antriebsstrang, Fahrwerk und Elektronik
+%PEU | Peugeot-Fachmodul | Peugeot-Pkw, Transporter und Pick-ups in Kamerun 1995–2025: Identifizierung, Motoren, AL4-Automatik, BSI-Elektronik und bekannte Störungen.
+PEU-01 | Peugeot | Peugeot-Fahrzeuge und -Motoren identifizieren und ihre bekannten Störungen
+%RTK | Renault-Trucks-Fachmodul | Renault Trucks Kerax, Premium, Midlum, C, K und T in Kamerun: Identifizierung, DXi-Motoren, Optidriver, Druckluftanlage und bekannte Störungen.
+RTK-01 | Renault Trucks | Renault Trucks identifizieren und diagnostizieren
+%SUZ | Suzuki-Fachmodul | Suzuki-Kleinwagen, SUVs und Carry-Kleinlaster in Kamerun: Identifizierung, K-Motoren, AGS-Getriebe, Allrad und bekannte Störungen.
+SUZ-01 | Suzuki | Suzuki-Fahrzeuge und -Motoren identifizieren und ihre bekannten Störungen
+%KIA | Kia-Fachmodul | Kia-Pkw, SUVs, Vans und K-Kleinlaster in Kamerun: Identifizierung, mit Hyundai geteilte Motoren, CRDi-Diesel und bekannte Störungen.
+KIA-01 | Kia | Kia-Fahrzeuge und -Motoren identifizieren und ihre bekannten Störungen
+%ISU | Isuzu-Fachmodul | Isuzu-D-Max-Pick-ups und Lkw der N- und F-Serie in Kamerun: Identifizierung, 4J- und 4H-Diesel, Empfindlichkeit des Common Rail und bekannte Störungen.
+ISU-01 | Isuzu | Isuzu-Pick-ups und -Lkw identifizieren, Motoren und bekannte Störungen
+%MAZ | Mazda-Fachmodul | Mazda-Pkw, SUVs und BT-50 / B-Serie-Pick-ups in Kamerun: Identifizierung, MZR- und Skyactiv-Motoren, WL-Diesel und bekannte Störungen.
+MAZ-01 | Mazda | Mazda-Fahrzeuge und -Motoren identifizieren und ihre bekannten Störungen
+%FOR | Ford-Fachmodul | Ford Ranger, Everest, Focus, Kuga, Explorer und Transit in Kamerun: Identifizierung, Duratorq- und EcoBoost-Motoren, Getriebe und bekannte Störungen.
+FOR-01 | Ford | Ford-Fahrzeuge und -Motoren identifizieren und ihre bekannten Störungen
+%SNT | Sinotruk-Fachmodul | Sinotruk HOWO und Sitrak in Kamerun: Identifizierung, Motor WD615, Getriebe HW19710, Außenplanetenachsen und bekannte Störungen.
+SNT-01 | Sinotruk | Sinotruk-HOWO-Lkw und ihre bekannten Störungen identifizieren
+%SHX | Shacman-Fachmodul | Shacman F2000, F3000, H3000, X3000 und L3000 in Kamerun: Identifizierung, Weichai-Motoren, Fast-Gear-Getriebe und bekannte Störungen.
+SHX-01 | Shacman | Shacman-Lkw und ihre bekannten Störungen identifizieren
+%CHN | Modul chinesische Marken | Chery, Jetour, Geely, Changan, JAC und Great Wall in Kamerun: Identifizierung, Turbobenziner, CVT- und Doppelkupplungsgetriebe, Software und Teile.
+CHN-01 | Chinesische Marken | Chinesische Autos identifizieren und sicher daran arbeiten

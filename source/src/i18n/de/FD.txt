@@ -1,0 +1,61 @@
+%LEVEL FOR | Ford-Fachmodul | Ford Ranger, Everest, Focus, Kuga, Explorer und Transit in Kamerun: Identifizierung, Duratorq- und EcoBoost-Motoren, Getriebe und bekannte Störungen.
+
+# FOR-01 | Ford | Ford-Fahrzeuge und -Motoren identifizieren und ihre bekannten Störungen
+@practical Die Ranger-Generation bestimmen (PJ/PK 2006–2011, PX 2011–2022, P703 ab 2022), den Motorcode lesen (P4AT 2,2, P5AT 3,2, WLAT/WEAT Mazda-Diesel) und offene Rückrufe mit der FIN auf der Rückrufseite von Ford prüfen.
+Ford wird in Kamerun neu von **Tractafric Motors** verkauft (Ranger, Territory). Der Gebrauchtmarkt bringt Ranger, Everest, Explorer, Focus, Fiesta, Escape/Kuga und Transit-Transporter.
+
+## Motorfamilien
+| Motor | Typ | Verbaut in | Bekannte Probleme |
+|---|---|---|---|
+| **WL-C / WE-C** (Mazda) | 2,5 / 3,0 Diesel | Ranger PJ/PK | Zylinderkopfrisse nach Überhitzung, Zahnriemen |
+| **2,2 TDCi (P4AT)** | 4-Zyl.-Diesel | Ranger PX, Transit (2,2 Puma) | AGR, Injektoren, Zweimassenschwungrad |
+| **3,2 TDCi (P5AT)** | 5-Zyl.-Diesel | Ranger PX, Everest | Verschleiß des **Ölpumpenantriebs** → niedriger Öldruck; AGR-Kühler |
+| **2,0 EcoBlue / Biturbo** | Diesel | Ranger ab 2019, Transit | AdBlue, Riemen im Öl bei einigen Versionen |
+| **1,0 EcoBoost** | 3-Zyl.-Turbobenziner | Fiesta, Focus | **Kühlmittelschlauch versagt → Überhitzung** (Rückrufe) |
+| **1,5 / 1,6 EcoBoost** | Turbobenziner | Kuga/Escape, Focus | **Kühlmittel gelangt in die Zylinder / Kopfrisse** (Rückrufe) |
+| **3,5 V6** | Benzin | Explorer | **Wasserpumpe im Motor** – ein Leck mischt Kühlmittel ins Öl |
+
+## Getriebe
+- **6R80**-Automatik (Ranger PX, Explorer): Rubbeln des Wandlers, harte Schaltungen – Öl mit dem richtigen Füllstandsverfahren wechseln (warm, Motor läuft).
+- **PowerShift DPS6**-Doppelkupplung (Focus/Fiesta 2011–2016): Rupfen, Rutschen; Tausch von Kupplungspaket und TCM (Getriebesteuergerät) war im Rahmen von Garantieverlängerungen häufig.
+
+## Typische Störungen in Kamerun
+- Blattfedern und Rahmen des Ranger bei Überladung; Lager der Vorderachse.
+- Staub und AGR-Ruß: Leistungsverlust und Rauch beim Ranger PX.
+
+?? Der Ranger PX 3,2 TDCi ist bekannt für:
++ Verschleiß des Ölpumpenantriebs mit niedrigem Öldruck
+- Nur Blattfederbruch
+- Lufttrocknerstörungen
+- Ausfall des AGS-Stellers
+= Eine Öldruckwarnung erfordert sofortiges Abstellen des Motors.
+?? PowerShift DPS6 bei Focus/Fiesta ist:
++ Ein Doppelkupplungsgetriebe, das für Rupfen bekannt ist
+- Ein Dieselmotor
+- Ein Bremskraftverstärker
+- Ein Turbo
+= Kupplungsadaption und Software prüfen, dann das Kupplungspaket.
+?? Beim Explorer 3,5 V6 sitzt die Wasserpumpe:
++ Im Motor, angetrieben von der Steuerkette
+- Im Kofferraum
+- An der Hinterachse
+- Im Kraftstofftank
+= Ein Pumpenleck kann Kühlmittel ins Öl bringen.
+?? 1,0- und 1,5/1,6-EcoBoost-Motoren hatten Rückrufe wegen:
++ Kühlmittelverlust und Überhitzung, die den Kopf reißen lassen kann
+- Blattfedern
+- Scheibenwischern
+- Lufttrocknern
+= Vor Kauf oder Reparatur Rückrufe per FIN prüfen.
+?? Wer verkauft neue Ford in Kamerun?
++ Tractafric Motors
+- CAMI
+- SMT
+- Alpha Motors
+= Tractafric verkauft auch Mercedes-Lkw, Mitsubishi und Hyundai.
+?? Der Ranger PJ/PK (2006–2011) verwendet Motoren von:
++ Mazda (WL-C / WE-C)
+- BMW
+- Volvo
+- Weichai
+= Die gleichen Motoren wie der damalige Mazda BT-50.

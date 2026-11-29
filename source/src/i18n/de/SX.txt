@@ -1,0 +1,55 @@
+%LEVEL SHX | Shacman-Fachmodul | Shacman F2000, F3000, H3000, X3000 und L3000 in Kamerun: Identifizierung, Weichai-Motoren, Fast-Gear-Getriebe und bekannte Störungen.
+
+# SHX-01 | Shacman | Shacman-Lkw und ihre bekannten Störungen identifizieren
+@practical Die FIN lesen (beginnt mit LZG), das Weichai-Motorschild (WP10, WP12, WP13) und das Fast-Gear-Getriebeschild (z. B. 12JSD); die pneumatische Schaltung und den Nabenölstand prüfen.
+**Shacman** (Shaanxi Automobile) baut schwere Lkw mit Technik von **MAN** (Fahrerhaus F2000, Hande-Achsen) und Motoren von **Weichai**. F2000- und F3000-Kipper sowie X3000-Sattelzugmaschinen sind in Kamerun verbreitet.
+
+## Hauptkomponenten
+- **Motoren**: WD615 (ältere F2000), **WP10** (≈9,7 L), **WP12**, **WP13** (Weichai). Euro-II-Versionen haben mechanische oder elektronisch geregelte Pumpen, ab Euro III **Bosch Common Rail** – sehr empfindlich gegen Wasser im Diesel.
+- **Getriebe**: **Fast Gear (Shaanxi Fast)** mit 9, 10 und 12 Gängen und zwei Vorgelegewellen (Eaton-Technik) – z. B. 12JSD180T; Gruppe und Splitter per Druckluft.
+- **Achsen**: **Hande** (MAN-Technik), einfach oder mit Außenplanetenantrieb.
+- Fahrerhaus: F2000 = MAN-F2000-Design; F3000/X3000 neuere Fahrerhäuser.
+
+## Typische Störungen in Kamerun
+- **Störungen der pneumatischen Schaltung**: keine Gruppenschaltung, Gang springt heraus – Luftdruck, Schaltventil und Wasser in den Leitungen prüfen.
+- **Ausfall von Injektoren und Pumpe** bei Common-Rail-Versionen nach Wasser oder Schmutz im Diesel.
+- **Überhitzung** durch staubige Kühler und Ladeluftkühler, besonders bei F3000-Kippern.
+- **Rahmenrisse und gebrochene Federn** bei überladenen Kippern.
+- **Undichte Nabendichtringe** an Außenplanetenachsen.
+
+?? Eine Shacman-FIN beginnt mit:
++ LZG
+- LZZ
+- VF3
+- KNA
+= LZZ steht für Sinotruk.
+?? Shacman-Motoren kommen meist von:
++ Weichai
+- BMW
+- Peugeot
+- Suzuki
+= Motoren WP10, WP12 und WP13.
+?? Das Fahrerhaus F2000 basiert auf dem Design des:
++ MAN F2000
+- Toyota Hilux
+- Renault Kerax
+- Isuzu NPR
+= Shacman nutzt MAN-Technik für Fahrerhäuser und Achsen.
+?? Fast-Gear-12JSD-Getriebe schalten Gruppe und Splitter mit:
++ Druckluft
+- Benzin
+- Kühlmittel
+- Scheibenwaschwasser
+= Wasser oder Lecks in der Druckluftanlage verursachen Schaltstörungen.
+?? Weichai-Motoren mit Common Rail sind besonders empfindlich gegen:
++ Wasser und Schmutz im Diesel
+- Funkstörungen
+- Reifenfarbe
+- Sitzbezüge
+= Wasserabscheider entwässern und gute Filter verwenden.
+?? Hande-Achsen verwenden Technik von:
++ MAN
+- Kia
+- Suzuki
+- Ford
+= Versionen mit Außenplanetenantrieb brauchen eigene Nabenölkontrollen.

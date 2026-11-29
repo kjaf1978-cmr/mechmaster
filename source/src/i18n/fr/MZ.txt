@@ -1,0 +1,57 @@
+%LEVEL MAZ | Module spécialiste Mazda | Voitures, SUV et pick-up BT-50 / série B Mazda au Cameroun : identification, moteurs MZR et Skyactiv, diesel WL et pannes connues.
+
+# MAZ-01 | Mazda | Identifier les véhicules et moteurs Mazda et leurs pannes connues
+@practical Lire le VIN (JM1/JMZ = Japon) et le code moteur (LF, L3, PE = Skyactiv-G 2,0, SH = Skyactiv-D 2,2, WL = diesel 2,5) ; contrôler le repère de niveau d'huile sur les moteurs Skyactiv-D et comparer avec le carnet d'entretien.
+Les Mazda au Cameroun sont surtout des occasions importées : **Mazda2/Demio, Mazda3, Mazda6, CX-5, CX-3** et les pick-up **B2500/BT-50**. Le BT-50 de 2011 à 2020 est le jumeau du Ford Ranger PX (mêmes moteurs 2,2 et 3,2).
+
+## Familles de moteurs
+| Code | Type | Monté sur | Problèmes connus |
+|---|---|---|---|
+| **ZJ / ZY** | 1,3 / 1,5 essence | Mazda2 | Bobines, supports moteur |
+| **LF / L3 (MZR)** | 2,0 / 2,3 essence | Mazda3, Mazda6 | Pannes de la **vanne d'admission variable (VTCS)** (codes de type P2004/P2008), consommation d'huile (L3) |
+| **Skyactiv-G** (PE, PY) | 2,0 / 2,5 essence | Mazda3, Mazda6, CX-5 | Plutôt robustes ; exigent la bonne huile (0W-20 / 5W-30 selon prescription) |
+| **Skyactiv-D** (SH) | 2,2 diesel | Mazda6, CX-5 | **Le niveau d'huile monte** à cause du gasoil des régénérations du FAP ; injecteurs |
+| **WL / WL-C / WE-C** | 2,5 / 3,0 diesel | B2500, BT-50 2006–2011 | **Culasse fissurée après surchauffe**, courroie de distribution |
+| **Duratorq** (P4AT, P5AT) | 2,2 / 3,2 diesel | BT-50 2011–2020 | Voir le module Ford (entraînement de pompe à huile du 3,2, EGR) |
+
+## Pannes typiques au Cameroun
+- **Dilution de l'huile du Skyactiv-D** : sur trajets courts, la régénération du FAP injecte du gasoil en plus qui finit dans l'huile ; la jauge porte un repère « X » – au-dessus, l'huile doit être vidangée.
+- **Diesels WL** : ne jamais rouler avec l'alerte de température – la culasse en aluminium se fissure.
+- Rouille sur les bas de caisse et passages de roue des anciennes Mazda6/Mazda3 (humidité côtière).
+
+?? Le niveau d'huile d'un moteur Mazda Skyactiv-D monte avec le temps parce que :
++ Le gasoil des régénérations du FAP se mélange à l'huile
+- Le moteur produit de l'huile
+- Le liquide de refroidissement est propre
+- Les pneus sont usés
+= Vidanger quand le niveau atteint le repère X.
+?? Le BT-50 de 2011 à 2020 est le jumeau du :
++ Ford Ranger PX
+- Toyota Hilux Revo
+- Isuzu D-Max
+- Nissan Navara D40
+= Mêmes moteurs Duratorq 2,2 et 3,2.
+?? Le diesel WL 2,5 (B2500) est connu pour :
++ La fissuration de la culasse après surchauffe
+- La panne du dessiccateur
+- Les fuites de réducteurs de moyeu
+- Les pannes d'actionneur AGS
+= S'arrêter immédiatement quand la température monte.
+?? Le VTCS des moteurs essence MZR est :
++ Un système de vannes d'admission variable qui peut coller et créer des codes
+- Un système de freinage
+- Un code pneu
+- Une boîte de vitesses
+= Nettoyer ou remplacer l'actionneur/les vannes VTCS.
+?? Un VIN Mazda commençant par JM1 a été fabriqué au :
++ Japon
+- Thaïlande
+- Mexique
+- Espagne
+= JMZ est aussi une fabrication japonaise (version Europe).
+?? Sur les anciennes Mazda6 près de la côte, contrôler surtout :
++ La rouille des bas de caisse et passages de roue
+- Les pannes d'AdBlue
+- La suspension pneumatique
+- Les fuites de réducteurs de moyeu
+= L'air humide et salé accélère la corrosion.

@@ -1,0 +1,56 @@
+%LEVEL SNT | Module spécialiste Sinotruk | Camions Sinotruk HOWO et Sitrak au Cameroun : identification, moteur WD615, boîte HW19710, ponts à réducteurs de moyeu et pannes connues.
+
+# SNT-01 | Sinotruk | Identifier les camions Sinotruk HOWO et leurs pannes connues
+@practical Lire le VIN (commence par LZZ), la plaque moteur (WD615.47 = 9,7 L, 336 à 375 ch) et la plaque de boîte (HW19710) ; contrôler le niveau d'huile des moyeux de toutes les roues arrière et purger les réservoirs d'air.
+**Sinotruk (CNHTC)** est le premier exportateur chinois de poids lourds. Les bennes **HOWO** 6×4 et 8×4 sont partout sur les chantiers camerounais ; les tracteurs (HOWO TX/T7H, Sitrak C7H) progressent.
+
+## Composants principaux (HOWO classique)
+- **Moteur WD615** (6 cylindres en ligne de 9,7 L, conception Steyr, fabriqué par Sinotruk et Weichai) : **pompe d'injection en ligne** mécanique sur les versions Euro II – robuste et réparable localement. Les D10/D12 et **MC11/MC13** (licence MAN) plus récents sont à common rail.
+- **Boîte HW19710** : 10 rapports avant et 2 arrière ; gamme haute/basse sélectionnée par **air** (valve et vérin de gamme).
+- **Ponts** : avant HF9 / HF7 ; arrière **HC16 à réducteurs de moyeu** (réduction finale dans chaque moyeu, avec sa propre huile).
+- Direction : boîtier hydraulique de type ZF 8098. Hydraulique de benne : PDF (prise de force) + vérin de type Hyva.
+
+## Pannes typiques au Cameroun
+- **Le changement de gamme ne fonctionne pas** (bloqué en basse ou haute) : fuite d'air à la valve de gamme, eau dans les conduites, joints toriques usés dans le vérin de gamme.
+- **Surchauffe** : radiateur et échangeur colmatés par la poussière de latérite ; visco-coupleur du ventilateur ; courroies cassées.
+- **Fuites des réducteurs de moyeu** : huile à l'intérieur de la roue, garnitures imbibées → freinage faible.
+- **Châssis et ressorts** : les bennes surchargées fissurent les traverses et cassent les lames.
+- **Injection** : l'eau dans le gasoil détruit les pistons de la pompe en ligne et les injecteurs common rail – purger le séparateur chaque jour.
+- **Électricité** : tresses de masse et connecteurs corrodés.
+
+?? Un VIN Sinotruk commence par :
++ LZZ
+- LZG
+- VF6
+- WDB
+= LZG correspond à Shaanxi (Shacman).
+?? Le moteur WD615 des HOWO Euro II utilise :
++ Une pompe d'injection en ligne mécanique
+- Une injection essence
+- Uniquement de l'AdBlue
+- Un moteur électrique
+= Robuste et réparable avec les compétences locales.
+?? La boîte HW19710 passe de la gamme haute à la gamme basse grâce à :
++ L'air comprimé
+- Un câble depuis le toit
+- Le frein à main
+- La pompe de benne
+= Les fuites d'air ou l'eau provoquent des pannes de changement de gamme.
+?? De l'huile à l'intérieur d'une roue arrière sur un pont HC16 signifie en général :
++ Un joint de réducteur de moyeu qui fuit
+- Un réservoir plein
+- Un bon frein
+- Des pneus neufs
+= Les garnitures seront polluées – réparer le joint et remplacer les garnitures.
+?? Une benne HOWO chauffe dans les longues montées. Contrôler d'abord :
++ Radiateur et échangeur bouchés par la poussière, visco-coupleur et courroies
+- La radio
+- Le rétroviseur
+- L'avertisseur
+= Souffler les faisceaux depuis le côté moteur.
+?? Les camions Sitrak utilisent des moteurs sous licence de :
++ MAN (MC11 / MC13)
+- Toyota
+- Peugeot
+- Suzuki
+= Sinotruk a un partenariat technologique avec MAN.

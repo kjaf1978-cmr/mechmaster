@@ -1,0 +1,61 @@
+%LEVEL SUZ | Suzuki specialist module | Suzuki small cars, SUVs and Carry trucks in Cameroon: identification, K-series engines, AGS gearbox, 4×4 and known faults.
+
+# SUZ-01 | Suzuki | Identifying Suzuki vehicles, engines and known faults
+@practical Read the VIN (MA3 = built in India by Maruti Suzuki, JS = Japan), find the engine code on the block (K12M, K15B, M13A…) and check AGS gearbox learning values with the scan tool.
+Suzuki is sold new by **CAMI (CFAO Mobility)**: Alto, Celerio, S-Presso, Swift, Dzire, Ciaz, Ertiga, Vitara, Jimny and the **Super Carry** light truck. These are light, simple cars with low fuel use – popular as taxis.
+
+## Engine families
+| Code | Type | Used in | Known issues |
+|---|---|---|---|
+| **K10B / K10C** | 1.0 3-cyl petrol | Alto, Celerio, S-Presso | Vibration at idle (engine mounts), throttle body dirt |
+| **K12M / K12N** | 1.2 petrol | Swift, Dzire | Ignition coils, throttle body dirt |
+| **K14B / K15B** | 1.4 / 1.5 petrol | Ciaz, Ertiga, Vitara, Jimny | Generally robust; keep oil level correct |
+| **M13A / M15A / M16A** | 1.3–1.6 petrol | Older Swift, Jimny, SX4, Vitara | Ignition coils, valve clearance (shim type) |
+| **J20A / J24B** | 2.0 / 2.4 petrol | Grand Vitara | Timing chain tensioner rattle at cold start |
+| **G13BB / G16A** | 1.3 / 1.6 petrol | Carry, older Vitara and Jimny | Timing belt interval, carburettor/throttle body dirt |
+
+## AGS gearbox (Auto Gear Shift)
+AGS is a **manual gearbox with an electro-hydraulic actuator** that works the clutch and shifts for the driver. Faults: jerky shifts, "AGS" light, no gear. Check the actuator fluid level, clutch wear and do the **clutch/gear position learning** with a scan tool after any repair. Teach drivers to select N at long stops.
+
+## Typical faults in Cameroon
+- Front suspension (struts, links, bushes) on bad roads – light cars feel every pothole.
+- **Jimny**: rigid front axle – worn tie-rod ends, steering damper or swivel bearings cause **steering wobble** at 60–80 km/h; frame and floor rust.
+- **Super Carry**: overloading breaks leaf springs and wears the clutch.
+- Radiators blocked by dust/insects → overheating of small engines.
+
+?? A Suzuki VIN starting with MA3 means the car was built:
++ In India by Maruti Suzuki
+- In Germany
+- In France
+- In Korea
+= Japanese-built Suzukis start with JS.
+?? AGS on a Suzuki is:
++ A manual gearbox with an automatic actuator for clutch and shifting
+- A four-wheel-drive system
+- An airbag system
+- A type of tyre
+= After repair the actuator positions must be re-learnt with a scan tool.
+?? A Jimny shakes violently in the steering at 70 km/h after a pothole. Typical cause:
++ Worn steering joints or damper on the rigid front axle (wobble)
+- A weak battery
+- Low engine oil
+- Blocked cabin filter
+= Check tie-rod ends, damper, track bar and swivel bearings.
+?? Which engine is known for timing chain tensioner rattle at cold start?
++ J20A / J24B (Grand Vitara)
+- K10B
+- K12M
+- G13BB with belt
+= The noise for a few seconds after start is the warning sign.
+?? Why do Super Carry trucks break leaf springs?
++ They are often overloaded
+- The tyres are too wide
+- The engine is too small
+- The fuel is too clean
+= Respect the payload written on the plate.
+?? Before replacing an AGS actuator you should first check:
++ Actuator fluid level, clutch wear and the learning values
+- The radio fuse
+- The tyre pressure only
+- The windscreen washer
+= Many AGS faults are fluid, wear or adaptation problems.

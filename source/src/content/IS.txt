@@ -1,0 +1,60 @@
+%LEVEL ISU | Isuzu specialist module | Isuzu D-Max pickups and N/F-series trucks in Cameroon: identification, 4J and 4H diesels, common-rail sensitivity and known faults.
+
+# ISU-01 | Isuzu | Identifying Isuzu pickups and trucks, engines and known faults
+@practical Read the VIN (MPA = Thailand-built D-Max, JAL = Japan) and the engine code (4JA1, 4JJ1, RZ4E, 4HK1); drain the fuel water separator and check the SCV current/rail pressure with a scan tool.
+Isuzu builds **diesel engines first** – its pickups and light trucks are known for strong engines. In Cameroon: older **TF/TFR/KB** pickups, **D-Max** (three generations), **MU-X**, and the **N-series (NKR, NPR, NQR)** and **F-series (FRR, FTR, FVR)** trucks.
+
+## Engine families
+| Code | Type | Used in | Known issues |
+|---|---|---|---|
+| **4JA1 / 4JB1** | 2.5 / 2.8 diesel, mechanical pump | TFR, early D-Max, NKR/NPR | Very robust; pump leaks, head gasket after overheating |
+| **4JH1-TC** | 3.0 diesel, electronic pump | D-Max 2002–2006 | Pump electronics, glow plugs |
+| **4JK1 / 4JJ1** | 2.5 / 3.0 common rail (Denso) | D-Max, NPR | **SCV sticking**, injector wear with dirty diesel |
+| **RZ4E** | 1.9 common rail | D-Max 2017+, MU-X | DPF clogging on short trips |
+| **4HF1 / 4HG1 / 4HK1** | 4.3–5.2 diesel | NPR, NQR | Injectors (4HK1), EGR, clutch |
+| **6HH1 / 6HK1** | 8.0 / 7.8 diesel | FRR, FTR, FVR | Injectors, air brakes |
+
+## SCV – suction control valve
+On Denso common-rail pumps the **SCV** meters the fuel entering the high-pressure pump. Dirt or water make it stick: **hard starting, loss of power, stalling, rail pressure codes**. Cleaning or replacing the SCV and the fuel filter, and draining water, often cures the problem without a new pump.
+
+## Typical faults in Cameroon
+- Water and dirt in diesel: drain the **water separator** daily on trucks; use good filters.
+- Overloaded N-series: leaf springs, chassis cracks behind the cab, clutch.
+- Brakes: N-series use hydraulic brakes with a **hydrovac** (vacuum booster) or air-over-hydraulic on heavier models – check vacuum pump and booster.
+
+?? On a Denso common-rail pump the SCV:
++ Meters fuel into the high-pressure pump
+- Controls the headlights
+- Opens the doors
+- Adjusts the seats
+= A sticking SCV causes hard starting and loss of power.
+?? A D-Max VIN starting with MPA was built in:
++ Thailand
+- Germany
+- France
+- Brazil
+= Japanese-built Isuzus start with J.
+?? Which Isuzu engine uses a simple mechanical injection pump?
++ 4JA1 / 4JB1
+- 4JJ1
+- RZ4E
+- 4HK1
+= Robust and easy to repair with local skills.
+?? An NPR truck loses brake assistance. Check first:
++ The vacuum pump and the hydrovac booster
+- The radio
+- The fuel cap
+- The headlight bulbs
+= Without vacuum the pedal becomes very hard.
+?? Why should the fuel water separator be drained often?
++ Water in diesel destroys common-rail pumps and injectors
+- It makes the engine louder
+- It charges the battery
+- It cools the gearbox
+= Local diesel can contain water.
+?? The RZ4E 1.9 engine can clog its DPF when:
++ The vehicle makes only short trips
+- It drives long distances on the highway
+- The tyres are new
+- The radio is on
+= Regeneration needs longer runs at steady speed.

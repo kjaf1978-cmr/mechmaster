@@ -1,0 +1,59 @@
+%LEVEL KIA | Kia-Fachmodul | Kia-Pkw, SUVs, Vans und K-Kleinlaster in Kamerun: Identifizierung, mit Hyundai geteilte Motoren, CRDi-Diesel und bekannte Störungen.
+
+# KIA-01 | Kia | Kia-Fahrzeuge und -Motoren identifizieren und ihre bekannten Störungen
+@practical Die FIN lesen (KNA/KNE/KNC = Korea, U5Y = Slowakei) und den Motorcode (z. B. G4KE = Theta II 2,4, D4CB = A 2,5 CRDi, D4HA = R 2,0 CRDi); offene Rückrufe für Theta-II/Nu-Motoren prüfen.
+Kia teilt **Plattformen, Motoren und Elektronik mit Hyundai** – das Hyundai-Modul gilt für die meisten Reparaturen. In Kamerun sind Kias meist Gebrauchtimporte: Picanto, Rio, Cerato/Forte, Sportage, Sorento, Carnival/Sedona und die Kleinlaster **K2500/K2700/K3000 (Bongo)**.
+
+## Motorfamilien
+| Familie (Code) | Typ | Verbaut in | Bekannte Probleme |
+|---|---|---|---|
+| **Kappa** (G3LA, G4LA) | 1,0 / 1,25 Benzin | Picanto, Rio | Zündspulen, Motorlager |
+| **Gamma** (G4FA, G4FC) | 1,4 / 1,6 Benzin | Rio, Cerato | Steuerkettengeräusch bei hoher Laufleistung |
+| **Theta II** (G4KD, G4KE) | 2,0 / 2,4 Benzin | Sportage, Sorento, Optima | **Klopfen der Pleuellager** (große Rückrufe in den USA); Ölverbrauch |
+| **Nu** (G4NA) | 2,0 Benzin | Cerato, Sportage | Lagerklopfen bei einigen, Kolbenfresser |
+| **A 2,5 CRDi** (D4CB) | 2,5 Diesel | Sorento BL, K2500 | Geräusch von **Steuerkette/Spanner**, undichte Injektordichtringe |
+| **R 2,0/2,2 CRDi** (D4HA, D4HB) | 2,0 / 2,2 Diesel | Sportage, Sorento, Carnival | Injektordichtringe, AGR, DPF bei Kurzstrecken |
+| **J2 / J3** | 2,7 / 2,9 Diesel | K2700, K3000, ältere Sorento | Einspritzpumpe/Injektoren bei schlechtem Diesel |
+
+## Typische Störungen in Kamerun
+- **Undichter Injektordichtring** bei CRDi-Motoren: schwarze teerartige Ablagerung um den Injektor, Blasgeräusch, Geruch im Innenraum. Kupferdichtring erneuern und Sitz reinigen.
+- **Allradkupplung** (spätere Sportage, Sorento): elektronische Kupplung an der Hinterachse; bei nicht zuschaltendem Allrad Öl und Magnetventil prüfen.
+- Klopfen des Lenksäulengelenks (Cerato, Sportage) auf schlechten Straßen.
+- Blattfedern und Kupplung bei überladenen K2700/K3000.
+
+?? Kia-Motoren und -Elektronik werden weitgehend geteilt mit:
++ Hyundai
+- BMW
+- Renault Trucks
+- Isuzu
+= Das Hyundai-Modul gilt ebenfalls.
+?? Der Theta-II-Benzinmotor 2,0/2,4 ist bekannt für:
++ Klopfen der Pleuellager (Rückrufe prüfen)
+- Blattfederbruch
+- Ausfall des Lufttrockners
+- Undichte Außenplanetenachsen
+= Ein mit der Drehzahl zunehmendes Klopfen muss sofort untersucht werden.
+?? Schwarze teerartige Ablagerung um einen Injektor bei einem CRDi-Motor bedeutet:
++ Ein undichter Injektordichtring
+- Einen guten Motor
+- Zu viel Kühlmittel
+- Einen verstopften Innenraumfilter
+= Kupferdichtring erneuern und Sitz reinigen.
+?? Eine Kia-FIN, die mit U5Y beginnt, wurde gebaut in:
++ Der Slowakei
+- Korea
+- Japan
+- China
+= In Korea gebaute Kias beginnen mit KN.
+?? Der Motor D4CB 2,5 CRDi (Sorento BL, K2500) zeigt oft:
++ Geräusch von Steuerkette und Spanner
+- Vergaservereisung
+- Undichte Luftfederung
+- Optidriver-Störungen
+= Bei Rasseln Ketten und Spanner prüfen.
+?? Wenn der Allrad eines späteren Sportage nicht zuschaltet, prüft man:
++ Die elektronische Allradkupplung, ihr Öl und ihr Magnetventil
+- Das Radio
+- Den Wischermotor
+- Den Tankdeckel
+= Zuerst den Allrad-Fehlerspeicher lesen.

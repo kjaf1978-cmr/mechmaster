@@ -1,0 +1,61 @@
+%LEVEL FOR | Ford specialist module | Ford Ranger, Everest, Focus, Kuga, Explorer and Transit in Cameroon: identification, Duratorq and EcoBoost engines, gearboxes and known faults.
+
+# FOR-01 | Ford | Identifying Ford vehicles, engines and known faults
+@practical Identify the Ranger generation (PJ/PK 2006–2011, PX 2011–2022, P703 2022+), read the engine code (P4AT 2.2, P5AT 3.2, WLAT/WEAT Mazda diesels) and check open recalls with the VIN on Ford's recall site.
+Ford is sold new in Cameroon by **Tractafric Motors** (Ranger, Territory). The used market adds Rangers, Everests, Explorers, Focus, Fiesta, Escape/Kuga and Transit vans.
+
+## Engine families
+| Engine | Type | Used in | Known issues |
+|---|---|---|---|
+| **WL-C / WE-C** (Mazda) | 2.5 / 3.0 diesel | Ranger PJ/PK | Head cracking after overheating, timing belt |
+| **2.2 TDCi (P4AT)** | 4-cyl diesel | Ranger PX, Transit (2.2 Puma) | EGR, injectors, dual-mass flywheel |
+| **3.2 TDCi (P5AT)** | 5-cyl diesel | Ranger PX, Everest | **Oil pump drive** wear → low oil pressure; EGR cooler |
+| **2.0 EcoBlue / bi-turbo** | diesel | Ranger 2019+, Transit | AdBlue, belt-in-oil on some versions |
+| **1.0 EcoBoost** | 3-cyl turbo petrol | Fiesta, Focus | **Coolant hose failure → overheating** (recalls) |
+| **1.5 / 1.6 EcoBoost** | turbo petrol | Kuga/Escape, Focus | **Coolant loss into cylinders / head cracking** (recalls) |
+| **3.5 V6** | petrol | Explorer | **Water pump inside the engine** – a leak mixes coolant with oil |
+
+## Gearboxes
+- **6R80** automatic (Ranger PX, Explorer): torque converter shudder, harsh shifts – change fluid with the correct level procedure (hot, engine running).
+- **PowerShift DPS6** dual-clutch (Focus/Fiesta 2011–2016): shudder, slipping; clutch pack and TCM (transmission computer) replacements were common under warranty extensions.
+
+## Typical faults in Cameroon
+- Ranger leaf springs and frame on overloading; front suspension bushes.
+- Dust and EGR soot: power loss and smoke on Ranger PX.
+
+?? The Ranger PX 3.2 TDCi is known for:
++ Oil pump drive wear causing low oil pressure
+- Leaf spring breakage only
+- Air dryer faults
+- AGS actuator failure
+= An oil pressure warning must stop the engine immediately.
+?? PowerShift DPS6 on Focus/Fiesta is:
++ A dual-clutch automatic gearbox known for shudder
+- A diesel engine
+- A brake booster
+- A turbo
+= Check clutch adaptation and software, then the clutch pack.
+?? On the Explorer 3.5 V6 the water pump is located:
++ Inside the engine, driven by the timing chain
+- In the boot
+- On the rear axle
+- In the fuel tank
+= A pump leak can put coolant into the oil.
+?? 1.0 and 1.5/1.6 EcoBoost engines had recalls for:
++ Coolant loss and overheating that can crack the head
+- Leaf springs
+- Windscreen wipers
+- Air dryers
+= Check recalls by VIN before buying or repairing.
+?? Who sells new Fords in Cameroon?
++ Tractafric Motors
+- CAMI
+- SMT
+- Alpha Motors
+= Tractafric also sells Mercedes trucks, Mitsubishi and Hyundai.
+?? The Ranger PJ/PK (2006–2011) uses engines from:
++ Mazda (WL-C / WE-C)
+- BMW
+- Volvo
+- Weichai
+= Same engines as the Mazda BT-50 of that time.

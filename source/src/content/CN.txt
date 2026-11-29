@@ -1,0 +1,54 @@
+%LEVEL CHN | Chinese brands module | Chery, Jetour, Geely, Changan, JAC and Great Wall in Cameroon: identification, turbo petrol engines, CVT and dual-clutch gearboxes, software and parts.
+
+# CHN-01 | Chinese brands | Identifying Chinese cars and working on them safely
+@practical Read the VIN (LVV = Chery, L6T = Geely, LS5 = Changan, LGW = Great Wall) and the engine code; connect a scan tool that supports the brand (many multi-brand tools now do), read all modules and note software versions before any repair.
+Chinese brands grew fast in Cameroon after 2023: **Chery Tiggo 2, 4, 7 and 8** (Tractafric Motors, 5-year/150,000 km warranty), **Jetour** and **Geely** (Alpha Motors), plus **Changan, JAC and Great Wall** pickups and SUVs.
+
+## Technology
+- **Engines**: mostly **turbo petrol with direct injection** (1.5 T, 1.6 TGDI, 2.0 TGDI). They need the **specified oil grade** (often API SP / ILSAC GF-6, low viscosity) and good fuel – wrong oil or poor fuel can cause knocking and **low-speed pre-ignition** (sudden violent combustion at low rpm, which can break pistons).
+- **Gearboxes**: **CVT** (continuously variable, belt and pulleys) on small models, **7-speed wet dual-clutch** (DCT) on larger SUVs. Both dislike long stop-and-go traffic in heat: shudder, warning, limp mode. Use the correct fluid and check software updates.
+- **Electronics**: many control units on CAN networks, telematics and large screens. Parked cars can **drain the battery**; low voltage creates many false faults. Always check the battery and charging first.
+- **Pickups** (Great Wall Wingle, JAC T6/T8): diesel engines with common rail – same rules for water in diesel and overloading as other pickups.
+
+## Working method
+1. Check the battery and voltage (12.4–12.7 V at rest, 13.8–14.7 V running).
+2. Read all modules, save the report, note software versions.
+3. Check for dealer updates or campaigns before replacing parts – many complaints (gearbox, screens) are fixed by software.
+4. Order parts by VIN through the dealer; copies may not fit.
+
+?? A Chery VIN starts with:
++ LVV
+- LZZ
+- VF3
+- JM1
+= Geely is L6T, Changan LS5, Great Wall LGW.
+?? Low-speed pre-ignition on turbo direct-injection petrol engines is linked to:
++ Wrong oil grade and poor fuel
+- Too much tyre pressure
+- Clean air filters
+- New wipers
+= Use the oil grade specified in the manual.
+?? A dual-clutch gearbox shudders in heavy traffic in the heat. First check:
++ Fluid, clutch adaptation and software updates
+- The radio
+- The spare wheel
+- The sun visor
+= Many DCT complaints are fixed by updates and correct fluid.
+?? Why check the battery first on modern Chinese cars?
++ Low voltage causes many false fault codes
+- The battery controls the tyres
+- It makes the car lighter
+- It is never needed
+= Charge or replace a weak battery, then re-read faults.
+?? Which dealer introduced Chery Tiggo models in Cameroon in 2025?
++ Tractafric Motors
+- CAMI
+- SMT
+- Sinotruk
+= With a 5-year / 150,000 km warranty.
+?? Before replacing a part on a new Chinese car you should:
++ Check for software updates and order the part by VIN
+- Use any part that looks similar
+- Disconnect all fuses
+- Remove the airbag
+= Copies may not fit or may not be accepted by the software.

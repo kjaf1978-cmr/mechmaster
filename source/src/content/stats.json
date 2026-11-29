@@ -1,82 +1,641 @@
 {
-  "schema": 1,
-  "version": "2026.11.29",
-  "note": "Market and failure statistics used to pre-select systems and weight causes. Every number has a source id (src) or est=true (estimate by MechMaster, derived from the sources and Cameroon conditions). Update this file in the repository: the app downloads it when online and keeps the built-in copy offline.",
-  "sources": {
-    "adac25": {"t": "ADAC Pannenhilfebilanz 2025 (Germany, 3.69 million roadside call-outs): battery 45.4 %, engine management 21.8 %, starter/alternator/wiring/lights 10.4 %, tyres 8.9 %", "u": "https://www.adac.de/der-adac/verein/corporate-news/pannenhilfebilanz/"},
-    "adacage": {"t": "ADAC Pannenstatistik 2026: cars that break down are on average about 14 years old; fleet average about 11 years", "u": "https://www.auto-motor-und-sport.de/verkehr/adac-pannenstatistik-2026-warum-ausgerechnet-toyota-schlecht-abschneidet/"},
-    "rac19": {"t": "RAC business (vans, light commercial) call-outs Q1 2019: battery 18 %, tyres 13 %, clutch 5 %, alternator 4 %, engine mechanical 3 %, starter 3 %, diesel contamination 3 %, ECU 2 %, manual gearbox 2 %", "u": "https://media.rac.co.uk/small-businesses-risk-hours-of-lost-productivity-with-three-in-10-vehicles-breaking-down-every-year-2874670"},
-    "fleetnet": {"t": "FleetNet truck road calls 2005 (85,551 calls): tyres 48.5 %, towing 15.6 %, jump/pull start 6.5 %, brake hoses 4.9 %, fuel filter 4.3 %, wiring/lights 3.3 %, brake chamber 3.0 %", "u": "https://www.truckinginfo.com/153393/what-prompts-those-road-calls?page=2"},
-    "cmage": {"t": "Cameroon customs (DGD): average vehicle age 18 years; more than 92 % of 1.6–2 million used vehicles are over 15 years old (2023)", "u": "https://ecomatin.net/cameroun-25-de-droit-daccises-sur-les-voitures-de-20-ans-0-pour-les-moins-de-12-ans"},
-    "wariba": {"t": "Wariba survey 2016: Toyota holds at least 57 % of the Cameroon used-vehicle market", "u": "https://cameroun24.net/article-amp/45801-le-marche-de-l-automobile-d-occasion-au-cameroun-domine-par-toyota.html"},
-    "roads": {"t": "MINTP: 121,873 km of roads, about 8.6–9 % paved; 71 % in bad condition (July 2024)", "u": "https://ecomatin.net/cameroun-en-mauvais-etat-le-reseau-routier-sest-degrade-de-pres-de-2-a-fin-juillet"},
-    "batheat": {"t": "Midtronics: battery life about 40 months in hot and 30 months in extremely hot climates (55 months in cold)", "u": "https://www.midtronics.com/blog/why-hot-temperatures-reduce-the-lifespan-of-batteries/"},
-    "climate": {"t": "Cameroon seasons: south two rainy seasons (March–June, August/September–November); coast rain April–November; north one rainy season June–September", "u": "https://bluegreenatlas.com/climate/cameroon_climate.html"}
+ "schema": 1,
+ "version": "2026.11.30",
+ "note": "Market and failure statistics used to pre-select systems and weight causes. Every number has a source id (src) or est=true (estimate by MechMaster, derived from the sources and Cameroon conditions). Update this file in the repository: the app downloads it when online and keeps the built-in copy offline.",
+ "sources": {
+  "adac25": {
+   "t": "ADAC Pannenhilfebilanz 2025 (Germany, 3.69 million roadside call-outs): battery 45.4 %, engine management 21.8 %, starter/alternator/wiring/lights 10.4 %, tyres 8.9 %",
+   "u": "https://www.adac.de/der-adac/verein/corporate-news/pannenhilfebilanz/"
   },
-  "classes": ["car", "pickup", "truck", "machine"],
-  "typeRules": [
-    ["Excavator|loader|tractor|Grader|compactor|Generator", "machine"],
-    ["truck|Truck|Trucks|tipper|Bus|bus|coach", "truck"],
-    ["Pickup|pickup|SUV|Off-roader|4×4|Van|van|minibus|Utility", "pickup"],
-    ["", "car"]
-  ],
-  "brandClass": {"man": "truck", "caterpillar": "machine"},
-  "sys": {
-    "car":     {"src": "adac25", "est": true, "w": {"start": 30, "elec": 13, "warn": 7, "engine": 7, "fuel": 6, "cooling": 4, "smoke": 2, "lube": 2, "tyre": 9, "body": 6, "brakes": 3, "susp": 3, "steer": 1.5, "drive": 1, "clutch": 1.5, "auto": 1.5, "hvac": 1.5, "truck": 0, "hyd": 0}},
-    "pickup":  {"src": "rac19", "est": true, "w": {"start": 22, "elec": 10, "warn": 5, "engine": 7, "fuel": 8, "cooling": 5, "smoke": 3, "lube": 2, "tyre": 13, "body": 4, "brakes": 4, "susp": 5, "steer": 2, "drive": 3, "clutch": 5, "auto": 1.5, "hvac": 1.5, "truck": 0, "hyd": 0}},
-    "truck":   {"src": "fleetnet", "est": true, "w": {"start": 9, "elec": 6, "warn": 3, "engine": 6, "fuel": 7, "cooling": 5, "smoke": 2, "lube": 2, "tyre": 30, "body": 2, "brakes": 4, "susp": 4, "steer": 2, "drive": 3, "clutch": 5, "auto": 1, "hvac": 1, "truck": 9, "hyd": 0}},
-    "machine": {"est": true, "w": {"start": 8, "elec": 7, "warn": 4, "engine": 10, "fuel": 10, "cooling": 9, "smoke": 3, "lube": 5, "tyre": 3, "body": 2, "brakes": 1, "susp": 0, "steer": 1, "drive": 4, "clutch": 1, "auto": 1, "hvac": 1, "truck": 0, "hyd": 30}}
+  "adacage": {
+   "t": "ADAC Pannenstatistik 2026: cars that break down are on average about 14 years old; fleet average about 11 years",
+   "u": "https://www.auto-motor-und-sport.de/verkehr/adac-pannenstatistik-2026-warum-ausgerechnet-toyota-schlecht-abschneidet/"
   },
-  "age": {
-    "bands": [5, 10, 15],
-    "labels": ["0–5", "6–10", "11–15", "16+"],
-    "src": "adacage", "est": true,
-    "m": {"lube": [0.6, 0.9, 1.1, 1.4], "smoke": [0.6, 0.9, 1.1, 1.4], "engine": [0.7, 0.9, 1.1, 1.3], "cooling": [0.7, 0.9, 1.1, 1.3], "clutch": [0.7, 1, 1.1, 1.2], "susp": [0.7, 0.9, 1.1, 1.3], "body": [0.7, 0.9, 1.1, 1.3], "drive": [0.7, 0.9, 1.1, 1.2], "steer": [0.7, 0.9, 1.1, 1.2], "elec": [0.8, 1, 1.1, 1.2], "warn": [1.4, 1.2, 1, 0.8], "auto": [1.2, 1.1, 1, 0.9]}
+  "rac19": {
+   "t": "RAC business (vans, light commercial) call-outs Q1 2019: battery 18 %, tyres 13 %, clutch 5 %, alternator 4 %, engine mechanical 3 %, starter 3 %, diesel contamination 3 %, ECU 2 %, manual gearbox 2 %",
+   "u": "https://media.rac.co.uk/small-businesses-risk-hours-of-lost-productivity-with-three-in-10-vehicles-breaking-down-every-year-2874670"
   },
-  "defaultYear": 2008,
-  "regions": {
-    "coast": {"rain": [0.1, 0.2, 0.5, 0.7, 0.8, 1, 1, 1, 1, 0.9, 0.6, 0.2]},
-    "south": {"rain": [0.1, 0.2, 0.7, 0.9, 0.9, 0.6, 0.3, 0.5, 0.9, 1, 0.7, 0.2]},
-    "north": {"rain": [0, 0, 0, 0.1, 0.3, 0.7, 1, 1, 0.8, 0.2, 0, 0]},
-    "src": "climate"
+  "fleetnet": {
+   "t": "FleetNet truck road calls 2005 (85,551 calls): tyres 48.5 %, towing 15.6 %, jump/pull start 6.5 %, brake hoses 4.9 %, fuel filter 4.3 %, wiring/lights 3.3 %, brake chamber 3.0 %",
+   "u": "https://www.truckinginfo.com/153393/what-prompts-those-road-calls?page=2"
   },
-  "season": {
-    "est": true,
-    "rain": {"elec": 1.2, "body": 1.25, "brakes": 1.1, "drive": 1.15, "susp": 1.2, "fuel": 1.1, "hvac": 1.1, "steer": 1.1},
-    "dry":  {"cooling": 1.25, "hvac": 1.25, "start": 1.1, "fuel": 1.1, "tyre": 1.05}
+  "cmage": {
+   "t": "Cameroon customs (DGD): average vehicle age 18 years; more than 92 % of 1.6–2 million used vehicles are over 15 years old (2023)",
+   "u": "https://ecomatin.net/cameroun-25-de-droit-daccises-sur-les-voitures-de-20-ans-0-pour-les-moins-de-12-ans"
   },
-  "road": {
-    "src": "roads", "est": true, "default": "mixed",
-    "m": {
-      "paved": {},
-      "mixed": {"susp": 1.6, "steer": 1.35, "tyre": 1.35, "drive": 1.2, "body": 1.1, "brakes": 1.1},
-      "dirt":  {"susp": 2.2, "steer": 1.6, "tyre": 1.6, "drive": 1.35, "body": 1.2, "brakes": 1.2, "fuel": 1.15}
-    }
+  "wariba": {
+   "t": "Wariba survey 2016: Toyota holds at least 57 % of the Cameroon used-vehicle market",
+   "u": "https://cameroun24.net/article-amp/45801-le-marche-de-l-automobile-d-occasion-au-cameroun-domine-par-toyota.html"
   },
-  "cause": {
-    "est": true,
-    "note": "Cameroon multipliers on the built-in cause priors: heat, fuel quality, dust, bad roads, overloading, old fleet, few vehicles with AdBlue/DPF/hybrid systems.",
-    "m": {"battery": 1.3, "terminals": 1.2, "dieselwater": 1.8, "wrongfuel": 1.5, "nofuel": 1.2, "dusting": 1.6, "airfilter": 1.5, "knockfuel": 1.4, "injectorwear": 1.3, "fueleconomy": 1.1,
-          "shocks": 1.8, "balljoint": 1.6, "tierod": 1.5, "springs": 1.6, "swaylinks": 1.5, "alignment": 1.4, "tyredamage": 1.6, "frameoverload": 1.8, "wheelbearing": 1.3, "strutmount": 1.2, "deathwobble": 1.2,
-          "radiator": 1.3, "fan": 1.2, "thermostat": 1.2, "coolanthose": 1.2, "truckcooling": 1.3,
-          "acleak": 1.3, "accompressor": 1.2, "condenser": 1.3, "cabinfilter": 1.3,
-          "oilleak": 1.3, "timingbelt": 1.2, "rings": 1.2, "stemseals": 1.2, "corrosion": 1.3, "rodent": 1.3, "rodentdamage": 1.3, "badground": 1.2,
-          "adblue": 0.5, "dpf": 0.6, "hvbattery": 0.4, "hybrid12v": 0.5, "canbus": 0.8, "cvt": 0.8}
+  "roads": {
+   "t": "MINTP: 121,873 km of roads, about 8.6–9 % paved; 71 % in bad condition (July 2024)",
+   "u": "https://ecomatin.net/cameroun-en-mauvais-etat-le-reseau-routier-sest-degrade-de-pres-de-2-a-fin-juillet"
   },
-  "cause_src": {"battery": "batheat", "dieselwater": "rac19"},
-  "learn": {"k": 12, "maxCause": 2.5},
-  "brands": {"src": "wariba", "est": true,
-    "share": {"toyota": 57, "mitsubishi": 9, "hyundai": 5, "nissan": 4, "mercedes": 4, "volkswagen": 3, "honda": 2.5, "man": 1.5, "bmw": 1, "caterpillar": 0.5}},
-  "models": {"est": true,
-    "toyota": ["Corolla", "Hilux", "RAV4", "Land Cruiser Prado", "Yaris", "Camry", "Hiace", "Land Cruiser 70", "Fortuner", "Avensis", "Coaster", "Land Cruiser", "Dyna"],
-    "mitsubishi": ["L200", "Pajero Sport", "Pajero", "Canter", "L300", "Lancer", "Outlander", "Rosa"],
-    "hyundai": ["Accent", "Elantra", "Tucson", "Santa Fe", "H-1", "HD", "Porter", "Sonata", "Creta", "Galloper"],
-    "nissan": ["Navara", "Hardbody", "Patrol", "X-Trail", "Sunny", "Pathfinder", "Urvan", "Cabstar", "Civilian", "Qashqai", "Tiida", "NP300"],
-    "mercedes": ["Sprinter", "Actros", "E-Class", "C-Class", "Axor", "ML", "Atego", "Old trucks", "G-Class"],
-    "volkswagen": ["Golf Mk3", "Passat", "Polo", "Touareg", "Transporter", "Golf Mk5", "Amarok", "Tiguan", "Crafter"],
-    "honda": ["CR-V", "Civic", "Accord", "Fit", "HR-V", "Pilot"],
-    "man": ["TGS", "F2000", "CLA", "TGA", "F90", "TGX", "TGM", "TGL", "Lion"],
-    "bmw": ["3 Series", "X5", "5 Series", "X3"],
-    "caterpillar": ["Backhoe", "Hydraulic excavator 320", "Wheel loader", "Gensets", "Dozer", "Motor grader", "Hydraulic excavator 330", "Compactors"]
+  "batheat": {
+   "t": "Midtronics: battery life about 40 months in hot and 30 months in extremely hot climates (55 months in cold)",
+   "u": "https://www.midtronics.com/blog/why-hot-temperatures-reduce-the-lifespan-of-batteries/"
+  },
+  "climate": {
+   "t": "Cameroon seasons: south two rainy seasons (March–June, August/September–November); coast rain April–November; north one rainy season June–September",
+   "u": "https://bluegreenatlas.com/climate/cameroon_climate.html"
+  },
+  "dealers": {
+   "t": "Dealers in Cameroon: CAMI/CFAO Mobility (Toyota, Suzuki, Peugeot), Tractafric Motors (Ford, Mitsubishi, Hyundai, Mercedes trucks, Chery), Alpha Motors (Jetour, Geely)",
+   "u": "https://ecomatin.net/automobile-les-exportations-chinoises-vers-le-cameroun-multipliees-par-six-en-trois-ans"
   }
+ },
+ "classes": [
+  "car",
+  "pickup",
+  "truck",
+  "machine"
+ ],
+ "typeRules": [
+  [
+   "Excavator|loader|tractor|Grader|compactor|Generator",
+   "machine"
+  ],
+  [
+   "truck|Truck|Trucks|tipper|Bus|bus|coach",
+   "truck"
+  ],
+  [
+   "Pickup|pickup|SUV|Off-roader|4×4|Van|van|minibus|Utility",
+   "pickup"
+  ],
+  [
+   "",
+   "car"
+  ]
+ ],
+ "brandClass": {
+  "man": "truck",
+  "caterpillar": "machine",
+  "renaulttrucks": "truck",
+  "sinotruk": "truck",
+  "shacman": "truck"
+ },
+ "sys": {
+  "car": {
+   "src": "adac25",
+   "est": true,
+   "w": {
+    "start": 30,
+    "elec": 13,
+    "warn": 7,
+    "engine": 7,
+    "fuel": 6,
+    "cooling": 4,
+    "smoke": 2,
+    "lube": 2,
+    "tyre": 9,
+    "body": 6,
+    "brakes": 3,
+    "susp": 3,
+    "steer": 1.5,
+    "drive": 1,
+    "clutch": 1.5,
+    "auto": 1.5,
+    "hvac": 1.5,
+    "truck": 0,
+    "hyd": 0
+   }
+  },
+  "pickup": {
+   "src": "rac19",
+   "est": true,
+   "w": {
+    "start": 22,
+    "elec": 10,
+    "warn": 5,
+    "engine": 7,
+    "fuel": 8,
+    "cooling": 5,
+    "smoke": 3,
+    "lube": 2,
+    "tyre": 13,
+    "body": 4,
+    "brakes": 4,
+    "susp": 5,
+    "steer": 2,
+    "drive": 3,
+    "clutch": 5,
+    "auto": 1.5,
+    "hvac": 1.5,
+    "truck": 0,
+    "hyd": 0
+   }
+  },
+  "truck": {
+   "src": "fleetnet",
+   "est": true,
+   "w": {
+    "start": 9,
+    "elec": 6,
+    "warn": 3,
+    "engine": 6,
+    "fuel": 7,
+    "cooling": 5,
+    "smoke": 2,
+    "lube": 2,
+    "tyre": 30,
+    "body": 2,
+    "brakes": 4,
+    "susp": 4,
+    "steer": 2,
+    "drive": 3,
+    "clutch": 5,
+    "auto": 1,
+    "hvac": 1,
+    "truck": 9,
+    "hyd": 0
+   }
+  },
+  "machine": {
+   "est": true,
+   "w": {
+    "start": 8,
+    "elec": 7,
+    "warn": 4,
+    "engine": 10,
+    "fuel": 10,
+    "cooling": 9,
+    "smoke": 3,
+    "lube": 5,
+    "tyre": 3,
+    "body": 2,
+    "brakes": 1,
+    "susp": 0,
+    "steer": 1,
+    "drive": 4,
+    "clutch": 1,
+    "auto": 1,
+    "hvac": 1,
+    "truck": 0,
+    "hyd": 30
+   }
+  }
+ },
+ "age": {
+  "bands": [
+   5,
+   10,
+   15
+  ],
+  "labels": [
+   "0–5",
+   "6–10",
+   "11–15",
+   "16+"
+  ],
+  "src": "adacage",
+  "est": true,
+  "m": {
+   "lube": [
+    0.6,
+    0.9,
+    1.1,
+    1.4
+   ],
+   "smoke": [
+    0.6,
+    0.9,
+    1.1,
+    1.4
+   ],
+   "engine": [
+    0.7,
+    0.9,
+    1.1,
+    1.3
+   ],
+   "cooling": [
+    0.7,
+    0.9,
+    1.1,
+    1.3
+   ],
+   "clutch": [
+    0.7,
+    1,
+    1.1,
+    1.2
+   ],
+   "susp": [
+    0.7,
+    0.9,
+    1.1,
+    1.3
+   ],
+   "body": [
+    0.7,
+    0.9,
+    1.1,
+    1.3
+   ],
+   "drive": [
+    0.7,
+    0.9,
+    1.1,
+    1.2
+   ],
+   "steer": [
+    0.7,
+    0.9,
+    1.1,
+    1.2
+   ],
+   "elec": [
+    0.8,
+    1,
+    1.1,
+    1.2
+   ],
+   "warn": [
+    1.4,
+    1.2,
+    1,
+    0.8
+   ],
+   "auto": [
+    1.2,
+    1.1,
+    1,
+    0.9
+   ]
+  }
+ },
+ "defaultYear": 2008,
+ "regions": {
+  "coast": {
+   "rain": [
+    0.1,
+    0.2,
+    0.5,
+    0.7,
+    0.8,
+    1,
+    1,
+    1,
+    1,
+    0.9,
+    0.6,
+    0.2
+   ]
+  },
+  "south": {
+   "rain": [
+    0.1,
+    0.2,
+    0.7,
+    0.9,
+    0.9,
+    0.6,
+    0.3,
+    0.5,
+    0.9,
+    1,
+    0.7,
+    0.2
+   ]
+  },
+  "north": {
+   "rain": [
+    0,
+    0,
+    0,
+    0.1,
+    0.3,
+    0.7,
+    1,
+    1,
+    0.8,
+    0.2,
+    0,
+    0
+   ]
+  },
+  "src": "climate"
+ },
+ "season": {
+  "est": true,
+  "rain": {
+   "elec": 1.2,
+   "body": 1.25,
+   "brakes": 1.1,
+   "drive": 1.15,
+   "susp": 1.2,
+   "fuel": 1.1,
+   "hvac": 1.1,
+   "steer": 1.1
+  },
+  "dry": {
+   "cooling": 1.25,
+   "hvac": 1.25,
+   "start": 1.1,
+   "fuel": 1.1,
+   "tyre": 1.05
+  }
+ },
+ "road": {
+  "src": "roads",
+  "est": true,
+  "default": "mixed",
+  "m": {
+   "paved": {},
+   "mixed": {
+    "susp": 1.6,
+    "steer": 1.35,
+    "tyre": 1.35,
+    "drive": 1.2,
+    "body": 1.1,
+    "brakes": 1.1
+   },
+   "dirt": {
+    "susp": 2.2,
+    "steer": 1.6,
+    "tyre": 1.6,
+    "drive": 1.35,
+    "body": 1.2,
+    "brakes": 1.2,
+    "fuel": 1.15
+   }
+  }
+ },
+ "cause": {
+  "est": true,
+  "note": "Cameroon multipliers on the built-in cause priors: heat, fuel quality, dust, bad roads, overloading, old fleet, few vehicles with AdBlue/DPF/hybrid systems.",
+  "m": {
+   "battery": 1.3,
+   "terminals": 1.2,
+   "dieselwater": 1.8,
+   "wrongfuel": 1.5,
+   "nofuel": 1.2,
+   "dusting": 1.6,
+   "airfilter": 1.5,
+   "knockfuel": 1.4,
+   "injectorwear": 1.3,
+   "fueleconomy": 1.1,
+   "shocks": 1.8,
+   "balljoint": 1.6,
+   "tierod": 1.5,
+   "springs": 1.6,
+   "swaylinks": 1.5,
+   "alignment": 1.4,
+   "tyredamage": 1.6,
+   "frameoverload": 1.8,
+   "wheelbearing": 1.3,
+   "strutmount": 1.2,
+   "deathwobble": 1.2,
+   "radiator": 1.3,
+   "fan": 1.2,
+   "thermostat": 1.2,
+   "coolanthose": 1.2,
+   "truckcooling": 1.3,
+   "acleak": 1.3,
+   "accompressor": 1.2,
+   "condenser": 1.3,
+   "cabinfilter": 1.3,
+   "oilleak": 1.3,
+   "timingbelt": 1.2,
+   "rings": 1.2,
+   "stemseals": 1.2,
+   "corrosion": 1.3,
+   "rodent": 1.3,
+   "rodentdamage": 1.3,
+   "badground": 1.2,
+   "adblue": 0.5,
+   "dpf": 0.6,
+   "hvbattery": 0.4,
+   "hybrid12v": 0.5,
+   "canbus": 0.8,
+   "cvt": 0.8
+  }
+ },
+ "cause_src": {
+  "battery": "batheat",
+  "dieselwater": "rac19"
+ },
+ "learn": {
+  "k": 12,
+  "maxCause": 2.5
+ },
+ "brands": {
+  "src": "wariba",
+  "est": true,
+  "share": {
+   "toyota": 57,
+   "mitsubishi": 9,
+   "hyundai": 5,
+   "nissan": 4,
+   "mercedes": 4,
+   "volkswagen": 3,
+   "honda": 2.5,
+   "man": 1.5,
+   "bmw": 1,
+   "caterpillar": 0.5,
+   "peugeot": 3,
+   "kia": 2,
+   "ford": 1.5,
+   "suzuki": 1.5,
+   "isuzu": 1.5,
+   "sinotruk": 1.5,
+   "mazda": 1,
+   "renaulttrucks": 1,
+   "shacman": 1,
+   "chinese": 1
+  },
+  "note": "New brand shares are estimates from dealer presence (source: dealers)."
+ },
+ "models": {
+  "est": true,
+  "toyota": [
+   "Corolla",
+   "Hilux",
+   "RAV4",
+   "Land Cruiser Prado",
+   "Yaris",
+   "Camry",
+   "Hiace",
+   "Land Cruiser 70",
+   "Fortuner",
+   "Avensis",
+   "Coaster",
+   "Land Cruiser",
+   "Dyna"
+  ],
+  "mitsubishi": [
+   "L200",
+   "Pajero Sport",
+   "Pajero",
+   "Canter",
+   "L300",
+   "Lancer",
+   "Outlander",
+   "Rosa"
+  ],
+  "hyundai": [
+   "Accent",
+   "Elantra",
+   "Tucson",
+   "Santa Fe",
+   "H-1",
+   "HD",
+   "Porter",
+   "Sonata",
+   "Creta",
+   "Galloper"
+  ],
+  "nissan": [
+   "Navara",
+   "Hardbody",
+   "Patrol",
+   "X-Trail",
+   "Sunny",
+   "Pathfinder",
+   "Urvan",
+   "Cabstar",
+   "Civilian",
+   "Qashqai",
+   "Tiida",
+   "NP300"
+  ],
+  "mercedes": [
+   "Sprinter",
+   "Actros",
+   "E-Class",
+   "C-Class",
+   "Axor",
+   "ML",
+   "Atego",
+   "Old trucks",
+   "G-Class"
+  ],
+  "volkswagen": [
+   "Golf Mk3",
+   "Passat",
+   "Polo",
+   "Touareg",
+   "Transporter",
+   "Golf Mk5",
+   "Amarok",
+   "Tiguan",
+   "Crafter"
+  ],
+  "honda": [
+   "CR-V",
+   "Civic",
+   "Accord",
+   "Fit",
+   "HR-V",
+   "Pilot"
+  ],
+  "man": [
+   "TGS",
+   "F2000",
+   "CLA",
+   "TGA",
+   "F90",
+   "TGX",
+   "TGM",
+   "TGL",
+   "Lion"
+  ],
+  "bmw": [
+   "3 Series",
+   "X5",
+   "5 Series",
+   "X3"
+  ],
+  "caterpillar": [
+   "Backhoe",
+   "Hydraulic excavator 320",
+   "Wheel loader",
+   "Gensets",
+   "Dozer",
+   "Motor grader",
+   "Hydraulic excavator 330",
+   "Compactors"
+  ],
+  "peugeot": [
+   "301",
+   "206",
+   "307",
+   "Partner",
+   "406",
+   "3008",
+   "Boxer",
+   "508",
+   "Landtrek"
+  ],
+  "renaulttrucks": [
+   "Kerax",
+   "C / CK",
+   "K",
+   "Premium",
+   "Midlum",
+   "T"
+  ],
+  "suzuki": [
+   "Swift",
+   "Alto",
+   "Super Carry",
+   "Vitara",
+   "Jimny",
+   "Ciaz"
+  ],
+  "kia": [
+   "Picanto",
+   "Sportage",
+   "Cerato",
+   "Sorento",
+   "K2500",
+   "Carnival"
+  ],
+  "isuzu": [
+   "D-Max 2nd",
+   "D-Max 1st",
+   "N-series",
+   "TF",
+   "D-Max 3rd",
+   "F-series"
+  ],
+  "mazda": [
+   "Mazda3",
+   "B-series",
+   "Mazda6",
+   "CX-5",
+   "Mazda2",
+   "BT-50"
+  ],
+  "ford": [
+   "Ranger (PX)",
+   "Ranger (PJ",
+   "Explorer",
+   "Focus",
+   "Transit",
+   "Escape",
+   "Ranger (2022"
+  ],
+  "sinotruk": [
+   "HOWO A7",
+   "HOWO TX",
+   "HOWO light",
+   "Sitrak"
+  ],
+  "shacman": [
+   "F3000",
+   "F2000",
+   "H3000",
+   "L3000"
+  ],
+  "chinese": [
+   "Chery Tiggo 2",
+   "Chery Tiggo 7",
+   "Jetour",
+   "Geely",
+   "Changan",
+   "Great Wall"
+  ]
+ }
 }

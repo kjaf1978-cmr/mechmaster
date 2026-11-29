@@ -482,3 +482,127 @@ MAN Truck & Bus. Read the model name: first number = gross weight (t), second = 
 ~ \bsome\b || certains
 ~ \bbuses\b || bus
 ~ \bvan\b || fourgon
+
+Sold new by CAMI (CFAO Mobility): 301, 3008, 508, Landtrek. Many used 206/307/406/407/Partner from Europe. Body computer (BSI) and AL4 automatic need a Peugeot-capable scan tool (Diagbox). || Vendu neuf par CAMI (CFAO Mobility) : 301, 3008, 508, Landtrek. Beaucoup de 206/307/406/407/Partner d'occasion venus d'Europe. Le calculateur habitacle (BSI) et la boîte automatique AL4 exigent un outil de diagnostic compatible Peugeot (Diagbox).
+FWD, manual or AL4 automatic || Traction avant, boîte manuelle ou automatique AL4
+Rear axle needle bearings worn (rear wheels lean in) || Roulements à aiguilles du train arrière usés (roues arrière penchées vers l'intérieur)
+AL4 automatic limp mode || Boîte automatique AL4 en mode dégradé
+Ignition coil pack failure || Panne du bloc bobines d'allumage
+BSI electrical faults after water ingress || Pannes électriques du BSI après entrée d'eau
+FWD, manual or AL4/EAT6 automatic || Traction avant, boîte manuelle ou automatique AL4/EAT6
+EP6 timing chain stretch and oil consumption || EP6 : allongement de la chaîne de distribution et consommation d'huile
+DV6 turbo oil-feed filter blockage || DV6 : filtre d'alimentation d'huile du turbo bouché
+FWD, manual or 4-speed automatic || Traction avant, boîte manuelle ou automatique 4 rapports
+Front suspension bushes on bad roads || Silentblocs de suspension avant sur mauvaises routes
+Cooling fan and thermostat housing leaks || Motoventilateur et fuites au boîtier de thermostat
+Clutch wear in city traffic || Usure de l'embrayage en circulation urbaine
+DW10 injector and high-pressure pump faults || DW10 : pannes d'injecteurs et de pompe haute pression
+Front suspension arm bushes || Silentblocs des triangles avant
+FWD (Grip Control traction modes) || Traction avant (modes de motricité Grip Control)
+PureTech wet timing belt wear (oil in belt) || PureTech : usure de la courroie de distribution dans l'huile
+AdBlue system faults (BlueHDi) || Pannes du système AdBlue (BlueHDi)
+DPF additive tank empty (FAP) || Réservoir d'additif du FAP vide
+FWD, EAT6/EAT8 automatic || Traction avant, automatique EAT6/EAT8
+Electronic parking brake faults || Pannes du frein de stationnement électrique
+DW8 injection pump leaks || DW8 : fuites de la pompe d'injection
+Overloading wears suspension and clutch || La surcharge use suspension et embrayage
+Dual-mass flywheel noise || Bruit du volant bimasse
+Injector leaks (2.2 HDi) || Fuites d'injecteurs (2,2 HDi)
+Gearbox bearing noise when overloaded || Bruit de roulements de boîte en surcharge
+Leaf spring and frame stress when overloaded || Ressorts à lames et châssis fatigués par la surcharge
+Diesel filter water drain needed with local fuel || Purge d'eau du filtre à gasoil nécessaire avec le carburant local
+Parts mainly through the dealer network || Pièces surtout via le réseau concessionnaire
+Volvo Group brand. Kerax and Premium (older), C, K and T (2013+, Euro 3 versions for Africa with DXi11/DXi13). Engines and electronics are Volvo-based: use Tech Tool / Renault Trucks diagnostics. || Marque du groupe Volvo. Kerax et Premium (anciens), C, K et T (depuis 2013, versions Euro 3 pour l'Afrique avec DXi11/DXi13). Moteurs et électronique d'origine Volvo : utiliser Tech Tool / le diagnostic Renault Trucks.
+4×2 / 6×4 / 8×4, hub-reduction rear axles || 4×2 / 6×4 / 8×4, ponts arrière à réducteurs de moyeu
+Air dryer cartridge and air leaks || Cartouche de dessiccateur et fuites d'air
+Clutch wear on construction sites || Usure de l'embrayage sur les chantiers
+Hub-reduction oil level and seals || Niveau d'huile et joints des réducteurs de moyeu
+Turbo and intercooler leaks || Fuites du turbo et de l'échangeur
+EBS modulator faults || Pannes des modulateurs EBS
+4×2 || 4×2
+Injector and fuel filter problems with poor diesel || Problèmes d'injecteurs et de filtre avec un mauvais gasoil
+Electrical connector corrosion || Corrosion des connecteurs électriques
+6×4 / 8×4, Optidriver or manual || 6×4 / 8×4, Optidriver ou manuelle
+Optidriver clutch actuator faults (air quality) || Pannes de l'actionneur d'embrayage Optidriver (qualité de l'air)
+Dust clogging radiator and intercooler || Poussière qui colmate radiateur et échangeur
+6×4 / 8×4 off-road, hub-reduction axles || 6×4 / 8×4 tout-terrain, ponts à réducteurs de moyeu
+4×2 / 6×4, Optidriver || 4×2 / 6×4, Optidriver
+Sold new by CAMI (CFAO Mobility). Small light cars with simple petrol engines; several models use the AGS automated manual gearbox. Maruti-built cars have VINs starting MA3. || Vendu neuf par CAMI (CFAO Mobility). Petites voitures légères à moteurs essence simples ; plusieurs modèles ont la boîte manuelle robotisée AGS. Les voitures fabriquées par Maruti ont un VIN commençant par MA3.
+FWD, manual or AGS || Traction avant, manuelle ou AGS
+AGS actuator and clutch faults || Pannes de l'actionneur AGS et de l'embrayage
+Front suspension wear on bad roads || Usure de la suspension avant sur mauvaises routes
+Overheating if the radiator is blocked || Surchauffe si le radiateur est bouché
+FWD, manual, AGS or 4-speed automatic || Traction avant, manuelle, AGS ou automatique 4 rapports
+Ignition coil failure || Panne de bobine d'allumage
+Throttle body dirt causing unstable idle || Boîtier papillon encrassé, ralenti instable
+Brake pad wear when fully loaded || Usure des plaquettes à pleine charge
+4×4 with transfer case (JT) or AllGrip || 4×4 avec boîte de transfert (JT) ou AllGrip
+Timing chain tensioner rattle (J20/J24) || Claquement du tendeur de chaîne (J20/J24)
+Transfer case and centre differential noise || Bruit de boîte de transfert et de différentiel central
+Part-time 4×4, rigid axles || 4×4 enclenchable, essieux rigides
+Steering shimmy (death wobble) after worn joints || Shimmy de direction après usure des articulations
+Rust in the frame and floor || Rouille du châssis et du plancher
+Front axle swivel seal leaks || Fuites aux joints de pivots de l'essieu avant
+Clutch wear when overloaded || Usure de l'embrayage en surcharge
+Brake wear when fully loaded || Usure des freins à pleine charge
+Mostly used imports from Korea, the USA and Europe. Engines and electronics are shared with Hyundai. VINs start KNA/KNE/KNC (Korea) or U5Y (Slovakia). || Surtout des occasions importées de Corée, des États-Unis et d'Europe. Moteurs et électronique partagés avec Hyundai. Les VIN commencent par KNA/KNE/KNC (Corée) ou U5Y (Slovaquie).
+A/C compressor clutch failure || Panne de l'embrayage du compresseur de clim
+Theta II/Nu engine bearing knock (check recalls) || Cognement des coussinets Theta II/Nu (vérifier les rappels)
+Steering column coupling knock || Cognement du cardan de colonne de direction
+FWD / AWD with electronic coupling || Traction / 4×4 avec coupleur électronique
+AWD coupling faults || Pannes du coupleur 4×4
+Injector washer leaks (CRDi) || Fuites aux rondelles d'injecteurs (CRDi)
+RWD/4×4 (BL), FWD/AWD (later) || Propulsion/4×4 (BL), traction/4×4 (plus récents)
+D4CB timing chain and tensioner noise || D4CB : bruit de chaîne et de tendeur de distribution
+Sliding door motor and cable faults || Pannes du moteur et des câbles de porte coulissante
+Automatic gearbox harsh shifts || Passages brutaux de la boîte automatique
+RWD (some 4×4) || Propulsion (certains 4×4)
+Injection pump or injector faults with poor diesel || Pannes de pompe d'injection ou d'injecteurs avec un mauvais gasoil
+D-Max pickups (mostly Thai-built, VIN MPA) and N-series light trucks (NPR/NQR/NKR). Denso common-rail diesels (4JJ1, 4HK1) are sensitive to water and dirt in the fuel. || Pick-up D-Max (surtout fabriqués en Thaïlande, VIN MPA) et camions légers série N (NPR/NQR/NKR). Les diesels common rail Denso (4JJ1, 4HK1) sont sensibles à l'eau et à la saleté dans le gasoil.
+Head gasket after overheating || Joint de culasse après surchauffe
+Suction control valve (SCV) sticking || Vanne de régulation d'aspiration (SCV) qui colle
+Injector failure with dirty or wet diesel || Panne d'injecteurs avec un gasoil sale ou humide
+DPF clogging on short trips (RZ4E) || Colmatage du FAP sur trajets courts (RZ4E)
+Brake booster (hydrovac) faults || Pannes de l'assistance de freinage (hydrovac)
+Air brake or air-over-hydraulic leaks || Fuites des freins pneumatiques ou hydropneumatiques
+Mostly used imports (Japan and Europe, VIN JM1/JMZ). BT-50 pickups share their engines with the Ford Ranger. Skyactiv engines need the correct oil grade and level checks. || Surtout des occasions importées (Japon et Europe, VIN JM1/JMZ). Les pick-up BT-50 partagent leurs moteurs avec le Ford Ranger. Les moteurs Skyactiv exigent la bonne huile et des contrôles de niveau.
+Rust in the sills and wheel arches || Rouille des bas de caisse et passages de roue
+Variable intake (VTCS) valve faults (MZR) || Pannes des vannes d'admission variable VTCS (MZR)
+Skyactiv-D oil level rising (DPF regeneration) || Skyactiv-D : niveau d'huile qui monte (régénération du FAP)
+Injector and DPF faults on short trips || Pannes d'injecteurs et de FAP sur trajets courts
+A/C condenser damage from stones || Condenseur de clim endommagé par les cailloux
+Head cracking after overheating (WL) || Culasse fissurée après surchauffe (WL)
+3.2 oil pump drive and low oil pressure || 3,2 : entraînement de pompe à huile et pression d'huile basse
+EGR cooler and valve faults || Pannes du refroidisseur et de la vanne EGR
+Automatic gearbox torque converter shudder || Broutement du convertisseur de boîte automatique
+Sold new by Tractafric Motors (Ranger, Territory). Many used Rangers, Everests, Explorers, Focus and Transits. The Ranger 2011–2022 (PX) shares its engines with the Mazda BT-50. || Vendu neuf par Tractafric Motors (Ranger, Territory). Beaucoup de Ranger, Everest, Explorer, Focus et Transit d'occasion. Le Ranger 2011–2022 (PX) partage ses moteurs avec le Mazda BT-50.
+4×2 / 4×4 (some full-time) || 4×2 / 4×4 (certains en permanence)
+AdBlue system faults || Pannes du système AdBlue
+Software updates needed for electronics || Mises à jour logicielles nécessaires pour l'électronique
+FWD, manual, automatic or PowerShift || Traction avant, manuelle, automatique ou PowerShift
+PowerShift dual-clutch shudder and slipping || PowerShift double embrayage : broutement et patinage
+1.0 EcoBoost overheating (coolant hose) || 1,0 EcoBoost : surchauffe (durite de refroidissement)
+EcoBoost coolant loss and overheating (check recalls) || EcoBoost : perte de liquide et surchauffe (vérifier les rappels)
+RWD / 4×4 / AWD || Propulsion / 4×4 / transmission intégrale
+Water pump inside the engine (3.5 V6) leaking into oil || Pompe à eau interne (3,5 V6) qui fuit dans l'huile
+FWD / RWD || Traction / propulsion
+Injector leaks (2.2 TDCi) || Fuites d'injecteurs (2,2 TDCi)
+Chinese heavy trucks (CNHTC, VIN LZZ), very common as tippers. Classic HOWO uses the WD615 engine (Steyr design, inline pump), HW19710 10-speed gearbox and HC16 hub-reduction rear axles. || Poids lourds chinois (CNHTC, VIN LZZ), très courants en benne. Le HOWO classique utilise le moteur WD615 (conception Steyr, pompe en ligne), la boîte HW19710 à 10 rapports et des ponts arrière HC16 à réducteurs de moyeu.
+6×4 / 8×4, HW19710 10-speed || 6×4 / 8×4, HW19710 10 rapports
+Air-shift (range/splitter) valve faults || Pannes des valves de commande pneumatique (gamme/relais)
+6×4 / 8×4 || 6×4 / 8×4
+4×2 / 6×4, manual or AMT || 4×2 / 6×4, manuelle ou robotisée
+Shaanxi Automobile (VIN LZG). F2000 cab is MAN F2000-based; F3000/X3000 use Weichai WP10/WP12 engines, Fast Gear 12JSD gearboxes and Hande hub-reduction axles. || Shaanxi Automobile (VIN LZG). La cabine F2000 dérive du MAN F2000 ; les F3000/X3000 utilisent des moteurs Weichai WP10/WP12, des boîtes Fast Gear 12JSD et des ponts Hande à réducteurs de moyeu.
+6×4, Fast Gear 9/12-speed || 6×4, Fast Gear 9/12 rapports
+6×4 / 8×4, Fast Gear 12JSD || 6×4 / 8×4, Fast Gear 12JSD
+4×2 / 6×4, Fast Gear 12JSD || 4×2 / 6×4, Fast Gear 12JSD
+New Chinese brands sold since 2023–2025 (Tractafric: Chery Tiggo; Alpha Motors: Jetour, Geely; others: Changan, JAC, Great Wall). Turbo petrol engines with direct injection, CVT or dual-clutch gearboxes; strong dependence on software and dealer parts. || Nouvelles marques chinoises vendues depuis 2023–2025 (Tractafric : Chery Tiggo ; Alpha Motors : Jetour, Geely ; autres : Changan, JAC, Great Wall). Moteurs essence turbo à injection directe, boîtes CVT ou double embrayage ; forte dépendance au logiciel et aux pièces du concessionnaire.
+FWD, manual or CVT || Traction avant, manuelle ou CVT
+CVT overheating in traffic || Surchauffe de la CVT dans les bouchons
+FWD / AWD, 7-speed dual-clutch || Traction / 4×4, double embrayage 7 rapports
+Dual-clutch gearbox shudder in traffic || Broutement de la boîte à double embrayage dans les bouchons
+Turbo petrol needs correct oil and good fuel || L'essence turbo exige la bonne huile et un bon carburant
+FWD / AWD, dual-clutch || Traction / 4×4, double embrayage
+FWD, CVT or dual-clutch || Traction avant, CVT ou double embrayage
+Battery drain from electronics when parked || Batterie vidée par l'électronique à l'arrêt
+FWD, automatic or dual-clutch || Traction avant, automatique ou double embrayage

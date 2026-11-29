@@ -1,0 +1,58 @@
+%LEVEL RTK | Renault-Trucks-Fachmodul | Renault Trucks Kerax, Premium, Midlum, C, K und T in Kamerun: Identifizierung, DXi-Motoren, Optidriver, Druckluftanlage und bekannte Störungen.
+
+# RTK-01 | Renault Trucks | Renault Trucks identifizieren und diagnostizieren
+@practical Die FIN lesen (beginnt mit VF6 für Renault Trucks) und das Motorschild (DXi 11 oder DXi 13); die Luftbehälter entwässern und das Datum der Lufttrocknerpatrone prüfen; Fehler mit dem Diagnosegerät von Volvo/Renault Trucks lesen.
+Renault Trucks gehört seit 2001 zur **Volvo Group**. In Kamerun findet man den älteren **Kerax** (Baustelle, 1997–2013), **Premium / Premium Lander**, **Midlum** (Mittelklasse) und die neueren Baureihen **C, K und T** (ab 2013). Für Afrika werden C und K mit **Euro-3**-Motoren (DXi 11 und DXi 13) verkauft, die den lokalen Diesel besser vertragen als Euro 6.
+
+## Identifizierung
+- Die **FIN** beginnt mit **VF6**. Das Typschild im Türrahmen nennt die Achsformel (4×2, 6×4, 8×4) und die zulässigen Gewichte.
+- **DXi**-Motoren stammen von Volvo (DXi 11 ≈ Volvo D11, DXi 13 ≈ Volvo D13) mit **Pumpe-Düse-Elementen** (ein von der Nockenwelle betätigtes Pumpe-Düse-Element je Zylinder).
+- Getriebe: ZF-Schaltgetriebe oder **Optidriver** (automatisiertes Schaltgetriebe auf Basis des Volvo I-Shift; Kupplung und Gangwechsel werden mit Druckluft betätigt).
+
+## Typische Störungen in Kamerun
+- **Druckluftanlage**: Wasser in den Behältern, gesättigte **Lufttrocknerpatrone**, undichte Verbindungen. Schmutzige oder feuchte Luft schädigt die Optidriver-Steller und die EBS-Modulatoren (elektronisches Bremssystem). Behälter täglich entwässern und die Patrone mindestens jährlich wechseln.
+- **Optidriver**: „Kupplungsüberlastung“, kein Gang, langsame Schaltungen. Zuerst Luftdruck und -qualität, dann den Kupplungsverschleißwert und den Steller mit dem Gerät prüfen. Nach jeder Reparatur kalibrieren.
+- **Staub**: Kühler- und Ladeluftkühlerlamellen setzen sich auf Lateritpisten zu → Überhitzung und Leistungsverlust. Von der Motorseite her ausblasen.
+- **Außenplanetenachsen** (Kerax, K, 6×4 Bau): jede Radnabe hat ihr eigenes Öl. Den Stand bei jeder Wartung prüfen; ein undichter Nabendichtring ruiniert die Bremsbeläge.
+- **Blattfedern** und Rahmen: Überladung der Kipper bricht Federlagen und reißt Querträger.
+- **Elektrik**: korrodierte Stecker am Rahmen und an den Leuchten nach dem Waschen.
+
+## Diagnose
+Händlergerät: **Tech Tool** (Volvo Group). Fehlercodes verwenden MID/PID/SID- oder SPN/FMI-Nummern (Norm J1939). Viele Mehrmarken-Lkw-Geräte können sie lesen.
+
+?? Eine FIN von Renault Trucks beginnt mit:
++ VF6
+- VF3
+- WDB
+- LZZ
+= VF6 kennzeichnet Renault Trucks.
+?? Zu welchem Konzern gehört Renault Trucks seit 2001?
++ Volvo Group
+- Daimler Truck
+- Toyota
+- Sinotruk
+= DXi-Motoren und Elektronik stammen von Volvo.
+?? Optidriver ist:
++ Ein mit Druckluft betätigtes automatisiertes Schaltgetriebe
+- Eine Bremsbelagmarke
+- Ein Reifendrucksystem
+- Eine Sitzverstellung
+= Es braucht saubere, trockene Luft.
+?? Warum müssen die Luftbehälter täglich entwässert werden?
++ Wasser in der Luft schädigt Ventile, Getriebesteller und Bremsmodulatoren
+- Damit der Motor schneller anspringt
+- Um die Reifen zu kühlen
+- Um die Batterie zu laden
+= Auch die Lufttrocknerpatrone regelmäßig erneuern.
+?? Bei einer Außenplanetenachse hat jede Radnabe:
++ Ihr eigenes Öl, das geprüft werden muss
+- Motoröl aus der Ölwanne
+- Keine Schmierung
+- Die Batterie
+= Ein undichter Nabendichtring verschmutzt die Bremsen.
+?? Euro-3-Motoren werden in Afrika vor allem verwendet, weil:
++ Sie die lokale Dieselqualität vertragen und kein AdBlue brauchen
+- Sie lauter sind
+- Sie Benzin verwenden
+- Sie keine Injektoren haben
+= Euro-6-Systeme brauchen schwefelarmen Diesel und AdBlue.

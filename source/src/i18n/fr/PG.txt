@@ -1,0 +1,64 @@
+%LEVEL PEU | Module spécialiste Peugeot | Voitures, utilitaires et pick-up Peugeot au Cameroun de 1995 à 2025 : identification, moteurs, boîte automatique AL4, électronique BSI et pannes connues.
+
+# PEU-01 | Peugeot | Identifier les véhicules et moteurs Peugeot et leurs pannes connues
+@practical Lire le VIN (commence par VF3 pour Peugeot France) et le code moteur sur le bloc ou la plaque (ex. RHY = DW10 2.0 HDi, 9HZ = DV6 1.6 HDi, NFU = TU5 1.6) ; brancher un outil de diagnostic compatible Peugeot et lire les mémoires de défauts du BSI et du moteur.
+Peugeot est vendu neuf au Cameroun par **CAMI (CFAO Mobility)** : 301, 3008, 508 et le pick-up **Landtrek**. Le marché de l'occasion ajoute beaucoup de **206, 307, 406, 407, Partner, Expert et Boxer** venus d'Europe.
+
+## Identification
+- Le **VIN** commence par **VF3** (Peugeot, France). Le code moteur est un code court (3 caractères) frappé sur le bloc et imprimé sur la plaque sous le capot ou dans l'encadrement de porte.
+- **Diagbox** (logiciel concessionnaire Peugeot/Citroën, ancienne version PP2000/Lexia) ou un bon outil multimarque est nécessaire pour le calculateur habitacle, la boîte automatique et le codage des injecteurs.
+
+## Familles de moteurs
+| Code | Type | Monté sur | Problèmes connus |
+|---|---|---|---|
+| **TU3 / TU5** (KFV, NFU) | 1,4 / 1,6 essence | 206, 307, Partner | Bloc bobines, encrassement de la vanne de ralenti, fuites de liquide au boîtier de thermostat |
+| **EW10** (RFN, RFJ) | 2,0 essence | 406, 407, 307 | Bloc bobines, fuites d'huile, boîtier de thermostat |
+| **EP6** (5FW, 5FV) | 1,6 VTi / THP essence | 308, 3008, 508 | **Allongement de la chaîne de distribution**, consommation d'huile, calamine sur les soupapes d'admission (THP) |
+| **EB2** PureTech | 1,2 3 cyl. essence | 301, 308, 3008 | **Courroie de distribution baignant dans l'huile** qui s'use et envoie des particules dans la crépine de pompe à huile |
+| **DW8** (WJY) | 1,9 D atmosphérique | Partner, 206 | Très robuste ; fuites de pompe d'injection |
+| **DV6** (9HX, 9HZ) | 1,6 HDi | 206, 307, 308, 3008, Partner | **Le filtre d'alimentation d'huile du turbo (raccord banjo) se bouche** → turbo détruit ; fuites aux rondelles cuivre des injecteurs |
+| **DW10 / DW12** (RHY, RHR, 4HX) | 2,0 / 2,2 HDi | 406, 407, 508, Expert, Boxer | Injecteurs, pompe haute pression, EGR, volant bimasse |
+
+## Pannes typiques au Cameroun
+- **Roulements à aiguilles du train arrière** (206, 307, Partner) : les roues arrière penchent vers l'intérieur en haut et les bords intérieurs des pneus s'usent. Les roulements des bras tirés s'usent ; il faut refaire ou remplacer le bras.
+- **Boîte automatique AL4** (206 à 407, Partner) : passe en mode dégradé (bloquée en 3e, voyants « Sport/Neige » clignotants). Causes : électrovanne régulatrice de pression, huile basse ou brûlée, surchauffe. Vidanger avec la bonne procédure de niveau et tester les électrovannes avant de condamner la boîte.
+- **BSI** (Boîtier de Servitude Intelligent = calculateur habitacle) : l'entrée d'eau (joints de pare-brise, évacuations) fait agir seuls les feux, essuie-glaces ou la condamnation centrale. Sécher et nettoyer d'abord les connecteurs.
+- **FAP** (filtre à particules) avec additif : un **réservoir d'additif** (Eolys) doit être rempli environ tous les 80 000 à 120 000 km ; vide, le message « défaut antipollution » apparaît et le filtre se colmate.
+- **Mauvaises routes** : silentblocs des triangles avant, biellettes de barre stabilisatrice et supports moteur s'usent vite.
+
+?? Un VIN Peugeot fabriqué en France commence par :
++ VF3
+- JTD
+- WDB
+- KNA
+= VF3 identifie Peugeot (France).
+?? Sur une 206 ou un Partner, les roues arrière penchent vers l'intérieur en haut. Cause probable :
++ Roulements à aiguilles usés dans les bras arrière
+- Une batterie faible
+- Un filtre à gasoil bouché
+- Des plaquettes avant usées
+= Les roulements s'usent et le bras s'incline ; refaire ou remplacer le bras.
+?? Une boîte AL4 bloquée en 3e avec les voyants Sport/Neige clignotants est en :
++ Mode dégradé (secours)
+- Mode économie
+- Quatre roues motrices
+- Mode normal
+= Contrôler d'abord niveau et état de l'huile et tester l'électrovanne régulatrice de pression.
+?? Qu'est-ce qui se bouche sur le DV6 1,6 HDi et détruit le turbo ?
++ Le filtre d'alimentation d'huile dans le raccord banjo du tuyau d'huile du turbo
+- Le filtre d'habitacle
+- La mise à l'air du réservoir
+- L'évacuation de la clim
+= Remplacer le tuyau d'huile et son filtre à chaque remplacement du turbo et utiliser la bonne huile.
+?? Le « défaut antipollution » sur une Peugeot HDi avec FAP et additif signifie souvent :
++ Le réservoir d'additif du filtre à particules est vide
+- Les essuie-glaces sont usés
+- Les pneus sont sous-gonflés
+- Le code radio est perdu
+= Remplir l'additif et remettre le compteur à zéro avec l'outil de diagnostic.
+?? Le moteur 1,2 PureTech (EB2) est connu pour :
++ L'usure de la courroie de distribution qui baigne dans l'huile
+- La casse des ressorts à lames
+- La panne des freins pneumatiques
+- Les fuites de réducteurs de moyeu
+= Les particules de courroie bouchent la crépine de pompe à huile ; suivre l'intervalle de courroie mis à jour.

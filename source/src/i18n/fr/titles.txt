@@ -102,3 +102,23 @@ MAN-02 | MAN | Systèmes MAN : TipMatic, EBS, suspension pneumatique, ralentisse
 %CAT | Module spécialiste Caterpillar | Engins, moteurs et groupes électrogènes Caterpillar au Cameroun : identification, familles de moteurs, hydraulique, train de roulement, électronique et entretien par heures. Terminer d'abord L4-09.
 CAT-01 | Caterpillar | Identifier les engins et moteurs Caterpillar et le système d'entretien
 CAT-02 | Caterpillar | Systèmes des engins Cat : hydraulique, transmission, train de roulement et électronique
+%PEU | Module spécialiste Peugeot | Voitures, utilitaires et pick-up Peugeot au Cameroun de 1995 à 2025 : identification, moteurs, boîte automatique AL4, électronique BSI et pannes connues.
+PEU-01 | Peugeot | Identifier les véhicules et moteurs Peugeot et leurs pannes connues
+%RTK | Module spécialiste Renault Trucks | Renault Trucks Kerax, Premium, Midlum, C, K et T au Cameroun : identification, moteurs DXi, Optidriver, circuit d'air et pannes connues.
+RTK-01 | Renault Trucks | Identifier les Renault Trucks et les diagnostiquer
+%SUZ | Module spécialiste Suzuki | Petites voitures, SUV et camionnettes Carry Suzuki au Cameroun : identification, moteurs série K, boîte AGS, 4×4 et pannes connues.
+SUZ-01 | Suzuki | Identifier les véhicules et moteurs Suzuki et leurs pannes connues
+%KIA | Module spécialiste Kia | Voitures, SUV, monospaces et camionnettes série K Kia au Cameroun : identification, moteurs partagés avec Hyundai, diesels CRDi et pannes connues.
+KIA-01 | Kia | Identifier les véhicules et moteurs Kia et leurs pannes connues
+%ISU | Module spécialiste Isuzu | Pick-up D-Max et camions séries N et F Isuzu au Cameroun : identification, diesels 4J et 4H, sensibilité du common rail et pannes connues.
+ISU-01 | Isuzu | Identifier les pick-up et camions Isuzu, leurs moteurs et pannes connues
+%MAZ | Module spécialiste Mazda | Voitures, SUV et pick-up BT-50 / série B Mazda au Cameroun : identification, moteurs MZR et Skyactiv, diesel WL et pannes connues.
+MAZ-01 | Mazda | Identifier les véhicules et moteurs Mazda et leurs pannes connues
+%FOR | Module spécialiste Ford | Ford Ranger, Everest, Focus, Kuga, Explorer et Transit au Cameroun : identification, moteurs Duratorq et EcoBoost, boîtes et pannes connues.
+FOR-01 | Ford | Identifier les véhicules et moteurs Ford et leurs pannes connues
+%SNT | Module spécialiste Sinotruk | Camions Sinotruk HOWO et Sitrak au Cameroun : identification, moteur WD615, boîte HW19710, ponts à réducteurs de moyeu et pannes connues.
+SNT-01 | Sinotruk | Identifier les camions Sinotruk HOWO et leurs pannes connues
+%SHX | Module spécialiste Shacman | Camions Shacman F2000, F3000, H3000, X3000 et L3000 au Cameroun : identification, moteurs Weichai, boîtes Fast Gear et pannes connues.
+SHX-01 | Shacman | Identifier les camions Shacman et leurs pannes connues
+%CHN | Module marques chinoises | Chery, Jetour, Geely, Changan, JAC et Great Wall au Cameroun : identification, moteurs essence turbo, boîtes CVT et double embrayage, logiciels et pièces.
+CHN-01 | Marques chinoises | Identifier les voitures chinoises et y travailler en sécurité

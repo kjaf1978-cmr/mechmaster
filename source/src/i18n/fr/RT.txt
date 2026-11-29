@@ -1,0 +1,58 @@
+%LEVEL RTK | Module spécialiste Renault Trucks | Renault Trucks Kerax, Premium, Midlum, C, K et T au Cameroun : identification, moteurs DXi, Optidriver, circuit d'air et pannes connues.
+
+# RTK-01 | Renault Trucks | Identifier les Renault Trucks et les diagnostiquer
+@practical Lire le VIN (commence par VF6 pour Renault Trucks) et la plaque moteur (DXi 11 ou DXi 13) ; purger les réservoirs d'air et vérifier la date de la cartouche de dessiccateur ; lire les défauts avec l'outil de diagnostic Volvo/Renault Trucks.
+Renault Trucks appartient au **groupe Volvo** depuis 2001. Au Cameroun on trouve l'ancien **Kerax** (chantier, 1997–2013), le **Premium / Premium Lander**, le **Midlum** (porteur moyen) et les gammes récentes **C, K et T** (depuis 2013). Pour l'Afrique, les C et K sont vendus avec des moteurs **Euro 3** (DXi 11 et DXi 13), qui supportent mieux le gasoil local que l'Euro 6.
+
+## Identification
+- Le **VIN** commence par **VF6**. La plaque constructeur dans l'encadrement de porte indique la configuration d'essieux (4×2, 6×4, 8×4) et les poids autorisés.
+- Les moteurs **DXi** sont d'origine Volvo (DXi 11 ≈ Volvo D11, DXi 13 ≈ Volvo D13) avec **injecteurs-pompes** (un injecteur-pompe par cylindre actionné par l'arbre à cames).
+- Boîtes : manuelle ZF ou **Optidriver** (boîte manuelle robotisée issue de la Volvo I-Shift ; l'embrayage et les passages sont commandés par air).
+
+## Pannes typiques au Cameroun
+- **Circuit d'air** : eau dans les réservoirs, **cartouche de dessiccateur** saturée, raccords qui fuient. Un air sale ou humide abîme les actionneurs de l'Optidriver et les modulateurs de l'EBS (freinage électronique). Purger les réservoirs chaque jour et changer la cartouche au moins chaque année.
+- **Optidriver** : « surcharge embrayage », pas de rapport, passages lents. Contrôler d'abord pression et qualité de l'air, puis la valeur d'usure d'embrayage et l'actionneur avec l'outil. Étalonner après toute réparation.
+- **Poussière** : les ailettes du radiateur et de l'échangeur se bouchent sur les pistes en latérite → surchauffe et perte de puissance. Souffler depuis le côté moteur.
+- **Ponts à réducteurs de moyeu** (Kerax, K, 6×4 chantier) : chaque moyeu contient sa propre huile. Contrôler le niveau à chaque entretien ; un joint de moyeu qui fuit ruine les garnitures de frein.
+- **Ressorts à lames** et châssis : la surcharge des bennes casse les lames et fissure les traverses.
+- **Électricité** : connecteurs corrodés au châssis et aux feux après lavage.
+
+## Diagnostic
+Outil concessionnaire : **Tech Tool** (groupe Volvo). Les codes défaut utilisent les numéros MID/PID/SID ou SPN/FMI (norme J1939). Beaucoup d'outils poids lourds multimarques savent les lire.
+
+?? Un VIN Renault Trucks commence par :
++ VF6
+- VF3
+- WDB
+- LZZ
+= VF6 identifie Renault Trucks.
+?? Depuis 2001, Renault Trucks fait partie de quel groupe ?
++ Groupe Volvo
+- Daimler Truck
+- Toyota
+- Sinotruk
+= Les moteurs DXi et l'électronique sont d'origine Volvo.
+?? L'Optidriver est :
++ Une boîte manuelle robotisée commandée par air comprimé
+- Une marque de plaquettes
+- Un système de pression des pneus
+- Un réglage de siège
+= Il dépend d'un air propre et sec.
+?? Pourquoi purger chaque jour les réservoirs d'air ?
++ L'eau dans l'air abîme les valves, les actionneurs de boîte et les modulateurs de frein
+- Pour démarrer plus vite
+- Pour refroidir les pneus
+- Pour charger la batterie
+= Remplacer aussi régulièrement la cartouche de dessiccateur.
+?? Sur un pont à réducteurs de moyeu, chaque moyeu de roue :
++ Contient sa propre huile à contrôler
+- Utilise l'huile moteur du carter
+- N'a besoin d'aucune lubrification
+- Contient la batterie
+= Un joint de moyeu qui fuit pollue les freins.
+?? Les moteurs Euro 3 sont utilisés en Afrique surtout parce que :
++ Ils supportent la qualité du gasoil local et n'ont pas besoin d'AdBlue
+- Ils sont plus bruyants
+- Ils roulent à l'essence
+- Ils n'ont pas d'injecteurs
+= Les systèmes Euro 6 exigent un gasoil à très basse teneur en soufre et de l'AdBlue.
