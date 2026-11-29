@@ -1,0 +1,438 @@
+%LEVEL L5 | Level 5 – Master Technician (Meister) | Mastery: advanced diagnosis, overhauls to tolerance, failure analysis, fleet and workshop management, training apprentices, quality and the Meister examination.
+
+# L5-01 | Diagnostics | Advanced diagnosis: intermittent faults and case studies
+@practical Solve three real intermittent faults from start to finish, documenting each step; produce a case-study report that another technician could follow.
+Master technicians are measured by how they handle the faults nobody else could fix: intermittent, multi-system, or caused by previous bad repairs.
+
+## Tactics for intermittent faults
+- **Reproduce the conditions** from freeze-frame data: temperature, speed, load, humidity (after rain? washing?), road surface (vibration).
+- **Wiggle test**: with live data or a scope connected, move harnesses and connectors section by section; tap components.
+- **Heat/cool test**: heat gun on a suspected sensor or module (moderately), freeze spray on solder joints.
+- **Data logging**: record long drives on a scan tool or logger; look at what changes just before the fault.
+- **Voltage drop under load** on powers and grounds; check grounds at engine, body, ECU.
+- Check for **previous repairs**: aftermarket alarms and radios spliced into wiring are frequent causes.
+- Check **TSBs and software updates**: many "faults" are fixed by reprogramming.
+
+## Case study 1 – Hilux 2KD-FTV, power loss and black smoke under load
+Complaint: low power and black smoke uphill, no warning light. Data: boost actual 0.5 bar below desired at full load; MAF reading low. Visual: intercooler hose oily, small split on the underside. Root cause analysis: why oily? Blow-by high → compression test shows cylinder 3 low; injector 3 back-leak high; black deposits around injector 3: **leaking copper washer** had caused carbon buildup and ring damage. Repair: hose replaced immediately (symptom), injector seat repair and washer, injector replaced and coded; customer informed that ring wear on cylinder 3 requires monitoring of oil consumption – the root cause was the injector seat leak not repaired early.
+
+## Case study 2 – Corolla E120 1ZZ-FE, high oil consumption
+1 L / 1 000 km. Compression normal dry, PCV fine, no leaks. Known issue: early 1ZZ-FE (approx. 1998–2002) oil control rings carbon up and stick → oil consumption. Fix: piston and ring replacement with updated parts (not just valve stem seals). Lesson: know model-specific weaknesses before quoting.
+
+## Case study 3 – Mercedes Actros, intermittent loss of power and gearbox in neutral
+Fault codes in several modules (U-codes). Measured CAN bus resistance 60 Ω OK, but voltage dropped intermittently. Found chafed harness behind the cab on the chassis where the cab tilts: insulation worn, CAN-H touching ground. Repair per wiring repair standard, rerouted with protection.
+
+## Case study 4 – Land Cruiser 200 1VD-FTV, coolant loss with no visible leak
+Pressure test passes cold; combustion gas detected in coolant (block test turns yellow) only after long highway drive. Known: 1VD has potential cylinder liner/head gasket issues and in some markets injector problems. Endoscope inspection showed a clean steam-cleaned piston on one cylinder. Diagnosis: head gasket. Learning: some leaks only open when hot under boost.
+
+## The master's rule
+**Measure, don't guess. Ask "why" until the root cause is physical and fixable.** Then communicate clearly: what failed, why, what was done, what to watch.
+
+?? Best first tactic for an intermittent fault that occurs only after rain:
++ Reproduce the conditions (e.g. water spray on harnesses/connectors) while monitoring data
+- Replace the ECU
+- Ignore it
+- Change the oil
+= Water ingress is a common intermittent cause.
+?? A wiggle test is done:
++ While monitoring live data or a scope, moving wiring and connectors section by section
+- By shaking the car violently
+- On tyres only
+- With the engine removed
+= It pinpoints the exact location of a poor connection.
+?? Why investigate previous repairs on an intermittent electrical fault?
++ Aftermarket accessories and poor splices often cause faults
+- Previous repairs never matter
+- To charge more
+- To find the owner
+= Inspect alarm and radio installations.
+?? In case study 1, the root cause of the oily hose and power loss was:
++ A leaking injector seat washer causing carbon build-up and ring damage
+- Bad tyres
+- Wrong paint
+- Brake fade
+= The hose split was a symptom.
+?? Known oil consumption on early Toyota 1ZZ-FE is typically due to:
++ Oil control rings sticking with carbon
+- Bad coolant
+- Fuel pump failure
+- Gearbox oil
+= The fix is updated pistons/rings.
+?? Software updates and TSBs should be checked because:
++ Many recurring faults are resolved by manufacturer reprogramming or known fixes
+- They are only for new cars
+- They change paint colour
+- They are not relevant
+= Always check before diagnosing from scratch.
+?? The master's rule of diagnosis is:
++ Measure, don't guess; find the physical root cause
+- Replace the most likely part
+- Clear the codes and hope
+- Blame the customer
+= Evidence-based repairs.
+?? A combustion leak that shows only after a long hot drive suggests:
++ A head gasket or liner leak that opens under heat and boost
+- A perfect engine
+- Low tyre pressure
+- A dead battery
+= Test after recreating conditions.
+
+# L5-02 | Engine | Engine overhaul: measurement, machining and assembly to tolerance
+@diagram engine-parts
+@practical Overhaul a diesel engine under supervision: disassemble, clean, crack-test the head, measure every specified dimension and record on a measurement sheet, decide repair/replace, assemble with Plastigage checks, torque-angle procedures, and run-in.
+## Disassembly and inspection
+Mark all parts (bearing caps, rods – they are matched), keep valves in order, photograph timing alignment. Inspect for root cause of failure: scored bearings (dirt, oil starvation), cracked pistons (overheating, injector), dusting (air leak), coolant in oil (gasket, liner seal, oil cooler).
+
+## Key measurements (always to the specific engine's manual)
+| Item | Tool | What is checked |
+|---|---|---|
+| Cylinder head flatness | Straight edge + feeler | Warpage (often max 0.05–0.10 mm) – skim if within limits |
+| Cylinder bore | Bore gauge | Diameter, **taper** (top vs bottom), **out-of-round** |
+| Piston | Micrometer | Diameter at specified point; piston-to-bore clearance |
+| Piston rings | Feeler | **End gap** (in bore), side clearance in groove |
+| Crankshaft journals | Micrometer | Diameter, taper, out-of-round; undersize grinding options |
+| Bearing clearance | **Plastigage** or bore gauge + micrometer | Oil clearance (e.g. 0.03–0.06 mm) |
+| Crank end-float | Dial gauge | Thrust washer wear |
+| Connecting rods | Alignment jig | Bend/twist |
+| Valves | Micrometer, V-blocks | Stem wear, run-out, margin |
+| Valve guides | Bore gauge / dial | Stem-to-guide clearance |
+| Valve springs | Square, spring tester | Free length, squareness, load |
+| Piston protrusion (diesels) | Dial gauge | Determines **head gasket thickness** grade (e.g. Toyota 1KD/2KD, 1HZ, Mercedes OM606 use graded gaskets) |
+| Liner protrusion (wet liners: trucks, Cat) | Dial gauge | Ensures gasket clamping |
+
+## Machining decisions
+Rebore and oversize pistons, or hone (cross-hatch pattern ~45° for ring seating); grind crankshaft to undersize with matching bearings; skim head (check minimum height!); replace or recut valve seats; lap valves.
+
+## Assembly
+Absolute cleanliness, oil galleries flushed and brushed; **assembly lube** on bearings, cam lobes; ring gaps staggered as specified; piston orientation marks (front arrow/notch); new **torque-to-yield (stretch) bolts** for head and often con-rods – these must not be reused – tightened in **sequence** with **torque + angle** (e.g. 40 N·m, then 90°, then 90°); timing set exactly with locking tools; prime oil system before first start (crank without injection until oil pressure).
+
+## Run-in
+Initial run at varied moderate rpm, check leaks, oil pressure, temperature; drive with varying loads (avoid long idling and avoid full load for the first ~1 000 km on diesels per manufacturer advice); change oil and filter early (e.g. at 1 000–1 500 km); retorque only if specified (most modern TTY bolts are not retorqued).
+
+?? Plastigage is used to measure:
++ Bearing oil clearance
+- Tyre pressure
+- Valve spring length
+- Battery voltage
+= The crushed thread width indicates clearance.
+?? Why are torque-to-yield head bolts not reused?
++ They are stretched into their plastic range during tightening and lose clamping ability
+- They change colour
+- They are too short
+- They are magnetic
+= Always fit new TTY bolts.
+?? Measuring piston protrusion on a diesel determines:
++ The required head gasket thickness grade
+- The fuel pump size
+- The tyre size
+- The paint code
+= Wrong grade risks valve/piston contact or low compression.
+?? Cylinder taper is the difference between:
++ Bore diameter at the top and at the bottom of ring travel
+- Two cylinders' colours
+- Valve sizes
+- Rod lengths
+= Wear is greatest at the top of ring travel.
+?? What is the typical honing cross-hatch angle?
++ About 45° (per spec, often 40–60° included)
+- 0°
+- 90°
+- 180°
+= It holds oil and seats rings.
+?? Before the first start of a rebuilt engine you should:
++ Prime the oil system by cranking without injection until oil pressure builds
+- Start immediately at full throttle
+- Remove the oil filter
+- Run without coolant
+= Dry starts damage new bearings.
+?? Scored bearings with embedded particles indicate:
++ Dirt contamination in the oil
+- Too much oil
+- Perfect lubrication
+- New oil
+= Find the source: filter bypass, poor cleaning, dusting.
+?? Head flatness is checked with:
++ A precision straight edge and feeler gauges
+- A tape measure
+- A multimeter
+- A tyre gauge
+= Check lengthwise and diagonally.
+
+# L5-03 | Transmission | Gearbox and differential overhaul and setup
+@diagram differential
+@practical Rebuild a differential: measure pinion depth, set bearing preload (rotating torque or crush sleeve), set backlash, verify tooth contact pattern with marking compound; rebuild a manual gearbox with new synchros and bearings.
+## Differential setup sequence
+1. **Pinion depth**: correct position of the pinion relative to the crown wheel centre, set with shims (measured with a pinion depth gauge or by pattern).
+2. **Pinion bearing preload**: measured as rotating torque (e.g. 1–2 N·m new bearings) using a collapsible spacer (crush sleeve) or solid spacer with shims. Too tight = overheating; too loose = noise and wear.
+3. **Carrier bearing preload and backlash**: adjust with threaded adjusters or shims; backlash measured with a dial gauge on a crown-wheel tooth (e.g. 0.13–0.18 mm).
+4. **Tooth contact pattern**: paint teeth with marking compound, rotate under load, read pattern on drive and coast sides. Ideal: centred on the tooth.
+   - Pattern toward tooth top (face) = pinion too far out → add pinion shim.
+   - Pattern toward root (flank) = pinion too deep → reduce shim.
+   - Toe/heel position is adjusted mostly by backlash.
+5. Final torques, new pinion nut (staked), new seals, correct oil (with LSD additive if required).
+
+## Manual gearbox overhaul essentials
+- Clean, inspect gears for pitting, chipped teeth, worn dogs; check **synchro ring-to-cone gap** (e.g. min 0.8 mm – feeler between ring and gear cone).
+- Check shift forks for wear against the sleeve groove.
+- Bearings: replace if rough or noisy; measure end-play of shafts and set with selective circlips/shims.
+- Assemble with gear oil; check all gears select smoothly before refitting.
+
+## Automatic transmission overhaul (overview)
+Specialised work: replace all friction plates, steels as needed, seals, filter; check clutch pack clearances; clean valve body meticulously (separator plates, check balls positions); replace or rebuild torque converter; update with known fixes (e.g. valve body updates); after installation, perform **adaptation reset/relearn** with the scan tool.
+
+?? Pinion bearing preload is commonly checked by:
++ Measuring the torque needed to rotate the pinion
+- Measuring oil colour
+- Weighing the pinion
+- Counting the teeth
+= Specified in N·m on the manual.
+?? A contact pattern concentrated near the tooth root (flank) indicates:
++ Pinion is too deep – reduce pinion shim thickness
+- Perfect setup
+- Pinion too far out
+- Backlash zero
+= Adjust and recheck.
+?? What is a collapsible spacer (crush sleeve)?
++ A sleeve that deforms as the pinion nut is tightened to set bearing preload
+- A suspension bush
+- A brake part
+- A fuel filter
+= Usually not reusable.
+?? The synchro ring-to-cone gap checks:
++ Synchro ring wear
+- Clutch disc thickness
+- Tyre tread
+- Shaft colour
+= Small gap = worn ring.
+?? After installing an overhauled automatic transmission, you should:
++ Reset and relearn adaptations with a scan tool and road test
+- Drive at maximum load immediately
+- Never check fluid level
+- Disconnect the TCM
+= Adaptive values must match the new clutches.
+?? Too much pinion bearing preload causes:
++ Overheating and early bearing failure
+- Quieter operation permanently
+- Better fuel economy
+- No effect
+= Preload must be within spec.
+?? Which oil may an LSD need?
++ Gear oil with friction modifier/LSD additive as specified
+- Engine oil
+- Brake fluid
+- ATF in all cases
+= Without it, clutches chatter in turns.
+?? Shift fork wear is checked against:
++ The synchro sleeve groove clearance
+- The tyre width
+- The battery
+- The radiator
+= Excess clearance causes jumping out of gear.
+
+# L5-04 | Management | Failure analysis and fleet maintenance management
+@practical Build a preventive maintenance plan for a small fleet (e.g. 5 Hilux, 2 Hiace, 1 MAN truck, 1 Caterpillar backhoe) with intervals adapted to local conditions, a parts stock list, and a failure log with root-cause analysis for three failures.
+## Root-cause analysis (RCA)
+**5 Whys** method: "The engine seized. Why? No oil pressure. Why? Oil pump pickup blocked. Why? Sludge. Why? Oil changes every 20 000 km with low-grade oil. Why? No maintenance plan and cheapest oil purchased." The fix is the **plan and oil policy**, not just a new engine.
+Also use **fishbone (Ishikawa) diagrams** grouping causes: Man (driver/mechanic), Machine, Material (parts, oil, fuel), Method (procedures), Environment (dust, heat, roads), Measurement.
+## Failure modes
+- **Wear** (gradual), **fatigue** (cracks from repeated loading: springs, frames), **overload** (sudden breakage), **corrosion**, **overheating**, **contamination**. Read the failed part: beach marks on a fatigue fracture, blueing from heat, scoring from dirt.
+## Fleet maintenance
+- **Preventive maintenance (PM)**: scheduled by km, hours or time, adapted to severe conditions.
+- **Predictive maintenance**: based on condition: oil analysis (laboratory analysis of used oil shows wear metals, silicon from dust, coolant, fuel dilution – used by Caterpillar S·O·S program and many fleets), tyre tread measurements, brake lining measurement, battery testing, telematics data.
+- **Corrective**: repair after failure – the most expensive when unplanned (downtime, towing, secondary damage).
+- KPIs (key performance indicators): availability (%), MTBF (mean time between failures), MTTR (mean time to repair), cost per km, fuel per 100 km, tyre cost per km.
+- **Driver daily checks** (walk-around checklists) catch problems early; train drivers (see Driver curriculum).
+- **Parts strategy**: genuine vs quality aftermarket vs counterfeit. Counterfeit filters, brake pads and bearings are widespread; buy from authorised distributors (e.g. CFAO/Toyota dealer network, brand dealers), check packaging and quality marks; keep critical spares (filters, belts, hoses, brake parts) in stock for remote sites.
+
+?? The 5 Whys method aims to:
++ Find the underlying root cause behind a failure
+- Count spare parts
+- Increase prices
+- Paint the workshop
+= Fixing only the symptom leads to repeat failures.
+?? Beach marks on a fracture surface indicate:
++ Fatigue failure from repeated loading
+- Sudden overload
+- Corrosion only
+- Manufacturing paint
+= Progressive crack growth leaves those marks.
+?? Oil analysis showing high silicon indicates:
++ Dust/dirt entering the engine (air intake leak or filter problem)
+- Fuel dilution
+- Coolant leak
+- Normal new oil
+= Silicon comes from sand and dust.
+?? MTBF means:
++ Mean time between failures
+- Maximum torque before failure
+- Motor tuning by fuel
+- Minimum tyre break force
+= A reliability KPI.
+?? Predictive maintenance is based on:
++ Condition monitoring such as oil analysis and measurements
+- Waiting for breakdowns
+- Random replacement
+- Painting
+= It replaces parts when data shows they need it.
+?? Which is generally the most expensive maintenance type for a fleet?
++ Unplanned corrective repair after failure
+- Planned preventive service
+- Daily checks
+- Oil analysis
+= Downtime and secondary damage add cost.
+?? A fishbone diagram groups causes into categories such as:
++ Man, Machine, Material, Method, Environment, Measurement
+- Red, blue, green
+- Front, rear
+- Morning, evening
+= Structured cause analysis.
+?? Why keep critical spares stock for remote sites?
++ To avoid long downtime waiting for simple parts
+- To increase weight
+- Because parts never fail
+- For decoration
+= Filters, belts, hoses and brake parts are the usual list.
+
+# L5-05 | Management | Workshop management, quotations, ethics and customer communication
+@practical Prepare a complete written quotation for a timing belt job and a brake job with labour times, parts and options; explain it to a customer in plain language; handle a complaint role-play.
+## Quotations
+A professional quote lists: customer complaint, diagnosis findings (with evidence – photos, measurements), required work (safety-critical first), recommended work (soon), optional work, parts (genuine/OEM-quality/aftermarket options with prices), labour hours × rate (use published labour times where available), consumables, tax, validity date, and warranty terms.
+## Prioritising for the customer
+1. **Safety-critical now** (brakes, steering, tyres, fuel leaks).
+2. **Prevents expensive damage soon** (timing belt at interval, leaking water pump, oil leaks onto clutch).
+3. **Maintenance due** (fluids, filters).
+4. **Comfort/cosmetic**.
+Explain with simple language and show the old part or photo. Never pressure customers; never recommend unnecessary work.
+## Ethics and professional honour
+- Honesty: fit the parts stated, return old parts on request.
+- Competence: work within your trained level (e.g. hybrids, airbags).
+- Safety and environment: dispose of used oil, coolant, batteries, tyres and refrigerant through approved channels – never into the soil or drains. Used oil can be collected by recyclers.
+- Warranty: stand behind your work; analyse comebacks without blame, improve the process.
+## Workshop organisation
+Clean bays, 5S (sort, set in order, shine, standardise, sustain), tool control, calibration of torque wrenches and measuring instruments, job card flow (reception → diagnosis → quote approval → repair → quality check → handover), information access (manuals, diagnostics software subscriptions), and continuous training.
+
+?? Which work should be listed first on a quote?
++ Safety-critical items such as brakes, steering and tyres
+- Cosmetic items
+- Optional accessories
+- Air fresheners
+= Customers must understand what is unsafe.
+?? What is the correct way to dispose of used engine oil?
++ Through an approved collector/recycler – never into soil or drains
+- Pour it on the road to stop dust
+- Burn it in the open
+- Put it in rivers
+= Used oil contaminates groundwater.
+?? 5S in workshop organisation stands for:
++ Sort, Set in order, Shine, Standardise, Sustain
+- Five spanners
+- Speed, Strength, Safety, Style, Sound
+- Five suppliers
+= A Japanese lean method.
+?? Why calibrate torque wrenches regularly?
++ They drift with use and give wrong torque values
+- To change their colour
+- It is not necessary
+- To make them lighter
+= Typically yearly or per number of cycles.
+?? A customer asks for the old parts. You should:
++ Return them – it builds trust and proves the work was done
+- Refuse
+- Throw them away
+- Charge extra
+= Transparency is professional practice.
+?? A professional quote should include:
++ Findings with evidence, prioritised work, parts options, labour, total and validity
+- Only a total price
+- Only the mechanic's name
+- Nothing written
+= Clear documentation avoids disputes.
+?? A technician without hybrid training is asked to replace an HV battery. The professional answer:
++ Decline or refer to trained colleagues; work within competence
+- Do it quickly
+- Ask the customer to do it
+- Use wet gloves
+= Competence limits are part of professional ethics.
+?? A comeback (repeat repair) should be handled by:
++ Analysing the cause without blame and improving the process
+- Blaming the customer
+- Ignoring it
+- Charging double
+= Learn from every comeback.
+
+# L5-06 | Mastery | Training apprentices, quality assurance and the Meister examination
+@practical Plan and deliver a 1-hour practical training to an apprentice on one Level 1 or 2 topic; evaluate with a checklist. Complete the Meister competency portfolio and pass the final examination in this app.
+## The Meister role
+In the German "Meister" tradition, the master craftsman: (1) masters the technical trade, (2) runs a business or workshop, (3) is legally entitled to train apprentices, (4) guarantees quality and safety. This app's Meister graduation documents those competencies.
+## Teaching method: the 4-step method (Vier-Stufen-Methode)
+1. **Prepare**: explain the purpose, check prior knowledge, prepare tools and safety.
+2. **Demonstrate and explain**: show the task slowly, explaining *what*, *how* and *why*.
+3. **Apprentice imitates**: the apprentice does it while explaining; correct gently.
+4. **Practise and conclude**: repeat until independent; give feedback; assess.
+Feedback rules: specific, immediate, balanced, focused on the task not the person.
+## Quality assurance
+Final inspection checklist on every job (torques marked, fluids correct, no leaks, no warning lights, clean vehicle, road test), second-person check on safety-critical work (brakes, steering, wheels), records kept, customer handover explanation.
+## Meister competency portfolio (documented capabilities)
+To graduate, the learner documents (with photos, job cards, signatures from a supervising master or instructor where possible):
+- 20 complete services on cars and light trucks; 5 on heavy trucks or machines.
+- 10 brake jobs (disc and drum) incl. bleeding; 2 air-brake inspections.
+- 5 suspension/steering repairs with alignment.
+- 10 electrical diagnoses incl. charging/starting and one CAN bus fault.
+- 10 engine-management diagnoses using scan tool and live data, with written reports.
+- 3 diesel injection diagnoses (back-leak, rail pressure, injector coding).
+- 1 complete engine overhaul with measurement sheet.
+- 1 differential or gearbox overhaul.
+- 2 A/C diagnoses and recharges by weight.
+- 2 body repairs with paint preparation.
+- 1 fleet maintenance plan and 3 root-cause analyses.
+- 1 training session delivered to an apprentice.
+The app tracks these entries in the **Portfolio** screen and prints the record with your certificate.
+
+?? In the 4-step training method, step 3 is:
++ The apprentice imitates the task while explaining it
+- The trainer leaves
+- The exam
+- Paperwork only
+= Prepare, demonstrate, imitate, practise.
+?? Good feedback is:
++ Specific, immediate, balanced and focused on the task
+- Vague and delayed
+- Only negative
+- Only about personality
+= It improves performance without discouraging.
+?? A second-person check is especially important for:
++ Safety-critical work like brakes, steering and wheel fitting
+- Washing the car
+- Radio presets
+- Air fresheners
+= Errors there can kill.
+?? The Meister is traditionally entitled to:
++ Train apprentices and run a workshop business, guaranteeing quality
+- Only drive trucks
+- Only sell parts
+- Only paint cars
+= A combination of technical, business and teaching mastery.
+?? Which item belongs in the final inspection of every job?
++ Checking torques, fluids, leaks, warning lights, and a road test
+- Changing the radio station
+- Adjusting the mirrors only
+- Nothing
+= Quality is verified, not assumed.
+?? Why document competencies in a portfolio?
++ To prove practical mastery with evidence, not just theory
+- To increase paperwork for its own sake
+- It is not useful
+- Only for tax
+= Employers and customers trust evidence.
+?? What is the main purpose of step 2 (demonstrate and explain)?
++ Show the task slowly explaining what, how and why
+- Let the apprentice fail alone
+- Test the apprentice
+- Clean the tools
+= Understanding "why" builds diagnostic thinking.
+?? The goal of a master technician is to:
++ Repair right the first time, find root causes, and develop others
+- Replace as many parts as possible
+- Work as fast as possible without checks
+- Avoid training others
+= Quality, knowledge and leadership.

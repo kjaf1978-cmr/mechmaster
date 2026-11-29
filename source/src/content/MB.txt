@@ -1,0 +1,213 @@
+%LEVEL MB | Mercedes-Benz specialist module | Mercedes-Benz cars, vans and trucks in Cameroon 1995–2025: identification, engines, electronics, truck systems and known faults.
+
+# MB-01 | Mercedes-Benz | Identifying Mercedes-Benz vehicles, engines and diagnostics
+@practical Read the VIN and data card of a Mercedes car and a Mercedes truck; identify the engine code (OM/M number) and model series (W/S/V/C numbers); connect a scan tool and read all control units.
+Mercedes-Benz vehicles in Cameroon range from 1990s–2000s E-Class and C-Class taxis and private cars (many imported used from Europe), Sprinter vans and minibuses, G-Class and ML/GLE SUVs, to the very common **trucks**: Actros, Axor, Atego, and older SK/NG and L-series trucks, plus Mercedes buses.
+
+## Model series codes
+- Cars: **W** (saloon), **S** (estate/station wagon), **C** (coupé), **A** (cabriolet), **V** (long wheelbase), and **X/H** for some SUVs. Examples: **W124** (E-Class 1985–1996), **W210** (E-Class 1995–2002), **W211** (E-Class 2002–2009), **W212** (2009–2016), **W213** (2016–2023); **W202/W203/W204/W205/W206** (C-Class); **W163/W164/W166** (ML/GLE); **W463** (G-Class); **W906/W907** (Sprinter).
+- Trucks: **Actros MP1–MP5** (1996–2025), **Axor** (2001–2013), **Atego** (1998–2025), **Zetros** (off-road truck).
+
+## Engine codes
+- **OM** = Ölmotor (diesel), **M** = Motor (petrol). The number is the family.
+- Car diesels: **OM601/602/603/605/606** (mechanical injection, very durable – the "taxi" engines), **OM611/612/613** (first common-rail CDI), **OM646/647/648**, **OM642** (V6 CDI), **OM651** (2.1 L four-cylinder CDI), **OM654/656** (current).
+- Car petrols: **M111, M112, M113, M271, M272, M273, M274, M276, M264**.
+- Truck/van diesels: **OM904/906** (Atego/Axor), **OM926**, **OM457** (Axor/Actros 12 L), **OM501/502** (Actros V6/V8), **OM470/471/473** (new Actros), **OM934/936** (new Atego).
+
+## Diagnostics
+Mercedes uses dealer software **Xentry** (older **DAS** on Star Diagnosis). Mercedes cars have many control units linked by CAN; a full **quick test** (all-module scan) should be the first step. Mercedes trucks also use Xentry Truck. The vehicle's **data card** (Datenkarte) lists all factory options (SA codes) – essential for ordering parts. Many Mercedes parts must be coded (SCN coding) online with the dealer system after replacement (e.g. engine ECUs, transmission control units).
+
+?? In Mercedes engine codes, "OM" means:
++ Diesel engine (Ölmotor)
+- Original model
+- Oil Mercedes
+- Old motor petrol
+= "M" alone = petrol.
+?? Which Mercedes car diesel family uses mechanical injection and is famous for durability?
++ OM601/602/603/606
+- OM651
+- OM654
+- M274
+= These powered many W124/W210 taxis.
+?? W210 refers to:
++ Mercedes E-Class 1995–2002
+- A Sprinter van
+- An Actros truck
+- A G-Class
+= W = saloon body series code.
+?? Mercedes dealer diagnostic software is called:
++ Xentry (older: DAS)
+- Techstream
+- MUT-III
+- Cat ET
+= Quick test scans all modules.
+?? Why is the Mercedes data card important?
++ It lists all factory-fitted options needed to order the right parts
+- It is the radio code
+- It shows fuel price
+- It replaces the VIN
+= SA codes define the exact equipment.
+?? OM457 is used mainly in:
++ Axor and Actros trucks
+- A-Class cars
+- Smart cars
+- Motorcycles
+= 12 L inline six with unit pumps.
+?? Many replaced Mercedes control units must be:
++ Coded/programmed with the dealer system (SCN coding)
+- Painted
+- Left unconnected
+- Filled with oil
+= Without coding they may not work.
+?? The first step on a Mercedes with several faults should be:
++ A full quick test reading all control units
+- Replacing the battery
+- Replacing the ECU
+- Clearing codes without reading
+= Faults in one module often affect others.
+
+# MB-02 | Mercedes-Benz | Mercedes car and van engines, gearboxes and known faults
+@practical On a Mercedes CDI diesel, check injector seals for leaks (black deposits), read rail pressure and injector corrections; on a 7G-Tronic gearbox, check fluid level by the dipstick-tool method at specified temperature.
+| Engine / system | Vehicles | Known issues to check first |
+|---|---|---|
+| **OM601/602/603/605/606** | W124, W201, W202, W210, G-Class, older Sprinter | Very durable; injection pump/injector maintenance, vacuum system (engine stop, door locks, climate), timing chain stretch at very high mileage, glow plugs |
+| **OM611/612/613** (CDI) | W202, W203, W210, W211, Sprinter W901–905, ML W163 | Injector copper seal leaks ("black death" – carbon around injectors), injector return line leaks, rail pressure regulators, intake swirl flaps |
+| **OM646/647/648** | W203, W211, Sprinter W906, Vito W639 | Injector seals, EGR, timing chain on some, intake manifold flaps |
+| **OM642 V6 CDI** | W211/W212, ML/GL W164/W166, Sprinter W906, G-Class | Oil cooler seals leaking into the V, swirl flap actuator, DPF/EGR, AdBlue on BlueTEC |
+| **OM651** | C/E W204/W212, Sprinter W906 2.1, Vito W639/W447 | Early Delphi piezo injectors (recall/campaigns), timing chain on some, EGR, DPF |
+| **M112/M113 petrol V6/V8** | W210/W211, ML W163 | Oil leaks, crankshaft position sensor, ignition coils, engine mounts |
+| **M271/M272/M273** | W203/W204/W211 | M271 timing chain stretch; M272/M273 balance shaft gear wear (early), camshaft adjuster magnets leaking oil into wiring |
+| **Automatic 722.6 (5G-Tronic)** | 1996–2010s | Conductor plate/speed sensors, oil leaking through the 13-pin connector into wiring (replace adapter plug) |
+| **7G-Tronic 722.9** | 2004–2020 | Conductor plate (speed sensors), fluid condition, valve body |
+| **Sprinter W901–W906** | Vans and minibuses | Rust (sills, wheel arches), front suspension, injectors, overload damage |
+| **Airmatic (air suspension)** | S-Class, E-Class W211, ML/GL | Air strut leaks, compressor failure |
+| **SBC (Sensotronic Brake Control)** | W211 (2002–2006), SL R230 | Electro-hydraulic brake unit has limited activation counter; recall/extended warranty in many markets |
+
+## Mercedes service rules
+- Use oil meeting **MB approval** (e.g. MB 229.5 for many petrols and pre-DPF diesels; **MB 229.51/229.52** for DPF diesels).
+- ASSYST service indicator calculates intervals; in severe Cameroon use, shorten intervals (5 000–10 000 km).
+- Many Mercedes use a **vacuum system** (older) for door locks, climate flaps and engine stop – leaks cause odd faults.
+- Battery: many models need a battery registration/coding and correct AGM type.
+
+?? "Black death" on Mercedes CDI engines refers to:
++ Carbon build-up from leaking injector seals
+- Black paint
+- Tyre wear
+- Oil colour
+= Repair early to avoid seized injectors.
+?? Oil leaking through the 722.6 gearbox electrical connector can:
++ Wick along the wiring into the TCM and damage it
+- Improve shifting
+- Cool the engine
+- Have no effect
+= Replace the connector adapter and check the harness.
+?? MB 229.51 oil approval is typically required for:
++ Diesel engines with DPF
+- Petrol engines only
+- Gearboxes
+- Power steering
+= Low-SAPS formulation.
+?? A known issue on M272/M273 engines is:
++ Balance shaft / idler gear wear (early) and camshaft magnet oil leaks
+- Air brakes
+- Track tension
+- Leaf springs
+= Leads to timing codes.
+?? The OM642 V6 often leaks oil:
++ From the oil cooler seals into the V of the engine
+- From the windscreen
+- Into the fuel tank
+- Never
+= A labour-intensive but common repair.
+?? SBC on the W211 E-Class is:
++ An electro-hydraulic brake system with a limited activation life
+- A seat belt
+- A radio
+- A suspension spring
+= Check recall/campaign status.
+?? Older Mercedes door locks and climate flaps are often operated by:
++ A vacuum system
+- Air brakes
+- Hydraulic oil
+- Springs only
+= Vacuum leaks cause several odd faults at once.
+?? Airmatic faults usually involve:
++ Leaking air struts and worn compressors
+- Spark plugs
+- Fuel filters
+- Wiper blades
+= Car sits low after standing.
+
+# MB-03 | Mercedes-Benz | Mercedes trucks: Actros, Axor, Atego – systems, faults and service
+@practical On an Actros or Axor, perform a full daily check, read faults with Xentry Truck or equivalent, check Telligent/PowerShift gearbox function, inspect unit pumps or injectors, and test the air system.
+## Engines and fuel systems
+- **OM904/906/926 (Atego, Axor)**: unit pumps (PLD – Pumpe-Leitung-Düse) driven by the camshaft, electronically controlled. Faults: unit pump solenoids/wiring, fuel supply pump, injector nozzles.
+- **OM457 (Axor/Actros MP2/MP3)**: 12 L inline six, PLD unit pumps; robust; watch for fuel supply restriction, injector cups, cooling.
+- **OM501/502 (Actros MP1–MP3)**: V6/V8; PLD; fuel and electrical connectors; turbo.
+- **OM470/471/473 (Actros MP4/MP5, 2011+)**: X-Pulse common rail with pressure amplification; AdBlue SCR (Euro V/VI), DPF on Euro VI. Fuel quality and AdBlue supply are critical in Cameroon.
+
+## Gearboxes and electronics
+- **Telligent** (electro-pneumatic shift, MP1/MP2 Actros, Axor): gear shift by air and electronic control – faults from air leaks, water in air, position sensors and clutch actuator.
+- **PowerShift** (automated manual, MP2 onward): clutch and shift fully automated; requires correct air supply, clutch calibration (teach-in) after repairs.
+- **Retarder / engine brake**: Voith retarder or Mercedes engine brake systems; essential on long descents.
+- **EBS** (Electronic Braking System) with ABS, Knorr/WABCO components.
+- **Telligent level control** (air suspension) on many tractors.
+
+## Common truck faults in Cameroon use
+- Overheating on long climbs: blocked radiator/intercooler fins (dust, insects), viscous fan, low coolant.
+- Air system: water in tanks (dryer cartridge not changed), leaks causing gearshift faults, spring brake issues.
+- Chassis: leaf springs, spring hangers, king pins (grease!), fifth wheel wear, cab tilt pump.
+- Electrical: chafed harnesses at cab hinges, corroded connectors under the cab, alternator overload.
+- Fuel: contamination damaging unit pumps/injectors → fit high-quality filtration and drain water daily.
+
+## Truck service
+Use MB 228.3 / 228.5 / 228.51 approved oils (according to engine and emission level), follow the service computer's interval but shorten in severe use; daily driver checks (fluids, tyres, wheel nuts, air drain, lights); greasing per lube chart.
+
+?? PLD in Mercedes truck engines means:
++ Unit pump – line – nozzle injection system
+- Power lift device
+- Parking light display
+- Pressure limit diesel
+= Camshaft-driven unit pumps per cylinder.
+?? Telligent gearshift faults are often caused by:
++ Air leaks or water in the air system
+- Low coolant
+- Tyre pressure
+- Radio interference
+= Telligent uses compressed air to shift.
+?? After repairing a PowerShift clutch, you must:
++ Perform clutch calibration (teach-in) with the diagnostic tool
+- Nothing
+- Add brake fluid to the engine
+- Change tyres
+= The control unit must learn the new clutch position.
+?? OM471 engines in Euro V/VI trucks need:
++ Reliable AdBlue supply and low-sulphur diesel
+- Petrol
+- No maintenance
+- Two-stroke oil
+= SCR and DPF systems depend on them.
+?? Water in truck air tanks usually means:
++ Air dryer cartridge is saturated / dryer faulty
+- Coolant leak
+- Normal operation forever
+- Too much fuel
+= Change the cartridge and drain tanks.
+?? Why grease truck king pins regularly?
++ To prevent wear and steering wander
+- To improve paint
+- For fuel economy only
+- They don't need grease
+= Check play at every service.
+?? Overheating Actros on long climbs: first check:
++ Radiator/intercooler fins for dust/insects, coolant level, viscous fan
+- Radio
+- Seat belts
+- Windscreen wipers
+= Most overheating is airflow restriction.
+?? MB 228.51 is:
++ A truck engine oil approval (low-ash, for emission systems)
+- A gearbox type
+- A brake fluid
+- A tyre size
+= Use the approval specified for the engine.

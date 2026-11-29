@@ -1,0 +1,144 @@
+import json, re, os, sys, shutil, html
+ROOT = "/home/claude"
+SRC = ROOT + "/src"
+DIST = ROOT + "/dist"
+VERSION = "1.0.0"
+
+def inline(s):
+    s = html.escape(s, quote=False)
+    s = re.sub(r"\*\*(.+?)\*\*", r"<b>\1</b>", s)
+    return s
+
+def md(lines):
+    out, i, para = [], 0, []
+    def flush():
+        if para: out.append("<p>" + inline(" ".join(para)) + "</p>"); para.clear()
+    while i < len(lines):
+        ln = lines[i].rstrip()
+        if not ln.strip(): flush(); i += 1; continue
+        if ln.startswith("## "): flush(); out.append("<h3>" + inline(ln[3:]) + "</h3>"); i += 1; continue
+        if ln.startswith("### "): flush(); out.append("<h4>" + inline(ln[4:]) + "</h4>"); i += 1; continue
+        if ln.startswith("|"):
+            flush(); rows = []
+            while i < len(lines) and lines[i].startswith("|"):
+                r = [c.strip() for c in lines[i].strip().strip("|").split("|")]
+                if not all(re.fullmatch(r"-+", c) for c in r): rows.append(r)
+                i += 1
+            t = "<div class='tw'><table class='stack'><thead><tr>" + "".join("<th>" + inline(c) + "</th>" for c in rows[0]) + "</tr></thead><tbody>"
+            t += "".join("<tr>" + "".join("<td>" + inline(c) + "</td>" for c in r) + "</tr>" for r in rows[1:]) + "</tbody></table></div>"
+            out.append(t); continue
+        if re.match(r"^(- |\d+\. )", ln):
+            flush(); ordered = bool(re.match(r"^\d+\. ", ln)); items = []
+            while i < len(lines) and re.match(r"^(\s*- |\s*\d+\. )", lines[i]):
+                items.append(re.sub(r"^\s*(- |\d+\. )", "", lines[i].rstrip())); i += 1
+            tag = "ol" if ordered else "ul"
+            out.append(f"<{tag}>" + "".join("<li>" + inline(x) + "</li>" for x in items) + f"</{tag}>"); continue
+        para.append(ln.strip()); i += 1
+    flush()
+    return "".join(out)
+
+def parse_lessons(path):
+    txt = open(path, encoding="utf-8").read().splitlines()
+    level, lessons, cur = None, [], None
+    for ln in txt:
+        if ln.startswith("%LEVEL"):
+            p = [x.strip() for x in ln[6:].split("|")]
+            level = {"id": p[0], "name": p[1], "desc": p[2]}
+        elif ln.startswith("# "):
+            p = [x.strip() for x in ln[2:].split("|")]
+            cur = {"id": p[0], "cat": p[1], "title": p[2], "dg": [], "ph": [], "prac": "", "body": [], "q": []}
+            lessons.append(cur)
+        elif cur is None: continue
+        elif ln.startswith("@diagram"): cur["dg"].append(ln.split(None, 1)[1].strip())
+        elif ln.startswith("@photo"): cur["ph"].append(ln.split(None, 1)[1].strip())
+        elif ln.startswith("@practical"): cur["prac"] = ln.split(None, 1)[1].strip()
+        elif ln.startswith("?? "): cur["q"].append({"q": ln[3:].strip(), "o": [], "a": -1, "e": ""})
+        elif cur["q"] and ln.startswith(("+ ", "- ")) and cur["q"][-1]["e"] == "" and (len(cur["q"][-1]["o"]) < 4):
+            if ln.startswith("+ "): cur["q"][-1]["a"] = len(cur["q"][-1]["o"])
+            cur["q"][-1]["o"].append(ln[2:].strip())
+        elif cur["q"] and ln.startswith("= "): cur["q"][-1]["e"] = ln[2:].strip()
+        else:
+            if not cur["q"]: cur["body"].append(ln)
+    for l in lessons:
+        l["html"] = md(l.pop("body"))
+        for k, q in enumerate(l["q"]):
+            q["id"] = f"{l['id']}#{k}"
+            assert q["a"] >= 0 and len(q["o"]) == 4, (l["id"], q["q"], q["o"])
+    level["lessons"] = lessons
+    return level
+
+def parse_diag(path):
+    cats, syms, causes, cur, ccat = [], [], [], None, None
+    for ln in open(path, encoding="utf-8").read().splitlines():
+        if not ln.strip() or ln.startswith("#"): continue
+        if ln.startswith("CAT "):
+            p = [x.strip() for x in ln[4:].split("|")]; ccat = p[0]
+            cats.append({"id": p[0], "name": p[1], "fr": p[2]})
+        elif ln.startswith("S "):
+            p = [x.strip() for x in ln[2:].split("|")]
+            syms.append({"id": p[0], "cat": ccat, "t": p[1], "k": p[2]})
+        elif ln.startswith("C "):
+            p = [x.strip() for x in ln[2:].split("|")]
+            cur = {"id": p[0], "n": p[1], "pr": int(p[2]), "u": int(p[3]), "who": p[4], "l": p[5], "s": {}, "c": {}, "t": [], "f": [], "b": {}}
+            causes.append(cur)
+        elif ln.startswith(" sym "):
+            for part in ln[5:].split(","):
+                k, w = part.split(); cur["s"][k] = int(w)
+        elif ln.startswith(" cond "):
+            for part in ln[6:].split(","):
+                k, w = part.split(); cur["c"][k] = int(w)
+        elif ln.startswith(" test "): cur["t"].append(ln[6:].strip())
+        elif ln.startswith(" fix "): cur["f"].append(ln[5:].strip())
+        elif ln.startswith(" note "):
+            b, t = ln[6:].split(":", 1); cur["b"][b.strip()] = t.strip()
+    sids = {s["id"] for s in syms}
+    for c in causes:
+        for k in c["s"]: assert k in sids, (c["id"], k)
+    used = {k for c in causes for k in c["s"]}
+    unused = sids - used
+    if unused: print("WARNING symptoms without causes:", unused)
+    return {"cats": cats, "syms": syms, "causes": causes}
+
+def main():
+    levels = [parse_lessons(f"{SRC}/content/{n}.txt") for n in ["L0", "L1", "L2", "L3", "L4", "L5"]]
+    driver = parse_lessons(f"{SRC}/content/D.txt")
+    brandfiles = {"toyota": "T", "mitsubishi": "M", "mercedes": "MB", "honda": "HO", "volkswagen": "VW", "hyundai": "HY", "bmw": "BM", "caterpillar": "CAT"}
+    models = json.load(open(f"{SRC}/content/models.json")); models.update(json.load(open(f"{SRC}/content/models2.json")))
+    brands = []
+    for bid, fn in brandfiles.items():
+        lv = parse_lessons(f"{SRC}/content/{fn}.txt")
+        m = models[bid]
+        brands.append({"id": bid, "name": m["name"], "note": m["note"], "models": m["models"], "level": lv})
+    diag = parse_diag(f"{SRC}/content/diag.txt")
+    obd = [dict(zip(["c", "d", "x"], l.split("|"))) for l in open(f"{SRC}/content/obd.txt", encoding="utf-8").read().splitlines() if l.strip()]
+    photos = {}
+    pj = ROOT + "/photos/photos.json"
+    if os.path.exists(pj):
+        photos = json.load(open(pj))
+    # drop photo refs that we don't have
+    allless = [l for lv in levels for l in lv["lessons"]] + driver["lessons"] + [l for b in brands for l in b["level"]["lessons"]]
+    for l in allless:
+        l["ph"] = [p for p in l["ph"] if p in photos]
+    lessons_n = len(allless); q_n = sum(len(l["q"]) for l in allless)
+    data = {"v": VERSION, "levels": levels, "driver": driver, "brands": brands, "diag": diag, "obd": obd,
+            "photos": {k: {kk: v[kk] for kk in ("file", "artist", "license", "source", "title")} for k, v in photos.items()}}
+    if os.path.exists(DIST): shutil.rmtree(DIST)
+    os.makedirs(DIST + "/img")
+    for k, v in photos.items():
+        shutil.copy(ROOT + "/photos/" + v["file"], DIST + "/img/" + v["file"])
+    with open(DIST + "/data.js", "w", encoding="utf-8") as f:
+        f.write("window.APPDATA=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";")
+    shutil.copy(SRC + "/diagrams.js", DIST + "/diagrams.js")
+    app = open(SRC + "/app.html", encoding="utf-8").read().replace("{{VERSION}}", VERSION)
+    open(DIST + "/index.html", "w", encoding="utf-8").write(app)
+    for extra in ["sw.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"]:
+        if os.path.exists(SRC + "/" + extra): shutil.copy(SRC + "/" + extra, DIST + "/" + extra)
+    sw = DIST + "/sw.js"
+    if os.path.exists(sw):
+        files = ["./", "index.html", "data.js", "diagrams.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"] + ["img/" + v["file"] for v in photos.values()]
+        s = open(sw).read().replace("__FILES__", json.dumps(files)).replace("__VER__", VERSION)
+        open(sw, "w").write(s)
+    print(f"levels={len(levels)} brands={len(brands)} lessons={lessons_n} questions={q_n} symptoms={len(diag['syms'])} causes={len(diag['causes'])} obd={len(obd)} photos={len(photos)}")
+    print("data.js size", os.path.getsize(DIST + "/data.js"))
+
+main()

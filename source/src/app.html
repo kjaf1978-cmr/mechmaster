@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MechMaster Cameroon</title>
+<meta name="theme-color" content="#c8102e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600;700&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a trusted workshop manual and job card – clear, practical, no fluff.
+   IDEA: the mechanic's job card / service manual page; every screen is a card you can work from.
+   PICTURE: technical schematic diagrams drawn like manual figures, plus real photos.
+   COLOUR and TYPE: toolbox red as the dominant accent, steel blue support, safety amber for warnings; Barlow + Barlow Condensed (signage lettering).
+   LAYOUT: one column on phones, header with version, bottom tab bar; content cards up to 860px. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#111315);--card:light-dark(#f3f4f6,#1b1e22);--card2:light-dark(#e7e9ed,#252a30);--ink:light-dark(#14161a,#eceef1);--muted:light-dark(#5a616b,#a3aab4);
+--red:light-dark(#c8102e,#ff4d5e);--redbg:light-dark(#fde8eb,#3a1519);--blue:light-dark(#1d56b8,#7fb0ff);--bluebg:light-dark(#e6eefc,#16233a);
+--amber:light-dark(#9a5b00,#ffc24d);--amberbg:light-dark(#fff3d6,#3a2c10);--green:light-dark(#11713f,#5fd896);--greenbg:light-dark(#e2f5ea,#123222);--line:light-dark(#d5d9df,#333940);
+--dg-ink:var(--ink);--dg-fill:light-dark(#f2f4f7,#1f2328);--dg-fill2:light-dark(#dbe6f8,#1e2c44);--dg-metal:light-dark(#c4cad3,#4a525c);--dg-acc:var(--blue);--dg-warn:var(--red);--dg-blue:var(--blue);--dg-good:var(--green);--dg-muted:var(--muted)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,"Segoe UI",Roboto,Arial,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2,h3,h4{font-family:"Barlow Condensed",Barlow,Arial,sans-serif;line-height:1.1;text-wrap:balance;margin:.2em 0 .4em}
+h1{font-size:clamp(28px,6vw,40px)}h2{font-size:26px}h3{font-size:21px;margin-top:1.1em}h4{font-size:18px}
+a{color:var(--blue)}
+header.top{position:sticky;top:0;z-index:20;background:var(--red);color:#fff;display:flex;align-items:center;gap:10px;padding:10px max(4vw,14px)}
+header.top .logo{font:700 22px "Barlow Condensed",Arial,sans-serif;letter-spacing:.3px}
+header.top .ver{font-size:13px;opacity:.9;background:rgba(255,255,255,.18);padding:2px 8px;border-radius:20px}
+header.top .brandchip{margin-left:auto;font-size:14px;background:#fff;color:#c8102e;border:0;border-radius:20px;padding:6px 12px;font-weight:700;min-height:36px}
+main{max-width:860px;margin:0 auto;padding:16px max(4vw,14px)}
+nav.tabs{position:fixed;bottom:0;left:0;right:0;z-index:20;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:var(--bg);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav.tabs button{background:none;border:0;color:var(--muted);font:600 13px Barlow,Arial,sans-serif;padding:8px 2px 10px;min-height:58px;display:flex;flex-direction:column;align-items:center;gap:3px;cursor:pointer}
+nav.tabs button svg{width:24px;height:24px}
+nav.tabs button.on{color:var(--red)}
+.card{background:var(--card);border-radius:14px;padding:16px;margin:12px 0}
+.card.flat{background:none;border:1px solid var(--line)}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 16px;border-radius:10px;border:0;background:var(--red);color:#fff;font:700 16px Barlow,Arial,sans-serif;cursor:pointer;text-decoration:none}
+.btn.sec{background:var(--card2);color:var(--ink)}.btn.blue{background:var(--blue);color:light-dark(#fff,#0b1730)}.btn.small{min-height:36px;padding:6px 12px;font-size:14px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.item:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.item{display:flex;gap:12px;align-items:center;width:100%;text-align:left;background:var(--card);border:0;border-radius:12px;padding:12px 14px;color:var(--ink);font:inherit;cursor:pointer;margin:8px 0;min-height:56px}
+.item .t{font-weight:700}.item .s{font-size:14px;color:var(--muted)}
+.item .grow{flex:1}
+.badge{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:20px;white-space:nowrap;background:var(--card2);color:var(--ink)}
+.badge.ok{background:var(--greenbg);color:var(--green)}.badge.warn{background:var(--amberbg);color:var(--amber)}.badge.stop{background:var(--redbg);color:var(--red)}.badge.info{background:var(--bluebg);color:var(--blue)}
+.meter{height:8px;background:var(--card2);border-radius:8px;overflow:hidden}.meter>i{display:block;height:100%;background:var(--red);border-radius:8px}
+.meter.blue>i{background:var(--blue)}.meter.green>i{background:var(--green)}
+.lesson{font-size:17px}
+.lesson p,.lesson li{max-width:70ch}
+.tw{overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{border-bottom:1px solid var(--line);padding:8px 8px;text-align:left;vertical-align:top}th{background:var(--card2);font-weight:700}
+figure{margin:16px 0;background:var(--card);border-radius:12px;padding:10px}
+figure{overflow-x:auto}figure svg.dg{width:100%;min-width:560px;height:auto;display:block}
+figure img{width:100%;height:auto;border-radius:8px;display:block;max-height:420px;object-fit:contain;background:#000}
+figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.prac{border-left:5px solid var(--blue);background:var(--bluebg);padding:12px 14px;border-radius:8px;margin:16px 0}
+.opt{display:block;width:100%;text-align:left;background:var(--card);border:2px solid var(--line);border-radius:12px;padding:12px 14px;margin:8px 0;font:inherit;color:var(--ink);cursor:pointer;min-height:48px}
+.opt.right{border-color:var(--green);background:var(--greenbg)}.opt.wrong{border-color:var(--red);background:var(--redbg)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:22px;padding:8px 13px;font:600 14px Barlow,Arial,sans-serif;cursor:pointer;min-height:40px}
+.chip.on{background:var(--red);border-color:var(--red);color:#fff}
+.chip.cat.on{background:var(--blue);border-color:var(--blue);color:light-dark(#fff,#0b1730)}
+input[type=text],input[type=search],select,textarea{width:100%;font:16px Barlow,Arial,sans-serif;padding:11px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:46px}
+textarea{min-height:110px}
+.muted{color:var(--muted)}.small{font-size:14px}
+.hero{background:var(--red);color:#fff;border-radius:16px;padding:18px;margin:8px 0 14px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center}
+.hero h1,.hero h2{color:#fff;margin:0 0 6px}.hero p{margin:0;opacity:.95}
+.hero .big{font:700 46px "Barlow Condensed",Arial,sans-serif;line-height:1}
+.hero .btn{background:#fff;color:#c8102e}
+.res{border-left:6px solid var(--line);background:var(--card);border-radius:10px;padding:14px;margin:12px 0}
+.res.u2{border-color:var(--red)}.res.u1{border-color:#e29a00}.res.u0{border-color:var(--green)}
+.res h3{margin-top:0}
+details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;align-items:center}
+.cert{border:6px double var(--red);border-radius:12px;padding:26px;text-align:center;background:var(--bg)}
+.cert h2{font-size:34px}
+.back{background:none;border:0;color:var(--blue);font:700 16px Barlow,Arial,sans-serif;padding:8px 0;min-height:44px;cursor:pointer}
+.lock{opacity:.55}
+.toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:700;z-index:50;max-width:90vw}
+@media(max-width:600px){.hero{grid-template-columns:1fr}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--muted)}.stack td:empty{display:none}}
+@media print{header.top,nav.tabs,.noprint{display:none!important}body{padding:0}}
+@media(prefers-reduced-motion:no-preference){.fade{animation:f .25s ease-out}@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="top"><span class="logo">MechMaster</span><span class="ver">v{{VERSION}}</span><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
+<main id="app"><p>Loading…</p></main>
+<nav class="tabs" id="tabs">
+<button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l9-4 9 4-9 4z"/><path d="M7 8v5c0 2 10 2 10 0V8"/></svg>Learn</button>
+<button data-tab="diag"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="6"/><path d="M15 15l6 6M7 10h6M10 7v6"/></svg>Diagnose</button>
+<button data-tab="brands"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 15l2-6h14l2 6v4H3z"/><circle cx="7" cy="17" r="1.5"/><circle cx="17" cy="17" r="1.5"/></svg>Brands</button>
+<button data-tab="driver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M3.5 10h17M12 14v7"/></svg>Driver</button>
+<button data-tab="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Progress</button>
+</nav>
+<script src="diagrams.js"></script>
+<script src="data.js"></script>
+<script>
+{
+const D = window.APPDATA;
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const PASS = 0.8, MEISTER_PASS = 0.85;
+const BOXDAYS = [0, 1, 3, 7, 16, 35];
+const KEY = 'mechmaster.v1';
+let S;
+function load(){ try { S = JSON.parse(localStorage.getItem(KEY)) || {}; } catch(e){ S = {}; } norm(); }
+function norm(){
+  S.brand ||= 'toyota'; S.done ||= {}; S.box ||= {}; S.exams ||= {}; S.prac ||= {}; S.cases ||= []; S.name ??= ''; S.streak ||= {last:'',n:0}; }
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch(e){} }
+load();
+const today = () => new Date().toISOString().slice(0,10);
+const now = () => Date.now();
+function toast(t){ const d=document.createElement('div'); d.className='toast'; d.textContent=t; document.body.appendChild(d); setTimeout(()=>d.remove(),2200); }
+function shuffle(a){ a=a.slice(); for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]];} return a; }
+
+// ---------- indexes
+const LESSON = {}, LESSONLEVEL = {};
+const allLevels = () => [...D.levels, D.driver, ...D.brands.map(b=>b.level)];
+for (const lv of allLevels()) for (const l of lv.lessons){ LESSON[l.id]=l; LESSONLEVEL[l.id]=lv; }
+const Q = {}; for (const id in LESSON) for (const q of LESSON[id].q) Q[q.id] = q;
+const brandById = id => D.brands.find(b=>b.id===id);
+const SYM = Object.fromEntries(D.diag.syms.map(s=>[s.id,s]));
+
+// ---------- progress helpers
+const lessonPassed = id => (S.done[id]?.best||0) >= PASS;
+const levelLessonsPassed = lv => lv.lessons.filter(l=>lessonPassed(l.id)).length;
+const examPassed = id => (S.exams[id]?.best||0) >= (id==='MEISTER'?MEISTER_PASS:PASS);
+function levelUnlocked(i){ return i===0 || examPassed(D.levels[i-1].id); }
+function nextLesson(){
+  for (let i=0;i<D.levels.length;i++){ const lv=D.levels[i]; if(!levelUnlocked(i)) return null;
+    for (const l of lv.lessons) if(!lessonPassed(l.id)) return {lv,l};
+    if(!examPassed(lv.id)) return {lv,exam:true}; }
+  return null;
+}
+function due(){ const t=now(); return Object.entries(S.box).filter(([id,b])=>Q[id] && b.due<=t).map(([id])=>id); }
+function record(qid, ok){ const b=S.box[qid]||{b:0,due:0}; b.b = ok ? Math.min(b.b+1,5) : 0; b.due = now() + BOXDAYS[b.b]*86400000 - 60000; S.box[qid]=b; }
+function mastery(){ const ids=Object.keys(Q); const v=ids.reduce((a,id)=>a+(S.box[id]?.b||0),0); return v/(ids.length*5); }
+function bumpStreak(){ const t=today(); if(S.streak.last===t) return; const y=new Date(Date.now()-86400000).toISOString().slice(0,10); S.streak.n = S.streak.last===y ? S.streak.n+1 : 1; S.streak.last=t; }
+
+// ---------- navigation
+let TAB = 'learn'; let stack = [];
+function go(tab){ TAB=tab; stack=[]; render(); try{ if(location.hash.slice(1)!==tab) history.replaceState(null,'','#'+tab);}catch(e){} }
+function push(fn){ stack.push(fn); render(); window.scrollTo(0,0); }
+function pop(){ stack.pop(); render(); window.scrollTo(0,0); }
+const backBtn = (label='Back') => `<button class="back noprint" data-act="back">‹ ${esc(label)}</button>`;
+function render(){
+  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on', b.dataset.tab===TAB));
+  $('#brandchip').textContent = brandById(S.brand)?.name || 'Brand';
+  const view = stack.length ? stack[stack.length-1]() : ({learn:vLearn,diag:vDiag,brands:vBrands,driver:vDriver,progress:vProgress}[TAB])();
+  $('#app').innerHTML = `<div class="fade">${view}</div>`;
+  after && after(); after=null;
+}
+let after=null;
+document.addEventListener('click', e=>{
+  const t = e.target.closest('[data-act]'); if(!t) return;
+  const a=t.dataset.act, v=t.dataset.v;
+  if(a==='back') return pop();
+  const h = ACT[a]; if(h) h(v, t, e);
+});
+$('#tabs').addEventListener('click', e=>{ const b=e.target.closest('button[data-tab]'); if(b) go(b.dataset.tab); });
+$('#brandchip').addEventListener('click', ()=>{ TAB='brands'; stack=[]; render(); });
+window.addEventListener('hashchange', ()=>{ const h=location.hash.slice(1); if(['learn','diag','brands','driver','progress'].includes(h) && h!==TAB) go(h); });
+
+// ---------- shared renderers
+function lessonItem(l, extra=''){
+  const d=S.done[l.id]; const pr=S.prac[l.id];
+  const badge = lessonPassed(l.id) ? `<span class="badge ok">✓ ${Math.round(d.best*100)} %</span>` : d ? `<span class="badge warn">${Math.round(d.best*100)} %</span>` : `<span class="badge">new</span>`;
+  return `<button class="item ${extra}" data-act="lesson" data-v="${l.id}"><span class="grow"><span class="t">${esc(l.id)} · ${esc(l.title)}</span><br><span class="s">${esc(l.cat)} · ${l.q.length} questions${pr?' · practical logged':''}</span></span>${badge}</button>`;
+}
+function figure(l){
+  let h='';
+  for(const id of l.dg){ if(DG[id]) h += `<figure>${DG[id]}<figcaption>Diagram: ${esc(DG[id].match(/<title>(.*?)<\/title>/)?.[1]||id)}</figcaption></figure>`; }
+  for(const id of l.ph){ const p=D.photos[id]; if(!p) continue;
+    h += `<figure><img src="img/${esc(p.file)}" alt="${esc(p.title.replace(/^File:/,'').replace(/\.\w+$/,''))}" loading="lazy"><figcaption>Photo: ${esc(p.title.replace(/^File:/,''))} – ${esc(p.artist||'unknown')}, ${esc(p.license)} – <a href="${esc(p.source)}" target="_blank" rel="noopener">source (Wikimedia Commons)</a></figcaption></figure>`; }
+  return h;
+}
+function lessonView(id){ return ()=>{
+  const l=LESSON[id], lv=LESSONLEVEL[id]; const idx=lv.lessons.indexOf(l); const nxt=lv.lessons[idx+1]; const pr=S.prac[id];
+  const figs=figure(l); const html=l.html;
+  // insert figures after first h3 or at top
+  const pos = html.indexOf('<h3>'); const body = pos>0 ? html.slice(0,pos)+figs+html.slice(pos) : figs+html;
+  return `${backBtn(lv.name)}
+  <p class="muted small">${esc(lv.name)} · ${esc(l.cat)}</p><h1>${esc(l.title)}</h1>
+  <article class="lesson">${body}</article>
+  ${l.prac?`<div class="prac"><h4>Practical task (for your portfolio)</h4><p>${esc(l.prac)}</p>
+   ${pr?`<p class="small"><b>Logged ${esc(pr.date)}</b>${pr.note?': '+esc(pr.note):''}${pr.by?' · supervised by '+esc(pr.by):''}</p>`:''}
+   <label class="small" for="pn">What did you do? (date, vehicle, result)</label><textarea id="pn" placeholder="e.g. Hilux KUN26, replaced front pads, discs 23.5 mm (min 22 mm)">${esc(pr?.note||'')}</textarea>
+   <label class="small" for="pb">Supervisor / instructor (optional)</label><input id="pb" type="text" value="${esc(pr?.by||'')}" placeholder="Name of the trainer who checked your work">
+   <div class="row" style="margin-top:8px"><button class="btn blue" data-act="logprac" data-v="${id}">${pr?'Update log':'Log practical task'}</button></div></div>`:''}
+  <div class="card"><h3 style="margin-top:0">Check your understanding</h3><p>${l.q.length} questions · pass mark ${PASS*100} %. Wrong answers come back in your review queue until you master them.</p>
+   <div class="row"><button class="btn" data-act="quiz" data-v="${id}">Start quiz</button>${nxt?`<button class="btn sec" data-act="lesson" data-v="${nxt.id}">Next lesson ›</button>`:''}</div></div>`;
+};}
+
+// ---------- quiz engine
+let QZ=null;
+function startQuiz(title, qids, onDone){ QZ={title, qs:shuffle(qids).map(id=>({id, order:shuffle([0,1,2,3])})), i:0, right:0, answered:false, onDone}; push(quizView); }
+function quizView(){
+  if(!QZ) return backBtn();
+  if(QZ.i>=QZ.qs.length){ const sc=QZ.right/QZ.qs.length; const res = QZ.onDone ? QZ.onDone(sc) : ''; save();
+    return `<h2>${esc(QZ.title)} – result</h2><div class="hero"><div><h2>${sc>=PASS?'Passed':'Not yet'}</h2><p>${QZ.right} of ${QZ.qs.length} correct. ${sc>=PASS?'Well done – keep reviewing to lock it in.':'Read the lesson again, then retry. Missed questions are in your review queue.'}</p></div><div class="big">${Math.round(sc*100)} %</div></div>${res||''}<div class="row"><button class="btn" data-act="back">Continue</button></div>`; }
+  const it=QZ.qs[QZ.i], q=Q[it.id];
+  return `${backBtn('Leave quiz')}<p class="muted small">${esc(QZ.title)} · question ${QZ.i+1} of ${QZ.qs.length}</p>
+   <div class="meter blue"><i style="width:${QZ.i/QZ.qs.length*100}%"></i></div>
+   <h2 style="margin-top:14px">${esc(q.q)}</h2>
+   ${it.order.map(k=>`<button class="opt" data-act="ans" data-v="${k}" id="o${k}">${esc(q.o[k])}</button>`).join('')}
+   <div id="fb"></div>`;
+}
+ACT_ANS = (v)=>{
+  if(!QZ || QZ.answered) return; QZ.answered=true; const it=QZ.qs[QZ.i], q=Q[it.id]; const k=+v; const ok = k===q.a;
+  if(ok) QZ.right++; record(it.id, ok); bumpStreak(); save();
+  document.getElementById('o'+q.a).classList.add('right'); if(!ok) document.getElementById('o'+k).classList.add('wrong');
+  $('#fb').innerHTML = `<div class="card"><b>${ok?'Correct.':'Not quite.'}</b> ${esc(q.e)}<div class="row" style="margin-top:10px"><button class="btn" data-act="nextq">${QZ.i+1<QZ.qs.length?'Next question':'See result'}</button></div></div>`;
+  $('#fb').scrollIntoView({behavior:'smooth',block:'nearest'});
+};
+var ACT_ANS;
+
+// ---------- LEARN tab
+function vLearn(){
+  const nx=nextLesson(); const dq=due().length; const lessonsTotal=D.levels.reduce((a,l)=>a+l.lessons.length,0); const passed=D.levels.reduce((a,l)=>a+levelLessonsPassed(l),0);
+  let h=`<div class="hero"><div><h1>Mechanic training: from zero to Meister</h1><p>${passed} of ${lessonsTotal} lessons mastered · ${D.levels.filter(l=>examPassed(l.id)).length} of 6 levels graduated${S.streak.n?` · ${S.streak.n}-day streak`:''}</p></div>
+   <div>${nx?`<button class="btn" data-act="${nx.exam?'levelexam':'lesson'}" data-v="${nx.exam?nx.lv.id:nx.l.id}">${nx.exam?'Take '+esc(nx.lv.name.split('–')[0].trim())+' exam':'Continue: '+esc(nx.l.id)}</button>`:`<button class="btn" data-act="meister">Meister exam</button>`}</div></div>`;
+  h+=`<div class="card row"><div class="grow" style="flex:1"><b>Review queue</b><br><span class="small muted">${dq} question${dq===1?'':'s'} due for spaced repetition</span></div><button class="btn blue" data-act="review" ${dq?'':'disabled'}>Review now</button></div>`;
+  D.levels.forEach((lv,i)=>{ const un=levelUnlocked(i); const n=levelLessonsPassed(lv);
+    h+=`<button class="item ${un?'':'lock'}" data-act="level" data-v="${i}"><span class="grow"><span class="t">${esc(lv.name)}</span><br><span class="s">${esc(lv.desc)}</span><div class="meter" style="margin-top:6px"><i style="width:${n/lv.lessons.length*100}%"></i></div></span>${examPassed(lv.id)?'<span class="badge ok">graduated</span>':un?`<span class="badge info">${n}/${lv.lessons.length}</span>`:'<span class="badge">locked</span>'}</button>`; });
+  h+=`<button class="item" data-act="meister"><span class="grow"><span class="t">Meister graduation</span><br><span class="s">Final exam (${MEISTER_PASS*100} %), all 6 levels graduated and practical portfolio documented</span></span>${examPassed('MEISTER')?'<span class="badge ok">Meister</span>':'<span class="badge">goal</span>'}</button>`;
+  h+=`<p class="small muted">All lessons can be read at any time. A level's exam unlocks when all its lesson quizzes are passed; the next level unlocks when the exam is passed.</p>`;
+  return h;
+}
+function levelView(i){ return ()=>{ const lv=D.levels[i]; const un=levelUnlocked(i); const all=lv.lessons.every(l=>lessonPassed(l.id));
+  return `${backBtn('Learn')}<h1>${esc(lv.name)}</h1><p>${esc(lv.desc)}</p>${un?'':'<div class="card"><span class="badge warn">Locked</span> Pass the previous level exam to unlock quizzes here. You can still read the lessons.</div>'}
+  ${lv.lessons.map(l=>lessonItem(l)).join('')}
+  <div class="card"><h3 style="margin-top:0">Level exam</h3><p>20 questions drawn from the whole level · pass mark ${PASS*100} %.</p>${examPassed(lv.id)?`<p><span class="badge ok">Passed ${Math.round(S.exams[lv.id].best*100)} % on ${esc(S.exams[lv.id].date)}</span></p>`:''}
+  <button class="btn" data-act="levelexam" data-v="${lv.id}" ${un&&all?'':'disabled'}>Start level exam</button>${un&&!all?'<p class="small muted">Pass every lesson quiz in this level first.</p>':''}</div>`; };}
+function examFor(lv, n, pass, key){ const pool=lv.lessons.flatMap(l=>l.q.map(q=>q.id)); const qs=shuffle(pool).slice(0,Math.min(n,pool.length));
+  startQuiz(lv.name+' – exam', qs, sc=>{ const e=S.exams[key]; if(!e||sc>(e.best||0)) S.exams[key]={best:sc,date:today()}; return sc>=pass?`<div class="card"><b>Graduated.</b> Your certificate is in the Progress tab.</div>`:''; }); }
+function meisterView(){ const lvOK=D.levels.every(l=>examPassed(l.id)); const pracs=D.levels.flatMap(l=>l.lessons).filter(l=>l.prac); const logged=pracs.filter(l=>S.prac[l.id]).length; const need=Math.ceil(pracs.length*0.8);
+  return `${backBtn('Learn')}<h1>Meister graduation</h1><p>The Meister certificate documents theory and practical mastery across the whole field: engines, drivetrain, chassis, electrics and electronics, body, heavy vehicles, machines, management and training of apprentices.</p>
+  <div class="card"><h3 style="margin-top:0">Requirements</h3>
+  <p>${lvOK?'✅':'⬜'} All 6 level exams passed (${D.levels.filter(l=>examPassed(l.id)).length}/6)</p>
+  <p>${logged>=need?'✅':'⬜'} Practical portfolio: at least ${need} of ${pracs.length} practical tasks logged (${logged} logged)</p>
+  <p>${examPassed('MEISTER')?'✅':'⬜'} Final exam: 50 questions from all levels, pass mark ${MEISTER_PASS*100} %</p>
+  <button class="btn" data-act="meisterexam" ${lvOK&&logged>=need?'':'disabled'}>Start Meister final exam</button></div>
+  <div class="card flat"><h3 style="margin-top:0">Portfolio checklist (from L5-06)</h3><p class="small">20 services on cars/light trucks and 5 on trucks or machines · 10 brake jobs and 2 air-brake inspections · 5 suspension/steering repairs with alignment · 10 electrical diagnoses incl. one CAN fault · 10 engine-management diagnoses with reports · 3 diesel injection diagnoses · 1 engine overhaul with measurement sheet · 1 gearbox or differential overhaul · 2 A/C services · 2 body repairs · 1 fleet maintenance plan and 3 root-cause analyses · 1 training session delivered. Record them in the practical task boxes of the matching lessons.</p></div>`; }
+function reviewStart(){ const ids=shuffle(due()).slice(0,20); if(!ids.length) return toast('Nothing due right now'); startQuiz('Review', ids, null); }
+
+// ---------- DIAGNOSE tab
+const CONDS=[['cold','When engine is cold'],['hot','When engine is hot'],['startup','At start-up'],['idle','At idle'],['accel','When accelerating'],['decel','When slowing / coasting'],['cruise','At steady speed'],['highspeed','At high speed'],['braking','When braking'],['turning','When turning'],['bumps','Over bumps'],['load','Loaded / uphill'],['rain','After rain / washing'],['water','After water crossing'],['intermittent','Comes and goes']];
+let DX={cat:null, sel:new Set(), cond:new Set(), text:'', model:'', show:false};
+function matchText(t){ t=t.toLowerCase(); const out=[]; if(t.trim().length<3) return out;
+  const words=t.split(/[^a-zà-ÿ0-9']+/).filter(w=>w.length>2);
+  for(const s of D.diag.syms){ const keys=(s.k+','+s.t).toLowerCase().split(',').map(x=>x.trim()).filter(Boolean); let sc=0;
+    for(const k of keys){ if(k.length>3 && t.includes(k)) sc+=3; else { const kw=k.split(/\s+/); const hit=kw.filter(w=>w.length>2 && words.some(x=>x===w || (w.length>4 && x.startsWith(w.slice(0,5))))).length; if(kw.length && hit/kw.length>=0.6) sc+=hit; } }
+    if(sc>=2) out.push([s.id,sc]); }
+  return out.sort((a,b)=>b[1]-a[1]).slice(0,8).map(x=>x[0]); }
+function rank(){ const sel=[...DX.sel]; if(!sel.length) return [];
+  const res=[]; for(const c of D.diag.causes){ let base=0, hit=0; for(const s of sel){ if(c.s[s]){ base+=c.s[s]; hit++; } } if(!hit) continue;
+    let cond=0; for(const k of DX.cond) if(c.c[k]) cond+=c.c[k]*0.5;
+    const cover=hit/sel.length; const score=(base+cond)*(0.55+0.45*cover)*(0.85+0.075*c.pr);
+    res.push({c,score,hit}); }
+  res.sort((a,b)=>b.score-a.score); const top=res[0]?.score||1; res.forEach(r=>r.pct=Math.max(5,Math.round(r.score/top*100))); return res.slice(0,8); }
+const URG=[['ok','Usually safe to drive carefully – plan repair'],['warn','Repair soon – drive gently'],['stop','Stop / do not drive until checked']];
+function vDiag(){
+  const b=brandById(S.brand); const sugg=DX.text?matchText(DX.text).filter(id=>!DX.sel.has(id)):[];
+  let h=`<h1>Diagnose a problem</h1><p>Describe or pick what you <b>observe</b> (noises, smells, lights, behaviour). The app ranks the most likely root causes, shows how to confirm each one and how to fix it.</p>
+  <div class="card"><label for="dtext"><b>Describe the problem in your own words</b> <span class="muted small">(English or French)</span></label>
+   <input id="dtext" type="search" value="${esc(DX.text)}" placeholder="e.g. black smoke and no power uphill / voyant huile allumé">
+   ${sugg.length?`<p class="small muted" style="margin:10px 0 6px">Tap the symptoms that match:</p><div class="chips">${sugg.map(id=>`<button class="chip" data-act="sym" data-v="${id}">+ ${esc(SYM[id].t)}</button>`).join('')}</div>`:''}
+   <div class="row" style="margin-top:12px"><label for="dmodel" class="small"><b>Vehicle</b> (${esc(b.name)})</label><select id="dmodel"><option value="">Any ${esc(b.name)} model</option>${b.models.map((m,i)=>`<option value="${i}" ${DX.model===String(i)?'selected':''}>${esc(m.name)} (${esc(m.years)})</option>`).join('')}</select></div></div>`;
+  if(DX.sel.size) h+=`<div class="card flat"><b>Selected symptoms</b><div class="chips" style="margin-top:8px">${[...DX.sel].map(id=>`<button class="chip on" data-act="sym" data-v="${id}">✕ ${esc(SYM[id].t)}</button>`).join('')}</div></div>`;
+  h+=`<h3>Pick by system</h3><div class="chips">${D.diag.cats.map(c=>`<button class="chip cat ${DX.cat===c.id?'on':''}" data-act="dcat" data-v="${c.id}">${esc(c.name)}</button>`).join('')}</div>`;
+  if(DX.cat) h+=`<div class="card"><div class="chips">${D.diag.syms.filter(s=>s.cat===DX.cat).map(s=>`<button class="chip ${DX.sel.has(s.id)?'on':''}" data-act="sym" data-v="${s.id}">${esc(s.t)}</button>`).join('')}</div></div>`;
+  h+=`<h3>When does it happen?</h3><div class="chips">${CONDS.map(c=>`<button class="chip ${DX.cond.has(c[0])?'on':''}" data-act="cond" data-v="${c[0]}">${esc(c[1])}</button>`).join('')}</div>`;
+  const r=rank();
+  h+=`<div class="row" style="margin:16px 0"><button class="btn" data-act="dclear" ${DX.sel.size?'':'disabled'}>Clear</button>${r.length?'<button class="btn sec" data-act="dsave">Save this case</button>':''}</div>`;
+  if(r.length){ const model=DX.model!==''?b.models[+DX.model]:null;
+    h+=`<h2>Most likely causes</h2>`;
+    if(model) h+=`<div class="card flat"><b>${esc(b.name)} ${esc(model.name)}</b> <span class="muted small">${esc(model.code)} · ${esc(model.years)} · engines: ${esc(model.engines.join(', '))}</span><p class="small" style="margin:.4em 0 0"><b>Known issues for this model:</b> ${esc(model.issues.join('; '))}.</p></div>`;
+    h+=r.map((x,i)=>{ const c=x.c; const note=c.b[S.brand]; const u=URG[c.u];
+      return `<div class="res u${c.u}"><h3>${i+1}. ${esc(c.n)}</h3><div class="row"><div class="meter" style="flex:1;min-width:120px"><i style="width:${x.pct}%"></i></div><span class="small"><b>${x.pct} %</b> relative match · explains ${x.hit} of ${DX.sel.size} symptom${DX.sel.size>1?'s':''}</span></div>
+       <p class="row" style="margin:8px 0"><span class="badge ${u[0]}">${esc(u[1])}</span><span class="badge">${esc(c.who==='DIY'?'Driver can check':c.who==='Mechanic'?'Mechanic job':'Specialist / special tools')}</span></p>
+       ${note?`<p class="small"><b>${esc(b.name)} note:</b> ${esc(note)}</p>`:''}
+       <details ${i===0?'open':''}><summary>How to confirm (tests)</summary><ol>${c.t.map(t=>`<li>${esc(t)}</li>`).join('')}</ol></details>
+       <details ${i===0?'open':''}><summary>How to fix</summary><ul>${c.f.map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>
+       ${LESSON[c.l]?`<button class="btn sec small" data-act="lesson" data-v="${c.l}">Learn the principle: ${esc(c.l)} ${esc(LESSON[c.l].title)}</button>`:''}</div>`; }).join('');
+    h+=`<p class="small muted">Ranking is a guide based on typical cause–symptom links. Always confirm with the listed tests before replacing parts. If a red "stop" item is possible, do not drive until it is ruled out.</p>`;
+  } else h+=`<div class="card flat"><p class="muted" style="margin:0">Select at least one symptom to see likely causes.</p></div>`;
+  h+=`<h2>Fault code lookup (OBD-II)</h2><div class="card"><label for="obd" class="small"><b>Enter a code</b> (e.g. P0301, P0087, U0100)</label><input id="obd" type="search" placeholder="P0…" autocomplete="off"><div id="obdres"></div><p class="small muted">${D.obd.length} common generic and brand codes. A code tells you what the computer detected, not which part failed – test before replacing.</p></div>`;
+  after=()=>{ const t=$('#dtext'); t.addEventListener('input',()=>{ DX.text=t.value; clearTimeout(t._d); t._d=setTimeout(()=>{ const pos=t.selectionStart; render(); const n=$('#dtext'); n.focus(); try{n.setSelectionRange(pos,pos);}catch(e){} },450); });
+    $('#dmodel').addEventListener('change',e=>{ DX.model=e.target.value; render(); });
+    const o=$('#obd'); o.addEventListener('input',()=>{ const v=o.value.trim().toUpperCase(); const m=v.length<2?[]:D.obd.filter(x=>x.c.startsWith(v)||x.d.toUpperCase().includes(v)).slice(0,12);
+      $('#obdres').innerHTML=m.map(x=>`<div class="card flat" style="margin:8px 0"><b>${esc(x.c)}</b> – ${esc(x.d)}<br><span class="small muted">Typical causes: ${esc(x.x)}</span></div>`).join('') || (v.length>=2?'<p class="small muted">No match in the offline list. The first letter shows the system (P powertrain, C chassis, B body, U network); a second digit 1 means manufacturer-specific.</p>':''); }); };
+  return h;
+}
+
+// ---------- BRANDS tab
+function vBrands(){ const b=brandById(S.brand);
+  let h=`<h1>Brands</h1><p>Study one brand at a time. The active brand adds model-specific notes in Diagnose.</p><div class="chips">${D.brands.map(x=>`<button class="chip ${x.id===S.brand?'on':''}" data-act="setbrand" data-v="${x.id}">${esc(x.name)}</button>`).join('')}</div>`;
+  const lv=b.level; const n=levelLessonsPassed(lv);
+  h+=`<div class="hero" style="margin-top:14px"><div><h2>${esc(b.name)}</h2><p>${esc(lv.desc)}</p></div><div class="big">${n}/${lv.lessons.length}</div></div>`;
+  h+=`<button class="item" data-act="models"><span class="grow"><span class="t">Model database – ${b.models.length} models</span><br><span class="s">Years, model codes, engines, drive and known issues (Cameroon 1995–2025)</span></span><span class="badge info">open</span></button>`;
+  h+=`<h3>${esc(b.name)} lessons</h3>`+lv.lessons.map(l=>lessonItem(l)).join('');
+  const all=lv.lessons.every(l=>lessonPassed(l.id));
+  h+=`<div class="card"><h3 style="margin-top:0">${esc(b.name)} specialist exam</h3><p>20 questions from all ${esc(b.name)} lessons · pass mark ${PASS*100} %.</p>${examPassed(lv.id)?`<p><span class="badge ok">Passed ${Math.round(S.exams[lv.id].best*100)} %</span></p>`:''}<button class="btn" data-act="brandexam" ${all?'':'disabled'}>Start brand exam</button>${all?'':'<p class="small muted">Pass each lesson quiz first.</p>'}</div>`;
+  h+=`<p class="small muted">${esc(b.note)}</p>`; return h; }
+function modelsView(){ const b=brandById(S.brand);
+  return `${backBtn(b.name)}<h1>${esc(b.name)} models</h1><input id="msearch" type="search" placeholder="Search model, engine or fault (e.g. 1KD, Hilux, injector)"><div id="mlist"></div><p class="small muted">${esc(b.note)}</p>`; }
+function modelCards(q){ const b=brandById(S.brand); q=(q||'').toLowerCase();
+  return b.models.filter(m=>!q||JSON.stringify(m).toLowerCase().includes(q)).map(m=>`<div class="card"><h3 style="margin-top:0">${esc(m.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(m.type)} · ${esc(m.years)} · code ${esc(m.code)}</p><p style="margin:.2em 0"><b>Engines:</b> ${esc(m.engines.join(' · '))}</p><p style="margin:.2em 0"><b>Drive:</b> ${esc(m.drive)}</p><p style="margin:.4em 0 .2em"><b>Known issues to check first:</b></p><ul style="margin:0">${m.issues.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('') || '<p class="muted">No match.</p>'; }
+
+// ---------- DRIVER tab
+function vDriver(){ const lv=D.driver; const n=levelLessonsPassed(lv); const all=lv.lessons.every(l=>lessonPassed(l.id));
+  return `<div class="hero"><div><h1>Driver course: help yourself</h1><p>${esc(lv.desc)}</p></div><div class="big">${n}/${lv.lessons.length}</div></div>
+  <div class="card row"><div style="flex:1"><b>Something wrong with your vehicle right now?</b><br><span class="small muted">Use Diagnose to see likely causes, urgency and what to ask your mechanic.</span></div><button class="btn blue" data-act="todiag">Diagnose</button></div>
+  ${lv.lessons.map(l=>lessonItem(l)).join('')}
+  <div class="card"><h3 style="margin-top:0">Driver certificate</h3><p>20 questions from the whole driver course · pass mark ${PASS*100} %.</p>${examPassed(lv.id)?`<p><span class="badge ok">Passed ${Math.round(S.exams[lv.id].best*100)} %</span></p>`:''}<button class="btn" data-act="driverexam" ${all?'':'disabled'}>Start driver exam</button>${all?'':'<p class="small muted">Pass each lesson quiz first.</p>'}</div>`; }
+
+// ---------- PROGRESS tab
+function certs(){ const out=[]; for(const lv of allLevels()) if(examPassed(lv.id)) out.push({id:lv.id,name:lv.name,date:S.exams[lv.id].date,sc:S.exams[lv.id].best});
+  if(examPassed('MEISTER')) out.push({id:'MEISTER',name:'Master Technician (Meister) – Automotive, Heavy Vehicle and Machine Maintenance',date:S.exams.MEISTER.date,sc:S.exams.MEISTER.best}); return out; }
+function vProgress(){ const m=mastery(); const c=certs(); const all=Object.keys(LESSON).length; const passed=Object.keys(LESSON).filter(lessonPassed).length; const pr=Object.keys(S.prac).length;
+  let h=`<h1>Your progress</h1><div class="card"><label for="lname"><b>Your name</b> (printed on certificates)</label><input id="lname" type="text" value="${esc(S.name)}" placeholder="Full name"></div>
+  <div class="grid"><div class="card"><b>Lessons mastered</b><div style="font:700 34px 'Barlow Condensed'">${passed} / ${all}</div><div class="meter"><i style="width:${passed/all*100}%"></i></div></div>
+  <div class="card"><b>Long-term mastery</b><div style="font:700 34px 'Barlow Condensed'">${Math.round(m*100)} %</div><div class="meter blue"><i style="width:${m*100}%"></i></div><span class="small muted">Questions climb 5 review boxes (1, 3, 7, 16, 35 days)</span></div>
+  <div class="card"><b>Practical tasks logged</b><div style="font:700 34px 'Barlow Condensed'">${pr}</div><span class="small muted">Your documented portfolio</span></div></div>`;
+  h+=`<h2>Certificates</h2>${c.length?c.map(x=>`<button class="item" data-act="cert" data-v="${x.id}"><span class="grow"><span class="t">${esc(x.name)}</span><br><span class="s">${esc(x.date)} · ${Math.round(x.sc*100)} %</span></span><span class="badge ok">view</span></button>`).join(''):'<p class="muted">No certificates yet – pass a level, brand or driver exam.</p>'}`;
+  h+=`<h2>Portfolio</h2>${pr?Object.entries(S.prac).map(([id,p])=>`<div class="card flat"><b>${esc(id)} · ${esc(LESSON[id]?.title||'')}</b><br><span class="small">${esc(p.date)}${p.by?' · supervised by '+esc(p.by):''}</span><p style="margin:.3em 0 0">${esc(p.note||'(no note)')}</p></div>`).join(''):'<p class="muted">Log practical tasks at the end of each lesson.</p>'}`;
+  h+=`<h2>Saved diagnoses</h2>${S.cases.length?S.cases.slice().reverse().map(k=>`<div class="card flat"><b>${esc(k.date)} · ${esc(k.brand)}${k.model?' '+esc(k.model):''}</b><br><span class="small">${esc(k.syms.join('; '))}</span><br><span class="small muted">Top causes: ${esc(k.top.join('; '))}</span></div>`).join(''):'<p class="muted">Save a case from the Diagnose tab to keep a record.</p>'}`;
+  h+=`<h2>Backup</h2><div class="card"><p class="small">Your progress is stored on this device only. Copy the backup code to keep it safe or move it to another phone.</p><div class="row"><button class="btn sec" data-act="export">Copy backup code</button><button class="btn sec" data-act="importshow">Restore from code</button><button class="btn sec" data-act="reset">Reset progress</button></div><div id="bk"></div></div>
+  <p class="small muted">MechMaster v${esc(D.v)} · content: ${Object.keys(LESSON).length} lessons, ${Object.keys(Q).length} questions, ${D.diag.syms.length} symptoms, ${D.diag.causes.length} root causes, ${D.brands.length} brands. Photos from Wikimedia Commons under their stated licences. Always confirm specifications in the manufacturer's workshop manual.</p>`;
+  after=()=>{ const n=$('#lname'); n.addEventListener('change',()=>{ S.name=n.value.trim(); save(); toast('Name saved'); }); };
+  return h; }
+function certView(id){ return ()=>{ const lv=id==='MEISTER'?null:allLevels().find(l=>l.id===id); const e=S.exams[id];
+  const comps = id==='MEISTER' ? D.levels.map(l=>l.name).concat(['Practical portfolio: '+Object.keys(S.prac).length+' documented tasks']) : lv.lessons.map(l=>l.title);
+  return `${backBtn('Progress')}<div class="cert"><p class="muted">MechMaster Cameroon · Certificate</p><h2>${esc(S.name||'(enter your name in Progress)')}</h2><p>has successfully completed</p><h3>${esc(id==='MEISTER'?'Master Technician (Meister) – Automotive, Heavy Vehicle and Machine Maintenance':lv.name)}</h3>
+  <p>Final examination score <b>${Math.round(e.best*100)} %</b> on ${esc(e.date)}</p><div style="text-align:left;max-width:560px;margin:14px auto"><b>Documented competencies:</b><ul>${comps.map(c=>`<li>${esc(c)}</li>`).join('')}</ul></div>
+  <p class="small muted">Self-study certificate issued by the MechMaster app v${esc(D.v)}. Practical competencies should be confirmed by a qualified instructor.</p></div>
+  <div class="row noprint" style="margin-top:12px"><button class="btn" data-act="print">Print / save as PDF</button></div>`; };}
+
+// ---------- actions
+const ACT = {
+  lesson:v=>push(lessonView(v)), level:v=>push(levelView(+v)),
+  quiz:v=>{ const l=LESSON[v]; startQuiz(l.id+' quiz', l.q.map(q=>q.id), sc=>{ const d=S.done[v]||{}; d.best=Math.max(d.best||0,sc); d.last=sc; d.date=today(); S.done[v]=d; return ''; }); },
+  ans:v=>ACT_ANS(v), nextq:()=>{ QZ.i++; QZ.answered=false; render(); window.scrollTo(0,0); },
+  review:()=>reviewStart(),
+  levelexam:v=>{ const lv=D.levels.find(l=>l.id===v); if(!lv.lessons.every(l=>lessonPassed(l.id))) return push(levelView(D.levels.indexOf(lv))); examFor(lv,20,PASS,lv.id); },
+  meister:()=>push(meisterView),
+  meisterexam:()=>{ const pool=D.levels.flatMap(l=>l.lessons.flatMap(x=>x.q.map(q=>q.id))); startQuiz('Meister final exam', shuffle(pool).slice(0,50), sc=>{ const e=S.exams.MEISTER; if(!e||sc>e.best) S.exams.MEISTER={best:sc,date:today()}; return sc>=MEISTER_PASS?'<div class="card"><b>Congratulations, Meister.</b> Your certificate is in Progress.</div>':''; }); },
+  brandexam:()=>{ const lv=brandById(S.brand).level; examFor(lv,20,PASS,lv.id); },
+  driverexam:()=>examFor(D.driver,20,PASS,D.driver.id),
+  setbrand:v=>{ S.brand=v; DX.model=''; save(); render(); },
+  models:()=>{ push(modelsView); const f=()=>{$('#mlist').innerHTML=modelCards($('#msearch').value);}; f(); $('#msearch').addEventListener('input',f); },
+  todiag:()=>go('diag'),
+  sym:v=>{ DX.sel.has(v)?DX.sel.delete(v):DX.sel.add(v); render(); },
+  cond:v=>{ DX.cond.has(v)?DX.cond.delete(v):DX.cond.add(v); render(); },
+  dcat:v=>{ DX.cat = DX.cat===v?null:v; render(); },
+  dclear:()=>{ DX={cat:null,sel:new Set(),cond:new Set(),text:'',model:''}; render(); },
+  dsave:()=>{ const b=brandById(S.brand); const r=rank(); S.cases.push({date:today(),brand:b.name,model:DX.model!==''?b.models[+DX.model].name:'',syms:[...DX.sel].map(id=>SYM[id].t),top:r.slice(0,3).map(x=>x.c.n)}); S.cases=S.cases.slice(-50); save(); toast('Case saved in Progress'); },
+  logprac:v=>{ const note=$('#pn').value.trim(), by=$('#pb').value.trim(); if(!note) return toast('Describe what you did first'); S.prac[v]={date:today(),note,by}; save(); toast('Practical task logged'); render(); },
+  cert:v=>push(certView(v)),
+  print:()=>{ try{ window.print(); }catch(e){ toast('Printing is not available here – use the installed app'); } },
+  export:async()=>{ const code=btoa(unescape(encodeURIComponent(JSON.stringify(S)))); try{ await navigator.clipboard.writeText(code); toast('Backup code copied'); }catch(e){ $('#bk').innerHTML=`<p class="small">Copy this code:</p><textarea readonly>${esc(code)}</textarea>`; } },
+  importshow:()=>{ $('#bk').innerHTML=`<label class="small" for="imp">Paste backup code</label><textarea id="imp"></textarea><button class="btn" data-act="import">Restore</button>`; },
+  import:()=>{ try{ const o=JSON.parse(decodeURIComponent(escape(atob($('#imp').value.trim())))); if(typeof o!=='object'||!o.done) throw 0; S=o; norm(); save(); toast('Progress restored'); render(); }catch(e){ toast('That code is not valid'); } },
+  reset:(v,t)=>{ if(t.dataset.sure){ localStorage.removeItem(KEY); load(); render(); toast('Progress reset'); } else { t.dataset.sure='1'; t.textContent='Tap again to confirm reset'; } },
+};
+// start
+const h0=location.hash.slice(1); if(['learn','diag','brands','driver','progress'].includes(h0)) TAB=h0;
+render();
+if('serviceWorker' in navigator && location.protocol==='https:' ){ try{ navigator.serviceWorker.register('sw.js').catch(()=>{}); }catch(e){} }
+}
+</script>
+</body>
+</html>

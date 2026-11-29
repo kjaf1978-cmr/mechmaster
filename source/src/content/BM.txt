@@ -1,0 +1,152 @@
+%LEVEL BMW | BMW specialist module | BMW cars and SUVs in Cameroon 1995–2025: identification, engines, cooling, electronics and known faults.
+
+# BMW-01 | BMW | Identifying BMW vehicles and engines
+@practical Read the VIN (last 7 characters are used for parts lookup), identify chassis code (E/F/G) and engine code (M/N/B/S); perform a full scan and read the service history from the key/CBS data.
+BMW vehicles in Cameroon are mostly used imports from Europe: **3 Series** (E36, E46, E90, F30, G20), **5 Series** (E39, E60, F10, G30), **X3** (E83, F25, G01), **X5** (E53, E70, F15, G05), **X1, X6, 7 Series**.
+
+## Chassis codes
+- **E-series** (to ~2013), **F-series** (2010–2019), **G-series** (2017+). Example: **E46** = 3 Series 1998–2006; **F10** = 5 Series 2010–2017; **E70** = X5 2006–2013.
+- BMW parts catalogues use the **last 7 characters of the VIN**.
+
+## Engine codes
+| Code | Type | Used in | Known issues |
+|---|---|---|---|
+| **M52/M54** | 2.0–3.0 I6 petrol | E39, E46, E53, E60 | Cooling system plastic parts, VANOS seals, crankcase vent (CCV) valve, oil filter housing gasket |
+| **N42/N46** | 1.8/2.0 I4 petrol | E46, E90 | Timing chain/guide wear, Valvetronic motor, oil consumption |
+| **N52/N53/N54/N55** | 3.0 I6 (N54/N55 turbo) | E90, E60, F10, E70 | Electric water pump failure, oil filter housing gasket, N54 high-pressure fuel pump and injectors, wastegate rattle |
+| **N20/B48/B58** | 2.0 / 3.0 turbo | F30, F10, G20, G30, X3/X5 | N20 timing chain guides (early), cooling, charge pipe (B58) |
+| **M57/N57** | 3.0 I6 diesel | E39, E46, E60, E70, F10, X5 | Swirl flaps (M57, can drop into engine), EGR, injectors, DPF, turbo |
+| **M47/N47** | 2.0 I4 diesel | E46, E90, F30, X3 | **N47 timing chain at the rear of engine – chain wear/failure (rattle), very expensive** |
+| **B47/B57** | 2.0 / 3.0 diesel | F/G series | Generally improved; EGR cooler recall in some markets |
+
+## Diagnostics
+BMW dealer systems: **ISTA** (diagnosis) and **ISTA/P / E-sys** (programming and coding). Independents use BMW-capable multi-brand tools. **CBS** (Condition Based Service) computes intervals from oil quality, brake wear sensors, etc.; reset after service. Battery replacement must be **registered** (and coded if type/capacity changes) or the alternator charging strategy damages the new battery.
+
+?? In BMW chassis codes, the E46 is:
++ 3 Series 1998–2006
+- 5 Series 2010
+- X5 2018
+- A truck
+= E = older generation series.
+?? BMW parts lookup typically uses:
++ The last 7 characters of the VIN
+- The tyre size
+- The paint code only
+- The radio serial
+= Unique per vehicle.
+?? A serious known issue on N47 diesels is:
++ Timing chain wear/failure at the rear of the engine
+- Air brake failure
+- Leaf spring breakage
+- Carburettor icing
+= Rattle from the gearbox end is a warning sign.
+?? M57 diesel swirl flaps can:
++ Break and fall into the engine, causing major damage
+- Improve power forever
+- Clean the DPF
+- Charge the battery
+= Many owners replace or blank them per specialist advice (check legality/emissions).
+?? After a battery replacement on a BMW you must:
++ Register (and possibly code) the new battery
+- Nothing
+- Replace the alternator
+- Bleed the brakes
+= Otherwise charging is wrong.
+?? N54 engines are known for problems with:
++ High-pressure fuel pump and injectors
+- Leaf springs
+- Air suspension only
+- Fifth wheel
+= Direct injection twin-turbo engine.
+?? BMW CBS means:
++ Condition Based Service – intervals based on actual condition data
+- Central brake system
+- Cooling bypass sensor
+- Car battery saver
+= Reset after each service item.
+?? BMW dealer diagnosis software is:
++ ISTA
+- GDS
+- MUT-III
+- HDS
+= E-sys/ISTA-P for coding and programming.
+
+# BMW-02 | BMW | BMW cooling systems, electronics, xDrive and known faults
+@practical Pressure-test a BMW cooling system and bleed it using the electric water pump bleed procedure; check oil filter housing gasket; diagnose an xDrive transfer case servo fault.
+## Cooling – the BMW weak point in hot climates
+BMWs use many **plastic** cooling parts (radiator end tanks, expansion tank, thermostat housing, hose connectors) and, on N-series petrol engines, an **electric water pump**. In heat and with age, plastic becomes brittle and cracks → sudden coolant loss and overheating. Aluminium heads warp quickly when overheated.
+- Replace plastic parts preventively at high mileage/age.
+- Bleed procedure: many models bleed automatically via ignition-on routine (electric pump cycles) – follow the procedure exactly; air pockets cause overheating.
+- **Oil filter housing gasket** and **valve cover gasket** leaks drip oil on hot exhaust/belts (fire risk; belt can be eaten and pulled into the engine front seal on some engines).
+
+## Electronics
+- Many control units on K-CAN, PT-CAN, FlexRay (newer).
+- **Footwell module (FRM)** faults affect lights and windows, often after low battery voltage.
+- **Water ingress** into the boot (rear lights/aerials) can damage modules located there (E60, E90, X5).
+- Coding required after replacing many parts (headlights, batteries, modules).
+
+## Drivetrain
+- **xDrive** AWD: transfer case with electric servo motor; the servo's plastic gear wears → "4×4 / xDrive" warnings; transfer case fluid must be changed (it's often called "lifetime"); mismatched tyres damage the transfer case.
+- Automatic gearboxes **ZF 5HP/6HP/8HP**: mechatronic sleeve leaks, fluid changes recommended (ZF advises periodic changes despite "lifetime" labels).
+- Rear differential and propeller shaft centre bearing/flex disc (guibo) wear causes vibration.
+
+## Suspension
+Front control arm bushes (thrust arm bushes), rear subframe bushes, run-flat tyres harsh ride, X5 E53/E70 air springs.
+
+## Known faults by model
+| Model | Known issues |
+|---|---|
+| **E39/E46/E53 (M54/M57)** | Cooling plastics, CCV valve, VANOS seals, swirl flaps (M57), window regulators |
+| **E60/E90 (N52/N47/N53)** | Electric water pump, N47 chain, oil filter housing gasket, FRM module, boot water ingress |
+| **F10/F30 (N20/N47/N57/B47)** | N20 chain guides, N47 chain, EGR cooler recall (some), xDrive servo |
+| **X5 E53/E70** | Air springs, transfer case/servo, cooling, M57/N57 EGR/DPF |
+| **G-series** | Newer: follow recalls/TSBs; programming-heavy repairs |
+
+?? Why are BMW cooling systems a weak point in hot climates?
++ Many plastic parts become brittle and crack; overheating warps aluminium heads
+- They have no coolant
+- They use air brakes
+- They are made of wood
+= Replace plastics preventively.
+?? Many N-series BMW petrol engines have:
++ An electric water pump
+- No water pump
+- A gear-driven pump only
+- A diesel pump
+= Requires a special bleed procedure.
+?? Leaking BMW oil filter housing gaskets are dangerous because:
++ Oil can drip on hot parts or degrade the drive belt
+- They improve lubrication
+- They cool the engine
+- They have no effect
+= Fire risk and belt failure.
+?? xDrive warnings on BMW SUVs are often caused by:
++ A worn transfer case servo motor gear
+- Spark plugs
+- Radio
+- Wiper blades
+= Also check transfer fluid and tyre sizes.
+?? Water ingress into the boot of an E60/E90 can damage:
++ Control modules located in the boot
+- Spark plugs
+- Tyres
+- Brake pads
+= Check rear light seals and drains.
+?? ZF recommends that "lifetime" automatic fluid in BMW gearboxes is:
++ Changed periodically
+- Never changed
+- Mixed with engine oil
+- Replaced by water
+= Fluid degrades, especially in heat.
+?? Propeller shaft vibration on BMWs can come from:
++ Worn flex disc (guibo) or centre bearing
+- Low washer fluid
+- Clean filters
+- Battery coding
+= Inspect rubber parts for cracks.
+?? After replacing headlights or modules on modern BMWs you often need:
++ Coding/programming with dealer-level software
+- Nothing
+- New tyres
+- Coolant change
+= Many components are software-matched.

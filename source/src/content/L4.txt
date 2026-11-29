@@ -1,0 +1,725 @@
+%LEVEL L4 | Level 4 – Senior Technician | Electronic diagnosis, networks, emissions, air conditioning, body and paint, safety electronics, heavy trucks, construction machines and hybrids.
+
+# L4-01 | Diagnostics | OBD-II, scan tools and a professional diagnostic strategy
+@diagram obd
+@photo obd-port
+@practical Connect a scan tool, read and record codes and freeze-frame data, clear codes, perform a drive cycle, and confirm repair using monitors (readiness) status. Write a diagnostic report following the 7-step strategy.
+## OBD – On-Board Diagnostics
+Since 1996 (USA), 2001 (EU petrol), 2004 (EU diesel), vehicles have a standard **16-pin diagnostic connector (DLC)** under the dashboard and standard codes. Many vehicles sold in Africa (general-market Hilux, Land Cruiser 70) have partial OBD or manufacturer protocols; a professional multi-brand tool or brand software (Toyota Techstream, Mercedes Xentry/DAS, MAN-cats, Hyundai GDS, Nissan Consult, Honda HDS, Caterpillar ET) gives full access.
+## Code structure: P0301
+- First letter: **P** powertrain, **C** chassis (ABS etc.), **B** body (airbags, comfort), **U** network communication.
+- Second digit: **0** generic (same meaning for all brands), **1** manufacturer-specific (e.g. Toyota P1229).
+- Third digit: system area – 1/2 fuel and air metering, 3 ignition/misfire, 4 emissions controls (EGR, catalyst, EVAP), 5 speed/idle, 6 computer/outputs, 7/8 transmission.
+- Last two: specific fault.
+**Freeze frame**: a snapshot of conditions (rpm, temperature, load, speed) when the code was set – essential to reproduce the fault.
+**Pending vs confirmed**: a pending code appeared once; confirmed codes failed on consecutive drive cycles.
+**Readiness monitors**: self-tests (catalyst, O2 sensor, EVAP, EGR, misfire…) showing "complete" or "incomplete" – used to verify repairs.
+
+## A code is not a diagnosis
+"P0171 – system too lean" does not mean "replace the O2 sensor". It means the ECU detected a lean condition. The cause could be a vacuum leak, a weak fuel pump, a dirty MAF, a clogged filter, or a leaking exhaust before the sensor. Parts-changers lose money and customers; diagnosticians test.
+
+## The 7-step diagnostic strategy
+1. **Understand and verify the complaint** (customer interview, road test, reproduce).
+2. **Gather information**: codes, freeze frame, live data, service history, TSBs, known faults for that model.
+3. **Visual inspection**: connectors, wiring, hoses, leaks, previous repairs.
+4. **Analyse**: list possible causes by system, ordered by probability and ease of testing.
+5. **Test** – do not guess: measure (voltage, resistance, pressures, scope patterns), compare with specs or a known-good vehicle.
+6. **Repair the root cause** (and ask why it failed – e.g. a burnt fuel pump relay may come from a seized fuel pump).
+7. **Verify**: clear codes, road test, check monitors, confirm the complaint is gone. Document.
+
+## Live data: the professional's eye
+Learn normal values for each vehicle: coolant temperature reaching 85–95 °C, MAF g/s at idle (~2–4 g/s on a 1.8 L petrol), fuel trims within ±10 %, O2 sensor switching 0.1–0.9 V, rail pressure at idle (often 25–40 MPa on Toyota diesels – note 1 MPa = 10 bar), boost desired vs actual, injector corrections within ±3 mm³ (or brand-specific limits). Graph data and record a **good vehicle baseline** in your own library.
+
+?? In code P0420, the letter P indicates:
++ Powertrain
+- Pressure
+- Parking
+- Passenger
+= P powertrain, C chassis, B body, U network.
+?? A second digit "1" in a code (e.g. P1229) means:
++ Manufacturer-specific code
+- Generic code
+- First cylinder
+- One hour
+= Its meaning depends on the brand.
+?? Freeze-frame data shows:
++ The conditions when the fault code was set
+- Frozen coolant
+- The oil level
+- The tyre temperature
+= It helps reproduce the fault.
+?? P0171 "system too lean" means you should:
++ Diagnose the cause of lean mixture (vacuum leak, fuel supply, MAF, exhaust leak) before replacing parts
+- Replace the O2 sensor immediately
+- Replace the ECU
+- Ignore it
+= A code describes a symptom detected by the ECU, not the faulty part.
+?? Readiness monitors are used to:
++ Confirm the ECU's self-tests have run and passed after a repair
+- Check tyre pressure
+- Charge the battery
+- Read the radio code
+= Incomplete monitors mean the system has not yet been fully tested.
+?? Which code family relates to CAN bus communication faults?
++ U codes
+- P codes
+- C codes
+- B codes
+= U = network ("user" network communication).
+?? The final step of the diagnostic strategy is:
++ Verify the repair and document it
+- Give the bill
+- Order more parts
+- Erase all codes without testing
+= Verification proves the root cause was fixed.
+?? 30 MPa rail pressure equals:
++ 300 bar
+- 30 bar
+- 3 000 bar
+- 3 bar
+= 1 MPa = 10 bar.
+
+# L4-02 | Electronics | Sensor testing, oscilloscope and CAN bus networks
+@diagram canbus
+@practical Scope a crankshaft sensor, an injector and an ignition coil primary; measure CAN bus resistance (60 Ω) and voltages; locate a network fault by disconnecting modules one at a time.
+## Sensor types and how to test them
+- **Thermistors (NTC)**: resistance falls as temperature rises (ECT, IAT, fuel temp). Test resistance at known temperatures against the manual table (e.g. ~2–3 kΩ at 20 °C, ~0.2–0.4 kΩ at 80 °C typical).
+- **Potentiometers** (TPS, APP, EGR position, fuel level): 3 wires – 5 V reference, ground, signal sweeping smoothly 0.5–4.5 V. Look for dropouts when moving slowly.
+- **Inductive (magnetic) sensors** (older CKP, ABS): 2 wires, produce AC voltage increasing with speed.
+- **Hall-effect / MRE sensors** (modern CKP, CMP, ABS active sensors): 3 wires (supply, ground, signal) or 2-wire current-type; produce square-wave digital signals.
+- **Pressure sensors** (MAP, rail pressure, boost): 5 V reference, signal proportional to pressure.
+- **Zirconia O2**: 0.1–0.9 V switching; **wide-band A/F sensors** (Toyota): current-based, read via scan data (λ value, A/F ratio).
+**Five-volt reference circuits are shared**: one shorted sensor can pull down the reference and create codes for several sensors at once. Unplug sensors one by one to find the culprit.
+
+## The oscilloscope
+A scope draws voltage over time – it shows what a multimeter cannot: glitches, missing teeth, injector opening events, coil firing lines, alternator ripple. Professional diagnosis of intermittent faults is impossible without one. Affordable USB scopes (e.g. PicoScope-type, Hantek) are standard in modern workshops.
+
+## Networks – CAN bus
+Modules share information over a **CAN bus** (controller area network): two twisted wires, **CAN-High** and **CAN-Low**. At rest both sit at about 2.5 V; when active, CAN-H rises toward 3.5 V and CAN-L falls toward 1.5 V. **Two 120 Ω terminating resistors** sit at the ends of the bus: measured between CAN-H and CAN-L with the battery disconnected you should read **about 60 Ω** (two 120 Ω in parallel). 120 Ω means one terminator or one branch is open; near 0 Ω means a short between the lines.
+Other networks: LIN (single wire, slow – window switches, sensors), K-line (older diagnostics), MOST/FlexRay/Ethernet on premium cars; J1939 (CAN-based) on trucks and Caterpillar machines.
+### Network fault diagnosis
+- "No communication" or many U-codes → check powers and grounds of the module first, then bus resistance and voltages.
+- One module shorting the bus can bring the whole network down → disconnect modules one at a time until communication returns.
+- Water ingress in connectors (floor-mounted modules after flooding) is a classic cause.
+
+?? An NTC coolant temperature sensor's resistance as the engine warms up:
++ Decreases
+- Increases
+- Stays the same
+- Becomes infinite
+= NTC = negative temperature coefficient.
+?? Resistance between CAN-H and CAN-L on a healthy bus (battery disconnected) is about:
++ 60 Ω
+- 120 Ω
+- 0 Ω
+- 10 000 Ω
+= Two 120 Ω terminators in parallel.
+?? Several sensor codes appear together (TPS, MAP, rail pressure). A likely common cause is:
++ A short on a shared 5 V reference circuit
+- All sensors failed at once by chance
+- Low tyre pressure
+- Wrong oil grade
+= Unplug sensors one by one to see if the reference returns.
+?? A Hall-effect crank sensor produces:
++ A square-wave digital signal
+- A smooth AC sine wave only
+- 230 V
+- No signal
+= On/off switching as teeth pass.
+?? What can an oscilloscope show that a multimeter cannot?
++ Fast changes and glitches in a signal over time
+- Battery voltage
+- Resistance
+- Nothing
+= Multimeters average; scopes draw the waveform.
+?? What protocol is used on most modern trucks and Caterpillar machines?
++ SAE J1939 (CAN-based)
+- Bluetooth only
+- Wi-Fi
+- AM radio
+= J1939 defines messages and fault codes (SPN/FMI).
+?? Many U-codes and no communication with several modules: first check:
++ Power supply and ground of the modules, then bus wiring
+- Tyre pressures
+- Engine oil
+- Paint
+= A module without power cannot talk.
+?? A TPS signal should sweep:
++ Smoothly from about 0.5 V to 4.5 V without dropouts
+- From 0 to 12 V in steps
+- Remain at 5 V
+- Remain at 0 V
+= Dropouts cause hesitation.
+
+# L4-03 | Emissions | EGR, DPF, SCR/AdBlue and catalytic converters
+@diagram egr-dpf
+@practical Remove and clean an EGR valve and intake manifold on a diesel; read DPF soot load and perform a forced regeneration with a scan tool following safety rules; test an O2 sensor before and after the catalyst.
+## EGR – Exhaust Gas Recirculation
+Returns a controlled amount of exhaust gas into the intake to reduce combustion temperature and **NOx**. Diesels often have an **EGR cooler**. Problems: soot + oil vapour from the crankcase breather form a thick carbon "tar" that clogs the EGR valve and intake manifold (very common on Toyota 1KD/2KD, 1GD, Hyundai D4CB, Nissan YD25, Mercedes OM651). Symptoms: loss of power, black smoke, rough idle, EGR codes (P0400–P0409). Leaking EGR coolers cause white smoke and coolant loss.
+**Note on EGR deletion**: disabling emission equipment is illegal in many countries and voids warranties; professional practice is cleaning, repair or replacement and fixing root causes (fuel quality, worn injectors, excessive blow-by, short trips).
+
+## DPF – Diesel Particulate Filter
+A ceramic honeycomb that traps soot. It must **regenerate** (burn soot at 550–650 °C): passive (during long fast drives), active (ECU raises exhaust temperature with post-injection), or forced (workshop, scan tool). Toyota 1GD/2GD (Hilux Revo, Fortuner, Prado 150 on Euro markets) have DPF with a **DPF button** on some versions for manual regeneration.
+Blockage causes: short trips, faulty sensors (differential pressure sensor, exhaust temperature sensors), injector problems, high-ash oil (use low-SAPS oil e.g. ACEA C2/C3 or the brand's DPF spec), high-sulphur fuel, turbo oil leaks.
+
+## SCR – Selective Catalytic Reduction (AdBlue / DEF)
+Injects **AdBlue** (32.5 % urea solution in water) into the exhaust before a special catalyst; it converts NOx into nitrogen and water. Used on Euro 4–6 trucks (MAN TGS/TGX Euro 5/6, Mercedes Actros BlueTec, Caterpillar Tier 4) and some cars/SUVs (Land Cruiser 300 some markets, Mercedes BlueTEC). Faults: crystallised injector, frozen/contaminated fluid, pump failure, NOx sensor failure. **If AdBlue runs empty or fails, the engine will be power-limited (derated)**. Never put diesel into the AdBlue tank or AdBlue into diesel.
+In Cameroon, many trucks are imported as Euro 3 (no SCR); Euro 5/6 trucks need reliable AdBlue supply.
+
+## Catalytic converter (petrol)
+Three-way catalyst converts CO, HC and NOx. The **downstream O2 sensor** monitors efficiency: a healthy catalyst stores oxygen, so its rear sensor signal is steady (~0.6–0.7 V) while the front one switches. If the rear copies the front → P0420 (catalyst efficiency below threshold). Catalysts die from misfire (overheating, melting), oil burning or coolant contamination, and physical impact. Fix the cause first.
+
+?? What does EGR reduce?
++ NOx emissions by lowering combustion temperature
+- CO₂ only
+- Oil consumption
+- Brake dust
+= Inert exhaust gas slows and cools combustion.
+?? Common cause of a clogged diesel intake manifold:
++ Soot from EGR mixing with oil vapour from the crankcase breather
+- Too much coolant
+- Clean fuel
+- New tyres
+= Forms thick carbon deposits.
+?? DPF regeneration means:
++ Burning trapped soot at high exhaust temperature
+- Replacing the DPF every week
+- Adding water to the exhaust
+- Washing with diesel
+= Passive, active or forced regeneration.
+?? What is AdBlue?
++ A 32.5 % urea solution injected into the exhaust to reduce NOx in an SCR catalyst
+- A fuel additive for petrol
+- Blue coolant
+- Window washer fluid
+= Never mix it with fuel.
+?? If a P0420 code appears, first check:
++ Misfires, exhaust leaks and O2 sensor function before replacing the catalyst
+- Tyre pressure
+- Brake pads
+- Radio fuses
+= The catalyst may be fine, or damaged by another fault that must be fixed first.
+?? A healthy catalytic converter's downstream O2 sensor shows:
++ A relatively steady voltage while the upstream switches
+- The same switching as upstream
+- 12 V constantly
+- 0 V constantly
+= Oxygen storage smooths the downstream signal.
+?? Why are short trips bad for DPF-equipped diesels?
++ The exhaust never gets hot enough to regenerate, so soot builds up
+- They use too little fuel
+- They wear tyres more
+- They overcharge the battery
+= Regular longer drives at steady speed help regeneration.
+?? What happens if an SCR truck runs out of AdBlue?
++ The engine management derates power until it is refilled
+- Nothing
+- The truck goes faster
+- The brakes lock
+= Legal emissions enforcement strategy.
+
+# L4-04 | HVAC | Air conditioning and heating
+@diagram ac
+@photo ac-compressor
+@practical Measure A/C high and low pressures with a gauge set, check vent outlet temperature, inspect condenser and cabin filter, perform evacuation (vacuum) and recharge by weight with a certified station.
+In Cameroon's climate, air conditioning is one of the most requested repairs.
+
+## Refrigeration cycle
+1. **Compressor** (belt-driven, with electromagnetic clutch or variable displacement) compresses refrigerant gas → hot high-pressure gas.
+2. **Condenser** (in front of the radiator) releases heat → refrigerant becomes liquid.
+3. **Receiver-drier / accumulator**: removes moisture, stores liquid.
+4. **Expansion valve (TXV)** or **orifice tube**: drops pressure → refrigerant becomes cold.
+5. **Evaporator** (inside the dashboard): absorbs heat from cabin air → refrigerant evaporates back to gas → returns to compressor.
+Refrigerants: **R134a** (most vehicles 1994–2017) and **R1234yf** (newer, mildly flammable). Never mix. Old R12 (before ~1994) is banned. Charge is by **weight** (e.g. 450 g – on a sticker under the bonnet). Compressor oil (PAG or POE for hybrids/electric compressors – POE is needed where the compressor motor is electric because PAG can conduct).
+**Environmental rule**: refrigerant must not be vented into the air; use a recovery machine.
+
+## Typical pressures (R134a, ambient 30–35 °C, engine ~1 500 rpm, fans max)
+Low side about 2–3 bar, high side about 14–20 bar (consult chart). Outlet air temperature at centre vents about 4–10 °C.
+| Gauge reading | Likely cause |
+|---|---|
+| Both low | Undercharge (leak) |
+| Both high | Overcharge, condenser blocked, cooling fan not working |
+| Low side very low / vacuum, high low | Blockage (expansion valve, drier), moisture freezing |
+| Low high, high low (equalised) | Compressor not pumping (worn, clutch slipping) |
+| Low side high, cold suction line sweating | Expansion valve stuck open / overcharge |
+
+## Common faults
+- Leaks (condenser hit by stones, O-rings, compressor shaft seal, evaporator corrosion). Find with UV dye or electronic leak detector.
+- Compressor clutch not engaging: fuse/relay, low-pressure switch (system empty), clutch air gap too large, coil open.
+- Weak airflow: clogged **cabin filter** or dirty evaporator; blower motor resistor failed (fan works only at max speed).
+- Bad smell: mould on evaporator – clean with foam treatment, replace cabin filter, check drain hose.
+- Heater/blend door actuator faults (clicking behind dash).
+
+?? Where does the refrigerant absorb heat from the cabin?
++ In the evaporator inside the dashboard
+- In the condenser
+- In the radiator
+- In the compressor
+= Evaporation absorbs heat.
+?? How is the correct refrigerant amount determined?
++ By weight, as specified on the under-bonnet sticker
+- By listening
+- Until the can is empty
+- By colour
+= Pressures vary with temperature; weight is exact.
+?? Both high and low pressures are low. The likely cause is:
++ Undercharge due to a leak
+- Overcharge
+- Condenser fan failure
+- Perfect system
+= Find and fix the leak before recharging.
+?? The blower works only on the maximum speed setting. Likely cause:
++ Failed blower motor resistor
+- Compressor failure
+- Low refrigerant
+- Engine misfire
+= At max speed the resistor is bypassed.
+?? Why must R134a and R1234yf not be mixed?
++ They have different properties and the system is designed for one; mixing contaminates equipment and system
+- They are identical
+- For colour only
+- Mixing is required
+= Service fittings are different to prevent it.
+?? Condenser blocked with dust and insects causes:
++ High pressures and poor cooling, especially in traffic
+- Low pressures
+- No effect
+- Better cooling
+= It cannot release heat.
+?? A musty smell from the vents usually means:
++ Mould on the evaporator / blocked drain; replace cabin filter and clean evaporator
+- Fuel leak
+- Brake failure
+- Low tyre pressure
+= Moisture on the cold evaporator grows mould.
+?? Why must refrigerant be recovered, not vented?
++ It harms the environment (ozone/greenhouse effects) and venting is illegal in many places
+- It is expensive only
+- It smells bad
+- It is not a gas
+= Use a recovery/recycling station.
+
+# L4-05 | Body | Carrosserie: body construction, panel repair and structural measuring
+@photo body-repair
+@practical Assess accident damage on a vehicle, write a repair plan, repair a small dent using hammer and dolly, and replace a bolted panel (fender/door) with correct gaps and alignment.
+## Body construction
+- **Monocoque** bodies use high-strength and ultra-high-strength steels (boron steel in pillars) designed to crumple in a controlled way (**crumple zones**) and keep the passenger cell intact. UHSS parts often must **not be heated or straightened** – they must be replaced at manufacturer-defined cut lines.
+- **Body-on-frame** vehicles: check the frame for bends, cracks (common on overloaded pickups behind the cab and at spring hangers), and repair with manufacturer-approved methods.
+- **Panels**: bolted (wings/fenders, doors, bonnet, tailgate) or welded (quarter panels, roof, floor, sills).
+## Damage assessment
+1. Look along body lines for ripples; measure **panel gaps** (door, bonnet) – uneven gaps reveal hidden structural shifts.
+2. Check under the vehicle: rails, crossmembers, suspension mounts.
+3. **Measuring**: compare diagonals and reference points with the manufacturer's body dimension chart (tram gauge, or electronic 3D measuring system). Typical tolerance ±3 mm.
+4. Plan: repair or replace, alignment on a **straightening bench (frame machine)** with pulling towers, then panel work.
+## Panel repair techniques
+- **Hammer and dolly**: the dolly (heavy steel block) behind the panel; "on-dolly" hitting raises/stretches metal, "off-dolly" lowers high spots.
+- **PDR (paintless dent repair)**: pushing dents out from behind with rods when paint is undamaged (hail, small dents).
+- **Stud welder/dent puller**: welds small pins on the outside to pull the dent when there is no access behind.
+- **Shrinking**: heating a stretched area and cooling to shrink metal (not on high-strength steel).
+- **Body filler (polyester putty)**: only a thin layer (max ~2–3 mm) over properly shaped metal; never to fill large holes or rust.
+## Welding on vehicles
+MIG/MAG welding, spot-welding (resistance welding replicating factory joins), brazing (MIG brazing for coated steels). **Before welding: disconnect the battery** (or use protection devices), protect ECUs and airbag systems, remove fuel tanks or fuel lines nearby, protect glass and interior from sparks. Restore **corrosion protection** (weld-through primer, cavity wax) afterwards.
+## Glass, doors and seals
+Windscreens are bonded with polyurethane adhesive and are part of the structure; replace with correct primer and curing time before driving (often 1–2 hours minimum). Door seals and drain holes: blocked drains cause water in the cabin and rust.
+
+?? Why must ultra-high-strength steel parts often be replaced instead of straightened?
++ Heating or straightening destroys their engineered strength
+- They are too heavy
+- They are cheap
+- They do not rust
+= Follow the manufacturer's body repair manual.
+?? Uneven door gaps after an accident can reveal:
++ Hidden structural deformation of the body
+- Low tyre pressure
+- Good repair
+- Engine damage only
+= Gaps are a quick indicator; confirm with measurements.
+?? What is a dolly in panel repair?
++ A heavy, shaped steel block held behind the panel while hammering
+- A trolley for wheels
+- A type of paint
+- A welding wire
+= Used to shape metal from behind.
+?? Maximum recommended body filler thickness is about:
++ 2–3 mm over properly shaped metal
+- 2–3 cm
+- Any thickness
+- 10 cm
+= Thick filler cracks and falls out.
+?? Before welding on a modern vehicle, you should:
++ Disconnect the battery/protect electronics and remove fire risks
+- Fill the fuel tank
+- Inflate the airbags
+- Remove the tyres only
+= Welding current can destroy ECUs.
+?? What is PDR?
++ Paintless dent repair – massaging dents out from behind without repainting
+- Petrol diesel reduction
+- Paint drying room
+- Power door regulator
+= Ideal for hail and small dents.
+?? Typical tolerance for body measuring points is about:
++ ±3 mm
+- ±3 cm
+- ±30 cm
+- Not measured
+= Measured with tram gauge or 3D system against the manufacturer chart.
+?? Why is the windscreen bonding important?
++ The bonded windscreen contributes to body stiffness and airbag support
+- It is decorative
+- It reduces fuel use only
+- It improves radio
+= Respect curing time before driving.
+
+# L4-06 | Body | Paint, corrosion protection and refinishing
+@photo spray-painting
+@practical Prepare a repaired panel: sanding grades, filler, primer, guide coat, colour code identification, basecoat/clearcoat application in a booth, polish defects. Apply cavity wax to a door.
+## Paint layers (factory)
+Steel → zinc coating (galvanising) → **e-coat** (electrophoretic primer) → **primer/filler (surfacer)** → **basecoat** (colour) → **clearcoat** (gloss, UV protection). Older and commercial vehicles may use single-stage solid paint.
+## Colour code
+Found on the VIN plate or door sticker (e.g. Toyota "040" = Super White II, "1F7" = silver, "202" = black). Paint suppliers mix the formula; variants exist – make a **spray-out card** to compare before painting, and **blend** the colour into adjacent panels for invisible repairs.
+## Refinishing steps
+1. Clean and degrease (silicone remover).
+2. Sand: P80–P120 for filler shaping, P180–P240 feathering edges, P320–P400 before primer, P500–P800 for primer before basecoat (wet sanding or dual-action sander). Lower number = coarser.
+3. Mask carefully.
+4. Primer: epoxy (corrosion protection on bare metal) and 2K filler primer; **guide coat** (a light dusting of contrasting colour) shows low spots when sanding.
+5. Spray basecoat in thin coats with flash-off time between, then clearcoat (2K – two-component with hardener). **2K paints contain isocyanates**: full-face air-fed mask or proper respirator mandatory.
+6. Bake/cure (booth at 60 °C for 30–40 min or air dry longer).
+7. Defects: runs, orange peel, dust nibs – fix by wet-sanding P1500–P3000 and polishing.
+## Corrosion
+Rust (iron oxide) forms with water + oxygen, accelerated by salt, mud trapped in cavities, and damaged paint. Coastal Douala, Limbe and Kribi areas are highly corrosive (salty humid air). Prevention: wash underbody (especially after mud and beaches), keep drain holes open, touch up chips quickly, apply cavity wax and underbody protection. Repair: cut out rusted metal, weld in new steel, prime with epoxy; do not cover rust with filler.
+
+?? The colour layer in a modern two-stage paint system is called:
++ Basecoat
+- Clearcoat
+- E-coat
+- Galvanising
+= Clearcoat goes on top for gloss and protection.
+?? Where is the paint colour code usually found?
++ On the VIN plate or door pillar sticker
+- On the tyre
+- On the battery
+- On the windscreen wiper
+= Toyota labels it "C/TR" (colour/trim).
+?? Lower sandpaper grit numbers (e.g. P80) are:
++ Coarser
+- Finer
+- For polishing only
+- For glass
+= P80 removes material fast; P3000 is for polishing preparation.
+?? Why use a guide coat?
++ To reveal low and high spots during sanding
+- To add colour
+- To protect from rust permanently
+- To speed drying
+= Remaining guide coat shows low areas.
+?? 2K paints require strict respiratory protection because they contain:
++ Isocyanates, which can cause severe lung sensitisation
+- Water only
+- Sugar
+- Oxygen
+= Use air-fed masks in a ventilated booth.
+?? Why spray a spray-out card before painting?
++ To compare the mixed colour with the car and choose the right variant
+- To clean the gun
+- To test sandpaper
+- To measure pressure
+= Factory colours vary between batches.
+?? Correct repair of rust perforation is:
++ Cut out the rusted metal, weld in new steel, prime with epoxy and protect
+- Cover with thick filler
+- Paint over it
+- Tape it
+= Rust continues under filler.
+?? Why is corrosion faster near the coast (e.g. Limbe, Douala, Kribi)?
++ Salt and humidity accelerate the electrochemical reaction
+- The sun is stronger
+- Roads are smoother
+- Fuel is different
+= Wash underbody regularly and protect cavities.
+
+# L4-07 | Electronics | Safety and body electronics: airbags, immobilisers, keys, body modules
+@practical Read SRS codes, safely disconnect and reconnect an airbag module following the waiting time; diagnose a no-start caused by immobiliser (security light flashing pattern); program a key with the manufacturer procedure where available.
+## SRS – airbags and seat-belt pretensioners
+Crash sensors and the airbag ECU decide deployment in milliseconds; igniters (squibs) inflate the bags and fire belt pretensioners. Safety rules:
+- Disconnect the battery and **wait the specified time** (often 60–90 seconds or more) for the backup capacitor to discharge before touching SRS parts.
+- Never measure an airbag module's resistance with a multimeter; use resistor simulators.
+- Store live airbags with the pad facing **up**, away from heat.
+- Deployed or crash-recorded SRS ECUs often need replacement or reset.
+- Common fault: **clock spring** (spiral cable behind the steering wheel) broken → SRS light, horn and wheel buttons not working.
+- **Takata recall**: millions of vehicles (Toyota, Honda, Nissan, Mercedes and others) had inflators that can rupture; imported used vehicles may never have had the recall done – check by VIN with the manufacturer.
+
+## Immobiliser
+A transponder chip in the key communicates with an antenna ring around the ignition; if the code is not recognised, the ECU blocks injection/ignition. Symptoms: engine starts and dies after 1–2 seconds, or cranks and does not start; security light flashing/steady. Causes: unprogrammed key, damaged transponder, faulty antenna coil, ECU replaced (must be matched). Toyota keys: master (black head) and valet (grey) on older models; smart keys on newer.
+
+## Body control modules
+Central locking, windows, mirrors, lights, wipers controlled by a **BCM** (body control module). Many faults are actually: low battery voltage, water damage, broken wires in the door hinge harness (repeated flexing), and failed door lock actuators.
+
+## Flood-damaged vehicles
+Imported vehicles sometimes come from flood auctions. Signs: mud or silt under carpets and seat rails, corrosion of seat bolts and connectors under seats, musty smell, water lines in lights, multiple electronic faults. Very difficult to repair reliably – inform buyers.
+
+?? Before working on an airbag, after disconnecting the battery you must:
++ Wait the specified time for the SRS backup capacitor to discharge
+- Start the engine
+- Measure airbag resistance with a multimeter
+- Heat the airbag
+= Accidental deployment can cause serious injury.
+?? A broken clock spring typically causes:
++ SRS warning light and non-working horn/steering wheel buttons
+- Engine overheating
+- Flat tyre
+- Brake fluid loss
+= It connects the rotating wheel to the column.
+?? An engine that starts and dies after 1–2 seconds with a flashing security light suggests:
++ Immobiliser not recognising the key
+- Empty fuel tank
+- Worn clutch
+- Bad tyres
+= Check key transponder, antenna and ECU pairing.
+?? Live airbag modules should be stored:
++ With the trim cover facing up
+- Facing down on the floor
+- Near a heater
+- In the fuel tank
+= If triggered, it launches upward rather than into the floor.
+?? Why check the Takata recall on imported vehicles?
++ Defective inflators can rupture and injure occupants; used imports may not have had the recall repair
+- To change colour
+- For tax purposes
+- Not necessary
+= Check by VIN with the manufacturer.
+?? Signs of a flood-damaged vehicle include:
++ Silt under carpets, corroded seat bolts and connectors, musty smell
+- New tyres
+- Clean engine bay only
+- Low mileage
+= Hidden corrosion causes long-term electrical faults.
+?? Door window works intermittently when the door is moved. Likely cause:
++ Broken wires in the door hinge harness
+- Engine misfire
+- Low coolant
+- Bad fuel
+= Repeated flexing breaks copper strands.
+?? What does BCM mean?
++ Body control module
+- Brake control motor
+- Battery charge meter
+- Basic cooling mode
+= It manages body electrical functions.
+
+# L4-08 | Heavy vehicles | Trucks: air brakes, retarders and heavy chassis (MAN, Mercedes, others)
+@diagram air-brakes
+@photo truck-air-brake
+@practical Perform a pre-trip air system check on a truck: build-up time, governor cut-out/cut-in, leakage test, low-pressure warning, spring brake test; drain air tanks; inspect slack adjusters and brake lining.
+## Air brake system
+Heavy vehicles use compressed air because the force needed is huge and air leaks are less dangerous than fluid failure.
+1. **Compressor** (engine-driven) builds pressure to about 8–10 bar (some systems up to 12.5 bar).
+2. **Air dryer** removes moisture (cartridge replaced periodically; a failed dryer sends water and oil into tanks and valves).
+3. **Governor/unloader** cuts out at maximum pressure.
+4. **Multi-circuit protection valve** splits air into independent circuits (service front, service rear, parking/trailer, auxiliaries).
+5. **Reservoirs (air tanks)** – drain water daily if no automatic drains.
+6. **Foot brake valve** → relay valves → **brake chambers**, which push rods to **slack adjusters** and **S-cam** (drum brakes) or disc calipers (modern MAN TGS/TGX, Actros).
+7. **Spring brakes** (parking/emergency): powerful springs apply the brakes; air pressure holds them off. **If air is lost, spring brakes apply automatically** – a fail-safe.
+8. **Trailer control valve** and couplings (red = supply/emergency, yellow/blue = control/service).
+**EBS** (electronic braking system) and ABS on modern trucks use electronic control (Knorr-Bremse, WABCO).
+### Safety rules
+Chock wheels before releasing spring brakes; never disassemble a spring brake chamber (the spring is lethal) – use caging bolts; release air pressure before disconnecting lines.
+### Checks
+Build-up time from 5 to 7 bar within a few minutes at governed rpm; leakage with engine off and brakes released: less than ~0.2 bar/min (check standards); slack adjuster push-rod stroke within limits; low-pressure warning comes on at about 5.5 bar.
+
+## Retarders and engine brakes
+Long descents (e.g. Bafoussam–Douala roads, Dschang, Ngaoundéré cliff) overheat service brakes → **brake fade**. Trucks use **exhaust brakes** (a flap in the exhaust), **engine brakes** (MAN EVBec, Mercedes Top Brake / High Performance Engine Brake – opening exhaust valves) and **hydraulic retarders** (Voith, ZF Intarder). Drivers must use low gears and retarders downhill.
+
+## Heavy chassis specifics
+- Cab tilting procedure (secure and use the safety catch).
+- **Fifth wheel** (tractor coupling) lubrication and lock check.
+- **PTO** (power take-off) for tippers/cranes.
+- King pins, spring hangers, U-bolts, axle alignment (crabbing trailers wear tyres).
+- MAN engines: D0836 (6.9 L, TGM/TGL), D2066 (10.5 L), D2676 (12.4 L, TGS/TGX), older D2866. Mercedes: OM906/OM926 (Atego/Axor), OM457 (Axor/Actros MP2/MP3), OM501/502 V6/V8 (Actros), OM470/471 (new Actros). Gearboxes: ZF Ecosplit/AS-Tronic (TipMatic on MAN), Mercedes G-series/PowerShift.
+
+?? If air pressure is lost on a truck, the spring brakes:
++ Apply automatically (fail-safe)
+- Release completely
+- Do nothing
+- Become electric
+= Springs apply brakes; air releases them.
+?? Typical truck air system working pressure is about:
++ 8–10 bar
+- 1 bar
+- 50 bar
+- 300 bar
+= Some modern systems up to 12.5 bar.
+?? What does the air dryer remove?
++ Moisture (and some oil) from compressed air
+- Fuel
+- Coolant
+- Dust from cabin
+= Water freezes, corrodes valves and destroys seals.
+?? Why must you never dismantle a spring brake chamber without caging it?
++ The powerful spring can release violently and kill
+- It is glued
+- It contains coolant
+- It voids warranty only
+= Cage with the caging bolt; replace complete units.
+?? On long descents, truck drivers should:
++ Use low gears and the engine brake/retarder to avoid brake fade
+- Use only the foot brake continuously
+- Select neutral to coast
+- Turn off the engine
+= Fade occurs when drums/discs overheat.
+?? The red trailer coupling line is usually:
++ Supply (emergency) line
+- Control line
+- Electrical line
+- Fuel line
+= Yellow (or blue) is the control/service line.
+?? A slack adjuster:
++ Converts brake chamber push-rod force to rotate the S-cam and compensates lining wear
+- Adjusts seat height
+- Controls fuel
+- Measures air
+= Check stroke regularly; automatic adjusters still need inspection.
+?? MAN D2676 engine is used mainly in:
++ MAN TGS/TGX heavy trucks
+- Toyota Yaris
+- Honda Civic
+- Caterpillar mini excavators
+= 12.4 L inline 6-cylinder common rail.
+
+# L4-09 | Heavy vehicles | Construction machines: hydraulics and undercarriage (Caterpillar and others)
+@diagram hydraulics
+@photo cat-excavator
+@practical Perform a daily walk-around on an excavator or loader; check hydraulic oil level and filter indicator; measure track sag; grease all points; read machine codes with Cat ET or equivalent; safely relieve hydraulic pressure.
+## Machines common in Cameroon
+Caterpillar (and Komatsu, Volvo, JCB, Hitachi, Liebherr) excavators (320, 330, 336), wheel loaders (950, 966), dozers (D6, D8), motor graders (140, 12/14 series), backhoe loaders (416, 428, 432), compactors, generators (gensets). Engines: Cat 3304/3306 (mechanical), 3116/3126 (HEUI), C4.4, C6.4, C7, C9, C13, C15, C18 (ACERT, electronic).
+
+## Hydraulic systems
+**Pascal's law**: pressure × area = force. A pump (gear, vane or variable piston pump) driven by the engine sends oil at up to 350 bar through a **control valve** to **cylinders** (linear motion: boom, stick, bucket) and **hydraulic motors** (rotation: travel, swing). Pilot controls (joysticks) send low-pressure signals to the main valve. Relief valves protect against overpressure.
+### Hydraulic rules
+- **Cleanliness**: hydraulic failures are 70–80 % contamination-related. Filter, cap open lines, use clean containers.
+- **Never search for leaks with your hand**: a pinhole jet can inject oil under the skin (**injection injury** – medical emergency, needs surgery). Use cardboard.
+- Lower all attachments to the ground and relieve pressure before opening any line.
+- Hoses: check for abrasion, bulges, leaking fittings; replace with correct pressure rating.
+### Symptoms
+Slow functions (worn pump, low oil, clogged filter, relief valve), jerky movement (air in oil), overheating (dirty cooler, wrong oil, internal leakage), cylinder drift (internal seal leakage).
+
+## Undercarriage (tracked machines)
+Tracks represent up to 50 % of a machine's maintenance cost. Components: track chains (links, pins, bushings), shoes, rollers (top/carrier and bottom/track rollers), idler, sprocket, track adjuster (grease cylinder + recoil spring).
+- **Track sag/tension**: measure per manual (e.g. 20–40 mm sag on excavators); too tight wears pins and sprockets rapidly; too loose throws tracks. Adjust with grease into the adjuster; **never loosen the adjuster by removing the fitting quickly – high-pressure grease**.
+- Operating practices: avoid high speed reverse, minimise turning on one track, clean mud and rocks from undercarriage.
+
+## Daily walk-around
+Engine oil, coolant, hydraulic oil level (with attachments in the specified position), fuel water separator, air filter indicator, belts, leaks, greasing (pins and bushings every 10 hours on many machines – follow the lube chart), tracks or tyres, lights, alarms, seat belt. Record **SMU hours** (service meter units) – services are based on hours, not kilometres (e.g. 250 h, 500 h, 1 000 h, 2 000 h).
+
+?? Why must you never feel for a hydraulic leak with your hand?
++ High-pressure oil can be injected through the skin – a serious medical emergency
+- The oil is cold
+- It voids warranty
+- It is acceptable with gloves
+= Use cardboard to find pinhole leaks.
+?? Most hydraulic system failures are caused by:
++ Contamination of the oil
+- Too much paint
+- Low tyre pressure
+- Correct maintenance
+= Cleanliness is essential.
+?? Machine service intervals are based on:
++ Operating hours (SMU)
+- Kilometres only
+- Fuel price
+- Weather
+= E.g. 250 h, 500 h services.
+?? A track that is too tight causes:
++ Rapid wear of pins, bushings and sprockets and higher fuel use
+- Better traction
+- Nothing
+- Track throwing only
+= Set sag per the manual.
+?? What must be done before disconnecting a hydraulic hose on an excavator?
++ Lower attachments to the ground, stop the engine and relieve pressure
+- Raise the boom high
+- Keep engine running
+- Nothing
+= Stored pressure can move attachments or spray oil.
+?? Hydraulic cylinder slowly drifts down with the engine off and the lever neutral. Likely cause:
++ Internal seal leakage in the cylinder or control valve
+- Too much fuel
+- Low tyre pressure
+- Dirty windscreen
+= Test cylinder drift per manual.
+?? Pascal's law states:
++ Pressure in a confined fluid is transmitted equally in all directions; force = pressure × area
+- Fluids compress easily
+- Heat makes oil stronger
+- Air is heavier than oil
+= Bigger cylinder area = more force at the same pressure.
+?? Caterpillar's diagnostic software is called:
++ Cat ET (Electronic Technician)
+- Techstream
+- Xentry
+- Consult
+= Techstream = Toyota, Xentry = Mercedes, Consult = Nissan.
+
+# L4-10 | Hybrid | Hybrid and electrified vehicles – safe awareness
+@practical Identify a hybrid vehicle and its high-voltage components; demonstrate the service plug removal procedure under supervision, wait time, and verification of zero voltage with a CAT III 1000 V rated meter and insulated gloves.
+Toyota hybrids (Prius, Aqua, Corolla Hybrid, C-HR, RAV4 Hybrid, Camry Hybrid) are increasingly imported to Cameroon as used vehicles.
+## Toyota Hybrid System (THS)
+A petrol engine (Atkinson-cycle, e.g. 2ZR-FXE, 2AR-FXE, A25A-FXS), two motor-generators (MG1, MG2), a **power split device** (planetary gear) acting as an e-CVT, an **inverter/converter**, and a high-voltage **battery** (NiMH about 200 V or Li-ion). The inverter boosts to 500–650 V.
+## Safety
+- High-voltage cables are **orange**. Contact can kill.
+- Before working on HV parts: switch off READY mode, remove the key/smart key away from the car, disconnect the 12 V battery, remove the **service plug** (with insulated gloves class 0, 1 000 V), wait (often 10 minutes) for capacitors to discharge, and **verify zero voltage** with a rated meter. Only trained and authorised technicians may do this.
+- Normal 12 V servicing (oil, brakes, suspension) can be done by any mechanic with care: the engine can start by itself when the car is in READY mode.
+## Common hybrid faults in used imports
+- **HV battery degradation** (warning, low power, engine runs constantly) – check battery block voltages with a scan tool; cooling fan filter of the battery (under the rear seat) clogged with dust/pet hair causes overheating.
+- **Inverter coolant pump** failures (separate cooling circuit).
+- 12 V auxiliary battery weak → "no READY" (the car will not start).
+- Brake system: electronically controlled brakes – use the scan tool to disable before brake work on some models.
+
+?? What colour identifies high-voltage cables?
++ Orange
+- Green
+- Blue
+- Black
+= International standard.
+?? Before touching HV components, after removing the service plug you must:
++ Wait the specified time and verify zero voltage with a rated meter
+- Start the engine
+- Touch the cables to test
+- Nothing
+= Capacitors can hold dangerous voltage.
+?? A hybrid that will not enter READY mode with all lights dim most often has:
++ A weak 12 V auxiliary battery
+- A full fuel tank
+- New tyres
+- A blocked air filter
+= The 12 V battery powers the computers that start the system.
+?? Why clean the hybrid battery cooling fan filter regularly?
++ Clogged filters cause battery overheating and early degradation
+- To reduce noise only
+- To improve radio
+- It is not important
+= Especially in dusty environments.
+?? In READY mode, a Toyota hybrid's engine:
++ Can start automatically at any time
+- Is always off
+- Cannot run
+- Runs only in reverse
+= Keep hands away from belts and fans.
+?? What does the power split device do?
++ Combines engine and motor power through a planetary gear set as an electronic CVT
+- Splits fuel between cylinders
+- Divides brake force
+- Splits the battery in two
+= MG1 controls ratio; MG2 drives the wheels.
+?? Which glove class is commonly specified for hybrid HV work?
++ Insulated class 0 (1 000 V) gloves, tested before use
+- Cotton gloves
+- Nitrile only
+- No gloves
+= Check for pinholes by rolling and inflating.
+?? Can a normal mechanic change oil on a hybrid?
++ Yes, with care and following procedures (vehicle not in READY mode)
+- Never
+- Only with the HV battery removed
+- Only in water
+= HV training is needed for HV components only.

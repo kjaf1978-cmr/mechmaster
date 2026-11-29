@@ -1,0 +1,147 @@
+%LEVEL CAT | Caterpillar specialist module | Caterpillar machines, engines and generators in Cameroon: identification, engine families, hydraulics, undercarriage, electronics and maintenance by hours. Complete L4-09 first.
+
+# CAT-01 | Caterpillar | Identifying Caterpillar machines, engines and the maintenance system
+@practical Read the PIN/serial number plate of a Cat machine and its engine; find the SMU hours; open the Operation and Maintenance Manual (OMM) lube chart and plan the next 250 h / 500 h service.
+Caterpillar (Cat) equipment is widely used in Cameroon in road construction, mining, quarries, forestry, ports (Douala, Kribi) and power generation: excavators (**320, 323, 330, 336**), wheel loaders (**950, 966, 980**), dozers (**D6, D7, D8**), motor graders (**120, 140, 160, 12/14 series**), backhoe loaders (**416, 420, 428, 432, 444**), compactors (**CS/CP series**), articulated and off-highway trucks, telehandlers, and **gensets** (generators – e.g. C9, C15, C18, 3412, 3512) and marine engines. The dealer network (in Central Africa historically Tractafric Equipment) provides parts, S·O·S oil analysis and Cat ET services.
+
+## Identification
+- **PIN (Product Identification Number)**, 17 characters on newer machines (e.g. CAT0320DCKGF01234): it contains the model and a 3-letter serial prefix that defines the exact build (e.g. "KGF"). Older machines use an 8-character serial number (prefix + number).
+- **Serial number prefix** is essential: parts and service information differ between prefixes of the same model.
+- Engine has its own serial number and **arrangement number**.
+## Cat engines
+| Engine | Type | Typical applications | Notes |
+|---|---|---|---|
+| **3304 / 3306** | Mechanical inline pump, 4/6 cyl | Older D6/D7, 950/966 early, graders, gensets | Very durable; injection pump/timing, cooling |
+| **3116 / 3126** | Mechanical (3116) / HEUI (3126) | Trucks, older machines | HEUI uses engine oil pressure to actuate injectors – oil quality critical |
+| **3406 / 3408 / 3412** | Heavy-duty | Large machines, gensets | Mechanical/electronic |
+| **C4.4 / C6.4 / C6.6 / C7.1** | ACERT electronic (Perkins-based small engines) | Excavators 312–323, backhoes, telehandlers | Common rail on later versions; DPF/SCR on Tier 4 (often not in Africa specs) |
+| **C7 / C9 / C11 / C13 / C15 / C18** | ACERT electronic (MEUI) / later CR | Excavators 330–390, loaders, dozers, gensets | Mechanical electronic unit injectors (MEUI); injector sleeves/cups |
+| **3500 series** | Large V-engines | Big gensets, mining trucks | Specialist |
+
+## Maintenance by hours
+Cat intervals use **SMU (service meter units = hours)**: every **10 h / daily** (walk-around, fluid levels, grease pins on many machines), **50 h / weekly**, **250 h** (engine oil and filter on many machines, S·O·S samples), **500 h** (fuel filters, hydraulic filters on some), **1 000 h**, **2 000 h** (hydraulic oil, final drives, coolant additives), **6 000 h** (extended life coolant). Always follow the machine's OMM; shorten in very dusty or severe sites.
+## S·O·S (Scheduled Oil Sampling)
+Laboratory analysis of engine, hydraulic, transmission and final drive oils at intervals reveals wear metals, dust (silicon), coolant (sodium, potassium, glycol), fuel dilution and oil condition – catching failures early.
+
+?? Cat service intervals are based on:
++ SMU hours (service meter units)
+- Kilometres
+- Calendar weeks only
+- Fuel litres
+= E.g. 250 h, 500 h, 2 000 h.
+?? Why is the serial number prefix important?
++ It defines the exact build; parts and procedures differ between prefixes of the same model
+- It is the paint code
+- It is the radio code
+- It does not matter
+= Always quote the full PIN/serial.
+?? HEUI injectors on the Cat 3126 are actuated by:
++ High-pressure engine oil
+- Coolant
+- Air brakes
+- Hydraulic implement oil
+= Oil quality and level are critical.
+?? S·O·S oil analysis can detect:
++ Wear metals, dust, coolant and fuel contamination
+- Tyre pressure
+- Paint thickness
+- Radio faults
+= Predictive maintenance tool.
+?? MEUI on C9/C13/C15 engines means:
++ Mechanically actuated, electronically controlled unit injectors
+- Manual engine unit ignition
+- Multi-engine unit interface
+- No injectors
+= Camshaft-driven injectors with electronic control.
+?? A typical Cat engine oil change interval on many machines is:
++ About 250 h (check OMM; varies with oil and conditions)
+- 5 000 h
+- Every 10 h
+- Never
+= S·O·S can extend or shorten intervals.
+?? Daily (10 h) maintenance commonly includes:
++ Walk-around inspection, fluid levels and greasing pins
+- Engine overhaul
+- Replacing tracks
+- Painting
+= Follow the lube chart.
+?? Common Cat genset engines include:
++ C9, C15, C18, 3412, 3512
+- 1KD-FTV
+- M54
+- 4D56
+= Gensets are major Cat products in Cameroon.
+
+# CAT-02 | Caterpillar | Cat machine systems: hydraulics, powertrain, undercarriage and electronics
+@practical On an excavator, read active and logged codes with Cat ET; perform a hydraulic cycle-time test; check track sag; inspect bucket pins and bushings; review the machine's S·O·S history.
+## Hydraulics
+- Excavators: engine-driven variable-displacement **piston pumps**, **main control valve**, pilot joysticks, swing motor and drive, travel motors and **final drives**. Electronic pump control (Cat ET adjustable).
+- Loaders/dozers: implement pumps, steering pumps, and on wheel loaders **load-sensing** systems.
+- **Cycle time test**: time boom up/down, stick in/out, bucket, swing and travel with oil at operating temperature; compare with spec – slow times point to pump, relief valves or engine power.
+- **Contamination control**: Cat's own guidance stresses clean oil; use Cat or equivalent filters, store oil sealed, use filter carts.
+- **Safety**: lower implements, stop engine, relieve pressure (operate joysticks with key on), never check leaks by hand (injection injury).
+
+## Powertrain
+- Wheel loaders: torque converter + **powershift transmission** (planetary with clutch packs), differentials and **final drives** in each wheel hub.
+- Dozers: torque converter or **differential steering**, final drives (check oil, magnetic plugs for metal), track roller frames.
+- Final drive oil leaks from **Duo-Cone seals** (metal face seals) – damaged by wire, rope, or rocks trapped around them.
+
+## Undercarriage
+Track links, pins, bushings, rollers, idlers, sprockets – up to half of total maintenance cost. Measure wear with Cat's **CTS/Cat Inspect** methods (bushing outside diameter, link height, pitch) and plan **pin and bushing turns** or replacement. Keep track tension correct (sag per OMM), clean packed mud, avoid high-speed reverse and continuous turning in one direction.
+
+## Electronics and diagnostics
+- **Cat ET** (Electronic Technician) reads codes as **CID/FMI** (component ID / failure mode) on older models, **SPN/FMI** (J1939) on newer.
+- **Product Link / VisionLink** telematics on newer machines (hours, location, fault codes, fuel use).
+- Common electrical faults: chafed harnesses on booms and articulation joints, water in connectors, batteries and alternators (24 V systems).
+
+## Generators (gensets)
+Engine + alternator (generator end) + control panel (EMCP). Key checks: coolant and oil, battery charger, fuel water, load bank testing, AVR (automatic voltage regulator), exercise weekly under load to avoid wet stacking (unburnt fuel/carbon in exhaust when run lightly loaded for long).
+
+?? A slow cycle time on all excavator functions suggests:
++ A pump, main relief or engine power problem
+- A single cylinder seal
+- Tyre pressure
+- Radio fault
+= One slow function = that circuit; all slow = common source.
+?? Duo-Cone seals on final drives are damaged mainly by:
++ Wire, rope or rocks trapped around them
+- Paint
+- Clean oil
+- Rain only
+= Keep the area clean and inspect daily.
+?? Cat ET fault codes on newer machines use:
++ SPN/FMI (J1939)
+- P0301 OBD codes only
+- Morse code
+- No codes
+= Older models used CID/FMI.
+?? Undercarriage can represent up to about what share of maintenance cost on tracked machines?
++ About half
+- 1 %
+- 5 %
+- Nothing
+= Measure wear and plan pin/bushing turns.
+?? Wet stacking in diesel gensets is caused by:
++ Running for long periods at very low load
+- Running at full load
+- Overcooling the alternator
+- New batteries
+= Exercise under adequate load.
+?? Before working on an excavator hydraulic line you must:
++ Lower implements, stop the engine and relieve pressure via the joysticks with key on
+- Raise the boom high
+- Keep the engine running
+- Check for leaks by hand
+= Stored pressure is dangerous.
+?? What does a magnetic drain plug with lots of metal on a dozer final drive indicate?
++ Internal wear of gears/bearings – investigate
+- Normal for all machines
+- Fuel leak
+- Coolant
+= Compare with S·O·S data.
+?? Wheel loader transmissions are typically:
++ Powershift planetary transmissions with clutch packs and a torque converter
+- Manual car gearboxes
+- CVT belts
+- Air-shifted splitters
+= Electronically controlled on modern loaders.

@@ -1,0 +1,846 @@
+# Diagnostics knowledge base
+# CAT id | name | French name
+# S id | symptom text | keywords (EN/FR, comma separated)
+# C id | cause name | prior(1-3) | urgency(0 ok,1 soon,2 stop) | who(DIY/Mechanic/Specialist) | lesson
+#  sym id weight, id weight ...   (weight 1-3)
+#  cond id weight ...             (cold hot idle accel decel cruise highspeed braking turning bumps load rain water startup intermittent)
+#  test text   (multiple)
+#  fix text    (multiple)
+#  note brand: text
+
+CAT start | No start / starting problems | Démarrage
+S st-nocrank | Engine does not crank (nothing or click when turning key) | no crank, won't turn, click, ne démarre pas, rien, clic, starter
+S st-slowcrank | Engine cranks slowly | slow crank, lent, démarreur lent, weak start
+S st-crank-nostart | Engine cranks normally but does not start | cranks no start, tourne mais ne démarre pas, no start
+S st-startdie | Engine starts then dies after 1–3 seconds | starts and stalls, démarre puis cale, dies
+S st-hardcold | Hard starting when cold | hard start cold, démarrage difficile à froid, morning
+S st-hardhot | Hard starting when hot | hard start hot, difficile à chaud
+S st-rapidclick | Rapid clicking when trying to start | clicking, cliquetis rapide, tac tac
+S st-grind | Grinding noise when starting | grinding start, grincement démarreur
+S st-nostop | Diesel engine does not stop when key turned off | won't stop, ne s'arrête pas
+S st-security | Security / key light flashing and car will not start | immobiliser, antidémarrage, key light
+
+CAT engine | Engine mechanical & running | Moteur
+S en-knock | Deep knocking from the engine, rising with rpm | knock, cognement, bielle, bearing noise
+S en-tick | Light ticking/tapping from top of engine | tick, tapping, claquement, valve noise, poussoir
+S en-rattle-cold | Rattle for a few seconds at cold start | rattle cold start, chain, chaîne, bruit au démarrage
+S en-misfire | Engine runs rough / shakes / misfires | misfire, raté, rough, tremble, secoue, ratés
+S en-idle-unstable | Unstable or hunting idle | idle hunting, ralenti instable, rpm fluctuates
+S en-stall | Engine stalls at idle or when stopping | stall, cale, stalling
+S en-lowpower | Lack of power / poor acceleration | low power, manque de puissance, faible, slow, no power
+S en-limp | Sudden power loss / limp mode | limp mode, mode dégradé, perte de puissance soudaine
+S en-hesitate | Hesitation or jerking on acceleration | hesitation, à-coups, jerk, stumble
+S en-ping | Metallic pinging on acceleration (petrol) | ping, cliquetis, detonation, knocking petrol
+S en-oilconsume | Engine uses a lot of oil | oil consumption, consomme de l'huile, burning oil
+S en-fuelhigh | High fuel consumption | fuel consumption, consomme trop, gourmand
+S en-vibration-idle | Strong vibration at idle (felt in cabin) | vibration idle, vibre au ralenti, mounts
+S en-blowby | Smoke/pressure from oil filler cap or dipstick | blow-by, pression carter, fumée bouchon huile
+S en-whistle | Whistling/siren noise increasing with boost (turbo) | whistle, sifflement, turbo noise
+S en-hiss | Hissing sound from engine bay | hiss, sifflement, vacuum leak
+
+CAT smoke | Exhaust smoke & smells | Fumée
+S sm-black | Black smoke from exhaust | black smoke, fumée noire
+S sm-blue | Blue/grey smoke (burning oil) | blue smoke, fumée bleue, oil smoke
+S sm-white-hot | Thick white sweet-smelling smoke when engine hot | white smoke, fumée blanche, coolant smoke
+S sm-white-cold | White/grey smoke on cold diesel that clears when warm | white smoke cold, fumée blanche à froid
+S sm-egg | Rotten egg smell from exhaust | rotten egg, odeur oeuf pourri, sulphur
+S sm-fuel | Fuel smell around the vehicle | fuel smell, odeur carburant, essence, gasoil
+S sm-burnoil | Burning oil smell after driving | burning oil smell, odeur huile brûlée
+S sm-sweet-cabin | Sweet smell inside cabin / fogged windows | sweet smell cabin, odeur sucrée, buée
+S sm-exhleak | Exhaust noise louder / ticking at cold start | exhaust leak, échappement, fuite échappement
+
+CAT cooling | Cooling & overheating | Refroidissement
+S co-overheat | Temperature gauge high / overheating | overheat, surchauffe, temperature high, chauffe
+S co-overheat-traffic | Overheats in slow traffic, fine at speed | overheat traffic, surchauffe embouteillage
+S co-overheat-load | Overheats uphill or under load | overheat uphill, surchauffe en côte
+S co-coolantloss | Coolant level keeps dropping | coolant loss, perte liquide refroidissement
+S co-coolant-leak | Visible coolant leak (green/pink/orange) | coolant leak, fuite liquide, pink leak
+S co-bubbles | Bubbles in expansion tank / pressure in hoses | bubbles coolant, bulles vase expansion
+S co-cold | Engine stays cold / gauge low / weak heater | engine cold, reste froid, thermostat
+S co-oil-in-coolant | Oil film in coolant | oil in coolant, huile dans liquide
+S co-steam | Steam from engine bay | steam, vapeur
+
+CAT lube | Lubrication & oil | Lubrification
+S lu-oillight | Oil pressure warning light on | oil light, voyant huile, pression huile
+S lu-milky | Milky / mayonnaise oil on dipstick or cap | milky oil, huile laiteuse, mayonnaise
+S lu-leak | Oil leak under engine | oil leak, fuite d'huile
+S lu-fuel-in-oil | Oil level rising / oil smells of fuel | oil level rising, niveau huile monte, fuel in oil
+S lu-metal | Metal particles in oil | metal in oil, limaille
+
+CAT fuel | Fuel & air supply | Carburant & air
+S fu-water-light | Water-in-fuel warning light | water in fuel, eau dans gasoil, sedimenter
+S fu-airbubbles | Loses prime / air in diesel lines | air in fuel, désamorçage, prime
+S fu-run-out | Stalls then restarts after resting | fuel starvation, coupure
+S fu-ranout | Ran out of fuel and now won't start (diesel) | ran out of diesel, panne sèche
+S fu-wrongfuel | Wrong fuel was filled | wrong fuel, mauvais carburant, petrol in diesel, essence dans diesel
+S fu-dpf-light | DPF warning light | dpf, filtre à particules, FAP
+S fu-adblue | AdBlue warning / power reduced | adblue, DEF, urée
+
+CAT elec | Electrical: battery, charging, lights | Électricité
+S el-batlight | Battery/charging warning light on | battery light, voyant batterie, alternator
+S el-flat | Battery goes flat overnight / after standing | battery drain, batterie à plat, se décharge
+S el-dim | Dim or flickering lights | dim lights, lumière faible, flicker
+S el-bulbs | Bulbs blow often | bulbs blow, ampoules grillent
+S el-fuse | Fuse keeps blowing | fuse blows, fusible saute
+S el-dead-item | One electrical item not working (radio, window, wipers) | not working, ne marche pas, window, wiper, vitre
+S el-fastflash | Indicator flashes fast | fast flash, clignotant rapide
+S el-whine | Whine in radio/speakers rising with rpm | radio whine, sifflement radio
+S el-burnsmell | Electrical burning smell | burning plastic smell, odeur électrique, brûlé
+
+CAT warn | Warning lights & electronics | Voyants & électronique
+S wa-mil | Check-engine light on (steady) | check engine, voyant moteur, MIL
+S wa-mil-flash | Check-engine light flashing | flashing check engine, voyant moteur clignote
+S wa-abs | ABS warning light | abs light, voyant abs
+S wa-srs | Airbag / SRS light | airbag light, SRS, voyant airbag
+S wa-glow-flash | Glow plug light flashing while driving (diesel) | glow light flashing, préchauffage clignote
+S wa-4wd-flash | 4WD indicator flashing | 4wd light flashing, voyant 4x4 clignote
+S wa-eps | Power steering warning light | EPS light, direction assistée voyant
+S wa-many | Several warning lights at once / no communication | many warning lights, plusieurs voyants, can bus
+
+CAT clutch | Clutch & manual gearbox | Embrayage & boîte manuelle
+S cl-slip | Clutch slips (rpm rises, speed doesn't) | clutch slip, embrayage patine
+S cl-judder | Judder when moving off | judder, broutement
+S cl-hardshift | Hard to engage gears / grinding into reverse | hard shift, passage difficile, craquement
+S cl-pedal-noise | Noise when clutch pedal pressed | clutch noise pressed, butée
+S cl-noise-released | Noise in neutral that stops when clutch pressed | gearbox noise neutral, roulement boîte
+S cl-jumpout | Jumps out of gear | jumps out of gear, saute vitesse
+S cl-grind-shift | Grinding when shifting quickly | synchro grind, craque passage
+S cl-pedal-floor | Clutch pedal soft / goes to floor | clutch pedal soft, pédale molle
+S cl-gearwhine | Whine in a specific gear | gear whine, sifflement boîte
+
+CAT auto | Automatic / CVT gearbox | Boîte automatique / CVT
+S au-slip | Automatic slips / rpm flares between shifts | auto slip, boîte patine, flare
+S au-harsh | Harsh or delayed engagement / shifts | harsh shift, à-coup boîte auto, delayed
+S au-noshift | Stuck in one gear / limp mode | no shift, bloquée en 3ème, limp
+S au-shudder | Shudder at light acceleration 50–80 km/h | shudder, tremblement, torque converter
+S au-cvt-whine | CVT whine or judder | cvt whine, cvt bruit
+S au-leak | Red fluid leak under middle of vehicle | atf leak, fuite rouge
+
+CAT drive | Driveline, axles & 4WD | Transmission & 4x4
+S dr-click-turn | Clicking when turning under power | click turning, claquement en virage, cardan
+S dr-clunk | Clunk when changing drive/reverse or taking off | clunk, cognement transmission
+S dr-vib-accel | Vibration on acceleration that increases with speed | vibration acceleration, vibration cardan
+S dr-hum-speed | Hum/drone increasing with speed | hum, ronronnement, wheel bearing, roulement
+S dr-whine-diff | Whine from rear axle on acceleration or coast | diff whine, pont siffle
+S dr-4wd-noengage | 4WD does not engage | 4wd not engaging, 4x4 ne s'enclenche pas
+S dr-bind | Tight steering / tyres scrub when turning in 4WD | binding, wind-up, crabbing
+S dr-milky-diff | Milky oil in axle/gearbox after water | milky diff oil, eau dans pont
+
+CAT brakes | Brakes | Freins
+S br-squeal | Squeal when braking | brake squeal, freins grincent
+S br-grind | Grinding when braking | brake grinding, frottement métallique
+S br-pull | Vehicle pulls to one side when braking | brake pull, tire d'un côté au freinage
+S br-pulse | Pedal pulsates / steering shakes when braking | pulsation, vibration freinage, disc warped
+S br-spongy | Soft/spongy brake pedal | spongy, pédale molle
+S br-sink | Pedal slowly sinks to floor | pedal sinks, pédale s'enfonce
+S br-hard | Very hard pedal, little braking | hard pedal, pédale dure
+S br-drag | Brakes drag / one wheel hot | brake drag, frein frotte, roue chaude
+S br-fade | Brakes weaken on long descents | brake fade, freins faiblissent
+S br-fluidlow | Brake fluid level low | brake fluid low, liquide de frein bas
+S br-handbrake | Handbrake weak | handbrake weak, frein à main
+
+CAT susp | Suspension | Suspension
+S su-clunk | Clunk over bumps | clunk bumps, cognement suspension
+S su-rattle | Rattle on rough roads | rattle rough road, claquement piste
+S su-bouncy | Bouncy, floating ride | bouncy, rebondit, amortisseurs
+S su-sag | Vehicle sits low on one corner / rear | sagging, affaissé, ressort cassé
+S su-leak | Oil on shock absorber | shock leak, amortisseur fuit
+S su-noise-turn | Creak or knock when turning on the spot | creak turning, grincement
+
+CAT steer | Steering & alignment | Direction
+S stg-pull | Vehicle pulls to one side while driving | pull, tire à gauche, tire à droite
+S stg-wander | Wanders / free play in steering | wander, jeu direction
+S stg-shimmy | Steering wheel shake at certain speed | shimmy, volant vibre
+S stg-wobble | Violent wobble after a bump (solid axle 4×4) | death wobble, shimmy violent
+S stg-heavy | Heavy steering | heavy steering, direction dure
+S stg-whine | Whine when turning the steering | power steering whine, pompe direction
+S stg-offcentre | Steering wheel not straight | wheel off centre, volant de travers
+
+CAT tyre | Tyres & wheels | Pneus & roues
+S ty-shoulder | Tyre worn on both shoulders | shoulder wear, usure bords
+S ty-centre | Tyre worn in the centre | centre wear, usure centre
+S ty-onesided | Tyre worn on one edge | one side wear, usure un côté
+S ty-feather | Feathered (saw-tooth) wear | feathered, dents de scie
+S ty-cupped | Cupped/scalloped patches | cupping, usure en plaques
+S ty-bulge | Bulge on tyre sidewall | bulge, hernie pneu
+S ty-lowpressure | Tyre loses pressure slowly | slow puncture, perd de l'air
+S ty-vib | Vibration at 80–110 km/h | vibration high speed, vibration autoroute
+
+CAT hvac | Air conditioning & heating | Climatisation
+S ac-warm | A/C blows warm air | ac not cold, clim ne refroidit pas
+S ac-weak-air | Weak airflow from vents | weak airflow, faible débit d'air
+S ac-blower-max | Blower works only on maximum speed | blower max only, ventilation vitesse max
+S ac-smell | Musty smell from vents | musty smell, odeur moisi clim
+S ac-noise | Noise when A/C switched on | ac noise, bruit compresseur
+S ac-water-floor | Water on passenger floor | water floor, eau sur le tapis
+S ac-intermittent | A/C cold then warm, cycling | ac intermittent, clim coupe
+
+CAT body | Body (carrosserie), glass & interior | Carrosserie
+S bo-water-in | Water leaks into cabin when raining or washing | water leak cabin, infiltration eau
+S bo-rust | Rust bubbles / holes in body or frame | rust, rouille, corrosion
+S bo-wind | Wind noise at speed | wind noise, bruit de vent
+S bo-rattle | Rattles from dashboard or doors | dashboard rattle, bruits de tableau de bord
+S bo-door | Door hard to close / misaligned | door misaligned, porte ferme mal
+S bo-lock | Central locking not working on one door | central locking, verrouillage
+S bo-window | Electric window slow or not working | window slow, lève-vitre
+S bo-gaps | Uneven panel gaps / paint differences | panel gaps, écarts carrosserie, accident
+S bo-crack | Cracks in chassis frame / body (pickup or truck) | frame crack, châssis fissuré
+
+CAT truck | Trucks & air brakes | Camions & freins pneumatiques
+S tr-airslow | Air pressure builds slowly | air slow build, pression air lente
+S tr-airleak | Audible air leak / pressure drops when parked | air leak, fuite d'air
+S tr-water-tanks | Water/oil in air tanks | water air tank, eau réservoir air
+S tr-springbrake | Spring brakes will not release | spring brake won't release, frein de parc bloqué
+S tr-weakbrake | Truck brakes weak / long stopping | truck weak brakes, freinage camion faible
+S tr-retarder | Exhaust brake/retarder not working | exhaust brake, frein moteur, ralentisseur
+
+CAT hyd | Machine hydraulics (Caterpillar etc.) | Hydraulique engins
+S hy-slow | All hydraulic functions slow | hydraulics slow, hydraulique lente
+S hy-onefunction | One function weak or slow | one function slow, un vérin faible
+S hy-drift | Cylinder drifts down with engine off | cylinder drift, vérin descend
+S hy-hot | Hydraulic oil overheats | hydraulic overheat, huile hydraulique chaude
+S hy-noise | Pump whine/cavitation noise | pump noise, pompe hydraulique bruit
+S hy-jerky | Jerky movements / foam in oil | jerky, saccades, mousse
+S hy-track | Track comes off / excessive track wear | track off, chenille déjante
+
+# ================= CAUSES =================
+
+C battery | Weak or discharged battery | 3 | 1 | DIY | L2-07
+ sym st-nocrank 2, st-slowcrank 3, st-rapidclick 3, el-flat 2, el-dim 1, wa-many 1
+ cond cold 2, startup 2
+ test Measure rest voltage: 12.6 V = full, below 12.2 V = half discharged.
+ test Cranking voltage test: should stay above about 9.6 V.
+ test Check battery age (2–3 years typical in hot climates) and terminal corrosion.
+ fix Charge or replace the battery; clean and tighten terminals.
+ fix If it goes flat again, test charging system and parasitic drain.
+C terminals | Corroded or loose battery terminals / earth strap | 3 | 1 | DIY | L2-06
+ sym st-nocrank 2, st-slowcrank 2, st-rapidclick 2, el-dim 2, wa-many 1, st-security 1
+ cond intermittent 2, bumps 1
+ test Voltage drop test across each cable while cranking (more than ~0.5 V = bad).
+ test Inspect for white/green corrosion, loose clamps, frayed earth strap engine–body.
+ fix Clean, tighten, replace corroded clamps or cables; fit a proper engine earth strap.
+C starter | Starter motor or solenoid fault | 2 | 1 | Mechanic | L2-07
+ sym st-nocrank 3, st-grind 2, st-slowcrank 1
+ cond hot 1, intermittent 1
+ test With good battery: measure voltage at starter terminal 50 (S) while cranking – present but no crank = starter fault.
+ test Listen: one click with bright lights = solenoid contacts or motor.
+ fix Repair solenoid contacts/brushes or replace starter; check flywheel ring gear for damaged teeth.
+ note toyota: Toyota diesel starters (Hilux, Land Cruiser, Hiace) often fail through worn solenoid contacts – contact kits are a cheap repair.
+C ringgear | Damaged flywheel ring gear teeth | 1 | 1 | Mechanic | L3-01
+ sym st-grind 3, st-nocrank 1
+ test Inspect ring gear through the inspection hole or with starter removed.
+ fix Replace ring gear or flywheel; check starter pinion.
+C immobiliser | Immobiliser does not recognise the key | 2 | 1 | Specialist | L4-07
+ sym st-startdie 3, st-security 3, st-crank-nostart 2
+ test Try the spare key. Read immobiliser codes with a scan tool.
+ test Check security light behaviour (flashing pattern) per manual.
+ fix Repair/replace key transponder, antenna ring, or reprogram keys/ECU with brand procedure.
+C nofuel | No fuel delivery (empty tank, pump, relay, clogged filter) | 3 | 1 | Mechanic | L3-05
+ sym st-crank-nostart 3, st-startdie 1, fu-run-out 2, en-stall 1, en-lowpower 1
+ cond hot 1, intermittent 1
+ test Petrol: listen for fuel pump running 2 s at ignition on; measure fuel pressure (3–4 bar port injection).
+ test Check fuel pump fuse and relay; check gauge accuracy (add fuel).
+ test Diesel: check for fuel at filter outlet and injection pump; check filter for blockage.
+ fix Replace fuel pump, relay, filter as found; clean tank if sediment.
+C dieselair | Air entering diesel fuel system | 3 | 1 | Mechanic | L3-07
+ sym st-crank-nostart 2, st-hardcold 2, fu-airbubbles 3, en-stall 2, en-idle-unstable 2, fu-ranout 2
+ cond cold 1, startup 2
+ test Fit a clear hose section before the pump and look for bubbles while running.
+ test Check primer pump, filter housing seals, hoses and clamps, injector return lines.
+ fix Replace leaking hoses/seals/primer; bleed the system with hand primer.
+C dieselwater | Water or dirt in diesel fuel | 3 | 1 | Mechanic | L1-06
+ sym fu-water-light 3, en-misfire 2, en-lowpower 2, st-crank-nostart 1, en-stall 1, sm-white-cold 1
+ test Drain the water separator into a clear jar: look for water, dirt, cloudiness.
+ test Check fuel source history (roadside fuel?).
+ fix Drain, replace filters, clean tank if contaminated; fit pre-filter; inspect injection components if water reached the pump.
+ note toyota: KD/GD common-rail engines are very sensitive; SCV codes (P1229) often follow contaminated fuel.
+C wrongfuel | Wrong fuel filled (petrol in diesel or vice versa) | 1 | 2 | Mechanic | L1-06
+ sym fu-wrongfuel 3, en-misfire 1, en-knock 1, sm-black 1
+ test Smell and colour of fuel from tank drain.
+ fix Do not start. Drain tank and lines, replace filters, flush; if run, check pump/injectors.
+C glowplugs | Failed glow plugs or glow control | 3 | 1 | Mechanic | L3-07
+ sym st-hardcold 3, sm-white-cold 3, en-misfire 1, wa-glow-flash 2
+ cond cold 3, startup 2
+ test Measure each glow plug resistance (typically below 1–2 Ω; OL = failed).
+ test Check glow relay/controller and supply voltage during preheat.
+ fix Replace failed glow plugs (anti-seize, correct torque – they break easily); repair controller.
+C injectorwear | Worn or leaking injectors | 3 | 1 | Mechanic | L3-08
+ sym sm-black 3, en-misfire 2, en-lowpower 2, en-fuelhigh 2, st-hardcold 1, en-knock 1, lu-fuel-in-oil 2, st-crank-nostart 1
+ cond idle 1, load 1, cold 1
+ test Diesel CR: injector feedback/correction values on scan tool; back-leak test.
+ test Mechanical: pop-test nozzles (opening pressure, spray, dripping).
+ test Petrol: injector balance test, resistance, spray pattern.
+ fix Clean/recondition or replace injectors; code new CR injectors to the ECU; fix fuel quality cause.
+ note toyota: 1KD/2KD injectors are a known weak point; always replace copper washers.
+ note mitsubishi: 4D56 DI-D and 4M41 CR injectors are known weak points in poor fuel conditions.
+C injwasher | Leaking injector sealing washer ("chuffing") | 2 | 1 | Mechanic | L3-08
+ sym en-tick 2, sm-black 1, en-lowpower 1, en-blowby 1, en-misfire 1
+ cond cold 1, accel 1
+ test Look for black tarry deposits and bubbling around injectors with engine running.
+ test Listen for puffing noise near injectors.
+ fix Remove injectors, clean bores and seats, fit new washers and clamp bolts, torque to spec.
+ note toyota: Classic fault on 1KD-FTV / 2KD-FTV – repair early to avoid piston damage.
+ note mitsubishi: Common on 4M41 CR and 4D56 DI-D.
+C scv | Rail pressure control fault (SCV/regulator) or weak high-pressure pump | 2 | 1 | Specialist | L3-08
+ sym en-stall 2, en-idle-unstable 2, en-limp 3, st-crank-nostart 2, wa-mil 2, en-lowpower 2
+ cond intermittent 1, accel 1
+ test Read codes (P0087, P0088, P0093, Toyota P1229) and compare rail pressure desired vs actual.
+ test Check filter and low-pressure supply first; then SCV current/resistance.
+ fix Clean or replace SCV, replace HP pump if worn; fix fuel contamination.
+C airfilter | Clogged air filter or intake restriction | 3 | 0 | DIY | L1-05
+ sym sm-black 3, en-lowpower 2, en-fuelhigh 2
+ cond load 2, accel 1
+ test Inspect filter; check restriction indicator (trucks/machines).
+ fix Replace filter; inspect intake for dust bypass (split hoses after filter).
+C dusting | Unfiltered dust entering engine (split intake hose / bad filter seal) | 2 | 1 | Mechanic | L1-05
+ sym en-oilconsume 2, sm-blue 2, en-blowby 2, en-lowpower 1
+ test Inspect intake ducts and clamps after the filter; look for dust trails inside the intake/turbo.
+ test Oil analysis shows high silicon.
+ fix Replace damaged hoses/filter seals; assess engine wear (compression test).
+C boostleak | Boost leak (split intercooler hose, loose clamp) | 3 | 1 | Mechanic | L1-05
+ sym en-whistle 3, en-lowpower 3, sm-black 2, en-hiss 1
+ cond accel 2, load 2
+ test Pressure-test intake system (smoke or ~1 bar air); inspect hoses for oil and splits.
+ test Compare boost desired vs actual on scan tool.
+ fix Replace hose/clamp; investigate why hoses are oily (turbo seals, blow-by).
+C turbo | Turbocharger failure or VGT vanes sticking | 2 | 1 | Specialist | L1-05
+ sym en-lowpower 3, en-whistle 2, sm-blue 2, sm-black 2, en-limp 2, wa-mil 1
+ cond accel 2, load 2
+ test Check shaft play (cold engine), blade damage, oil in intake and exhaust.
+ test VGT: actuator movement and boost control codes.
+ fix Repair/replace turbo AND fix cause: oil supply, oil quality, air filter, foreign objects.
+ note toyota: 1KD later versions, 1GD and 2KD: VGT sticking from soot is common.
+ note mitsubishi: 4D56 HP (high-power) versions: VGT sticking common.
+C egr | EGR valve / intake carbon clogging | 3 | 1 | Mechanic | L4-03
+ sym en-lowpower 2, sm-black 2, en-idle-unstable 2, en-stall 1, wa-mil 2, en-hesitate 1
+ cond idle 1, accel 1
+ test Read EGR codes and command test; remove EGR valve and inspect intake for carbon.
+ fix Clean EGR valve and intake manifold; replace if seized; address blow-by and injector condition.
+ note toyota: 1KD/2KD/1GD intake carbon build-up is very common.
+ note mitsubishi: 4N15 and 4D56 DI-D EGR carbon common.
+C dpf | Blocked diesel particulate filter (DPF) | 2 | 1 | Mechanic | L4-03
+ sym fu-dpf-light 3, en-lowpower 2, en-limp 2, wa-mil 1, lu-fuel-in-oil 1
+ cond cruise 1
+ test Read soot load and differential pressure sensor values.
+ test Check for root causes: short trips, injector faults, sensors, high-ash oil, poor fuel.
+ fix Drive regeneration or forced regeneration; clean or replace DPF if ash-loaded; fix causes.
+C adblue | AdBlue / SCR system fault | 1 | 1 | Specialist | L4-03
+ sym fu-adblue 3, en-limp 2, wa-mil 1
+ test Check AdBlue level and quality (refractometer ~32.5 %), dosing module crystals, NOx sensors.
+ fix Refill/flush correct fluid, clean doser, replace faulty sensor/pump.
+C vacuumleak | Vacuum / unmetered air leak (petrol) | 3 | 1 | Mechanic | L3-05
+ sym en-idle-unstable 3, en-hiss 3, en-stall 2, wa-mil 2, en-hesitate 1
+ cond idle 3, cold 1
+ test Long-term fuel trim high positive at idle, closer to zero at 2 500 rpm.
+ test Smoke test intake; check PCV hoses, brake booster hose, intake gaskets.
+ fix Replace leaking hose/gasket; clear codes and recheck fuel trims.
+C maf | Dirty or faulty MAF / air flow sensor | 2 | 1 | Mechanic | L3-05
+ sym en-hesitate 2, en-lowpower 2, en-stall 1, wa-mil 2, sm-black 1
+ test Compare MAF g/s at idle and wide-open with spec; inspect for dirt/oil.
+ fix Clean with MAF cleaner (never touch the wire); replace if out of range; check air filter sealing.
+C throttle | Dirty throttle body / idle control fault | 2 | 0 | Mechanic | L3-05
+ sym en-idle-unstable 3, en-stall 2
+ cond idle 3, decel 1
+ test Inspect throttle plate for carbon; check idle learning values.
+ fix Clean throttle body; perform idle relearn.
+C coil | Ignition coil or spark plug failure | 3 | 1 | Mechanic | L3-06
+ sym en-misfire 3, wa-mil-flash 3, wa-mil 2, en-lowpower 1, en-hesitate 2
+ cond load 2, rain 1, accel 1
+ test Read misfire counters; swap coil with another cylinder – does misfire follow?
+ test Inspect plugs: gap, wear, oil fouling, cracks.
+ fix Replace faulty coil/plugs with correct type and torque.
+C crank-sensor | Crankshaft or camshaft position sensor fault | 2 | 1 | Mechanic | L3-05
+ sym st-crank-nostart 3, en-stall 3, st-hardhot 2, wa-mil 1
+ cond hot 2, intermittent 2
+ test Check rpm reading on scan tool while cranking (0 rpm = no CKP signal).
+ test Scope sensor signal; check wiring and connector.
+ fix Replace sensor; repair wiring; check reluctor ring.
+C ect | Faulty coolant temperature sensor | 2 | 1 | Mechanic | L4-02
+ sym st-hardcold 1, st-hardhot 2, en-fuelhigh 2, sm-black 1, co-overheat 1
+ test Compare scan tool coolant temp with actual (infrared thermometer); measure resistance vs table.
+ fix Replace sensor; bleed cooling system.
+C o2 | Oxygen (lambda) sensor fault | 2 | 0 | Mechanic | L3-05
+ sym wa-mil 3, en-fuelhigh 2, sm-egg 1
+ test Read live data: switching 0.1–0.9 V (narrow band) or A/F ratio; check heater circuit codes.
+ fix Replace sensor; fix exhaust leaks before the sensor.
+C catalyst | Failed or blocked catalytic converter | 1 | 1 | Mechanic | L4-03
+ sym sm-egg 2, en-lowpower 2, wa-mil 2
+ cond highspeed 2, load 1
+ test Vacuum drop at high rpm, exhaust back-pressure test, rear O2 copying front (P0420).
+ fix Replace catalyst AND fix cause (misfire, oil burning, coolant).
+C knockfuel | Low-octane fuel, carbon deposits or over-advanced timing (petrol knock) | 2 | 1 | Mechanic | L1-06
+ sym en-ping 3, en-lowpower 1
+ cond accel 2, load 2, hot 1
+ test Try known good fuel; check knock sensor data and timing.
+ fix Use correct octane; decarbonise; repair knock sensor or cooling issues.
+C bearings | Worn crankshaft / big-end bearings | 1 | 2 | Specialist | L1-02
+ sym en-knock 3, lu-oillight 2, lu-metal 3
+ cond hot 2, load 1
+ test Check oil level and pressure with mechanical gauge; cylinder cut-out test.
+ test Inspect oil filter for metal; drop sump if necessary.
+ fix Stop driving. Overhaul engine (bearings, crank grinding) and find cause of oil loss.
+C lowoil | Low oil level or wrong oil | 3 | 2 | DIY | L1-03
+ sym lu-oillight 3, en-tick 2, en-knock 1, en-rattle-cold 1
+ cond hot 2, turning 1
+ test Check dipstick; check oil grade and age.
+ fix Top up/change with correct oil; find leaks or consumption cause.
+C oilpump | Oil pump / pickup blocked or pressure sender fault | 1 | 2 | Specialist | L1-03
+ sym lu-oillight 3, en-tick 2, en-knock 1
+ test Mechanical oil pressure gauge test compared to spec.
+ test If pressure is fine, the sender switch is faulty.
+ fix Replace sender, or clean pickup/repair pump; investigate sludge.
+C valveclear | Incorrect valve clearance or worn lifters | 2 | 1 | Mechanic | L1-02
+ sym en-tick 3, en-misfire 1, en-lowpower 1
+ cond cold 2, idle 1
+ test Measure valve clearance with feeler gauges (cold) and compare with spec.
+ fix Adjust screws or change shims; replace worn hydraulic lifters.
+ note mitsubishi: 4D56 has adjustable valve clearance – check at service intervals.
+C timingchain | Worn timing chain, tensioner or guides | 2 | 1 | Specialist | L1-02
+ sym en-rattle-cold 3, wa-mil 1, en-tick 1
+ cond cold 3, startup 3
+ test Check cam/crank correlation values; listen with stethoscope at chain cover.
+ fix Replace chain kit (chain, guides, tensioner, sprockets as needed).
+ note toyota: VVT actuator rattle at start on ZR/AR/GR engines is a related known item.
+C timingbelt | Timing belt worn/over interval or jumped teeth | 2 | 2 | Specialist | L1-02
+ sym st-crank-nostart 2, en-lowpower 1, en-misfire 1
+ cond intermittent 1
+ test Check service record and belt age; inspect belt; check timing marks.
+ fix Replace belt with tensioner/idlers (and water pump if driven); on 4D56 also balance belt.
+ note toyota: KD, KZ, L, HZ, HD families use belts – never exceed interval.
+ note mitsubishi: 4D56 and 4G6x/6G7x: replace timing and balance belts together.
+C rings | Worn piston rings / cylinders | 2 | 1 | Specialist | L3-09
+ sym en-oilconsume 3, sm-blue 3, en-blowby 3, en-lowpower 2
+ cond load 2, accel 1
+ test Compression test dry/wet; leak-down test; blow-by measurement.
+ fix Engine overhaul (rings, pistons, hone/rebore) and find cause (dust, overheating).
+ note toyota: Early 1ZZ-FE oil control rings stick – replace pistons/rings with updated parts.
+C stemseals | Worn valve stem seals / guides | 2 | 0 | Mechanic | L1-03
+ sym sm-blue 3, en-oilconsume 2
+ cond startup 3, idle 1
+ test Blue smoke mainly at start-up after standing or after long idling, then clears.
+ fix Replace valve stem seals (head on or off depending on engine); check guides.
+C turboseal | Turbo oil seal leakage | 2 | 1 | Mechanic | L1-05
+ sym sm-blue 2, en-oilconsume 2, en-whistle 1
+ cond idle 1, decel 1
+ test Oil in intercooler pipes and exhaust side; check turbo oil drain pipe and crankcase pressure.
+ fix Clear oil drain/blow-by cause; repair or replace turbo.
+C headgasket | Blown head gasket / cracked head | 2 | 2 | Specialist | L3-09
+ sym sm-white-hot 3, co-bubbles 3, co-coolantloss 3, lu-milky 3, co-overheat 2, co-oil-in-coolant 2, en-misfire 1
+ cond hot 2, load 2
+ test Combustion leak (block) test – blue fluid turns yellow; cooling system pressure test; compression/leak-down.
+ test Check cylinder head flatness and crack test when removed.
+ fix Replace gasket; skim/replace head; find cause of overheating; flush cooling system and replace oil.
+ note toyota: 1KZ-TE, 2L/3L/5L and 1HZ heads crack after overheating.
+ note mitsubishi: 4D56 IDI and 4M40 heads are known to crack after overheating.
+C egrcooler | Leaking EGR cooler (diesel) | 1 | 1 | Mechanic | L4-03
+ sym sm-white-hot 2, co-coolantloss 3, co-bubbles 1
+ cond hot 1
+ test Pressure-test cooling system; check for coolant in EGR/intake; isolate EGR cooler and pressure-test it.
+ fix Replace EGR cooler; check for coolant damage in cylinders.
+C thermostat | Thermostat stuck closed or open | 3 | 1 | Mechanic | L1-04
+ sym co-overheat 3, co-cold 3
+ cond hot 1
+ test Feel the upper radiator hose: stays cold while engine is hot = stuck closed; engine never reaches 80 °C = stuck open.
+ test Test thermostat in hot water with thermometer.
+ fix Replace thermostat and gasket; bleed system.
+C radiator | Blocked radiator (external dirt or internal scale) | 3 | 1 | Mechanic | L1-04
+ sym co-overheat 2, co-overheat-load 3, co-overheat-traffic 1, ac-warm 1
+ cond hot 2, load 2
+ test Inspect fins for dust/mud/insects; feel radiator surface for cold areas (blocked tubes); flow test.
+ fix Clean fins from engine side with low-pressure water; flush or replace radiator.
+C fan | Cooling fan / viscous coupling / fan relay fault | 3 | 1 | Mechanic | L1-04
+ sym co-overheat-traffic 3, co-overheat 2, ac-warm 2
+ cond idle 3, hot 2
+ test Electric fan: check it runs when hot or with A/C on; test relay, fuse and temp switch.
+ test Viscous fan: hot engine switched off, fan should resist turning (check with a rag, never with engine running).
+ fix Replace fan motor, relay, switch or viscous coupling.
+C waterpump | Water pump leaking or failing | 2 | 1 | Mechanic | L1-04
+ sym co-coolant-leak 3, co-coolantloss 2, co-overheat 2
+ cond hot 1
+ test Look for leaks/crust at weep hole; check bearing play and noise.
+ fix Replace water pump (with timing belt where belt-driven).
+ note toyota: ZR engines: water pump leaks common.
+C coolanthose | Leaking hose, clamp or radiator / pressure cap fault | 3 | 1 | DIY | L1-04
+ sym co-coolant-leak 3, co-coolantloss 2, co-steam 2, co-overheat 2
+ cond hot 2
+ test Pressure-test system (cold); inspect hoses; test radiator cap.
+ fix Replace hose/clamp/cap; refill with correct coolant and bleed.
+C airlock | Air trapped in cooling system | 2 | 1 | Mechanic | L1-04
+ sym co-overheat 2, co-cold 1
+ cond hot 1
+ test Heater blows cold while engine is hot; gurgling noises.
+ fix Bleed using bleed screws or the manufacturer's procedure.
+C oilcooler | Leaking oil cooler (oil into coolant or vice versa) | 1 | 1 | Mechanic | L1-03
+ sym co-oil-in-coolant 3, lu-milky 2
+ test Pressure-test oil cooler; head gasket tests negative.
+ fix Replace oil cooler; flush cooling system; change oil.
+C oilleak | External oil leak (gaskets, seals, sump) | 3 | 1 | Mechanic | L1-03
+ sym lu-leak 3, sm-burnoil 2, en-oilconsume 1
+ cond hot 1
+ test Clean engine, add UV dye, run and locate leak with UV light.
+ fix Replace gasket/seal; check crankcase ventilation (excess pressure pushes oil out).
+C fuelleak | Fuel leak (line, injector seal, tank, filter) | 2 | 2 | Mechanic | L1-06
+ sym sm-fuel 3, st-hardhot 1, fu-airbubbles 1
+ test Inspect lines, filter housings, injectors, tank; pressure test.
+ fix Do not drive. Replace leaking parts; clean spilled fuel.
+C manifold | Exhaust manifold crack / gasket leak | 2 | 1 | Mechanic | L1-08
+ sym sm-exhleak 3, en-tick 2
+ cond cold 3, startup 2
+ test Listen at cold start; look for soot marks at manifold joints.
+ fix Replace gasket/studs, or repair/replace cracked manifold.
+C heatercore | Leaking heater core | 1 | 1 | Mechanic | L4-04
+ sym sm-sweet-cabin 3, co-coolantloss 2, ac-water-floor 2
+ test Smell and fogging; wet carpet with coolant (sticky, sweet); pressure-test.
+ fix Replace heater core (dashboard work).
+C alternator | Alternator / regulator fault or slipping belt | 3 | 1 | Mechanic | L2-08
+ sym el-batlight 3, el-dim 2, el-flat 2, el-bulbs 2, el-whine 3
+ cond idle 1, rain 1
+ test Charging voltage 13.8–14.7 V (24 V trucks: 27.5–28.8 V) with loads on; AC ripple below ~0.5 V.
+ test Check belt tension and condition.
+ fix Replace belt/tensioner, regulator, or alternator; check cables and grounds.
+C drain | Parasitic electrical drain | 2 | 0 | Mechanic | L2-07
+ sym el-flat 3
+ test Measure current draw with everything off after modules sleep (target below ~50 mA); pull fuses one at a time.
+ fix Repair the circuit (lights left on, faulty module, aftermarket alarm/radio wiring).
+C shortcircuit | Short circuit or chafed wiring | 2 | 1 | Mechanic | L2-08
+ sym el-fuse 3, el-burnsmell 3, el-dead-item 2
+ cond bumps 1, rain 1, intermittent 2
+ test Use wiring diagram; disconnect loads; test for continuity to ground; inspect harness at metal edges.
+ fix Repair wiring per standard; protect harness; replace fuse with correct rating only.
+C badground | Poor ground / high resistance connection | 3 | 1 | Mechanic | L2-06
+ sym el-dim 3, el-dead-item 2, wa-many 2, el-fastflash 1, st-slowcrank 1
+ cond rain 1, intermittent 2
+ test Voltage drop test on ground side while circuit operates.
+ fix Clean and tighten grounds; add ground straps.
+C bulb | Blown bulb or corroded bulb holder | 3 | 0 | DIY | L2-08
+ sym el-fastflash 3, el-dead-item 1
+ test Inspect bulb filament; check holder corrosion; test voltage at holder.
+ fix Replace bulb with correct type; clean holder.
+C rodent | Rodent-damaged wiring | 1 | 1 | Mechanic | L2-08
+ sym el-dead-item 2, wa-many 2, st-crank-nostart 1, wa-mil 1
+ cond intermittent 1
+ test Inspect engine bay for nests, droppings, chewed insulation.
+ fix Repair wiring properly; fit rodent protection; clean bay.
+C canbus | CAN bus / module power fault | 1 | 1 | Specialist | L4-02
+ sym wa-many 3, au-noshift 1, wa-abs 1, en-limp 1
+ cond intermittent 2, rain 1
+ test Check module powers/grounds; measure CAN-H/CAN-L resistance (≈60 Ω) and voltages; disconnect modules one by one.
+ fix Repair wiring/connectors (water ingress), replace faulty module.
+C abssensor | ABS wheel speed sensor or tone ring fault | 3 | 1 | Mechanic | L2-02
+ sym wa-abs 3, wa-4wd-flash 1
+ cond bumps 1, water 1
+ test Read ABS codes; compare wheel speeds on scan tool; inspect sensor wiring and tone ring.
+ fix Clean/replace sensor; repair wiring; replace cracked tone ring.
+C srs | Airbag system fault (clock spring, seat connector, module) | 2 | 1 | Specialist | L4-07
+ sym wa-srs 3
+ test Read SRS codes; check under-seat connectors and clock spring.
+ fix Repair per SRS safety procedure; replace clock spring or components.
+C eps | Electric power steering fault / low voltage | 2 | 1 | Specialist | L2-04
+ sym wa-eps 3, stg-heavy 3
+ test Read EPS codes; check battery and charging voltage; torque sensor calibration.
+ fix Repair wiring/voltage supply, recalibrate, replace column/rack motor if needed.
+C clutchwear | Worn or oil-contaminated clutch disc | 3 | 1 | Mechanic | L3-01
+ sym cl-slip 3, cl-judder 2, sm-burnoil 1
+ cond load 3, accel 2
+ test Road test: high gear, low speed, accelerate hard – rpm rising without speed = slip.
+ test Check pedal free play; look for oil leaks at bell housing.
+ fix Replace clutch kit (disc, pressure plate, bearing), check flywheel, fix oil leak (crank seal).
+C clutchhyd | Clutch hydraulic fault (master/slave cylinder, air) | 2 | 1 | Mechanic | L3-01
+ sym cl-pedal-floor 3, cl-hardshift 3
+ cond hot 1
+ test Check reservoir level, leaks at slave cylinder, bleed system.
+ fix Replace master/slave cylinder; bleed with correct fluid.
+C releasebearing | Worn clutch release bearing | 2 | 0 | Mechanic | L3-01
+ sym cl-pedal-noise 3
+ test Noise appears only with pedal pressed.
+ fix Replace with clutch kit at the next opportunity.
+C inputbearing | Gearbox input shaft / countershaft bearing | 2 | 1 | Mechanic | L3-01
+ sym cl-noise-released 3, cl-gearwhine 2
+ test Noise in neutral with clutch released, disappears when pedal pressed.
+ fix Gearbox overhaul with new bearings.
+C dmf | Worn dual-mass flywheel | 2 | 1 | Mechanic | L3-01
+ sym en-vibration-idle 2, cl-judder 2, cl-noise-released 2
+ cond idle 2, startup 1
+ test Check DMF free play and rocking against manufacturer limits with gearbox removed.
+ fix Replace DMF (cannot be resurfaced) with clutch kit.
+C synchro | Worn synchronisers / shift mechanism | 2 | 0 | Mechanic | L3-01
+ sym cl-grind-shift 3, cl-jumpout 2, cl-hardshift 1
+ cond cold 1
+ test Check gear oil type and level; road test shifting quickly.
+ fix Correct oil; gearbox overhaul with synchros, shift forks, detents.
+C gearmount | Worn engine/gearbox mounts | 2 | 0 | Mechanic | L3-01
+ sym en-vibration-idle 3, cl-jumpout 2, cl-judder 1, dr-clunk 2
+ cond idle 2, accel 1
+ test Inspect mounts for cracks; watch engine movement when shifting D/R with brake on.
+ fix Replace mounts.
+C atflow | Low or degraded automatic transmission fluid | 3 | 1 | Mechanic | L3-02
+ sym au-slip 3, au-harsh 2, au-leak 2, au-shudder 2
+ cond hot 2, cold 1
+ test Check ATF level by manufacturer method (temperature!); look at colour/smell.
+ fix Correct leaks; top up or change with exactly specified fluid.
+C autointernal | Automatic internal wear / solenoid / valve body fault | 2 | 1 | Specialist | L3-02
+ sym au-slip 2, au-harsh 2, au-noshift 3, wa-mil 1
+ cond hot 1
+ test Read TCM codes; pressure test; solenoid resistance; stall test if allowed.
+ fix Replace solenoids/valve body or overhaul; relearn adaptations.
+C converter | Torque converter lock-up shudder | 2 | 1 | Specialist | L3-02
+ sym au-shudder 3
+ cond cruise 2, accel 1
+ test Shudder at light throttle 50–80 km/h when lock-up engages; data shows lock-up slip.
+ fix ATF change with correct fluid; replace converter if persistent.
+C cvt | CVT belt/pulley wear or fluid degradation | 2 | 1 | Specialist | L3-02
+ sym au-cvt-whine 3, au-slip 2, au-shudder 2
+ cond hot 2, load 2
+ test Read CVT fluid temperature and deterioration counter; check codes.
+ fix Change CVT fluid (specified type); repair/replace CVT.
+C cvjoint | Worn CV joint / torn boot | 3 | 1 | Mechanic | L3-03
+ sym dr-click-turn 3, dr-vib-accel 1
+ cond turning 3, accel 2
+ test Inspect CV boots for tears and grease spray; drive in tight circles under power.
+ fix Replace joint or drive shaft; replace boots early when torn.
+C ujoint | Worn propeller shaft U-joint / slip yoke / centre bearing | 3 | 1 | Mechanic | L3-03
+ sym dr-clunk 3, dr-vib-accel 3
+ cond accel 2, highspeed 1
+ test Check joints for play by hand with vehicle supported; check centre bearing rubber.
+ fix Replace U-joints/centre bearing; grease nipples regularly; keep shaft phasing marks.
+C wheelbearing | Worn wheel bearing | 3 | 1 | Mechanic | L3-03
+ sym dr-hum-speed 3, ty-vib 1, br-pulse 1
+ cond highspeed 2, turning 2
+ test Noise changes when weaving left/right; rock wheel at 12 and 6 o'clock for play; spin by hand for roughness.
+ fix Replace or adjust bearing (tapered roller preload).
+C differential | Differential wear or bearing preload loss | 2 | 1 | Specialist | L3-03
+ sym dr-whine-diff 3, dr-clunk 1, dr-hum-speed 1
+ cond accel 2, decel 2
+ test Road test drive/coast/float; check oil level and for metal; check pinion flange play.
+ fix Overhaul: set pinion depth, preload, backlash and pattern.
+C axlewater | Water in gearbox / axle / transfer oil | 2 | 1 | Mechanic | L3-04
+ sym dr-milky-diff 3, dr-whine-diff 1
+ cond water 3
+ test Check drained oil for milky appearance.
+ fix Change oils, check breathers (fit extended breathers), inspect bearings.
+C hubactuator | 4WD engagement fault (ADD actuator, free-wheel clutch, vacuum, hubs, position switch) | 3 | 1 | Mechanic | L3-04
+ sym dr-4wd-noengage 3, wa-4wd-flash 3
+ test Check vacuum supply/solenoids or actuator motor; check hub locks; read 4WD codes.
+ test Roll forward/back slightly to align splines.
+ fix Replace hoses/solenoid/actuator/switch; service hubs.
+ note toyota: Hilux ADD actuator faults common.
+ note mitsubishi: L200/Pajero free-wheel clutch vacuum system faults common.
+C windup | Driveline wind-up from part-time 4WD used on firm surfaces | 2 | 1 | DIY | L3-04
+ sym dr-bind 3, dr-4wd-noengage 1
+ cond turning 3
+ test Was 4H used on tarmac? Does it disappear after returning to 2H and reversing a little?
+ fix Use 2H on firm surfaces (or Super Select 4H with open centre diff).
+C pads | Brake pads worn (wear indicator or metal contact) | 3 | 2 | Mechanic | L2-02
+ sym br-squeal 2, br-grind 3, br-fluidlow 2
+ cond braking 3
+ test Measure pad thickness; inspect discs for scoring.
+ fix Replace pads (and discs if below minimum or scored); service slides.
+C squealpads | Brake squeal from vibration (glazed pads, missing shims) | 2 | 0 | Mechanic | L2-02
+ sym br-squeal 3
+ cond braking 3, cold 1
+ test Inspect shims, pad surface, chamfers; check slides.
+ fix Fit shims/anti-squeal paste on pad backs, bed in correctly, replace poor-quality pads.
+C disc | Brake disc thickness variation ("warped") | 3 | 1 | Mechanic | L2-02
+ sym br-pulse 3, stg-shimmy 1
+ cond braking 3, highspeed 1
+ test Measure run-out and thickness variation with dial gauge and micrometer.
+ fix Machine or replace discs; torque wheel nuts in star pattern with torque wrench.
+C caliper | Seized caliper piston or slide pins | 3 | 1 | Mechanic | L2-01
+ sym br-pull 3, br-drag 3, ty-vib 1
+ cond braking 2, hot 1
+ test Feel wheel temperatures after drive; check pad wear difference; check slides move freely.
+ fix Service or replace caliper; replace pins/boots; replace hose if collapsed.
+C brakeair | Air in brake lines / old water-contaminated fluid | 3 | 2 | Mechanic | L2-01
+ sym br-spongy 3, br-fade 2
+ cond hot 1, braking 2
+ test Check fluid colour and boiling point/water content tester; check for leaks.
+ fix Bleed system or replace fluid (every 2 years); find any leak.
+C brakeleak | Brake fluid leak (caliper, wheel cylinder, pipe, hose) | 2 | 2 | Mechanic | L2-01
+ sym br-fluidlow 3, br-spongy 2, br-sink 2, br-pull 1
+ test Inspect each wheel, pipes, hoses and master cylinder for wetness.
+ fix Do not drive. Replace leaking part; bleed system.
+C mastercyl | Brake master cylinder internal leak | 1 | 2 | Mechanic | L2-01
+ sym br-sink 3
+ test Steady pressure on pedal sinks slowly with no external leak.
+ fix Replace master cylinder; bleed.
+C booster | Brake booster / vacuum pump fault | 2 | 2 | Mechanic | L2-01
+ sym br-hard 3, en-hiss 1, en-idle-unstable 1
+ test Booster test: engine off pump pedal, hold, start engine – pedal should drop slightly.
+ test Check vacuum hose and diesel vacuum pump output.
+ fix Replace booster, check valve, hose or vacuum pump.
+C brakefade | Brake fade from overheating on descents | 2 | 2 | DIY | L4-08
+ sym br-fade 3, tr-weakbrake 2
+ cond load 2, hot 2
+ test Occurs on long descents; smell of hot brakes.
+ fix Stop and cool; use lower gears/engine brake; check pads, fluid and drums.
+C handbrake | Handbrake cable stretched/seized or shoes worn | 2 | 1 | Mechanic | L2-01
+ sym br-handbrake 3, br-drag 1
+ test Count clicks; check cable movement and rear shoes/drum-in-hat.
+ fix Adjust, free or replace cables; replace shoes.
+C shocks | Worn shock absorbers | 3 | 1 | Mechanic | L2-03
+ sym su-bouncy 3, su-leak 3, ty-cupped 3, su-clunk 1
+ cond bumps 2, highspeed 1
+ test Bounce test; check for oil leaks and broken mounts.
+ fix Replace in axle pairs.
+C swaylinks | Worn anti-roll bar links or bushes | 3 | 0 | Mechanic | L2-03
+ sym su-rattle 3, su-clunk 2
+ cond bumps 3
+ test Lever links with a pry bar; look for split rubber and loose ball studs.
+ fix Replace links/bushes.
+C balljoint | Worn ball joints or control arm bushes | 3 | 1 | Mechanic | L2-03
+ sym su-clunk 3, stg-wander 2, ty-onesided 1, su-noise-turn 2
+ cond bumps 2, braking 1, turning 1
+ test Lift wheel, lever up/down and in/out; inspect bushes for cracks.
+ fix Replace joints/bushes; wheel alignment.
+ note toyota: Hilux front lower ball joints and bushes are common wear items.
+C springs | Broken or sagging spring / leaf spring / loose U-bolts | 2 | 1 | Mechanic | L2-03
+ sym su-sag 3, su-clunk 2, stg-pull 1, bo-crack 1
+ cond load 3, bumps 1
+ test Measure ride height left/right; inspect leaves for cracks; check U-bolt torque.
+ fix Replace spring/leaf pack, torque U-bolts; respect payload.
+C strutmount | Worn strut top mount / bearing | 2 | 0 | Mechanic | L2-03
+ sym su-noise-turn 3, su-clunk 1
+ cond turning 3
+ test Hand on spring while turning steering – feel binding/clicks.
+ fix Replace top mount and bearing; alignment.
+C tierod | Worn tie-rod ends / steering joints / idler arm | 3 | 1 | Mechanic | L2-04
+ sym stg-wander 3, stg-wobble 2, ty-feather 2
+ cond bumps 1
+ test Rock wheel at 3 and 9 o'clock; watch joints for movement.
+ fix Replace joints; wheel alignment.
+C alignment | Wheel alignment out of specification | 3 | 0 | Mechanic | L2-04
+ sym stg-pull 3, stg-offcentre 3, ty-feather 3, ty-onesided 2
+ cond bumps 1
+ test Measure toe, camber, caster on alignment machine.
+ fix Adjust alignment; replace bent parts.
+C tyrepressure | Incorrect or unequal tyre pressures | 3 | 1 | DIY | L2-05
+ sym stg-pull 2, ty-shoulder 3, ty-centre 3, stg-heavy 2, ty-lowpressure 2
+ test Measure all tyres cold; compare with door sticker.
+ fix Set correct pressures; repair slow punctures.
+C imbalance | Wheel imbalance / bent rim / tyre defect | 3 | 0 | Mechanic | L2-05
+ sym ty-vib 3, stg-shimmy 3, ty-cupped 1
+ cond highspeed 3
+ test Balance wheels; check rim run-out; inspect tyres for bulges or separated tread.
+ fix Balance, straighten or replace rim, replace defective tyre.
+C tyredamage | Damaged tyre (sidewall bulge, cut, puncture) | 2 | 2 | DIY | L2-05
+ sym ty-bulge 3, ty-lowpressure 3, ty-vib 1
+ test Inspect tyre inside and out; soapy water leak test.
+ fix Replace tyre if sidewall damaged; repair tread puncture with plug-patch.
+C steerbox | Worn steering box or pump / low power steering fluid | 2 | 1 | Mechanic | L2-04
+ sym stg-whine 3, stg-heavy 2, stg-wander 2
+ cond turning 3, cold 1
+ test Check fluid level and condition; look for leaks; measure free play at the box.
+ fix Top up/repair leaks; adjust or overhaul steering box; replace pump.
+C deathwobble | Worn/loose steering damper, panhard rod or track rod ends (solid axle) | 2 | 2 | Mechanic | L2-04
+ sym stg-wobble 3, stg-wander 1
+ cond bumps 3, highspeed 2
+ test Inspect panhard rod bushes, track rod ends, steering damper, swivel bearing preload, wheel bearings.
+ fix Replace worn parts, set swivel preload, align.
+ note toyota: Land Cruiser 70/80/105 solid front axles.
+C acleak | A/C refrigerant leak (undercharge) | 3 | 0 | Specialist | L4-04
+ sym ac-warm 3, ac-intermittent 2
+ cond hot 1
+ test Gauge pressures both low; UV dye or electronic leak detector; inspect condenser for stone damage.
+ fix Repair leak, replace drier if opened, evacuate and recharge by weight.
+C accompressor | A/C compressor or clutch fault | 2 | 0 | Specialist | L4-04
+ sym ac-warm 3, ac-noise 3, ac-intermittent 2
+ cond hot 1, idle 1
+ test Clutch engages? Measure air gap and coil; pressures equalised = not pumping.
+ fix Repair clutch or replace compressor; flush system and replace drier/expansion valve.
+C condenser | Blocked condenser or condenser fan fault | 2 | 0 | Mechanic | L4-04
+ sym ac-warm 2, ac-intermittent 2, co-overheat-traffic 1
+ cond idle 3, hot 2
+ test High pressures high; inspect fins; check fan runs with A/C on.
+ fix Clean condenser; repair fan.
+C cabinfilter | Clogged cabin filter / evaporator / mould | 3 | 0 | DIY | L4-04
+ sym ac-weak-air 3, ac-smell 3
+ test Remove cabin filter behind glovebox and inspect.
+ fix Replace filter; clean evaporator with foam; clear drain hose.
+C blowerres | Blower motor resistor or blower motor fault | 2 | 0 | Mechanic | L4-04
+ sym ac-blower-max 3, ac-weak-air 1
+ test Blower works only on maximum = resistor; check connector for burning.
+ fix Replace resistor (and blower motor if it draws too much current).
+C acdrain | Blocked A/C evaporator drain | 2 | 0 | DIY | L4-04
+ sym ac-water-floor 3, ac-smell 1
+ test Clear water on passenger floor (not sweet); drain outlet under car not dripping with A/C on.
+ fix Clear drain hose; dry carpets.
+C seals | Door/windscreen seals or blocked body drains | 3 | 0 | Mechanic | L4-05
+ sym bo-water-in 3, bo-wind 2, bo-rust 1
+ cond rain 3
+ test Water test with hose section by section; inspect sunroof drains, door membranes, windscreen bond.
+ fix Replace seals, re-bond windscreen, clear drains, reseal membranes.
+C corrosion | Body/frame corrosion | 2 | 1 | Mechanic | L4-06
+ sym bo-rust 3, bo-crack 1
+ cond rain 1
+ test Inspect sills, floor, frame rails, wheel arches; tap with screwdriver for weak metal.
+ fix Cut out and weld in new metal, epoxy prime, cavity wax; frame repair per manufacturer.
+C accident | Previous accident damage / poor repair | 2 | 1 | Specialist | L4-05
+ sym bo-gaps 3, bo-door 2, stg-offcentre 1, ty-onesided 1
+ test Measure panel gaps and paint thickness; body/chassis measuring against manufacturer data.
+ fix Straighten on frame bench, replace panels, align.
+C frameoverload | Frame cracks from overloading/fatigue | 2 | 2 | Specialist | L5-04
+ sym bo-crack 3, su-sag 2
+ cond load 3, bumps 2
+ test Inspect frame behind cab and at spring hangers; dye penetrant test.
+ fix Manufacturer-approved frame repair/reinforcement; respect payload.
+C trim | Loose trim, dashboard clips or door panels | 3 | 0 | DIY | L4-05
+ sym bo-rattle 3
+ cond bumps 3
+ test Locate by pressing panels while driving (passenger helps).
+ fix Refit clips, felt tape, foam pads.
+C doorlock | Door lock actuator or hinge harness fault | 3 | 0 | Mechanic | L4-07
+ sym bo-lock 3, bo-window 2
+ test Listen for actuator; measure voltage at actuator; flex hinge harness while testing.
+ fix Replace actuator or repair harness wires.
+C windowreg | Window regulator / motor / dirty guides | 3 | 0 | Mechanic | L4-07
+ sym bo-window 3
+ test Check switch, motor voltage, regulator cables; lubricate guide channels.
+ fix Replace regulator/motor; clean and lubricate channels.
+C aircompressor | Truck air compressor / governor / air dryer fault | 2 | 2 | Mechanic | L4-08
+ sym tr-airslow 3, tr-water-tanks 3
+ test Time build-up 5–7 bar; check governor cut-out; inspect dryer cartridge; oil carry-over.
+ fix Replace dryer cartridge, governor, or compressor; drain tanks.
+C airleak | Air leak in truck brake system | 3 | 2 | Mechanic | L4-08
+ sym tr-airleak 3, tr-airslow 2, tr-springbrake 1
+ test Engine off, brakes released then applied: pressure drop per minute against limits; soapy water on fittings.
+ fix Replace leaking fittings, lines, valves, chambers.
+C springchamber | Spring brake chamber or parking valve fault | 2 | 2 | Mechanic | L4-08
+ sym tr-springbrake 3
+ test Check supply pressure to spring chamber; check parking valve and relay valve.
+ fix Replace valve or complete chamber (never dismantle spring brakes).
+C slackadjust | Brake adjustment / slack adjuster / worn linings (truck) | 3 | 2 | Mechanic | L4-08
+ sym tr-weakbrake 3, br-pull 1
+ test Measure push-rod stroke; inspect linings and drums.
+ fix Adjust/replace slack adjusters, replace linings/drums.
+C exhbrake | Exhaust brake / retarder control fault | 2 | 1 | Mechanic | L4-08
+ sym tr-retarder 3
+ test Check air or electrical supply to exhaust flap; retarder codes.
+ fix Repair actuator, valve or control.
+C hydpump | Worn hydraulic pump / low oil / clogged suction | 2 | 1 | Specialist | L4-09
+ sym hy-slow 3, hy-noise 3, hy-hot 2
+ cond hot 2, cold 1
+ test Check oil level and filter indicator; pump flow and pressure test; listen for cavitation.
+ fix Replace filters, correct level, repair/replace pump; fix suction leaks.
+C hydcontam | Contaminated or wrong hydraulic oil / air in oil | 3 | 1 | Mechanic | L4-09
+ sym hy-jerky 3, hy-hot 2, hy-slow 1, hy-noise 2
+ test Oil sample (particle count, water); look for foam; check suction leaks.
+ fix Flush, filter, correct oil, fix air leak.
+C hydseal | Worn cylinder seals / control valve spool leakage | 2 | 1 | Specialist | L4-09
+ sym hy-drift 3, hy-onefunction 3
+ test Cylinder drift test per manual; isolate cylinder vs valve leakage.
+ fix Reseal cylinder; repair valve section; relief valve setting.
+C hydcooler | Blocked hydraulic oil cooler | 2 | 1 | Mechanic | L4-09
+ sym hy-hot 3, hy-slow 1
+ cond hot 3
+ test Inspect cooler fins; check fan drive; measure temperature drop across cooler.
+ fix Clean cooler; repair fan.
+C tracktension | Incorrect track tension / worn undercarriage | 3 | 1 | Mechanic | L4-09
+ sym hy-track 3
+ test Measure track sag per manual; inspect sprocket, idler, rollers, pins and bushings.
+ fix Adjust tension with grease cylinder (carefully); replace worn components.
+C fuelcut | Diesel fuel cut (stop) solenoid stuck open, or engine runaway on oil | 1 | 2 | Mechanic | L3-07
+ sym st-nostop 3, en-blowby 1, sm-blue 1
+ cond hot 1
+ test Check voltage at the stop solenoid with key off (should be 0 V); listen for the solenoid click at key on/off.
+ test If rpm rises by itself with blue smoke, suspect runaway on engine oil (turbo seal, overfilled sump) – emergency.
+ fix Stall a manual vehicle: high gear, brakes on, release clutch; or block the air intake with a flat board (never a hand) – then repair solenoid/wiring or turbo/oil cause.

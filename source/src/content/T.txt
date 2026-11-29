@@ -1,0 +1,467 @@
+%LEVEL TOY | Toyota specialist module | Toyota vehicles sold in Cameroon 1995–2025: identification, engines, drivetrain features, service and known faults. Complete Levels 0–2 first for best results.
+
+# TOY-01 | Toyota | Toyota in Cameroon and how to identify any Toyota
+@photo toyota-hilux
+@practical Decode the VIN, model code and engine code of three Toyota vehicles; find the colour code and production date on the plates.
+Toyota is the most widespread vehicle brand in Cameroon and Central Africa. New vehicles are sold through the official distributor network (historically CFAO Motors), and a large number arrive as used imports ("venants") from Europe, the Middle East, Japan and the USA. Imported vehicles may differ from locally sold "general market" versions: engines, emission equipment (DPF), right- or left-hand drive, specifications, and recall status.
+
+## The Toyota model code – the most useful identifier
+Toyota model (chassis) codes encode the engine and the vehicle line. The **first letters identify the engine family**, the following letters the model line, and the numbers the generation/body variant. Examples:
+| Code | Meaning |
+|---|---|
+| **HZJ79** | HZ engine (1HZ) · J = Land Cruiser · 79 = 70-series double/single cab pick-up |
+| **HDJ80** | HD engine (1HD-T/FT) · Land Cruiser 80 |
+| **VDJ200** | VD engine (1VD-FTV) · Land Cruiser 200 |
+| **GRJ79** | GR engine (1GR-FE) · Land Cruiser 79 |
+| **KDJ120 / KDJ150** | KD engine (1KD-FTV) · Prado 120 / 150 |
+| **KZJ95** | KZ engine (1KZ-TE) · Prado 90/95 series |
+| **LN145 / LN167** | L engine (2L, 3L, 5L) · Hilux (N) 6th generation |
+| **KUN25/26** | KD engine (1KD-FTV / 2KD-FTV) · Hilux (UN) 7th generation (Vigo) 4×4 |
+| **GUN125/126** | GD engine (2GD/1GD-FTV) · Hilux 8th generation (Revo) |
+| **TGN** | TR engine (2TR-FE) · Hilux/Fortuner/Hiace petrol |
+| **KDH200/222** | KD engine · Hiace H200 |
+| **LH112/LH125** | L engine · Hiace H100 |
+| **ZZE122** | ZZ engine (1ZZ-FE) · Corolla (E) E120 |
+| **NZE121** | NZ engine (1NZ-FE) · Corolla E120 |
+| **ZRE152** | ZR engine (1ZR/2ZR-FE) · Corolla E150 |
+| **ACV30/ACV40** | AZ engine (2AZ-FE) · Camry XV30/XV40 |
+| **ACA21/ACA33** | AZ engine · RAV4 XA20/XA30 |
+Always use this code to order parts – it is printed on the identification plate in the engine bay or on the door pillar, along with the colour code (C/TR) and gearbox/axle codes on many vehicles.
+
+## Toyota engine code system
+Example **1KD-FTV**: **1** = first version of the family; **KD** = engine family; after the dash: **F** = economy 4-valve DOHC, **G** = performance 4-valve DOHC, **T** = turbocharger, **E** = electronic fuel injection (petrol) or electronic control, **V** = common-rail diesel (D-4D), **S** = direct injection petrol (D-4S/D-4), **X** = hybrid (Atkinson), **K** = Dual VVT-iE in recent engines. **1HZ** has no letters after the family: simple, naturally aspirated, non-electronic.
+
+## Production date
+On many Toyotas, the production date (month/year) is on the identification plate or the seat belt labels; the VIN's 10th character gives the model year on US/Canadian-market vehicles only. Japanese-market vehicles use a frame number (e.g. NZE121-1234567) rather than a 17-digit VIN.
+
+?? In the model code HZJ79, "HZ" identifies:
++ The engine family (1HZ)
+- The colour
+- The country
+- The gearbox
+= First letters = engine family; J = Land Cruiser.
+?? A Hilux with model code GUN126 has which engine family?
++ GD (1GD-FTV 2.8 L or 2GD-FTV 2.4 L)
+- KD
+- HZ
+- TR
+= GUN = GD-engine Hilux (8th generation).
+?? In Toyota engine code 1KD-FTV, the letter V means:
++ Common-rail diesel injection (D-4D)
+- V-engine shape
+- Volume
+- Valve timing only
+= T = turbo, F = 4-valve economy DOHC.
+?? Why use the model code when ordering parts?
++ It identifies engine and model line exactly; the model name alone is ambiguous
+- It is shorter
+- For tax
+- It shows colour only
+= KUN25 and GGN25 Hilux share a body but differ in engine and many parts.
+?? The 1HZ engine code has no letters after "HZ" because:
++ It is a simple naturally aspirated engine without turbo or electronic injection
+- It was not finished
+- It is a petrol engine
+- It is a hybrid
+= Simplicity is its main strength.
+?? ZZE122 is a:
++ Corolla E120 with a ZZ-family engine (1ZZ-FE)
+- Land Cruiser
+- Hiace
+- Truck
+= E = Corolla line.
+?? Which is a typical difference of used European-import Toyota diesels compared with general-market versions?
++ They may have a DPF and stricter emission equipment needing low-sulphur fuel
+- They have no engine
+- They are always petrol
+- They have no brakes
+= Check emission equipment before buying.
+?? Toyota engine letter "X" (e.g. 2ZR-FXE) indicates:
++ Hybrid Atkinson-cycle engine
+- Extra power
+- Export model
+- No valves
+= Used in Prius, Corolla Hybrid, C-HR.
+
+# TOY-02 | Toyota | Toyota diesel engines: L, KZ, HZ, PZ, HD, KD, GD, VD
+@photo toyota-engine-1kd
+@practical On a Toyota diesel of your choice, perform: water drain and filter change, injector washer inspection (KD), glow plug test, and record injector feedback values with a compatible scan tool.
+## Indirect-injection workhorses (pre-common-rail)
+| Engine | Size / layout | Typical vehicles | Strengths | Watch out |
+|---|---|---|---|---|
+| **2L / 3L** | 2.4 / 2.8 L I4, IDI, timing belt | Hilux LN, Hiace LH, Dyna | Simple, cheap parts | Overheating cracks the head between valve seats/pre-chambers; belt interval; worn nozzles |
+| **5L / 5L-E** | 3.0 L I4, IDI, timing belt (E = electronically controlled pump) | Hilux LN/LAN, Hiace LH | Durable, tolerant of fuel | Same head-cracking risk when overheated; low power when overloaded |
+| **2L-T / 1KZ-T / 1KZ-TE** | 2.4 T / 3.0 L turbo IDI, timing belt | Hilux Surf, Prado 90/95, Hiace | Good power for IDI | **1KZ-TE: cylinder head cracking after overheating is the classic failure**; keep cooling system perfect; electronic pump faults |
+| **1HZ** | 4.2 L I6 SOHC IDI, VE pump, timing belt | Land Cruiser 70/80/105, Coaster | Legendary durability, mechanical simplicity | Low power, overheating with heavy loads uphill → head cracks; injector nozzle maintenance; belt interval |
+| **1PZ** | 3.5 L I5 IDI | Land Cruiser 70 (some markets) | Durable | Similar to 1HZ |
+| **1HD-T / 1HD-FT / 1HD-FTE** | 4.2 L I6 direct injection turbo (FTE: electronic pump) | Land Cruiser 80/100, 78/79 (some), Coaster | Strong torque | Electronic pump/ECU issues (FTE), turbo oil seals, timing belt |
+| **15B-F / 14B** | 4.1 / 3.7 L I4 DI | Coaster, Dyna | Heavy duty | Gear-driven; injector service |
+
+## Common-rail (D-4D) generation
+| Engine | Size | Vehicles | Timing | Known issues (to check first) |
+|---|---|---|---|---|
+| **1CD-FTV** | 2.0 L | Corolla E120 D-4D, Avensis, RAV4 XA20 (Europe) | Belt | Injectors, DMF, EGR |
+| **1KD-FTV** | 3.0 L | Hilux Vigo, Prado 120/150, Fortuner, Hiace | **Belt** | Injector copper washer leaks ("chuffing", black tar around injectors), early piston cracking (~2005–2008), injector wear, EGR/intake carbon, SCV sticking (P1229), turbo VNT sticking on later versions |
+| **2KD-FTV** | 2.5 L | Hilux Vigo/Revo (some), Hiace, Innova, Fortuner | **Belt** | Same family issues as 1KD; SCV; injector washers |
+| **1GD-FTV / 2GD-FTV** | 2.8 / 2.4 L | Hilux Revo, Fortuner AN150, Prado 150 (2015+), Hiace H300, LC70 (2023+ some markets) | **Chain** | DPF clogging on DPF versions (short trips, fuel quality), EGR, injector sensitivity to fuel quality, turbo VNT; use specified low-SAPS oil on DPF versions |
+| **1VD-FTV** | 4.5 L V8 twin/single turbo | Land Cruiser 200, 70 series (V8 versions) | Chain + gears | Oil consumption on some, injector problems, coolant loss/head gasket on some, turbo oil leaks, valley coolant pipe leaks |
+| **F33A-FTV** | 3.3 L V6 twin turbo | Land Cruiser 300 | Chain | Newer; follow TSBs |
+
+## Toyota diesel service essentials
+- Oil: diesel grades per manual (often API CF-4/CH-4/CI-4 15W-40 for older general-market engines; ACEA C2/DL-1 low-ash 0W-30/5W-30 for DPF versions). In severe use change every 5 000 km.
+- Fuel filter with water separator and warning switch; Toyota recommends draining when the light is on and replacing at intervals – in Cameroon replace more often; genuine or high-quality filters only.
+- KD engines: replace **injector copper washers whenever injectors are removed**; injectors must be coded with the 30-digit compensation code (Techstream: "Injector Compensation"). After injector or pump work, perform the **"Pilot quantity learning"/injector learning** procedure where applicable.
+- Timing belt on L, KZ, HZ, HD, KD families: follow the interval (often 150 000 km in normal use; reduce in severe use) and replace idler/tensioner; on KD engines, replace the water pump at the same time is common practice.
+- Intercooler (top-mount on Hilux): clean the fins; check for oil (blow-by/turbo).
+
+?? The classic failure of the 1KZ-TE after overheating is:
++ Cylinder head cracking
+- Timing chain stretch
+- DPF clogging
+- Gearbox failure
+= Keep the cooling system in perfect condition.
+?? Which Toyota diesel uses a timing chain rather than a belt?
++ 1GD-FTV
+- 1KD-FTV
+- 1HZ
+- 5L-E
+= The GD family introduced chains; KD and older use belts.
+?? Black tarry deposits around 1KD-FTV injectors indicate:
++ Leaking injector copper sealing washers
+- Normal soot
+- Coolant leak
+- New injectors
+= Replace washers; clean bores; check for damage.
+?? After replacing a 2KD-FTV injector you must:
++ Enter the injector compensation code into the ECU
+- Nothing
+- Replace the gearbox
+- Bleed the brakes
+= Uncoded injectors cause rough running and smoke.
+?? The 1HZ engine is valued in Africa mainly for:
++ Mechanical simplicity and durability
+- High power
+- Low weight
+- Hybrid capability
+= It tolerates poor conditions but must not overheat.
+?? Which Toyota diesel powers the Land Cruiser 200?
++ 1VD-FTV V8
+- 2L
+- 1NZ-FE
+- 2TR-FE
+= VDJ200 code.
+?? Why must 1GD-FTV DPF versions use low-SAPS oil?
++ Ash from high-SAPS oil blocks the DPF permanently
+- It is cheaper
+- For colour
+- It is not necessary
+= SAPS = sulphated ash, phosphorus, sulphur.
+?? P1229 on a Toyota KD engine is commonly related to:
++ Fuel pump system / suction control valve (SCV) problems
+- Airbag
+- Transmission
+- Radio
+= Often fuel quality-related.
+
+# TOY-03 | Toyota | Toyota petrol engines: A, S, ZZ, NZ, ZR, AZ, AR, TR, RZ, GR, MZ, UZ/UR, FZ
+@practical Replace spark plugs and a coil on a Toyota COP engine; clean a throttle body and perform idle relearn; read VVT-i data.
+| Engine | Size | Vehicles | Timing | Known issues |
+|---|---|---|---|---|
+| **4A-FE / 7A-FE / 4E-FE** | 1.6 / 1.8 / 1.3 L | Corolla E100/E110, Starlet | Belt | Robust; distributor ignition; oil leaks with age |
+| **3S-FE / 5S-FE** | 2.0 / 2.2 L | RAV4 XA10, Camry XV20, Carina | Belt | Robust; respect belt interval – whether a broken belt bends valves depends on the exact version, so always treat as belt-critical |
+| **1ZZ-FE / 3ZZ-FE** | 1.8 / 1.6 L | Corolla E120, RAV4 XA20 (1ZZ), Avensis | Chain | **Oil consumption on early engines (sticking oil control rings)** |
+| **1NZ-FE / 2NZ-FE** | 1.5 / 1.3 L | Yaris/Vitz, Corolla (some markets), Probox | Chain | Robust; coils; VVT-i; water pump |
+| **1ZR / 2ZR / 3ZR-FE(E)** | 1.6 / 1.8 / 2.0 L | Corolla E140/150/170/210, Auris, RAV4 XA40 (3ZR) | Chain | Water pump leaks, VVT actuator rattle on start-up, some oil consumption |
+| **1AZ-FE / 2AZ-FE** | 2.0 / 2.4 L | Camry XV30/XV40, RAV4 XA20/XA30, Avensis | Chain | **2AZ-FE head bolt threads in the block can pull out → coolant loss/overheating (repair: thread inserts)**; oil consumption on some 2006–2011 2AZ |
+| **2AR-FE** | 2.5 L | Camry XV50, RAV4 XA40 | Chain | Generally reliable; VVT oil control valve |
+| **1TR / 2TR-FE** | 2.0 / 2.7 L | Hilux, Fortuner, Hiace, Prado (2TR) | Chain | Very durable; keep valve clearance (shim) checked at high mileage |
+| **2RZ / 3RZ-FE** | 2.4 / 2.7 L | Hilux 6th gen, Hiace, Prado 90 | Chain | Durable; chain guides at high mileage |
+| **1GR-FE** | 4.0 L V6 | Hilux Vigo/Revo V6, Prado 120/150, LC70 GRJ, FJ Cruiser, 4Runner | Chain | Robust; early versions some head gasket leaks; water pump |
+| **1MZ-FE / 3MZ-FE** | 3.0 / 3.3 L V6 | Camry XV20/30, Highlander, Lexus RX | Belt | **Oil sludge if oil changes neglected (late 1990s–early 2000s)** |
+| **2GR-FE** | 3.5 L V6 | Camry XV40/50, RAV4 V6, Highlander | Chain | VVT oil line (rubber section) leak on early versions – recall/TSB |
+| **5VZ-FE** | 3.4 L V6 | Prado 90, 4Runner, Hilux Surf | Belt | Durable; belt interval |
+| **1FZ-FE** | 4.5 L I6 | Land Cruiser 80/100 | Chain | Durable, high fuel use |
+| **2UZ / 1UR / 3UR-FE** | 4.7 / 4.6 / 5.7 L V8 | Land Cruiser 100/200, Lexus LX | Belt (UZ) / chain (UR) | UZ belt interval; UR water pump |
+| **A25A / M20A (Dynamic Force)** | 2.5 / 2.0 L | Camry XV70, RAV4 XA50, Corolla E210 | Chain | Newer; follow TSBs; direct + port injection (D-4S) |
+
+## Toyota petrol service essentials
+- Iridium plugs: often 100 000 km in normal use; inspect earlier in severe use. Torque per manual (often ~18–25 N·m).
+- Use the specified oil viscosity (many newer engines specify 0W-20 – thicker oil can affect VVT-i operation and economy). In hot severe conditions, follow the manual's allowed range.
+- Throttle body cleaning and idle relearn when idle is unstable.
+- VVT-i oil control valve filters can clog with sludge → codes P0011/P0012/P0014/P1349.
+
+?? A known weakness of the 2AZ-FE is:
++ Cylinder head bolt threads pulling out of the block causing coolant leaks
+- Timing belt breakage
+- Diesel injector leaks
+- DPF clogging
+= Repaired with thread inserts in the block.
+?? Early 1ZZ-FE engines are known for:
++ Oil consumption due to oil control rings
+- Head cracking
+- AdBlue faults
+- Air suspension failure
+= Updated pistons/rings solve it.
+?? The 1MZ-FE V6 can suffer from:
++ Oil sludge if oil changes are neglected
+- Air brake failure
+- Common-rail injector leaks
+- No faults
+= Strict oil change intervals prevent it.
+?? Which Toyota petrol engine uses a timing belt?
++ 5VZ-FE
+- 2TR-FE
+- 1GR-FE
+- 1NZ-FE
+= Also 1MZ, 3S, 4A, 2UZ.
+?? Why should Toyota engines specified for 0W-20 not automatically be filled with thick oil?
++ VVT-i system and economy are designed around the specified viscosity
+- Thick oil is illegal
+- It changes paint
+- It is not important
+= Follow the manual's viscosity table.
+?? Which engine family is in the Hilux 2.7 L petrol?
++ 2TR-FE
+- 1KD-FTV
+- 1ZZ-FE
+- 3UR-FE
+= TGN model codes.
+?? VVT-i oil control valve problems are often caused by:
++ Sludged or neglected engine oil
+- Low tyre pressure
+- Brake fluid
+- Radio
+= Oil cleanliness is critical.
+?? Dynamic Force engines (A25A/M20A) use:
++ Both direct and port injection (D-4S)
+- Mechanical injection pump
+- Carburettors
+- Diesel
+= Combining both reduces deposits and improves efficiency.
+
+# TOY-04 | Toyota | Toyota 4WD, chassis and safety technologies
+@practical On a Toyota 4×4, demonstrate 2H/4H/4L, rear diff lock engagement, check ADD actuator operation, and identify KDSS components (LC200/Prado 150) where fitted.
+| Technology | What it is | Vehicles | Service and faults |
+|---|---|---|---|
+| **Part-time 4WD with ADD** | Front axle connected by vacuum or electric actuator | Hilux Vigo/Revo, Fortuner (some) | Vacuum leaks, actuator failure: 4WD light flashes, no front drive |
+| **Manual free-wheeling hubs** | Turn knobs to LOCK for 4WD | Hilux 6th gen, LC70 | Hub internals wear; grease |
+| **Full-time 4WD + centre diff lock** | Torsen or open centre diff | LC80/100/200/300, Prado 90/120/150 | Change transfer oil; Torsen needs correct oil |
+| **Rear (and front) diff locks** | Electric/vacuum locker | LC70, LC80 (some), LC100/200 (some), Hilux (rear e-locker on many) | Use only off-road; actuator/switch faults |
+| **A-TRAC / Active TRC** | Brakes spinning wheels to simulate locking | Hilux, Prado, LC200, Fortuner | ABS sensors must be good |
+| **DAC / HAC** | Downhill assist / hill-start assist | Prado, LC200, Hilux Revo | Uses ABS hydraulics; normal noise when active |
+| **KDSS** | Kinetic Dynamic Suspension System: hydraulic link between front and rear anti-roll bars | LC200, Prado 150 (higher grades) | Leaks at cylinders/lines, accumulator; specific bleeding and lock procedure when lifting/working on suspension |
+| **AHC** | Active Height Control (hydraulic suspension) | LC100/200 (some), Lexus LX | Leaks, sphere/accumulator pressure loss; specific fluid |
+| **Crawl Control / Multi-Terrain Select** | Low-speed off-road cruise control | LC200, Prado 150 | Electronic |
+| **IFS torsion bars** | Front independent suspension with torsion bars | LC100, Prado 90 | Ride height adjust; CV boots |
+| **Leaf springs rear** | Payload | Hilux, LC70, Hiace, Dyna | Broken leaves when overloaded; shackle bushes |
+
+## Typical Toyota chassis issues in Cameroon use
+- Hilux Vigo/Revo: front lower ball joints and bushes, stabiliser links, CV boots (IFS), rear spring hangers and frame cracks under severe overload, clutch wear.
+- Land Cruiser 70: front swivel hub (knuckle) seals and bearings – oil leaks ("swivel hub weeping"), steering box play, propeller shaft U-joints, spring bushes.
+- Prado 120/150: KDSS leaks (150), rear air suspension (some), front CV boots.
+- Hiace: rear leaf springs, front suspension bushes, clutch from overloading.
+- Corolla/Camry/RAV4: stabiliser links, front strut mounts, rear bushings.
+
+?? KDSS on the Land Cruiser 200 is:
++ A hydraulic system linking front and rear anti-roll bars to improve wheel articulation off-road and stability on road
+- A key system
+- A diesel injection system
+- A brake fluid type
+= Requires specific procedures when servicing suspension.
+?? A Hilux with ADD shows a flashing 4WD light and no front drive. Check first:
++ ADD actuator and its vacuum/electrical supply
+- The radio
+- Air filter
+- Spark plugs
+= Vacuum leaks are common.
+?? Oil weeping from the front swivel hubs on an LC70 indicates:
++ Worn swivel hub seals (and possibly bearings) – service required
+- Normal condition forever
+- Engine head gasket failure
+- Brake fluid
+= Check king-pin bearing preload too.
+?? A-TRAC works by:
++ Braking a spinning wheel to send torque to the wheel with grip
+- Locking the gearbox
+- Adding fuel
+- Raising the suspension
+= Electronic simulated diff locks.
+?? DAC (Downhill Assist Control):
++ Automatically controls low speed on steep descents using the brakes
+- Increases speed downhill
+- Is a radio feature
+- Disables brakes
+= Grinding/pulsing noise from the ABS unit when active is normal.
+?? Typical Hilux damage from severe overloading includes:
++ Broken leaf springs and frame cracks near spring hangers
+- Better fuel economy
+- Stronger brakes
+- Longer tyre life
+= Respect payload ratings.
+?? AHC on Land Cruisers is:
++ Active Height Control – a hydraulic suspension system
+- Air conditioning
+- A gearbox
+- A fuel system
+= Uses specific fluid and pressurised spheres.
+?? Manual free-wheeling hubs must be set to which position for 4WD?
++ LOCK
+- FREE
+- OFF
+- Any position
+= Front wheels connect to the axle shafts.
+
+# TOY-05 | Toyota | Toyota service schedules, resets and diagnostics
+@practical Create a severe-condition service plan for a Hilux 2KD-FTV and a Corolla 1ZZ-FE; reset the maintenance reminder; read codes with a Techstream-compatible tool and record freeze-frame data.
+## Severe conditions (Toyota definition)
+Toyota manuals list special operating conditions such as driving on rough, muddy or dusty roads, towing or heavy loads, repeated short trips, extensive idling and low-speed driving, and high ambient temperatures. **Most vehicles in Cameroon meet several of these**, so use the severe schedule (the shorter intervals printed in the warranty and maintenance booklet for the specific vehicle and market).
+
+## Example severe-duty plan (general guide – check the vehicle's booklet)
+| Item | Hilux / Hiace / Land Cruiser diesel | Corolla / Yaris / Camry petrol |
+|---|---|---|
+| Engine oil & filter | 5 000 km | 5 000 km |
+| Fuel filter (diesel) / water drain | Drain every service; replace 10 000–20 000 km | – |
+| Air filter | Inspect/clean every 2 500–5 000 km; replace as needed | Inspect every service |
+| Brake pads/shoes/discs | Inspect every 5 000 km | Inspect every 5 000 km |
+| Chassis greasing (propshaft, hubs) | Every 5 000 km | – |
+| Steering & suspension inspection | Every 5 000 km | Every 10 000 km |
+| Gearbox, transfer, differential oil | Replace ~20 000–40 000 km (sooner after water) | Manual gearbox per schedule |
+| ATF | Per booklet; many "lifetime" fluids still benefit from change in severe use | Per booklet |
+| Brake fluid | 2 years / 40 000 km | 2 years |
+| Coolant (SLLC pink) | First change ~160 000 km, then 80 000 km (check booklet) | Same |
+| Timing belt (KD/KZ/L/HZ/HD) | As booklet (often 150 000 km) – severe use often earlier | Belt engines per booklet |
+| Valve clearance | Check at interval in booklet (e.g. KD/TR shim-type) | ZZ/NZ/ZR per booklet |
+| Spark plugs (iridium) | – | Per booklet (often 100 000 km; inspect earlier) |
+
+## Resetting the maintenance reminder (typical methods)
+- **Older (odometer button)**: ignition off, set display to trip A or ODO, hold the trip button, turn ignition on, keep holding until the "MAINT REQD"/oil light resets (about 5–10 s).
+- **Newer (multi-information display)**: use steering wheel buttons: Settings → Vehicle settings → Maintenance/Scheduled maintenance → reset.
+Procedures differ by model; consult the owner's manual.
+
+## Diagnostics
+- **Techstream** is Toyota's dealer software (via a compatible interface). Many professional multi-brand tools cover Toyota data, injector compensation and resets.
+- Older Toyotas (pre-OBD-II, e.g. 1990s general-market) use a **DLC1/DLC2 connector**: bridging terminals **TE1–E1** (or Tc–CG on the OBD connector of later models) makes the check-engine light **flash two-digit codes** (e.g. 12 = no NE/G signal, 22 = coolant temp sensor, 13 = no NE signal, 42 = vehicle speed sensor). Count long and short flashes. (Always use the vehicle-specific manual table.)
+- Diesel live data worth knowing (KD/GD): target vs actual rail pressure, injector compensation (feedback) values per cylinder (healthy values close to zero, e.g. within about ±3 mm³ – check spec), MAF, boost, EGR duty, SCV current.
+
+?? Why should most Toyotas in Cameroon follow the severe service schedule?
++ Dusty rough roads, heavy loads, heat and short trips match Toyota's severe-condition definitions
+- It is cheaper
+- Toyota forbids normal schedules
+- No reason
+= Use the shorter intervals.
+?? On older Toyotas without OBD-II scan support, codes can be read by:
++ Bridging TE1–E1 (or Tc–CG) and counting check-engine light flashes
+- Listening to the radio
+- Measuring tyre pressure
+- They cannot be read
+= Two-digit flash codes; use the model's code table.
+?? Healthy injector compensation values on KD/GD diesels are generally:
++ Close to zero (small corrections)
+- Very large positive values
+- Always exactly 10
+- Not readable
+= Large corrections indicate a problem cylinder.
+?? Toyota's dealer diagnostic software is called:
++ Techstream
+- Xentry
+- Consult
+- Cat ET
+= Xentry = Mercedes; Consult = Nissan; Cat ET = Caterpillar.
+?? A typical severe-use oil change interval for a Hilux diesel is:
++ About 5 000 km
+- 30 000 km
+- 50 000 km
+- Never
+= Check the booklet for the specific vehicle.
+?? After a deep river crossing, the gearbox, transfer and differential oils should be:
++ Checked for water and replaced if milky
+- Left alone
+- Mixed with coolant
+- Replaced with brake fluid
+= Water destroys bearings.
+?? Toyota pink SLLC coolant:
++ Is pre-mixed long-life coolant with a long first change interval
+- Must be mixed with brake fluid
+- Is for diesel tanks
+- Is engine oil
+= Do not mix with other coolant technologies.
+?? How is the maintenance reminder reset on many newer Toyotas?
++ Via the multi-information display settings menu using steering wheel buttons
+- By disconnecting the battery for a week
+- By changing the tyres
+- It cannot be reset
+= Older models use the trip button method.
+
+# TOY-06 | Toyota | Known faults by model: Hilux, Land Cruiser, Prado, Fortuner, Hiace, Coaster, Corolla, Camry, RAV4, Yaris
+@practical Choose one model from the Toyota model database in this app and prepare a "pre-purchase and first service" checklist from its known issues.
+This lesson summarises. Open the **Brand → Toyota → Models** list for each generation's engines and detailed notes.
+## Commercial and 4×4
+- **Hilux 6th gen (1997–2005)**: L-family diesel head cracking after overheating; injection pump leaks; leaf springs; rust in bed and frame in coastal areas.
+- **Hilux Vigo (2004–2015)**: 1KD/2KD injector washer leaks and injectors; early 1KD piston issues; EGR/intake carbon; clutch and DMF on some; front suspension bushes; ADD actuator.
+- **Hilux Revo (2015–)**: 1GD/2GD DPF on DPF versions, EGR, injector sensitivity to fuel, AC60 automatic fluid temperature under heavy towing; frame/leaf spring overload damage.
+- **Land Cruiser 70 (1HZ, 1VD, 1GR)**: swivel hub seals, steering box, propshaft joints; 1VD oil consumption on some; 1HZ overheating under load.
+- **Land Cruiser 80 / 100 / 105**: 1HZ/1HD robust; 100-series IFS CV boots and torsion bars; AHC hydraulics; 1HD-FTE pump/ECU; ageing wiring.
+- **Land Cruiser 200**: 1VD injectors, oil consumption on some, coolant loss; KDSS leaks; brake rotor vibration (heavy vehicle).
+- **Prado 90/95**: 1KZ-TE head cracking after overheating; 5VZ belt; IFS.
+- **Prado 120/150**: 1KD issues as Hilux; KDSS (150); rear air springs on some.
+- **Fortuner**: as Hilux (shared platform and engines).
+- **Hiace H100/H200/H300**: L/KD engine issues; clutch and suspension from overload; H200 engine under the front seats – access and cooling sensitivity; rust.
+- **Coaster**: 1HZ/15B-F/N04C engines, air or hydraulic brakes depending on version, overload damage.
+## Cars and SUVs
+- **Corolla E110 (4A/7A)**: robust; ageing distributor ignition and mounts.
+- **Corolla E120 (1ZZ/3ZZ)**: early 1ZZ oil consumption; automatic U-series shift quality with old ATF.
+- **Corolla E140/150/170 (ZR)**: water pump leaks; VVT rattle on start; EPS.
+- **Corolla E210 (2ZR, M20A, hybrid)**: CVT fluid care; hybrid battery (used imports).
+- **Camry XV30/XV40 (2AZ, 1MZ/3MZ, 2GR)**: 2AZ head bolt threads and oil consumption; 1MZ sludge if neglected; 2GR VVT oil line.
+- **RAV4 XA20/XA30 (1AZ/2AZ)**: 2AZ issues; rear coupling (AWD) with mismatched tyres; steering intermediate shaft clunk (TSB).
+- **Yaris/Vitz (1NZ/1KR/1NR)**: generally reliable; coils; EPS.
+Always also check: open recalls (e.g. Takata airbags on many 2000s models), flood damage on imports, odometer tampering.
+
+?? Head cracking after overheating is a typical concern on:
++ Hilux 6th gen L-family diesels and the 1KZ-TE
+- Toyota Yaris 1NZ only
+- All hybrids
+- 2TR-FE
+= IDI diesel heads crack between valve seats/prechambers.
+?? Which Toyota has KDSS on higher grades?
++ Land Cruiser 200 and Prado 150
+- Corolla E110
+- Hiace H100
+- Yaris
+= Check for leaks at the KDSS cylinders.
+?? A RAV4 AWD with different tyre sizes front and rear risks:
++ Overheating and damage to the rear coupling
+- Better grip
+- Lower fuel use
+- No effect
+= Use identical tyres on all wheels.
+?? Hilux Fortuner shares platform and engines with:
++ Hilux
+- Corolla
+- Coaster
+- Yaris
+= IMV platform.
+?? A Hiace H200's engine is located:
++ Under the front seats (cab-over)
+- In the boot
+- On the roof
+- In front of the radiator
+= Access and cooling require care.
+?? A Camry 2GR-FE known item is:
++ VVT oil line (rubber section) leakage on early versions
+- Diesel injector washers
+- DPF
+- Air brakes
+= Updated all-metal line exists.
+?? What must be checked on many imported 2000s Toyotas regardless of model?
++ Open safety recalls such as Takata airbag inflators
+- Radio station memory
+- Seat colour
+- Wiper colour
+= Check by VIN.
+?? Which engine family is common to Hilux Vigo, Prado 120 and Fortuner?
++ KD (1KD-FTV / 2KD-FTV)
+- ZZ
+- AZ
+- UR
+= Shared D-4D engines.

@@ -1,0 +1,686 @@
+%LEVEL L3 | Level 3 – Technician | Powertrain systems in depth: clutch, gearboxes, driveline, 4WD, petrol injection and ignition, diesel injection, and engine testing.
+
+# L3-01 | Transmission | Clutch and manual gearbox
+@diagram clutch
+@photo clutch-kit
+@practical Diagnose a slipping clutch by road test; remove a gearbox, inspect flywheel, clutch disc, pressure plate and release bearing, measure disc wear and flywheel run-out, reassemble with alignment tool, bleed the hydraulic clutch.
+## Clutch
+The clutch connects and disconnects the engine from the gearbox. Parts: **flywheel** (on crankshaft), **clutch disc** (friction plate splined to the gearbox input shaft, with damper springs), **pressure plate** (cover with a diaphragm spring clamping the disc), **release (throw-out) bearing** pushed by a fork, operated by a **cable** or **hydraulics** (master cylinder at the pedal and slave/concentric cylinder at the gearbox). Trucks use air-assisted clutch servos; many modern trucks (MAN TipMatic, Mercedes PowerShift) automate the clutch.
+### Clutch faults
+| Symptom | Cause |
+|---|---|
+| Slipping: rpm rises, speed does not (worst in high gear uphill) | Worn disc, oil-contaminated disc (rear crank seal leak), weak pressure plate, no free play |
+| Judder when moving off | Oil on disc, worn engine/gearbox mounts, warped flywheel, glazed disc |
+| Dragging: hard to engage gears, grinding into reverse | Air in hydraulic system, leaking master/slave cylinder, disc seized on splines, too much free play |
+| Noise when pedal pressed | Release bearing |
+| Noise when pedal released, disappears when pressed | Input shaft bearing in gearbox |
+| Rattle at idle on diesels | Worn dual-mass flywheel (DMF) |
+Always replace disc, pressure plate and bearing together, check the flywheel (resurface or replace; DMFs cannot be resurfaced), replace the rear crankshaft seal if leaking, and use an **alignment tool** to centre the disc.
+Driver habits that kill clutches: resting the foot on the pedal, holding the car on a hill with the clutch, overloading, slipping to move heavy loads – common on overloaded Hilux and Hiace.
+
+## Manual gearbox
+Gears of different sizes give different ratios: low gear = high torque multiplication for starting and climbing; high gear = low engine rpm at speed. **Synchronisers (synchro rings)** match shaft speeds before a gear engages; worn synchros cause grinding when shifting quickly. Gear oil (e.g. API GL-4 75W-90 or 75W-85 for many Toyota gearboxes; GL-5 for differentials – **GL-5 can harm brass synchros in some gearboxes**, use the specified oil).
+Truck gearboxes (ZF, Eaton, Mercedes G-series) have 9–16 speeds with **range** (high/low) and **splitter** groups operated by air.
+### Gearbox faults
+- Jumping out of gear: worn dog teeth, shift forks, detent springs, or worn engine/gearbox mounts.
+- Whining in a certain gear: worn gear or bearing.
+- Noise in all gears and neutral (clutch released): input shaft bearing or countershaft bearings.
+- Hard shifting: clutch drag, worn linkage bushes, wrong oil.
+
+?? Engine rpm rises during acceleration in high gear but road speed does not. This indicates:
++ Clutch slipping
+- Brake fade
+- Low tyre pressure
+- Good clutch
+= The disc cannot transmit full engine torque.
+?? Oil on the clutch disc usually comes from:
++ A leaking rear crankshaft oil seal or gearbox input seal
+- Brake fluid in the tank
+- The radiator
+- The windscreen washer
+= Replace the seal when doing the clutch.
+?? A noise heard only when the clutch pedal is pressed indicates:
++ Worn release bearing
+- Gearbox input bearing
+- Wheel bearing
+- Exhaust leak
+= The release bearing only rotates under load when the pedal is pressed.
+?? Grinding when shifting quickly into 2nd gear suggests:
++ Worn synchroniser rings
+- Broken clutch cable
+- Low engine oil
+- Bad starter
+= Synchros match speeds; worn ones cannot do it fast enough.
+?? Why use a clutch alignment tool on reassembly?
++ To centre the disc so the gearbox input shaft can enter the spline and pilot bearing
+- To measure torque
+- To bleed brakes
+- To check alternator output
+= Without it, the gearbox will not fit or may be damaged.
+?? What is a common cause of rattle at idle on a modern manual diesel that disappears when the clutch is pressed?
++ A worn dual-mass flywheel or input shaft bearing
+- A new clutch
+- Low tyre pressure
+- Air filter blockage
+= Test DMF free play and rocking per manufacturer limits.
+?? Why can GL-5 gear oil be wrong for some manual gearboxes?
++ Its additives can attack brass/bronze synchroniser rings in boxes specified for GL-4
+- It is too cheap
+- It is engine oil
+- It contains coolant
+= Always use the specified grade.
+?? Which driver habit wears clutches quickly?
++ Holding the vehicle on a hill using the clutch instead of the brake
+- Using the handbrake
+- Changing gear at moderate rpm
+- Fully pressing the pedal
+= Slipping generates heat and wear.
+
+# L3-02 | Transmission | Automatic transmissions and CVT
+@diagram automatic
+@practical Check ATF level by the manufacturer's method (dipstick, hot; or overflow plug at specified temperature using a scan tool), inspect fluid, read transmission codes, perform a stall test only where the manual allows.
+## Conventional automatic (planetary gearbox)
+- **Torque converter**: a fluid coupling between engine and gearbox. The engine-driven pump (impeller) throws fluid at a turbine; a stator multiplies torque at low speed. A **lock-up clutch** locks it at cruise for efficiency.
+- **Planetary gear sets** (sun gear, planet gears with carrier, ring gear) give different ratios when parts are held or driven by **clutches** and **brakes/bands**.
+- **Valve body**: maze of channels with valves and **solenoids** controlled by the **TCM** (transmission control module) that route pressurised fluid to engage clutches.
+- **ATF (automatic transmission fluid)**: hydraulic medium, lubricant, coolant and friction modifier. Use exactly the specified type (Toyota ATF Type T-IV for older, WS – World Standard – for 2004+ many models; Mercedes 236.14/236.15; Hyundai SP-III/SP-IV). Wrong fluid causes slipping and harsh shifts.
+- Toyota gearboxes in Cameroonian vehicles: A340/A343 (older Hilux/Land Cruiser/4Runner), A750 (Prado 120, Land Cruiser 100 later, Hilux Vigo petrol 4×4 auto), AB60 (LC200), AC60 (Hilux Revo, Fortuner new), U-series (front-drive cars: U341E Corolla, U660 Camry), and Aisin variants.
+
+## CVT (continuously variable transmission)
+Two variable-diameter pulleys connected by a steel push belt or chain give infinitely many ratios. Used on Nissan (X-Trail T31/T32, Qashqai, Sentra, Note), Honda (Fit/Jazz, Civic 10th gen, HR-V), Toyota (Corolla 2019+ Direct Shift CVT, Yaris). CVTs need specific fluid (e.g. Nissan NS-2/NS-3, Toyota CVT FE, Honda HCF-2) and are sensitive to overheating (towing, sand). Typical failure: judder, whining, slipping, "limp mode" – often due to fluid degradation.
+
+## DCT / AMT
+Dual-clutch transmissions (some Hyundai, Ford) and automated manuals (Toyota "Multimode" MMT, trucks: MAN TipMatic, Mercedes PowerShift) use computer-operated clutches and shifters.
+
+## Diagnosis of automatic transmissions
+1. **Fluid first**: level, colour, smell. Low fluid causes slipping and delayed engagement. Burnt brown/black fluid with particles indicates internal wear.
+2. **Scan for codes** (P07xx codes are transmission codes, e.g. P0700 transmission system fault, P0741 lock-up performance).
+3. **Road test**: note shift points, flare (rpm rises between shifts), harsh engagement, slipping, no lock-up.
+4. **Pressure test** with a gauge at the test port per manual.
+5. **Electrical**: solenoid resistance, wiring, TCM power and ground, range (neutral safety/inhibitor) switch.
+6. **Stall test** (brakes on, full throttle in D for max 5 seconds – only if the manual allows) compares maximum rpm with spec: too high = slipping clutches; too low = engine weak or converter stator slipping.
+**Fluid changes on high-mileage gearboxes**: a full flush on a neglected gearbox can sometimes dislodge deposits; many professionals prefer repeated partial drain-and-fills.
+
+?? The torque converter:
++ Transmits engine torque through fluid and multiplies torque at low speed
+- Converts petrol into diesel
+- Cools the engine
+- Steers the vehicle
+= Stator redirects fluid to multiply torque.
+?? Why is the specified ATF type critical?
++ Friction characteristics and viscosity are matched to the gearbox clutches and valve body
+- Any red oil is identical
+- Colour only matters
+- ATF is never changed
+= Wrong fluid causes slipping, shudder and harsh shifts.
+?? What is the first step in diagnosing an automatic transmission complaint?
++ Check fluid level and condition
+- Replace the gearbox
+- Change tyres
+- Disconnect the battery for a week
+= Many faults are low or degraded fluid.
+?? A CVT uses:
++ Two variable-diameter pulleys connected by a belt or chain
+- Five fixed gears
+- A torque converter only
+- Air pressure only
+= Ratios change continuously.
+?? Engine rpm flares between shifts in an automatic indicates:
++ A clutch or band slipping during the shift, or low pressure
+- Correct operation
+- Brake failure
+- New tyres
+= Overlap between releasing and applying elements is poor.
+?? P0700 indicates:
++ A transmission control system fault is stored in the TCM
+- Engine misfire
+- Low tyre pressure
+- Airbag fault
+= Read the TCM directly for the detailed code.
+?? A stall test that shows rpm above specification suggests:
++ Slipping clutches or bands in the gearbox
+- Strong engine
+- Perfect transmission
+- Good battery
+= Elements cannot hold the turbine.
+?? Toyota AB60 automatic is found in:
++ Land Cruiser 200
+- Yaris
+- MAN TGS
+- Honda Civic
+= A 6-speed transmission for the V8 LC200.
+
+# L3-03 | Driveline | Propeller shafts, CV joints, differentials and axles
+@diagram differential
+@photo cv-boot
+@practical Inspect CV boots and U-joints; check differential oil; diagnose a differential noise on a road test (drive, coast, float); replace a CV joint boot.
+## Propeller shaft (drive shaft)
+Transfers torque from gearbox/transfer case to the differential. Uses **universal joints (U-joints, cardan joints)** at the ends and a **slip yoke** to allow length changes. Long shafts have a **centre support bearing** (Hiace, Hilux double cab some versions, trucks). Faults: clunk when changing from drive to reverse (worn U-joint), vibration increasing with speed (worn joint, bent shaft, missing balance weight, wrong phasing after reassembly – always mark before removing).
+
+## CV joints (constant velocity)
+On front-wheel-drive cars and independent front 4×4s, drive shafts have **CV joints** that transmit power smoothly at large angles while steering. Protected by rubber **boots** filled with special grease. A torn boot lets dust and water in → the joint wears within weeks. Symptom: **clicking when turning sharply under acceleration** (outer joint), vibration under acceleration (inner joint). Inspect boots at every service.
+
+## Differential
+When turning, the outer wheel travels further than the inner one and must turn faster. The **differential** allows this while splitting torque. It also reduces speed and turns the drive 90° (in RWD): the **pinion** drives the **crown wheel (ring gear)**; the ratio (e.g. 4.10:1) is the final drive.
+- **Open differential**: sends torque to the wheel with least grip – one wheel spinning in mud stops the vehicle.
+- **Limited-slip differential (LSD)**: resists difference in wheel speed (needs special LSD oil/additive).
+- **Locking differential (diff lock)**: locks both wheels together – Land Cruiser 70/LC100/LC200, Hilux (rear e-locker on many 4×4), trucks (inter-axle lock and cross-axle locks). **Use only off-road at low speed in a straight line; disengage on firm ground.**
+### Differential noises
+- Whine on acceleration ("drive"): worn pinion/crown wheel contact or bearings preload.
+- Whine on deceleration ("coast"): wear on coast side or loose pinion bearing.
+- Rumbling that changes when turning: often a **wheel bearing** rather than the differential.
+- Clunks: excessive backlash, worn spider gears.
+Setting up a differential (pinion depth, bearing preload, backlash 0.13–0.18 mm typically, tooth contact pattern) is precision work covered at Senior level.
+
+## Axles and wheel bearings
+- **Semi-floating axle**: the axle shaft carries the vehicle weight and drives the wheel (Hilux rear, Hiace).
+- **Full-floating axle**: hub bearings carry the weight; the shaft only drives (Land Cruiser 70 rear on most heavy versions, trucks). A broken shaft does not lose the wheel.
+- Wheel bearings: tapered roller (adjustable preload) or sealed hub units. Worn bearings: humming that increases with speed and changes when weaving left/right; play when rocking the wheel.
+
+?? Clicking when turning sharply while accelerating on a FWD car indicates:
++ Worn outer CV joint
+- Bad differential
+- Low brake fluid
+- Faulty radio
+= Inspect boots; replacement joint or shaft is required.
+?? An open differential sends torque mostly to:
++ The wheel with the least grip
+- The wheel with the most grip
+- The front axle only
+- The spare wheel
+= This is why one spinning wheel stops a vehicle; lockers solve it.
+?? When should a differential lock be used?
++ Off-road at low speed in slippery conditions, then disengaged on firm surfaces
+- On the highway at high speed
+- Always when turning in town
+- Never
+= Locked diffs on grip cause tyre scrubbing, poor steering and driveline damage.
+?? A full-floating rear axle:
++ Carries vehicle weight on hub bearings; the shaft only transmits torque
+- Has no bearings
+- Floats in water
+- Is used only on bicycles
+= Typical on heavy-duty 4×4 and trucks.
+?? A hum that changes when weaving left and right at constant speed usually comes from:
++ A wheel bearing
+- The radio
+- The fuel pump
+- The air filter
+= Loading one side changes bearing noise.
+?? Before removing a propeller shaft you should:
++ Mark the flanges and yoke so it is reinstalled in the same phase
+- Paint it red
+- Remove the engine
+- Fill it with grease
+= Wrong phasing causes vibration.
+?? A torn CV boot must be replaced quickly because:
++ Dirt and water enter and destroy the joint
+- It is only cosmetic
+- It increases engine power
+- It improves braking
+= The grease is the joint's only protection.
+?? Typical crown-wheel/pinion backlash on light vehicles is about:
++ 0.13–0.18 mm
+- 5 mm
+- 0 mm exactly
+- 2 cm
+= Always confirm with the manual.
+
+# L3-04 | Driveline | 4WD systems and transfer cases
+@photo transfer-case
+@practical Engage 2H-4H-4L correctly on a part-time 4×4; inspect free-wheeling hubs; check transfer case oil; diagnose transfer case shift faults with the scan tool on electronic systems.
+## Part-time 4WD
+Normal driving in **2H** (rear-wheel drive). Driver engages **4H** (front axle connected, same ratio) on loose surfaces and **4L** (low range, about 2:1 to 2.7:1 reduction) for steep climbs, rocks, deep mud or recovery. **No centre differential**: front and rear shafts are locked together, so **never drive in 4H on dry tarmac** – the driveline "winds up" (tyres scrub, steering binds, parts break). Examples: Hilux, Land Cruiser 70, Nissan Navara/Patrol (some), Mitsubishi L200 (Easy Select).
+- **Free-wheeling hubs** (manual knobs on front wheels on older Hilux, LC70) or **ADD** (automatic disconnecting differential, vacuum or electric actuator – Hilux Vigo/Revo) disconnect the front axle in 2WD. Faults: front not engaging (vacuum leak, actuator), grinding.
+- Shifting 4H→4L: stop the vehicle (or roll slowly per manual), automatic in N, manual with clutch pressed.
+
+## Full-time 4WD
+A **centre differential** allows front and rear to turn at different speeds, so 4WD is used on all surfaces. A **centre diff lock** locks it for difficult terrain. Examples: Land Cruiser 80/100/200/300, Prado 90/120/150, Super Select (Pajero/L200 later), Mercedes G-Class.
+Toyota's Torsen centre differentials (LC200, Prado 150) split torque automatically.
+
+## On-demand AWD
+Front-wheel drive normally; a multi-plate clutch or coupling sends torque to the rear when slip is detected. Examples: RAV4, Honda CR-V, Hyundai Tucson/Santa Fe, Nissan X-Trail. These are not designed for heavy off-road; overheating the coupling sets warnings. Tyres must be identical in size and wear, or the coupling works constantly and fails.
+
+## Transfer case care
+Check and change oil per schedule (often every 40 000 km, more after water crossings). Leaking seals at the output shafts are common. Electronic transfer cases (Hilux Revo, Prado 150) use motors and position sensors: dashboard lights flashing indicate a shift not completed (often just needs rolling a little to align the splines).
+
+?? Why must part-time 4WD not be used in 4H on dry tarmac?
++ Without a centre differential, the driveline winds up, damaging components and tyres
+- It uses too much fuel only
+- It makes the radio noisy
+- It is illegal everywhere
+= The front and rear axles travel different distances in turns.
+?? 4L (low range) is used for:
++ Steep climbs, rocks, deep mud, recovery at low speed
+- Highway driving at 120 km/h
+- Parking in town only
+- Charging the battery
+= It multiplies torque about two to three times.
+?? A full-time 4WD system has:
++ A centre differential allowing front/rear speed difference
+- No front drive shaft
+- Only one driven wheel
+- No gearbox
+= It can be used on all surfaces.
+?? On-demand AWD vehicles need identical tyres because:
++ Different rolling circumferences make the coupling work constantly and overheat
+- It looks better
+- Fuel economy only
+- To pass inspection only
+= Same brand, size and wear on all four wheels.
+?? ADD on Toyota Hilux means:
++ Automatic Disconnecting Differential – disconnects the front drive in 2WD
+- Air Duct Damper
+- Auto Diesel Dosing
+- Anti-Dust Device
+= Vacuum or electric actuator engages the front axle.
+?? Flashing 4WD indicator after selecting 4L usually means:
++ The shift is incomplete; roll slightly to align the splines per manual
+- The engine has failed
+- Airbags are off
+- Normal permanent state
+= Electronic transfer cases wait for confirmation from position sensors.
+?? Which vehicle uses full-time 4WD?
++ Toyota Land Cruiser 200
+- Toyota Hilux 4×4 (standard part-time)
+- Toyota Corolla
+- MAN TGS 4×2
+= LC100/200/300 have full-time 4WD with a centre diff.
+?? After a deep water crossing you should check:
++ Transfer case, gearbox and differential oils for water (milky)
+- Only the paint
+- Radio settings
+- Nothing
+= Breathers can suck in water as housings cool.
+
+# L3-05 | Fuel & ignition | Petrol fuel injection and engine sensors
+@diagram efi
+@photo injector
+@practical Measure fuel pressure with a gauge; read live sensor data (coolant temp, MAF/MAP, throttle position, O2 sensor, fuel trims) with a scan tool and compare with specs; test an injector's resistance and spray.
+## Electronic fuel injection (EFI)
+The **ECM/ECU** (engine control module) calculates how much fuel to inject from sensor information and opens **injectors** (solenoid valves) for a few milliseconds (the **pulse width**). Fuel is supplied by an electric pump in the tank at about 3–4 bar (port injection). **Direct injection (D-4, D-4S on Toyota; GDI on Hyundai/Kia)** injects into the cylinder at 40–200 bar with a high-pressure pump.
+
+## Key sensors (inputs)
+| Sensor | What it measures | Fault effect |
+|---|---|---|
+| **MAF** (mass air flow) | Air mass entering | Hesitation, lean/rich, black smoke diesels |
+| **MAP** (manifold absolute pressure) | Intake pressure/boost | Rich/lean, poor power |
+| **IAT** (intake air temperature) | Air temperature | Small mixture errors |
+| **ECT** (engine coolant temperature) | Engine temperature | Hard starting, rich mixture, fan not working |
+| **TPS** (throttle position sensor) / **APP** (accelerator pedal position) | Throttle/pedal position | Hesitation, limp mode |
+| **CKP** (crankshaft position) | Engine speed and position | **No start** if failed, stalling |
+| **CMP** (camshaft position) | Which cylinder is on compression | Long cranking, no start on some |
+| **O2/lambda, A/F sensor** | Oxygen in exhaust | Fuel trim errors, higher consumption |
+| **Knock sensor** | Vibration from knocking | Retarded timing, lower power |
+| **VSS** | Vehicle speed | Speedometer, shifting |
+
+## Actuators (outputs)
+Injectors, ignition coils, electronic throttle body (drive-by-wire), idle control, VVT-i oil control valves (Toyota variable valve timing: the ECU advances/retards the camshaft using oil pressure; sludge from late oil changes causes VVT codes P0011, P0014), EVAP purge valve, fuel pump relay, cooling fans, EGR valve.
+
+## Closed loop and fuel trims
+When warm, the ECU uses the O2 sensor to correct mixture (closed loop). Corrections are shown as **fuel trims**: short-term (STFT) and long-term (LTFT) in %. Positive values (+10 % or more) mean the ECU adds fuel → engine is lean (vacuum leak, weak fuel pump, dirty MAF, clogged injectors). Negative values (–10 % or worse) mean the ECU removes fuel → rich (leaking injector, high fuel pressure, faulty sensor). Total trim beyond about ±20–25 % sets codes P0171 (lean) / P0172 (rich).
+
+## Throttle body cleaning
+Electronic throttles collect carbon, causing unstable idle. Clean with throttle cleaner (ignition off, do not force the plate by hand on some), then perform the **idle relearn** procedure.
+
+?? What does the ECU control to vary the amount of fuel injected?
++ Injector opening time (pulse width)
+- Fuel tank size
+- Spark plug colour
+- Tyre size
+= Longer pulse = more fuel.
+?? A failed crankshaft position sensor (CKP) commonly causes:
++ No start or stalling, because the ECU loses engine speed/position
+- Better fuel economy
+- Loud radio
+- Brake fade
+= Without CKP the ECU cannot time spark or injection.
+?? Long-term fuel trim at +18 % at idle that drops toward 0 % at 2 500 rpm suggests:
++ A vacuum (air) leak – its effect is greatest at idle
+- A leaking injector
+- Rich mixture
+- A perfect engine
+= At higher airflow the leak is a smaller proportion.
+?? Toyota VVT-i codes P0011/P0014 are often caused by:
++ Sludged oil blocking the oil control valve filter or poor oil maintenance
+- Low tyre pressure
+- Air conditioning gas
+- Brake fluid
+= VVT is oil-actuated; oil condition is critical.
+?? Negative fuel trims of –20 % mean:
++ The engine runs rich and the ECU is removing fuel
+- The engine is lean
+- The ECU is adding fuel
+- The battery is flat
+= Look for leaking injectors, high fuel pressure, saturated EVAP canister, faulty sensor.
+?? Port fuel injection pressure on many petrol cars is about:
++ 3–4 bar
+- 200 bar
+- 1 800 bar
+- 0.1 bar
+= Direct injection uses much higher pressure.
+?? The knock sensor allows the ECU to:
++ Retard ignition timing when knocking is detected
+- Increase boost always
+- Lock the doors
+- Measure oil
+= It protects the engine from detonation damage.
+?? After cleaning an electronic throttle body you may need to:
++ Perform an idle relearn procedure
+- Replace the gearbox
+- Bleed the brakes
+- Replace the battery
+= The ECU must relearn the new airflow at closed throttle.
+
+# L3-06 | Fuel & ignition | Ignition systems and spark plugs
+@photo spark-plugs
+@practical Remove, read and gap spark plugs; test an ignition coil with a spark tester; use misfire counters on a scan tool; swap coils to confirm a misfire follows the coil.
+## How the spark is made
+A **coil** is a transformer: a low-voltage primary winding (12 V) and a high-voltage secondary winding. When the ECU switches off primary current, the collapsing magnetic field induces 20 000–40 000 V in the secondary, jumping across the **spark plug gap**.
+- Older: distributor with rotor, HT leads (e.g. Toyota 4A-FE, 5A, 22R, 1RZ).
+- **DIS** (distributorless, wasted spark, one coil for two cylinders).
+- **COP** (coil-on-plug): one coil per cylinder – Toyota 1NZ, 1ZZ, 2ZR, 2AZ, 2TR, 1GR; most modern petrol engines.
+**Ignition timing** is the moment the spark fires, measured in degrees before TDC (BTDC). It is advanced at higher rpm and light load; retarded when knock occurs.
+
+## Spark plugs
+- Types: copper (short life), platinum, **iridium** (long life, 100 000 km typical in Toyota/Honda – but shorter with poor fuel).
+- **Gap**: e.g. 1.0–1.1 mm – check with a wire gauge (not on iridium tips if they are fragile – follow the manual).
+- Torque: e.g. 18–25 N·m for aluminium heads; overtightening strips threads.
+### Reading plugs
+| Appearance | Meaning |
+|---|---|
+| Light tan/grey | Normal |
+| Black dry soot | Rich mixture, weak spark, too cold plug |
+| Wet black oily | Oil entering (rings, valve seals) |
+| White blistered | Overheating, lean, too hot plug, wrong timing |
+| Wet with fuel | No spark on that cylinder |
+
+## Misfire diagnosis
+A misfire is a cylinder that fails to burn properly: rough running, shaking, flashing check-engine light (**flashing MIL = severe misfire: catalytic converter damage – reduce load immediately**). Codes P0300 (random), P0301–P0306 (cylinder number).
+Method: (1) read live misfire counters; (2) **swap** the coil with a neighbour cylinder; if the misfire moves, the coil is faulty; (3) swap plugs similarly; (4) if it stays, test the injector (swap or noid light); (5) if still, test compression of that cylinder (mechanical: valve, ring, gasket).
+
+?? A coil produces high voltage when:
++ The primary current is switched off and the magnetic field collapses
+- The battery is disconnected
+- The fuel pump runs
+- The car is parked
+= Induction in the secondary winding creates 20–40 kV.
+?? A flashing check-engine light while driving indicates:
++ A severe misfire that can damage the catalytic converter – reduce load and have it checked
+- Normal operation
+- The fuel tank is full
+- Oil change reminder
+= Unburnt fuel overheats the catalyst.
+?? Misfire code P0303 refers to:
++ Cylinder 3 misfire detected
+- Random misfire
+- Fuel pressure low
+- Oxygen sensor 3
+= P030x: x = cylinder number.
+?? Misfire moved from cylinder 2 to cylinder 3 after swapping coils 2 and 3. Conclusion:
++ The coil originally on cylinder 2 is faulty
+- The injector is faulty
+- Compression is low
+- The ECU is faulty
+= The fault followed the swapped component.
+?? Wet, oily black spark plug indicates:
++ Oil entering the combustion chamber
+- Perfect combustion
+- Lean mixture
+- Overheating
+= Check rings, valve seals, PCV.
+?? A white blistered plug insulator suggests:
++ Overheating, lean mixture or overly advanced timing
+- Rich mixture
+- Oil fouling
+- Normal
+= Risk of pre-ignition and piston damage.
+?? COP ignition means:
++ Coil-on-plug: one coil mounted directly on each spark plug
+- Carbon-oil-petrol
+- Cylinder oil pressure
+- Coolant overheating protection
+= It eliminates HT leads.
+?? Why is overtightening spark plugs dangerous on aluminium heads?
++ It can strip threads in the cylinder head
+- It increases power
+- It improves gap
+- It cools the engine
+= Use the specified torque with a torque wrench.
+
+# L3-07 | Diesel | Mechanical and electronic distributor/inline injection pumps
+@diagram fuel-diesel-basic
+@photo injection-pump
+@practical Bleed a mechanical diesel system; check injection pump timing with a dial gauge (plunger lift method) on a Toyota 1HZ/2L/3L/5L or similar; pop-test an injector on a nozzle tester.
+Many vehicles still running in Cameroon use pre-common-rail diesel injection: Toyota 1HZ, 1PZ, 2L, 3L, 5L, 2L-T, 1KZ-T(E), 1HD-T/FT/FTE, 15B; Nissan TD27, QD32, TD42; Mitsubishi 4D56; Isuzu 4JB1; Hyundai D4BB/D4BH; Mercedes OM602/OM603; older MAN and Mercedes trucks; Caterpillar 3116/3126 (mechanical/HEUI).
+
+## Rotary (distributor) pump – e.g. Bosch VE / Denso VE
+One high-pressure plunger rotates and reciprocates, distributing fuel to each injector in turn. Internal **feed pump**, **governor** (controls rpm), **fuel cut solenoid** (stops the engine when the key is turned off – if it fails, the engine will not start or will not stop), **cold start advance**. Electronic versions (1KZ-TE, 1HD-FTE, 2L-TE) use an ECU with a spill valve and timing control valve. Pressure about 300–800 bar at injectors.
+**Lubrication**: VE pumps are lubricated by diesel – water or petrol contamination destroys them.
+
+## Inline pump
+A separate plunger for each cylinder in a row, driven by a camshaft; very robust. Found on older trucks and heavy engines: Toyota 2H/12H-T, Mercedes OM352 and OM366, older MAN D08/D28 series, Caterpillar 3306. (The Toyota 1HZ uses a rotary VE pump, not an inline pump.)
+
+## Unit injectors / unit pumps
+Each cylinder has its own pump-injector driven by the camshaft (Mercedes OM457, MAN D2066 early, Caterpillar C-series MEUI, VW PD).
+
+## Mechanical injectors (nozzles)
+Spring-loaded nozzles open at a set **opening pressure** (e.g. 120–200 bar depending on engine) and atomise fuel. Worn nozzles drip, spray poorly → knocking, black smoke, hard start, piston damage (washing down cylinder walls). Test on a **nozzle tester (pop tester)**: opening pressure, spray pattern, no dripping. Adjust with shims.
+
+## Injection timing
+Fuel must be injected at the correct crank angle. Late timing: hard starting, white smoke, low power, overheating. Early timing: harsh knock, high combustion temperature. Static timing on VE pumps: **plunger lift method** – crank at a set BTDC position, dial gauge on the pump's rear plug shows plunger lift (e.g. 1HZ ~1.0 mm at TDC-ish per manual). Rotate pump body to adjust.
+
+## Glow plugs
+Heat the combustion chamber for cold starts. Test resistance (typically below 1–2 Ω) or current draw. Failed plugs: hard cold starts, white smoke, rough first minutes.
+
+## Common faults
+- Hard starting after standing: air entry (leaking fuel lines/seals, primer pump), weak glow plugs, worn pump (low cranking pressure).
+- Engine will not stop: fuel cut solenoid stuck open (stall it with gear and brake, or block air intake carefully).
+- Fuel leaks from the pump: shaft seal, distributor head seals – repair kits exist.
+- Hunting idle: governor, air in fuel, worn pump.
+
+?? What stops a VE pump diesel engine when the key is turned off?
++ The fuel cut (shut-off) solenoid closes the fuel supply
+- The spark plugs stop firing
+- The alternator stops
+- The radiator cap
+= Diesels have no ignition to switch off.
+?? Why does petrol contamination damage VE injection pumps?
++ The pump is lubricated by diesel; petrol has no lubricity
+- Petrol makes them too cold
+- Petrol is too thick
+- It does not
+= Seizure and wear follow quickly.
+?? A dripping mechanical injector nozzle causes:
++ Knocking, black smoke and possible piston damage
+- Better economy
+- No effect
+- Brake noise
+= Poor atomisation and fuel washing the cylinder.
+?? Late diesel injection timing typically causes:
++ Hard starting, white smoke, low power and overheating
+- Harsh loud knock only
+- Better power
+- Better economy
+= Fuel burns too late in the stroke.
+?? Toyota 1HZ engine uses which injection system?
++ Mechanical rotary (VE-type) injection pump with mechanical nozzles
+- Common rail
+- Unit injectors
+- Petrol injectors
+= The 1HZ is famously simple and durable.
+?? How do you test mechanical injector nozzles?
++ On a nozzle (pop) tester: opening pressure, spray pattern, leak-off/dripping
+- With a multimeter only
+- By smell
+- With a tyre gauge
+= Adjust opening pressure with shims.
+?? Hard starting after the vehicle has stood overnight, but runs fine afterwards, is often:
++ Air leaking into the fuel system (fuel drains back) or weak glow plugs
+- A perfect fuel system
+- Brake failure
+- A flat tyre
+= Use a clear hose test section to see bubbles.
+?? Typical good glow plug resistance is:
++ Below about 1–2 Ω (check spec)
+- 10 000 Ω
+- Infinite
+- 230 V
+= Open circuit (OL) means failed glow plug.
+
+# L3-08 | Diesel | Common-rail diesel injection
+@diagram common-rail
+@photo common-rail
+@practical Read rail pressure (desired vs actual) on a scan tool; perform an injector back-leak (return flow) test; check injector correction codes; replace an injector with new copper washer and code it to the ECU.
+Common rail is used on almost all diesels since the early 2000s: Toyota 1KD-FTV, 2KD-FTV, 1GD-FTV, 2GD-FTV, 1VD-FTV, 1CD-FTV; Nissan YD25DDTi, ZD30 (later); Hyundai D4CB, D4EA, D4HB; Mercedes OM611/612/646/651/642, OM904/906/926/936 trucks; MAN D0836/D2066/D2676 Common Rail; Caterpillar C4.4/C7.1 ACERT (CR on later); Mitsubishi 4D56 CRDi, 4N15; Isuzu 4JJ1.
+
+## How it works
+1. **Low-pressure supply**: tank → (lift pump or suction by HP pump) → **fuel filter with water separator**.
+2. **High-pressure pump** (Denso HP3/HP4 on Toyota, Bosch CP1/CP3/CP4) builds pressure in the **rail** (a thick pipe acting as a pressure accumulator) to 250–2 500 bar.
+3. **Suction control valve (SCV)** or **pressure regulator** controls pressure, according to the ECU's target.
+4. **Rail pressure sensor** reports actual pressure.
+5. **Injectors** (solenoid or piezo) are opened electrically by the ECU, several times per cycle (pilot injection for quieter combustion, main injection, post-injection for emissions/DPF).
+6. Excess fuel returns to the tank via the **return (leak-off) line**.
+
+## Precision and cleanliness
+Tolerances of a few micrometres. **Absolute cleanliness**: cap every opened line; never reuse high-pressure pipes on many engines; use new copper sealing washers on injectors. A single grain of dirt can block an injector.
+
+## Typical faults and tests
+- **No start**: check rail pressure while cranking (usually needs > 200–300 bar to fire). Low → air in fuel, blocked filter, weak HP pump, SCV fault, or excessive injector back-leak.
+- **Back-leak test**: connect bottles/tubes to each injector's return; run at idle (or crank) for a set time; an injector returning much more than the others is worn.
+- **Rail pressure deviation codes** (e.g. P0087 low rail pressure, P0093 large leak, P0088 too high; Toyota P1229 fuel pump system/SCV).
+- **Injector compensation (correction) codes**: each injector has a printed code (QR or alphanumeric – Toyota calls it "injector compensation code"). When replacing an injector, this code must be programmed into the ECU with a scan tool, otherwise the engine runs rough and smokes.
+- **Injector seat leaks ("chuffing") – Toyota 1KD/2KD**: if the copper washer leaks, combustion gas escapes, carbonising the injector in its bore; black tarry deposits appear around injectors. Left unrepaired, it can lead to overheating of the injector and piston damage. Repair: remove injectors, clean bores and seats, new washers and clamps, correct torque.
+- **Piston cracking** on early 1KD-FTV (around 2005–2008) linked to injector problems and poor fuel: Toyota updated injectors, pistons and ECU software.
+- **SCV sticking** on Toyota 2KD/1KD: stalling, hunting, P1229 – clean or replace, check fuel quality.
+
+## Fuel quality protection for common rail
+Fit good-quality filters only, drain water regularly, consider an additional pre-filter, use reputable fuel stations. Most "injector" failures in Africa begin as fuel contamination.
+
+?? In a common-rail system, what stores fuel at high pressure?
++ The rail (accumulator)
+- The fuel tank
+- The radiator
+- The turbo
+= Injectors draw from the rail on ECU command.
+?? Why must an injector compensation code be programmed after replacing an injector?
++ Each injector has small flow deviations; the ECU corrects injection time individually
+- To unlock the radio
+- It is optional decoration
+- To change tyre size
+= Without coding: rough idle, smoke, knocking.
+?? A back-leak (return-flow) test identifies:
++ Worn injectors that return excessive fuel instead of injecting it
+- Brake fluid leaks
+- Coolant leaks
+- Tyre punctures
+= Excess return lowers rail pressure, especially when cranking.
+?? Black tar-like deposits around injectors on a Toyota 2KD-FTV usually indicate:
++ Leaking injector copper sealing washers (combustion gas escaping)
+- Normal condition
+- New injectors
+- Coolant overfill
+= Must be repaired promptly to avoid injector and piston damage.
+?? P0087 indicates:
++ Fuel rail/system pressure too low
+- Oxygen sensor fault
+- Transmission fault
+- Low tyre pressure
+= Check supply, filters, SCV, HP pump, back-leak.
+?? Why should every opened high-pressure fitting be capped immediately?
++ Microscopic dirt can damage pumps and injectors with micrometre tolerances
+- To keep it warm
+- To prevent noise
+- It is not necessary
+= Cleanliness is the first rule of common rail work.
+?? Common-rail pressures range up to about:
++ 1 600–2 500 bar
+- 3 bar
+- 50 bar
+- 10 bar
+= Very high pressure: never loosen a line with the engine running – fuel jets can penetrate skin.
+?? What is the most common root cause of common-rail injector failure in regions with variable fuel quality?
++ Fuel contamination by water and dirt
+- Too much engine oil
+- Bad tyres
+- Over-inflation
+= Filtration and water draining are the primary defences.
+
+# L3-09 | Engine | Engine testing: compression, leak-down, vacuum and cylinder balance
+@photo compression-tester
+@practical Perform a dry and wet compression test on a petrol engine, a compression test on a diesel (with the proper adapter), and a leak-down test on a weak cylinder; interpret results and report.
+Before condemning an engine or replacing expensive parts, measure its mechanical health.
+
+## Compression test
+1. Engine warm, battery fully charged, fuel/injection disabled (fuse or connector), all plugs (petrol) or the relevant glow plugs/injectors (diesel) removed per manual.
+2. Screw in the gauge, throttle wide open (petrol), crank 5–8 compression strokes until the reading stops rising.
+3. Typical values: petrol **10–14 bar** (minimum often 9–10 bar); diesel **25–35 bar** (minimum often around 20–24 bar; e.g. Toyota 1KD spec ~ 25 bar min – check manual). More important than absolute values: **difference between cylinders** should be within about 10 % (many manuals give max 1 bar or 2 bar difference).
+4. **Wet test** (petrol): add a spoonful of oil into the low cylinder and retest. If compression rises noticeably → worn rings. If not → valves or head gasket.
+| Result | Interpretation |
+|---|---|
+| All cylinders even, normal | Mechanically healthy |
+| One cylinder low, rises with oil | Rings/piston on that cylinder |
+| One low, no rise with oil | Valve leaking (burnt, bent, tight clearance) or gasket |
+| Two adjacent cylinders low | Head gasket blown between them |
+| All low | Timing belt jumped teeth, general wear, or test error (low battery) |
+
+## Leak-down test
+Compressed air (e.g. 6 bar) is fed into the cylinder at TDC compression; the tester shows % leakage (below ~10–15 % good, above 25–30 % bad). **Listen** where air escapes: intake/throttle → intake valve; exhaust pipe → exhaust valve; oil filler/dipstick → rings; bubbles in radiator → head gasket/crack; adjacent spark plug hole → gasket between cylinders.
+
+## Vacuum test (petrol)
+A vacuum gauge on the intake manifold at idle: steady 50–70 kPa (15–21 inHg) = healthy. Regular drop = burnt valve; low steady = late timing/vacuum leak; floating = mixture; drops at high rpm → restricted exhaust (blocked catalytic converter).
+
+## Cylinder balance / contribution
+Scan tools can show each cylinder's speed contribution or injector corrections (diesel: "injector feedback values" – Toyota shows them in Techstream/compatible tools). A cylinder needing large correction is weak (injector or compression). Old-school method: disconnect each injector/coil in turn and watch rpm drop: a cylinder that causes no drop is not working.
+
+## Relative compression (oscilloscope)
+Measuring starter current during cranking shows peaks for each compression: a smaller peak = weaker cylinder, without removing anything.
+
+?? Typical diesel compression readings are in the range:
++ 25–35 bar
+- 3–5 bar
+- 100–150 bar
+- 1 bar
+= Check the manual for exact min/max and max difference.
+?? A low cylinder rises significantly when oil is added (wet test). Cause:
++ Worn piston rings / cylinder
+- Burnt valve
+- Blown head gasket only
+- Bad spark plug
+= Oil temporarily seals the rings.
+?? Two adjacent cylinders both low usually indicate:
++ Head gasket failure between those cylinders
+- Bad spark plugs
+- Good engine
+- Wrong oil grade
+= Gas leaks from one cylinder to the next.
+?? During leak-down, air escaping from the exhaust pipe indicates:
++ A leaking exhaust valve
+- Intake valve
+- Rings
+- Head gasket
+= Air follows the leak path.
+?? All cylinders equally low on compression could indicate:
++ Timing belt jumped teeth, general wear, or low cranking speed
+- One bad injector
+- One bad coil
+- Low tyre pressure
+= Check valve timing marks first.
+?? A vacuum gauge reading that drops at high rpm suggests:
++ Exhaust restriction such as a blocked catalytic converter
+- Perfect engine
+- Too much oil
+- New spark plugs
+= Exhaust cannot escape, back pressure builds.
+?? The most important result in a compression test is often:
++ The difference between cylinders
+- The colour of the gauge
+- The ambient temperature
+- The time of day
+= Even readings show even wear; one weak cylinder points to a local fault.
+?? Before a compression test, injection/ignition must be:
++ Disabled for safety and accuracy
+- Fully enabled
+- Removed from the car
+- Upgraded
+= Prevents fuel flooding and fire/shock risks.

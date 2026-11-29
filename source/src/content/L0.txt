@@ -1,0 +1,462 @@
+%LEVEL L0 | Level 0 – Discovery | Start from zero: safety, tools, measurement, and how a vehicle is organised. No prior knowledge needed.
+
+# L0-01 | Safety | Workshop safety: protecting yourself and others
+@diagram jackstand
+@practical Set up a safe work area around a vehicle: wheel chocks fitted, handbrake on, jack placed on the correct lifting point, axle stands under the frame, fire extinguisher within reach. Ask a trained person to check it.
+Every repair begins with safety. A car weighs 1 000 to 2 500 kg; a truck such as a MAN TGS or a Mercedes Actros weighs 7 000 to 40 000 kg. If a vehicle falls on a person, they will be crushed. Most workshop deaths and injuries come from five causes: vehicles falling off jacks, fire, burns from hot parts and fluids, electric shock from high-voltage systems, and poisoning from exhaust gas.
+
+## Rule 1 – Never work under a vehicle held only by a jack
+A **jack** is a tool that lifts. It is not designed to hold weight for long; the hydraulic seal can leak and the jack can sink or slip without warning. After lifting, always place **axle stands** (also called jack stands: steel stands with a locking pin) under a strong part of the frame or axle, then lower the vehicle onto them. Before lifting, put **wheel chocks** (wedges) against the wheels that stay on the ground, engage the handbrake and put the gearbox in first gear (manual) or P (automatic).
+
+## Rule 2 – Fire prevention
+Petrol (gasoline) gives off vapour that ignites from a single spark, even from a mobile phone or a light switch. Never drain petrol near a flame, a cigarette, a grinder or a welding job. Keep a **dry-powder fire extinguisher** (class ABC) within 5 metres. Disconnect the battery negative terminal before working on fuel lines or wiring.
+
+## Rule 3 – Heat and pressure
+After driving, engine coolant can be above 100 °C (degrees Celsius) and under pressure. **Never open a radiator cap on a hot engine**: the coolant can boil instantly and spray onto your face. Wait until the upper radiator hose is soft and cool to touch. Exhaust manifolds reach 400–700 °C.
+
+## Rule 4 – Personal protective equipment (PPE)
+PPE means the clothing and devices that protect your body: safety glasses (always when grinding, drilling, working under a car, or with batteries), nitrile gloves against oil and chemicals (used engine oil can cause skin cancer with long contact), safety shoes with steel toe caps, ear protection near compressors and impact tools, and a mask when sanding paint or handling brake dust.
+
+## Rule 5 – Exhaust gas
+Exhaust gas contains **carbon monoxide (CO)**, which has no colour or smell and kills in minutes in a closed room. Never run an engine in a closed garage. Open doors or use an exhaust extraction hose.
+
+## Rule 6 – Batteries and high voltage
+A 12 V (volt) battery cannot normally shock you, but it can deliver hundreds of amperes in a short circuit: a spanner touching both terminals glows red and can burn your hand or cause the battery to explode. Batteries release **hydrogen gas** while charging, which explodes with a spark. Hybrid cars (for example Toyota Prius, Camry Hybrid, RAV4 Hybrid) contain batteries of 200–650 V. Orange cables mean high voltage: **do not touch orange cables** without specific hybrid training.
+
+## Rule 7 – Rotating parts
+Keep hands, ties, loose clothes and long hair away from the fan, belts and pulleys when the engine runs. An electric radiator fan can start by itself even with the engine off.
+
+?? What must you do after lifting a car with a jack and before going under it?
+- Nothing, a good jack is safe
++ Place axle stands under a strong frame or axle point and lower the car onto them
+- Put a brick under the tyre
+- Keep one hand on the jack handle
+= Jacks can sink or slip without warning. Only axle stands (or a proper vehicle lift with locks) are safe to work under. Bricks can crumble.
+?? Why must you never open the radiator cap on a hot engine?
+- The cap will break
++ The coolant is under pressure above 100 °C and can boil and spray out instantly
+- The engine will stop
+- It voids the warranty
+= Pressure raises the boiling point. When the cap opens, pressure drops and the hot liquid boils explosively.
+?? Which gas in exhaust has no colour or smell and can kill in a closed garage?
+- Oxygen
+- Nitrogen
++ Carbon monoxide (CO)
+- Water vapour
+= CO binds to red blood cells and prevents oxygen transport. Always ventilate.
+?? Orange-coloured thick cables on a hybrid car indicate:
+- Fuel lines
++ High-voltage circuits (hundreds of volts) – do not touch without hybrid training
+- Brake lines
+- Radio antenna
+= Orange is the international colour code for high-voltage cables in hybrid and electric vehicles.
+?? What type of fire extinguisher should be kept in a general auto workshop?
+- Water extinguisher
++ Dry-powder ABC extinguisher
+- No extinguisher is needed
+- A bucket of sand only
+= Water spreads fuel fires and conducts electricity. ABC powder works on solids, liquids and electrical fires.
+?? Which gas released by a charging battery can explode with a spark?
+- Carbon dioxide
++ Hydrogen
+- Helium
+- Argon
+= Lead-acid batteries release hydrogen and oxygen during charging. Keep sparks away and ventilate.
+?? Why should you wear gloves when handling used engine oil?
+- To keep hands warm
++ Used oil contains harmful compounds that can damage skin and cause cancer with long exposure
+- Oil is radioactive
+- Gloves improve grip only
+= Used oil contains combustion by-products. Nitrile gloves protect the skin.
+?? Before lifting a car, which wheels should receive wheel chocks?
+- The wheels being lifted
++ The wheels that remain on the ground
+- None
+- Only the spare wheel
+= Chocks stop the wheels on the ground from rolling while the other end is in the air.
+
+# L0-02 | Tools | Hand tools, measuring tools and how to use them
+@photo tools-socket-set
+@practical Identify and name 20 tools from a workshop toolbox. Loosen and re-tighten a wheel nut with a torque wrench set to the correct value.
+A mechanic is only as good as their tools and how they use them. Using the wrong tool damages bolts (rounding the corners of the head) and hurts hands.
+
+## Spanners (wrenches)
+- **Open-end spanner**: U-shaped jaws; grips 2 faces of a hexagon nut. Fast but can slip and round the nut.
+- **Ring spanner (box-end)**: closed ring that grips all 6 corners; much less likely to slip. Use it for loosening tight bolts.
+- **Combination spanner**: open end on one side, ring on the other, same size.
+- **Flare-nut spanner (line wrench)**: a ring with a slot, for brake and fuel pipe nuts, which are soft and round easily.
+Sizes are marked in millimetres (mm) for almost all Japanese, Korean and European vehicles: 8, 10, 12, 13, 14, 17, 19 and 22 mm are the most common. Older American vehicles use inches (for example 1/2 inch).
+
+## Sockets and ratchets
+A **socket** is a short tube with a hexagonal or 12-point inside shape that fits over the nut. It connects to a **ratchet handle**, which turns in one direction and clicks freely in the other, so you do not need to remove and refit the tool after each turn. Sockets come in **drive sizes**: the square hole size where the handle fits: 1/4 inch (small bolts), 3/8 inch (general work), 1/2 inch (wheel nuts, suspension), 3/4 inch and 1 inch (trucks). A **breaker bar** is a long, non-ratcheting handle for very tight bolts. An **impact wrench** is a powered tool (air or battery) that hammers the bolt loose.
+
+## Torque wrench
+**Torque** is the turning force applied to a bolt. It is measured in **newton-metres (N·m)**: 1 N·m is the torque produced by a force of 1 newton (about the weight of 100 g) at the end of a 1 metre lever. A **torque wrench** clicks or shows a reading when the set torque is reached. Manufacturers specify torque for every important bolt: for example, typical passenger-car wheel nuts are 100–130 N·m, while cylinder-head bolts follow an exact sequence and angle. Under-tightened bolts come loose; over-tightened bolts stretch, strip threads or crack parts.
+
+## Screwdrivers, pliers, hammers
+Screwdrivers: flat (slotted), Phillips (cross), Pozidriv, and Torx (star-shaped, very common on Mercedes and modern cars). Pliers: combination pliers, long-nose pliers, side cutters, locking pliers (Vise-Grip), circlip pliers (for spring rings). Hammers: ball-pein (steel), soft-face (rubber or plastic) to avoid marking parts.
+
+## Measuring tools
+- **Steel rule and tape**: lengths.
+- **Vernier caliper**: measures outside, inside diameters and depths to 0.02 mm. Example: brake disc thickness.
+- **Micrometer**: measures to 0.01 mm or 0.001 mm; used for crankshaft journals and piston diameters.
+- **Feeler gauges**: thin steel blades of known thickness (e.g. 0.20 mm) used to measure gaps such as valve clearance and spark-plug gap.
+- **Dial indicator (dial gauge)**: measures movement or run-out, e.g. how much a brake disc wobbles.
+- **Multimeter**: measures volts, ohms (resistance) and amps (current). Taught in Level 2.
+- **Tyre pressure gauge**, **compression tester**, **coolant hydrometer/refractometer**.
+
+## Tool care
+Clean tools after use, store them in order (a shadow board or foam tray shows when a tool is missing – a tool left in an engine bay can cause serious damage), never use a spanner as a hammer, and never extend a ratchet with a pipe: use a breaker bar.
+
+?? Which spanner type grips all six corners of a nut and is least likely to slip?
+- Open-end spanner
++ Ring spanner (box-end)
+- Adjustable spanner
+- Pipe wrench
+= The closed ring spreads force over all six corners.
+?? What unit is torque measured in on modern vehicles?
+- Kilograms
+- Bar
++ Newton-metres (N·m)
+- Volts
+= Torque = force × lever length, so newtons × metres.
+?? Which tool is designed for brake pipe nuts?
+- Pipe wrench
++ Flare-nut (line) spanner
+- Locking pliers
+- Hammer and chisel
+= Brake pipe nuts are soft; a flare-nut spanner grips five or six faces while passing over the pipe.
+?? A feeler gauge is used to measure:
++ Small gaps such as valve clearance and spark plug gap
+- Tyre pressure
+- Battery voltage
+- Engine speed
+= Feeler blades have exactly known thicknesses (e.g. 0.20 mm).
+?? Which socket drive size is common for wheel nuts on passenger cars?
+- 1/4 inch
++ 1/2 inch
+- 1 inch
+- 3/16 inch
+= 1/2-inch drive handles the high torque of wheel nuts; 3/4 and 1 inch are for trucks.
+?? What happens if a bolt is over-tightened?
+- Nothing, tighter is always better
++ It can stretch, strip the thread or crack the part
+- It becomes stronger
+- It automatically loosens
+= Bolts work like springs within their elastic range. Beyond it, they deform permanently.
+?? A vernier caliper typically measures to an accuracy of about:
+- 1 cm
+- 1 mm
++ 0.02 mm
+- 0.0001 mm
+= Common vernier and digital calipers read to 0.02 mm or 0.01 mm.
+?? Why use a shadow board or foam tray for tools?
++ It shows immediately if a tool is missing, e.g. forgotten in an engine bay
+- It makes tools lighter
+- It is required for paint
+- To magnetise tools
+= A tool left on an engine can fall into belts or block a throttle.
+
+# L0-03 | Fundamentals | Units, numbers and basic physics for mechanics
+@practical Convert 32 psi to bar, 2.5 litres to cc, and 90 km/h to m/s. Measure a bolt's diameter and thread pitch.
+Repair manuals are full of numbers. Understanding them is essential.
+
+## Length, volume, mass
+- 1 metre (m) = 100 centimetres (cm) = 1 000 millimetres (mm). 1 inch = 25.4 mm.
+- Engine size (displacement) is given in **litres (L)** or **cubic centimetres (cc)**: 1 L = 1 000 cc. A Toyota 2KD-FTV engine has about 2 494 cc = 2.5 L.
+- Mass in kilograms (kg); 1 tonne (t) = 1 000 kg.
+
+## Pressure
+Pressure is force divided by area. Units:
+- **bar**: 1 bar ≈ atmospheric pressure at sea level.
+- **kPa (kilopascal)**: 100 kPa = 1 bar.
+- **psi (pounds per square inch)**: 14.5 psi ≈ 1 bar. A tyre at 32 psi ≈ 2.2 bar ≈ 220 kPa.
+Tyre pressure, oil pressure, fuel pressure (common-rail diesel injection reaches 1 600–2 500 bar!), compression pressure and air-brake pressure (trucks: about 8–10 bar) are all pressures.
+
+## Temperature
+Measured in degrees Celsius (°C). Water boils at 100 °C at sea level, but in a pressurised cooling system at about 120 °C. A normal engine runs at about 85–105 °C coolant temperature.
+
+## Force, work, power
+- **Force** in newtons (N).
+- **Torque** in N·m (see L0-02). Engines are specified with maximum torque, e.g. 343 N·m at 1 400–3 400 rpm.
+- **rpm**: revolutions per minute – how many times the crankshaft turns in one minute. Idle speed is typically 650–900 rpm.
+- **Power** = how fast work is done, in **kilowatts (kW)** or **horsepower (hp / PS)**: 1 kW ≈ 1.36 PS. Power = torque × speed: power (kW) = torque (N·m) × rpm ÷ 9 549.
+
+## Electricity (preview)
+Voltage (V) is electrical "pressure", current (A, amperes) is the flow, resistance (Ω, ohms) opposes flow. Ohm's law: V = I × R. Taught fully in Level 2.
+
+## Threads
+A bolt is described by diameter and pitch. M10 × 1.25 means metric thread, 10 mm diameter, 1.25 mm between thread peaks. Most bolts have **right-hand threads**: turn clockwise to tighten ("righty-tighty, lefty-loosey"). Some parts use **left-hand threads** (some fan clutches on Toyota and Nissan, some wheel studs on old trucks on the left side).
+
+## Friction and wear
+Friction is the resistance when two surfaces rub. Brakes and clutches use friction on purpose. In the engine, oil reduces friction and wear. Wear is measured as change in size, which is why measuring tools matter.
+
+?? 1 litre of engine displacement equals:
+- 100 cc
++ 1 000 cc
+- 10 000 cc
+- 10 cc
+= 1 L = 1 000 cm³ = 1 000 cc.
+?? A tyre pressure of 2.2 bar is approximately:
+- 10 psi
++ 32 psi
+- 50 psi
+- 220 psi
+= 2.2 × 14.5 ≈ 32 psi.
+?? What does rpm mean?
++ Revolutions per minute of the crankshaft
+- Radius per metre
+- Rate of pressure measurement
+- Revolutions per mile
+= The tachometer (rev counter) shows rpm.
+?? The notation M12 × 1.5 on a bolt means:
++ Metric thread, 12 mm diameter, 1.5 mm pitch
+- 12 bolts with 1.5 mm heads
+- 12 mm long, 1.5 mm diameter
+- Mercedes part number 12
+= Pitch is the distance between adjacent thread crests.
+?? Which way do you turn a normal (right-hand) thread to loosen it, viewed from the head?
+- Clockwise
++ Anticlockwise
+- It depends on the weather
+- Push straight in
+= Righty-tighty, lefty-loosey. Exceptions with left-hand threads exist and are marked in manuals.
+?? Normal operating coolant temperature of most engines is about:
+- 30–40 °C
++ 85–105 °C
+- 150–180 °C
+- 250 °C
+= Thermostats typically open around 80–90 °C; the gauge needle sits mid-scale.
+?? 100 kPa equals about:
++ 1 bar
+- 10 bar
+- 0.1 bar
+- 100 bar
+= 1 bar = 100 kPa.
+?? Power in kW can be calculated as:
++ Torque (N·m) × rpm ÷ 9 549
+- Torque + rpm
+- Volts × ohms
+- Mass × temperature
+= 9 549 comes from 60 000 / 2π. Example: 343 N·m × 2 800 rpm ÷ 9 549 ≈ 100 kW.
+
+# L0-04 | Fundamentals | How a vehicle is organised: the main systems
+@diagram vehicle-systems
+@photo car-cutaway
+@practical Walk around a car and a truck and point out each system listed in this lesson; open the bonnet and identify the engine, battery, radiator, brake fluid reservoir, and dipstick.
+Every road vehicle, from a Toyota Yaris to a Caterpillar wheel loader, has the same basic groups of systems. Learning these groups is the key to diagnosis: when a problem appears, you first decide **which system** it belongs to.
+
+1. **Engine (motor)**: converts fuel energy into rotating motion. Sub-systems: mechanical (block, pistons, crankshaft, valves), lubrication (oil), cooling (coolant, radiator, fan), fuel (tank, pump, injectors), air intake (air filter, turbocharger), ignition (petrol only: spark plugs), exhaust and emissions.
+2. **Drivetrain / transmission**: carries engine rotation to the wheels: clutch or torque converter, gearbox (manual, automatic, CVT), propeller shaft, differential, drive shafts, and on 4×4 vehicles a transfer case.
+3. **Chassis (running gear)**: brakes, suspension (springs, shock absorbers), steering, wheels and tyres, frame or body shell.
+4. **Electrical and electronics**: battery, alternator (charging), starter motor, lights, wiring, fuses, relays, ECUs (Electronic Control Units: small computers controlling the engine, gearbox, ABS, airbags…), sensors and actuators, and data networks (CAN bus).
+5. **Body (carrosserie)**: the outer panels, doors, bonnet (hood), boot (trunk), glass, paint, seals, interior, seats and seat belts. On trucks: the cab and the load body.
+6. **Comfort and safety**: air conditioning (HVAC: heating, ventilation and air conditioning), airbags (SRS: Supplementary Restraint System), ABS (Anti-lock Braking System), ESP/VSC (stability control), central locking, immobiliser.
+7. **Heavy vehicle and machine specifics**: air brakes, retarders, tipper hydraulics, PTO (power take-off), and on construction machines (Caterpillar) hydraulic pumps, cylinders, tracks and undercarriage.
+
+## Body-on-frame vs monocoque
+- **Body-on-frame** (ladder frame): a strong steel frame carries engine and suspension; the body is bolted on. Used on Toyota Hilux, Land Cruiser, Fortuner, Nissan Patrol and Navara (older), Mitsubishi L200, and all trucks. Robust on bad roads, easy to repair after impacts.
+- **Monocoque (unibody)**: the body shell itself is the structure. Used on Corolla, Camry, RAV4, Hyundai Tucson, Honda CR-V, most cars. Lighter, safer in crashes, but damage to the structure needs a measuring jig to repair.
+
+## Drive layouts
+- FWD: front-wheel drive (engine drives front wheels) – most small cars.
+- RWD: rear-wheel drive – Hilux 4×2, Mercedes cars, trucks.
+- 4WD/4×4: all four wheels can be driven – Land Cruiser, Hilux 4×4. Part-time 4WD is engaged by the driver; full-time (AWD) is permanent.
+- Trucks: 4×2, 6×4, 8×4 means total wheel positions × driven positions (a 6×4 MAN has 3 axles, 2 of them driven).
+
+?? Which system does a radiator belong to?
+- Brakes
++ Engine cooling
+- Steering
+- Charging
+= The radiator releases engine heat to the air.
+?? A Toyota Land Cruiser 70 uses which construction?
++ Body-on-frame (ladder frame)
+- Monocoque only
+- Space-frame aluminium
+- Tubular racing frame
+= Ladder frames are used on most pickups, off-roaders and trucks.
+?? What does ECU mean?
++ Electronic Control Unit – a computer controlling a system
+- Engine Cooling Unit
+- Electric Clutch Unit
+- Exhaust Catalyst Unit
+= Modern vehicles have from a few to over 100 ECUs.
+?? A truck described as 6×4 has:
++ 3 axles (6 wheel positions), 4 wheel positions driven (2 driven axles)
+- 6 driven wheels and 4 brakes
+- 6 gears and 4 axles
+- 6 cylinders and 4 valves
+= Count wheel positions (not individual twin tyres).
+?? The propeller shaft is part of:
+- The suspension
++ The drivetrain
+- The cooling system
+- The body
+= It carries torque from gearbox to the rear axle.
+?? SRS refers to:
++ The airbag system (Supplementary Restraint System)
+- Spark plug system
+- Steering rack sensor
+- Speed regulation system
+= The airbag warning light is often labelled SRS.
+?? Which drive layout is typical for a Toyota Corolla?
++ Front-wheel drive (FWD)
+- Rear-wheel drive
+- 6×4
+- Tracks
+= Corolla has a transverse engine driving the front wheels.
+?? The first step in diagnosis is to:
++ Identify which system the symptom belongs to
+- Replace the battery
+- Change the oil
+- Paint the car
+= System-first thinking narrows the possible causes quickly.
+
+# L0-05 | Fundamentals | Reading service information and asking the right questions
+@practical Find, in a manufacturer's manual or reliable database, the oil capacity and wheel-nut torque for one vehicle you have access to. Interview a driver about a fault using the 5-question method.
+A professional never guesses specifications. They use **service information**: the manufacturer's workshop manual (repair manual), wiring diagrams, technical service bulletins (TSB: notices from the manufacturer about known faults and fixes), and parts catalogues.
+
+## Where the vehicle identity is found
+- **VIN (Vehicle Identification Number)**: 17 characters, unique to each vehicle, on the windscreen base, door pillar sticker, or chassis. It encodes manufacturer, model, engine and year. Example: VINs beginning with "JT" are Toyota built in Japan; "MR0" Toyota Thailand (many Hilux in Cameroon come from Thailand or South Africa "AHT").
+- **Engine code**: stamped on the block, e.g. 1KD-FTV, 2TR-FE (Toyota), YD25DDTi (Nissan), OM906 (Mercedes), D4CB (Hyundai), D20/D26 (MAN), C7/C9 (Caterpillar).
+- **Model code**: e.g. KUN25 = Hilux with 1KD engine, 4WD double cab; GRJ79 = Land Cruiser 79 with 1GR petrol V6.
+Parts must match the VIN or model code: two "Corolla" cars of the same year can have different engines and brakes.
+
+## The customer interview: 5 questions
+1. **What** exactly happens? (noise, smell, warning light, vibration, leak, no start)
+2. **When** does it happen? (cold start, hot engine, braking, turning, at a certain speed, after rain)
+3. **Where** does it come from? (front left, under the seat, engine bay)
+4. **Since when** and did anything change? (recent repair, new fuel station, accident, flood)
+5. **How often**? (always, intermittent, getting worse)
+Write the answers down. This is the beginning of every diagnosis and it is exactly how this app's Diagnostics module works.
+
+## Verify the complaint
+Before repairing, reproduce the fault yourself (test drive, observe). Many "faults" are normal behaviour (e.g. a diesel engine knocks more when cold; ABS pedal pulsation during emergency braking is normal).
+
+## Document the work
+A job card records: customer complaint, verification, cause found, repair done, parts used with numbers, torque values, test result, and recommended next service. Documentation protects the customer and the mechanic.
+
+?? How many characters does a modern VIN have?
+- 10
+- 12
++ 17
+- 21
+= The 17-character VIN standard has been used since 1981.
+?? A technical service bulletin (TSB) is:
++ A manufacturer notice describing a known fault and its official fix
+- A road tax receipt
+- A fuel price list
+- An insurance form
+= TSBs save hours of diagnosis on known problems.
+?? Why must parts be matched by VIN or model code rather than just model name?
++ The same model name can have different engines, brakes and parts by year and market
+- Parts are all the same
+- Only colour matters
+- The VIN is used for the radio code only
+= A Corolla may have a 1NZ, 1ZZ, 2ZR or diesel engine depending on market and year.
+?? What should you do before starting a repair?
++ Reproduce and verify the customer's complaint
+- Replace the most expensive part first
+- Ask for payment only
+- Wash the engine
+= Verification avoids repairing the wrong fault.
+?? ABS pedal pulsation during hard braking is:
++ Normal operation of the ABS
+- Always a broken brake disc
+- A fuel problem
+- An airbag fault
+= ABS rapidly releases and reapplies pressure, which you feel in the pedal.
+?? Which question helps identify conditions of a fault?
++ When does it happen? (cold, hot, braking, at what speed)
+- What colour is the car?
+- How much did the car cost?
+- Who is the owner's employer?
+= Conditions point toward specific systems.
+?? Engine code 1KD-FTV belongs to which brand?
++ Toyota
+- Nissan
+- MAN
+- Hyundai
+= Toyota engine codes follow a pattern: generation number, family letters, then feature letters (F = 4-valve, T = turbo, V = common rail).
+?? The job card should record:
++ Complaint, cause, repair, parts, torque values, test result
+- Only the price
+- Only the customer name
+- Nothing; memory is enough
+= Documentation is a professional obligation and a training tool.
+
+# L0-06 | Fundamentals | Fluids, filters and the service schedule
+@diagram fluids
+@practical Locate and check every fluid level on a car: engine oil, coolant, brake fluid, power-steering fluid, washer fluid, and (where accessible) gearbox oil. Record level and colour.
+Vehicles use several fluids. Each has a job, a correct specification, and a colour and smell that tell you about its condition.
+
+| Fluid | Job | Normal look | Bad signs |
+|---|---|---|---|
+| Engine oil | Lubricate, cool, clean the engine | Amber (new) to dark brown | Milky (coolant contamination), smells of fuel, metallic particles, level too low |
+| Coolant (antifreeze) | Carry heat to radiator, prevent corrosion | Green, pink, red, blue, clear and bright | Brown/rusty, oily film, low level, sweet smell inside cabin |
+| Brake fluid | Transmit pedal force hydraulically | Clear to light yellow | Dark brown (absorbed water – boils, causes soft pedal), level dropping |
+| Automatic transmission fluid (ATF) | Lubricate, cool, transmit pressure | Red, clear | Brown/black, burnt smell |
+| Manual gear oil / differential oil | Lubricate gears | Honey colour, thick | Metal flakes, milky (water entry, common after river crossings) |
+| Power-steering fluid | Hydraulic assist | Red or clear | Foam, noise, dark |
+| Diesel fuel | Fuel + lubricates injection pump | Clear yellowish | Water, cloudy, black particles |
+
+## Specifications matter
+- Oil is classified by **viscosity** (thickness) such as **SAE 15W-40**: the number before W ("winter") describes cold flow, the number after describes thickness at 100 °C. And by **quality**: API CI-4 or CK-4 for diesel, API SN/SP for petrol, ACEA classes in Europe, or manufacturer approvals (e.g. MB 228.5 for Mercedes trucks, MAN M3277).
+- Brake fluid: DOT 3, DOT 4, DOT 5.1 (glycol-based, can be mixed among themselves in an emergency); DOT 5 is silicone and **must never be mixed** with the others.
+- Coolant: always mix concentrate with clean (preferably demineralised) water usually 50/50 – meaning 50 % concentrate and 50 % water by volume – unless pre-mixed. Never use only tap water: it causes rust and scale.
+
+## Filters
+Oil filter, air filter (very important in dusty Cameroonian dry seasons: Harmattan dust clogs filters fast), fuel filter (critical for diesel: water and dirt destroy injectors), cabin (pollen) filter, and on automatic gearboxes an ATF filter.
+
+## Service schedule
+Manufacturers give intervals in kilometres or months, whichever comes first, and a **severe conditions** schedule for dusty roads, short trips, heavy loads, towing and poor fuel – which describes most use in Cameroon. Under severe conditions intervals are typically halved, e.g. engine oil every 5 000 km instead of 10 000 km. Always follow the specific vehicle's manual.
+
+?? Milky, light-brown engine oil usually indicates:
++ Coolant or water mixing with the oil (e.g. head gasket failure)
+- Normal new oil
+- Too much fuel additive
+- The oil is synthetic
+= Water and oil form an emulsion like mayonnaise. Investigate head gasket, oil cooler, or water entry.
+?? In oil grade 15W-40, the "15W" describes:
++ Cold-temperature flow behaviour (winter rating)
+- 15 weeks lifespan
+- 15 % water
+- Weight of 15 kg
+= Lower W number = flows better when cold.
+?? Dark brown brake fluid is dangerous because:
++ It has absorbed water, lowering its boiling point so brakes can fade
+- It is too thick
+- It is radioactive
+- It increases engine power
+= Brake fluid is hygroscopic: it absorbs moisture from the air. Replace it every 2 years typically.
+?? Which brake fluid must never be mixed with DOT 3/4/5.1?
+- DOT 4
++ DOT 5 (silicone)
+- DOT 5.1
+- DOT 3
+= DOT 5 is silicone-based and incompatible with glycol fluids.
+?? Why should coolant not be pure tap water?
++ Tap water causes corrosion and scale and does not contain anti-corrosion additives
+- Tap water is too cold
+- Tap water is illegal
+- It makes the engine faster
+= Coolant concentrate contains inhibitors that protect metals.
+?? Under severe conditions (dust, short trips, heavy loads), service intervals are typically:
++ Shortened (often about halved)
+- Doubled
+- Unchanged
+- Cancelled
+= Dust and heat stress oil and filters faster.
+?? A burnt smell from automatic transmission fluid indicates:
++ Overheating and internal wear of clutches/bands
+- Normal condition
+- Too much coolant
+- New fluid
+= Burnt ATF means friction material has overheated.
+?? Milky differential oil after a river crossing indicates:
++ Water entered through the breather or seals
+- Normal condition
+- Too much fuel
+- Brake fluid contamination
+= Change it promptly; water causes bearing rust and failure. Extended breathers prevent this.

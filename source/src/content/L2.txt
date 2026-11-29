@@ -1,0 +1,619 @@
+%LEVEL L2 | Level 2 – Apprentice II | Chassis and electrical foundations: brakes, suspension, steering, tyres, electricity, battery, starting and charging.
+
+# L2-01 | Brakes | How hydraulic brakes work: discs and drums
+@diagram brakes
+@photo disc-brake
+@practical Remove a front brake caliper, measure pad and disc thickness with a caliper gauge, measure disc run-out with a dial indicator, and reassemble with correct torque.
+## Principle
+The driver's foot pushes the **brake pedal**; a **brake booster (servo)** multiplies the force using engine vacuum (petrol) or a vacuum pump (diesel, e.g. on the Hilux the vacuum pump is on the alternator). The booster pushes the **master cylinder** piston, which pressurises **brake fluid**. Because liquid does not compress, pressure travels through pipes and hoses to every wheel instantly (Pascal's principle). Modern systems are **dual-circuit**: if one circuit leaks, the other still stops the car (with a longer pedal).
+
+## Disc brakes
+A cast-iron **disc (rotor)** turns with the wheel. A **caliper** holds **brake pads** (friction material on a steel backing plate). Hydraulic pressure pushes the caliper piston(s), clamping the pads on the disc. Friction turns motion into heat (discs can exceed 500 °C in heavy braking downhill).
+- **Floating caliper**: piston on one side; the caliper slides on **guide pins** – these must be clean and greased with special high-temperature grease or the brake drags or wears unevenly.
+- **Fixed caliper**: pistons on both sides (Land Cruiser 200, trucks).
+- **Minimum thickness**: pads usually 2–3 mm minimum friction; disc minimum thickness is cast on the disc ("MIN TH 26 mm", for example). Below that, the disc must be replaced.
+
+## Drum brakes
+A **drum** turns with the wheel; two curved **shoes** with linings are pushed outward by a **wheel cylinder**. Used on rear axles of Hilux, Hiace, Corolla (some), and most trucks (with air instead of hydraulics). Shoes need adjustment (manual or automatic self-adjuster). Leaking wheel cylinders soak linings in fluid → poor braking and pulling.
+
+## Parking brake (handbrake)
+Mechanical cables to the rear brakes, or a separate small drum inside a rear disc (Land Cruiser, Prado), or electric (modern cars). Trucks use spring brakes.
+
+## Brake fluid and bleeding
+Air in the lines compresses → soft, spongy pedal. **Bleeding** removes air: start at the wheel farthest from the master cylinder (usually rear right on left-hand-drive cars – but follow the manual; ABS units may need a scan tool procedure), open the bleed nipple while a helper presses the pedal, close before release, repeat until clear fluid without bubbles. Never let the reservoir run empty.
+
+?? Why can brake pressure travel instantly to all wheels?
++ Brake fluid is a liquid that does not compress
+- Brake lines are electric
+- Air in the lines pushes the pads
+- The wheels pull the fluid
+= Pascal's principle: pressure in a confined liquid acts equally in all directions.
+?? Floating caliper guide pins that are dry or seized cause:
++ Uneven pad wear and brake drag
+- Better braking
+- Engine overheating
+- Steering lightness
+= The caliper cannot slide and centre itself.
+?? Where is the minimum disc thickness usually found?
++ Cast or stamped on the disc itself (e.g. MIN TH 26)
+- On the tyre
+- On the windscreen
+- In the radio
+= Always measure with a micrometer or caliper at several points.
+?? A spongy brake pedal usually means:
++ Air in the hydraulic system or boiling, water-contaminated fluid
+- New pads
+- Too much fluid
+- Low tyre pressure
+= Air compresses, so the pedal travels further.
+?? What powers the brake booster on many diesel engines?
++ A vacuum pump (diesels have little intake vacuum)
+- The fuel tank
+- The radiator
+- A battery heater
+= Petrol engines use manifold vacuum; diesels need a pump.
+?? A dual-circuit brake system means:
++ Two independent hydraulic circuits so one leak does not cause total failure
+- Two brake pedals
+- Brakes on two wheels only
+- Two types of fluid
+= Split front/rear or diagonal circuits.
+?? Wet brake shoes from a leaking wheel cylinder cause:
++ Weak braking and pulling to one side
+- Stronger braking
+- No effect
+- Engine misfire
+= Fluid-soaked linings lose friction and must be replaced, not cleaned.
+?? When bleeding brakes without special ABS procedures, you usually start:
++ At the wheel farthest from the master cylinder
+- At the closest wheel
+- At the master cylinder only
+- At the steering
+= Follow the specific manual; many vehicles specify a sequence.
+
+# L2-02 | Brakes | Brake service, faults and ABS basics
+@photo abs-sensor
+@practical Replace front pads and service the caliper slides; perform a brake test drive; read ABS fault codes with a scan tool and test a wheel speed sensor.
+## Pad replacement – key steps
+1. Lift and support the vehicle; remove wheel.
+2. Open the reservoir cap slightly; push the piston back with a piston tool (watch reservoir level overflow – brake fluid destroys paint). On rear calipers with integrated handbrake, the piston must be **screwed** back.
+3. Remove guide bolts, caliper, old pads, shims and clips.
+4. Clean the bracket, fit new clips, grease the guide pins (silicone or special brake grease), anti-squeal paste on pad backs (never on the friction face).
+5. Inspect the disc: thickness, scoring, blue heat marks, run-out (lateral wobble, typically max 0.05–0.10 mm).
+6. Refit with correct torque; pump the pedal until firm **before driving** (otherwise the first press goes to the floor).
+7. **Bedding-in**: several moderate stops from 60 km/h without stopping fully, so pads transfer material evenly.
+
+## Common brake complaints
+- **Squeal**: vibration of pads – worn shims, glazed pads, or wear indicator (a metal tab that squeals when pads are worn – a warning!).
+- **Grinding**: metal on metal – pads worn out completely. Urgent.
+- **Pulsating pedal / steering shake when braking**: disc thickness variation ("warped disc"), often caused by uneven wheel-nut tightening or pad deposits. Machine or replace discs, torque wheel nuts correctly in a star pattern.
+- **Pulling to one side**: seized caliper piston or slide, contaminated linings, hose collapsed internally, unequal tyre pressure, suspension faults.
+- **Hard pedal**: booster failure, vacuum leak, failed vacuum pump.
+- **Sinking pedal**: master cylinder internal leak, external leak.
+- **Brakes dragging/hot wheel**: seized piston, seized handbrake cable, swollen hose, over-adjusted drums.
+
+## ABS – Anti-lock Braking System
+If a wheel locks, the tyre slides and steering control is lost. ABS uses **wheel speed sensors** (inductive or Hall-effect sensors reading a toothed ring – "tone ring") on each wheel. When the ECU sees a wheel decelerating too fast (about to lock), the **hydraulic modulator** releases and reapplies pressure up to 15 times per second. Additional functions built on ABS: **EBD** (electronic brake force distribution), **TRC/TCS** (traction control), **VSC/ESP** (stability control), **hill-start assist**, **downhill assist control (DAC)** on Toyota 4×4s.
+Common ABS faults: damaged sensor wires (mud, off-road), dirty sensor tips or tone rings (metal dust), cracked tone rings on CV joints, corroded connectors, low battery voltage. ABS light on = ABS off but normal brakes usually remain.
+
+?? Grinding from the brakes usually means:
++ Pads are worn to the metal backing – urgent replacement and probably new discs
+- Normal operation
+- Low engine oil
+- The handbrake is off
+= Metal-on-metal destroys the disc quickly and reduces braking.
+?? Why pump the brake pedal after fitting new pads and before driving?
++ The pistons were pushed back; pumping brings the pads into contact with the discs
+- To bleed the system
+- To charge the battery
+- To heat the brakes
+= Otherwise the first press may go to the floor.
+?? Steering wheel shake when braking at speed is typically caused by:
++ Disc thickness variation (often called warped discs)
+- Low coolant
+- Worn spark plugs
+- Air filter blockage
+= Uneven discs pulse the pads at every revolution.
+?? What do ABS wheel speed sensors read?
++ A toothed tone ring rotating with the wheel
+- Brake fluid level
+- Tyre pressure
+- Engine speed
+= The sensor produces a signal whose frequency is proportional to wheel speed.
+?? If only the ABS warning light is on, usually:
++ ABS is disabled but normal braking still works – repair soon
+- The car has no brakes at all
+- The engine will stop
+- The airbags will deploy
+= If the red BRAKE light is also on, there may be a hydraulic or EBD problem: do not drive.
+?? Where must anti-squeal paste never be applied?
++ On the friction surface of pads or discs
+- On pad backing plates
+- On the shim contact areas
+- On the caliper fingers behind the pad
+= Contaminated friction surfaces lose grip.
+?? Bedding-in new pads means:
++ A series of moderate stops so pad material transfers evenly to the disc
+- Leaving the car overnight
+- Driving with the handbrake on
+- Washing with water
+= Proper bedding prevents vibration and improves friction.
+?? Uneven wheel-nut tightening (e.g. with an impact gun only) can lead to:
++ Distorted discs and pulsation
+- Better braking
+- Higher tyre pressure
+- Faster acceleration
+= Always finish with a torque wrench in a star pattern.
+
+# L2-03 | Suspension | Suspension systems
+@diagram suspension
+@photo leaf-spring
+@practical Inspect suspension: bounce test, check shock absorbers for leaks, check bushes and ball joints with a pry bar, inspect leaf springs for cracked leaves and U-bolt tightness.
+Suspension connects the wheels to the body, keeps the tyres in contact with the road, and absorbs shocks for comfort and control.
+
+## Springs
+- **Coil springs**: Corolla, RAV4, Land Cruiser 80/100/200 (rear), Prado.
+- **Leaf springs**: stacks of curved steel leaves; very strong and simple; Hilux rear, Land Cruiser 70 (front on older, rear), Hiace, all trucks, Coaster. Faults: broken leaves, worn shackle bushes, loose U-bolts (axle can shift → dangerous steering).
+- **Torsion bars**: twisting steel bars (Hilux 5th gen 4×4 front, Land Cruiser 100 and Prado 90 front independent suspension, Mitsubishi Pajero/L200 older generations). Height is adjustable by turning the anchor bolt.
+- **Air springs**: rubber bags with compressed air – trucks (MAN TGS/TGX rear, Mercedes Actros), coaches, Land Cruiser 100/200 with AHC/height control, Mercedes cars with Airmatic.
+
+## Shock absorbers (dampers)
+They control spring oscillation by forcing oil through small valves. A car with worn shocks keeps bouncing, the tyres lose contact on bumps (longer braking distance, poor cornering), and tyres wear with a "cupped" pattern. Check for oil leaks, broken mounts, and do the bounce test (push a corner down hard; it should return and settle within about one oscillation).
+
+## Suspension types
+- **Rigid (solid) axle**: one beam connects both wheels; very strong off-road. Land Cruiser 70 (front and rear), Hilux rear, trucks.
+- **Independent suspension**: each wheel moves separately – double wishbone (Hilux front, Land Cruiser 100/200 front, Prado front) or **MacPherson strut** (Corolla, RAV4, Yaris, Camry, Hyundai Tucson front).
+- **Multi-link**: rear of many modern cars.
+
+## Joints and bushes
+- **Ball joints**: allow wheel to steer and move up/down. Wear causes clunks and wandering; failure can let a wheel fold under the vehicle. Check for play with the wheel off the ground.
+- **Rubber bushes**: in control arms, sway (anti-roll) bar links and bushes. Cracked or worn bushes cause clunks and alignment changes.
+- **Anti-roll bar (stabiliser)**: reduces body roll in corners. Worn links rattle on rough roads – very common.
+
+?? What do shock absorbers do?
++ Control (damp) spring oscillations so tyres stay in contact with the road
+- Carry the vehicle weight
+- Steer the wheels
+- Brake the vehicle
+= Springs carry weight; dampers control movement.
+?? Which vehicle typically uses leaf springs at the rear?
++ Toyota Hilux
+- Toyota Yaris
+- Honda Civic
+- Toyota Corolla sedan
+= Leaf springs are standard on pickup and truck rear axles.
+?? Loose leaf-spring U-bolts are dangerous because:
++ The axle can shift, affecting steering and causing spring breakage
+- They make the radio noisy
+- They waste fuel only
+- They are not dangerous
+= Always torque U-bolts correctly and recheck after the first few hundred km.
+?? A rattle on rough roads from the front suspension often comes from:
++ Worn anti-roll bar links or bushes
+- Engine bearings
+- Fuel injectors
+- Exhaust gas
+= Stabiliser links are a very common wear item.
+?? MacPherson strut suspension is typical on:
++ Toyota Corolla and RAV4 front
+- Land Cruiser 70 front
+- MAN truck rear
+- Caterpillar tracks
+= It combines spring and damper in one unit acting as upper steering pivot.
+?? Cupped (scalloped) tyre wear usually indicates:
++ Worn shock absorbers
+- Correct alignment
+- Over-inflated tyres only
+- New brake pads
+= Bouncing wheels touch the road unevenly.
+?? How do you check a ball joint for wear?
++ Lift the wheel and lever up/down and in/out looking for play
+- Measure tyre pressure
+- Listen to the radio
+- Check oil level
+= Follow the manual for permitted play (often zero for modern joints).
+?? Air springs are commonly found on:
++ Truck and coach rear axles (e.g. MAN TGS, Mercedes Actros)
+- Bicycle frames
+- Toyota Yaris
+- Lawn mowers
+= They allow level control at different loads.
+
+# L2-04 | Steering | Steering systems and wheel alignment
+@diagram alignment
+@practical Check steering free play; inspect rack boots, tie-rod ends and idler arm; perform toe measurement with a string or toe gauge and adjust; road test.
+## Steering types
+- **Rack and pinion**: the steering column turns a small gear (pinion) that moves a toothed bar (rack) sideways, pushing **tie rods** to the wheels. Used on most cars and independent-front 4×4s (Hilux 4×2 and 4×4 with IFS, Prado, RAV4).
+- **Recirculating ball (steering box)**: a robust gearbox mounted on the frame, with a drop (pitman) arm, drag link, track rod, and sometimes an idler arm. Used on Land Cruiser 70, older Hilux 4×4 with solid axle, trucks. Wear shows as free play.
+- **Power assistance**: hydraulic pump with belt (fluid), electro-hydraulic, or **EPS** (electric power steering – an electric motor on the column or rack, Corolla E140+, Yaris, RAV4 XA30+). EPS faults show a warning light and heavy steering.
+- **Trucks**: king pins (vertical pivots on the front axle) need regular greasing; worn king pins cause wander and tyre wear.
+
+## Wheel alignment
+Angles that keep the tyres rolling straight:
+- **Toe**: whether the fronts of the tyres point inward (toe-in) or outward (toe-out). Wrong toe is the most common cause of tyre edge wear ("feathered" wear).
+- **Camber**: the inward/outward tilt of the wheel seen from the front. Too much → wear on one shoulder.
+- **Caster**: the backward tilt of the steering axis seen from the side; gives self-centring and stability. Unequal caster → pulls to one side.
+Alignment changes after hitting potholes, after replacing tie rods or suspension parts, and after lifting or lowering a vehicle. Always re-align after such work.
+
+## Common steering complaints
+- **Pulling**: unequal tyre pressure, alignment, dragging brake, tyre construction defect (swap front tyres left-right to test).
+- **Wander / free play**: worn tie-rod ends, ball joints, steering box, idler arm, king pins.
+- **Shimmy (wobble) at a certain speed**: wheel imbalance, bent rim, tyre defect; on solid-axle 4×4s, the "**death wobble**": violent oscillation after a bump, caused by worn track rod ends, steering damper, panhard rod bushes or loose components.
+- **Heavy steering**: low tyre pressure, power steering fluid low, belt slipping, pump failure, seized joints, EPS fault.
+- **Noise when turning**: power steering pump whine (low fluid/air), CV joint clicking (see Drivetrain).
+
+?? Wrong toe setting typically causes:
++ Feathered wear on tyre edges and rapid tyre wear
+- Engine overheating
+- Battery discharge
+- Brake fluid loss
+= Toe errors scrub the tyre sideways continuously.
+?? Caster provides:
++ Self-centring of the steering and straight-line stability
+- More engine power
+- Better braking only
+- Cooling
+= Like a shopping trolley wheel trailing behind its pivot.
+?? Which steering type is used on the Land Cruiser 70 solid front axle?
++ Recirculating ball steering box with drag link and tie rod
+- Rack and pinion only
+- Electric rack
+- Rear-wheel steering
+= Steering boxes are robust and suit solid axles.
+?? What should you do after replacing tie-rod ends?
++ Carry out a wheel alignment
+- Nothing
+- Change engine oil
+- Replace the battery
+= Replacement alters toe.
+?? A test to determine if a pull comes from a tyre:
++ Swap the front tyres left-to-right and see if the pull changes side
+- Inflate to 5 bar
+- Remove one wheel
+- Drive in reverse
+= Internal tyre construction faults ("conicity") cause pulls.
+?? King pins on truck front axles need:
++ Regular greasing and checking for play
+- Painting
+- Coolant
+- Nothing
+= Dry king pins wear quickly and cause wander.
+?? A whine from the power steering pump when turning usually indicates:
++ Low fluid level or air in the system
+- Normal radio noise
+- Engine knock
+- New tyres
+= Check level and look for leaks at hoses and rack seals.
+?? What is "death wobble" on solid-axle 4×4s?
++ Violent steering oscillation after a bump caused by worn or loose steering/suspension components
+- A dance
+- Engine misfire at idle
+- A brake noise
+= Inspect track rod ends, steering damper, panhard rod, wheel bearings and alignment.
+
+# L2-05 | Tyres | Tyres and wheels
+@photo tyre-sidewall
+@practical Read every marking on a tyre sidewall, measure tread depth, set pressures from the door sticker, rotate tyres, and torque wheel nuts in the correct star pattern.
+## Reading a tyre: 265/65 R17 112S
+- **265**: tyre width in mm.
+- **65**: aspect ratio – sidewall height is 65 % of width.
+- **R**: radial construction.
+- **17**: rim diameter in inches.
+- **112**: load index (112 = 1 120 kg per tyre).
+- **S**: speed rating (S = 180 km/h).
+- **DOT code**: the last 4 digits give the production week and year (e.g. 2423 = week 24 of 2023). Tyres older than about 6 years should be inspected critically even with good tread; rubber hardens and cracks, especially in sun and heat.
+- **LT** prefix or **C** suffix: light truck / commercial construction (stronger, higher pressure) – e.g. Hiace 195R15C.
+- **A/T, M/T, H/T**: all-terrain, mud-terrain, highway-terrain patterns.
+
+## Pressure
+Use the pressure on the **door pillar sticker** or manual, measured cold, adjusted for load (pickups have different front/rear and loaded values). Under-inflation causes overheating, shoulder wear, heavy steering, high fuel use and blow-outs. Over-inflation causes centre wear and poor grip. Lowering pressure off-road (sand) increases traction but must be restored on tar.
+
+## Tread depth
+Legal minimum varies by country (1.6 mm in many); wear bars in the grooves show 1.6 mm. For safety in rain, replace earlier (3 mm).
+
+## Wear patterns
+| Pattern | Cause |
+|---|---|
+| Both shoulders worn | Under-inflation, overload |
+| Centre worn | Over-inflation |
+| One shoulder | Camber error, worn suspension |
+| Feathered edges | Toe error |
+| Cupped patches | Worn shock absorbers, imbalance |
+| Flat spot | Locked-wheel braking |
+
+## Wheels
+Steel or alloy rims. Check for bends, cracks around the nut holes. **Wheel nut torque**: always tighten with a torque wrench in a star (cross) pattern; recheck after 50–100 km on new fitting, especially on trucks and alloy wheels. On trucks, wheel nut indicators (plastic arrows) show movement. Balance wheels (small weights) to prevent vibration at 80–120 km/h.
+
+## Repairs
+Punctures in the tread area up to about 6 mm can be repaired with a mushroom plug-patch from inside; sidewall damage cannot be repaired safely. String plugs are an emergency fix.
+
+?? In 265/65 R17, what does 65 mean?
++ Sidewall height is 65 % of the tyre width
+- 65 psi pressure
+- 65 km/h maximum
+- 65 kg load
+= It is the aspect ratio.
+?? Where do you find the correct tyre pressure for a vehicle?
++ Door pillar sticker or owner's manual
+- On the tyre sidewall maximum value
+- On the rim
+- In the fuel tank
+= The sidewall shows the tyre's maximum, not the vehicle's recommended pressure.
+?? Wear on both shoulders of the tyre indicates:
++ Under-inflation or overloading
+- Over-inflation
+- Perfect alignment
+- New tyre
+= The tyre's centre lifts when pressure is low.
+?? The DOT code "1522" means:
++ Produced in week 15 of 2022
+- 15 kg, 22 psi
+- Size 15 inches, 22 mm wide
+- Speed rating
+= Last 4 digits = week + year.
+?? Which tyre damage can generally NOT be repaired safely?
++ Sidewall cuts or bulges
+- Small nail in the tread centre
+- Low pressure
+- Dirty tyre
+= Sidewalls flex constantly; repairs there fail.
+?? Why check wheel-nut torque again after a short distance on newly fitted wheels?
++ Seating of the wheel can reduce clamping; nuts may loosen
+- To polish the nuts
+- For fuel economy
+- To change the tyre size
+= Especially important on trucks and alloys.
+?? Load index 112 means each tyre can carry:
++ 1 120 kg
+- 112 kg
+- 112 tonnes
+- 11.2 kg
+= Load indices are listed in a standard table.
+?? Vibration felt at 90–110 km/h that changes with speed most commonly comes from:
++ Wheel imbalance or a bent rim
+- Low engine oil
+- Weak battery
+- Worn wiper blades
+= Balance the wheels and check rims.
+
+# L2-06 | Electrical | Electricity basics and using a multimeter
+@diagram ohms-law
+@photo multimeter
+@practical Use a multimeter to measure battery voltage, the resistance of a bulb and of a fuse, and perform a voltage-drop test across a battery cable while cranking.
+## The three quantities
+- **Voltage (V, volt)**: electrical pressure difference between two points. A car battery provides about 12.6 V when fully charged and at rest; trucks use 24 V (two 12 V batteries in series).
+- **Current (I, ampere, A)**: the flow of electric charge. A headlamp bulb draws ~5 A; a starter motor 150–400 A (car) or more (truck).
+- **Resistance (R, ohm, Ω)**: opposition to flow. Wires should have very low resistance; corrosion increases it.
+**Ohm's law**: V = I × R. Example: a 12 V circuit with 2.4 Ω resistance carries I = 12 ÷ 2.4 = 5 A. **Power** P = V × I (watts): 12 V × 5 A = 60 W (a typical headlamp).
+
+## Circuits
+A complete circuit needs: a source (battery), a protection device (fuse), a control (switch or relay), a load (bulb, motor) and a return path. In vehicles the return path is usually the **chassis/body (ground, earth, negative)**. Many electrical faults are **bad grounds**: corroded or loose earth straps between engine, body and battery.
+- **Open circuit**: a break → nothing works.
+- **Short circuit**: current bypasses the load to ground → fuse blows.
+- **High resistance**: corrosion, loose terminal → load works weakly (dim lights, slow motor).
+
+## Series and parallel
+In **series**, components share one path: current is the same, voltages add up (two 12 V batteries in series = 24 V, trucks). In **parallel**, each has its own path: voltage is the same, currents add (vehicle lamps are wired in parallel; two batteries in parallel = 12 V with double capacity, Land Cruiser 70 diesel dual battery).
+
+## Using a multimeter
+- **Voltage**: select V DC, red probe on the point, black on ground. Measures without disconnecting.
+- **Resistance**: circuit must be **switched off/disconnected**. Select Ω. A good fuse or wire reads near 0 Ω; open circuit shows "OL".
+- **Continuity**: beeps when connected.
+- **Current**: meter must be placed **in series** (break the circuit); use the 10 A socket; never connect in amp mode across a battery – it is a short circuit and blows the meter fuse.
+- **Voltage-drop test** (the professional's best test): measure voltage across a cable or connection **while current flows**. More than about 0.2–0.5 V across one cable/connection (depending on the circuit) shows excessive resistance.
+
+## Reading wiring diagrams
+Diagrams show components, wire colours (e.g. B-W = black with white stripe in Toyota codes; Mercedes uses German abbreviations like sw = black, rt = red, br = brown, ws = white, gn = green, bl = blue, ge = yellow), connector numbers, pins and grounds. Follow the current path from fuse → switch → load → ground.
+
+?? Using Ohm's law, a 12 V circuit with 4 Ω resistance carries:
+- 48 A
++ 3 A
+- 0.33 A
+- 16 A
+= I = V ÷ R = 12 ÷ 4 = 3 A.
+?? Two 12 V batteries connected in series produce:
++ 24 V
+- 12 V with double capacity
+- 6 V
+- 36 V
+= Series adds voltages; trucks use this for 24 V systems.
+?? To measure resistance with a multimeter, the circuit must be:
++ Switched off and disconnected from power
+- Running at full load
+- Connected to 230 V
+- Wet
+= Measuring resistance on a powered circuit gives wrong readings and can damage the meter.
+?? A short circuit typically causes:
++ A blown fuse
+- Dim light only
+- No change
+- Higher fuel economy
+= Very high current flows directly to ground.
+?? What is a voltage-drop test?
++ Measuring voltage across a cable or connection while current flows to detect resistance
+- Measuring battery voltage at rest
+- Measuring fuel pressure
+- Checking bulb colour
+= It finds corrosion and loose connections that resistance tests miss.
+?? A truck electrical system is typically:
++ 24 V
+- 6 V
+- 230 V
+- 48 V on all trucks
+= Two 12 V batteries in series.
+?? Dim headlights and slow wipers at the same time often point to:
++ A poor ground or high resistance connection, or low system voltage
+- A good battery
+- Too much oil
+- Correct wiring
+= Shared grounds and supply affect multiple loads.
+?? In Mercedes wiring diagrams, "sw" means:
++ Black (schwarz)
+- Switch
+- Software
+- Sweden
+= German colour abbreviations: sw black, rt red, gn green, bl blue, ge yellow, ws white, br brown, gr grey.
+
+# L2-07 | Electrical | Battery and starting system
+@diagram starter-circuit
+@photo car-battery
+@practical Test a battery (rest voltage, load test or conductance tester), clean terminals, perform a cranking voltage test, and jump-start a vehicle safely.
+## Lead-acid battery
+Six cells of about 2.1 V each = 12.6 V. Plates of lead and lead dioxide in sulphuric acid electrolyte. Types: flooded (refillable – top up only with **distilled water**), maintenance-free (sealed), AGM (absorbent glass mat – for start-stop vehicles), EFB.
+Ratings: capacity in **Ah** (ampere-hours, e.g. 70 Ah), cold cranking amps (**CCA**, e.g. 600 A).
+### State of charge (engine off, rested ≥ 1 hour)
+| Voltage | Approx. charge |
+|---|---|
+| 12.6–12.7 V | 100 % |
+| 12.4 V | 75 % |
+| 12.2 V | 50 % |
+| 12.0 V | 25 % |
+| below 11.8 V | discharged – sulphation damage begins |
+Heat is the battery's enemy: in hot climates batteries often last only 2–3 years. Deep discharge (lights left on) shortens life.
+### Testing
+- **Load/conductance test**: a good battery stays above ~9.6 V while cranking (car) at about 20 °C.
+- **Parasitic drain test**: with everything off and the car locked (and modules asleep, which can take 20–40 min), current draw should be below about 50 mA (0.05 A) on most cars. Higher = something stays on (glove box light, alarm, faulty module, aftermarket radio).
+
+## Starting system
+Ignition key/start button → (immobiliser check, clutch/neutral switch) → **starter relay** → **solenoid** on the starter (a strong electromagnet that pushes the pinion into the flywheel teeth and closes heavy contacts) → **starter motor** spins the engine at about 150–300 rpm.
+### Faults
+| Symptom | Likely cause |
+|---|---|
+| Nothing at all, no lights | Flat battery, main fuse, disconnected terminal |
+| Single click, lights dim | Weak battery, bad terminal or cable |
+| Click but lights stay bright | Solenoid contacts worn, starter motor brushes, open circuit at starter, no ground |
+| Rapid clicking | Battery too weak to hold the solenoid |
+| Starter spins but engine does not turn | Pinion/one-way clutch failure, damaged flywheel teeth |
+| Grinding | Worn pinion or ring gear teeth |
+| Cranks normally but no start | Not a starter problem – fuel, ignition, compression, immobiliser |
+Toyota diesels (Hilux, Land Cruiser) often suffer worn **solenoid contacts**: a cheap contact kit repairs them.
+
+## Jump-starting safely
+1. Same voltage (12 V to 12 V; never 24 V truck to 12 V car!).
+2. Red cable: flat battery + → good battery +.
+3. Black cable: good battery – → a bare metal ground point on the dead vehicle's engine, away from the battery (sparks + hydrogen).
+4. Start the good vehicle, wait 2–3 minutes, start the dead vehicle.
+5. Remove in reverse order. Find out why the battery went flat.
+
+?? A rested battery at 12.2 V is about:
++ 50 % charged
+- 100 % charged
+- Completely flat
+- Overcharged
+= 12.6 V+ is full; each 0.1 V ≈ 12 %.
+?? Flooded batteries should be topped up with:
++ Distilled water only
+- Acid
+- Tap water
+- Coolant
+= Minerals in tap water damage the plates.
+?? A single click and the lights dim heavily when starting indicates:
++ A weak battery or poor connection
+- A perfect battery
+- A fuel problem
+- A flat tyre
+= High current cannot be delivered; check battery and terminals.
+?? Engine cranks normally but does not start. The starter is:
++ Probably fine; look at fuel, ignition, compression or immobiliser
+- Definitely faulty
+- Overheating
+- Missing
+= Starter's only job is to crank.
+?? When jump-starting, the final black cable connection should go to:
++ A bare metal ground on the dead vehicle's engine away from the battery
+- The dead battery positive terminal
+- The fuel tank
+- The radiator cap
+= Sparks away from battery hydrogen gas.
+?? Typical acceptable parasitic drain after modules sleep is below:
++ About 50 mA
+- 5 A
+- 20 A
+- 0 mA exactly
+= Higher draw flattens the battery over days.
+?? Starter spins freely but the engine does not turn. Likely cause:
++ Failed starter one-way clutch or pinion not engaging
+- Flat battery
+- Empty fuel tank
+- Broken spark plug
+= The motor runs but drive is not transmitted.
+?? Why do batteries fail faster in hot climates?
++ Heat accelerates corrosion of plates and water loss
+- Heat charges them
+- They freeze
+- No difference
+= Life in tropical heat is often 2–3 years.
+
+# L2-08 | Electrical | Charging, lighting, fuses, relays and wiring repair
+@diagram relay
+@photo alternator
+@practical Measure charging voltage at idle and 2 000 rpm with loads on; test a relay on the bench; find a fault in a lighting circuit using the wiring diagram; make a soldered and heat-shrunk wire repair.
+## Charging system
+The **alternator** (belt-driven generator) produces AC, rectified to DC by diodes, controlled by a **voltage regulator**. Normal charging voltage at the battery with engine running: **13.8–14.7 V** (cars); 27.5–28.8 V (24 V trucks). Some modern vehicles use smart charging that varies between 12.5 and 15 V.
+- Below 13.2 V running: undercharging – slipping belt, worn brushes, failed regulator, diode failure, bad cable/ground.
+- Above 15 V: overcharging – regulator failure – boils the battery, burns bulbs and can damage ECUs.
+- **Battery warning light** on while running = no charge.
+- Bad diode = AC ripple (whine in the radio, flickering lights; measure AC volts at battery: should be below ~0.5 V AC).
+
+## Fuses and relays
+**Fuses** protect wiring: a thin metal strip melts when current exceeds the rating (e.g. 10 A red, 15 A blue, 20 A yellow, 30 A green for blade fuses; colours standard). **Never fit a higher-rated fuse** – wiring can burn. A fuse that blows repeatedly indicates a short circuit: find it.
+**Relays** are electrically controlled switches: a small current through a coil (pins 85, 86) closes contacts carrying high current (pins 30 → 87). Used for headlamps, fuel pump, fans, horn, starter. Test by swapping with an identical relay, or bench test: coil resistance ~50–120 Ω, contacts close with a click and show ~0 Ω.
+
+## Lighting
+Headlamps (halogen H4/H7, xenon/HID – high voltage!, LED), indicators, brake lights, reversing lights, fog lamps. Typical faults: bulbs, corroded bulb holders (moisture), bad grounds, failed switches, flasher relay (fast indicator flash = one bulb blown). Headlamp aim must be adjusted after replacing units, especially on loaded pickups.
+
+## Wiring repair standards
+- Find root cause (chafing on metal edges, rodent damage – very common in vehicles parked outdoors, heat from exhaust, previous poor repairs, water ingress).
+- Use correct wire gauge (cross-section in mm², e.g. 0.5, 0.75, 1.5, 2.5 mm²).
+- Solder or crimp with proper connectors, seal with adhesive-lined heat-shrink. **Never "twist and tape"**.
+- Do not splice into CAN bus or airbag wiring without manufacturer instructions (CAN wires are twisted pairs; airbag connectors are yellow).
+- Protect with corrugated tube and secure away from heat and moving parts.
+
+?? Normal charging voltage at a 12 V car battery with engine running is about:
++ 13.8–14.7 V
+- 9–10 V
+- 12.0 V
+- 18–20 V
+= Higher than rest voltage so current flows into the battery.
+?? A fuse that keeps blowing indicates:
++ A short circuit or overloaded circuit that must be found
+- The fuse rating is too low and should be doubled
+- A good circuit
+- Low tyre pressure
+= Upsizing the fuse risks a wiring fire.
+?? In a standard relay, the high-current contacts are typically:
++ Pins 30 and 87
+- Pins 85 and 86
+- Pins 1 and 2
+- No pins
+= 85/86 are the control coil.
+?? Fast flashing of the indicator usually means:
++ A bulb on that side is blown or has a bad connection
+- The battery is full
+- The relay is new
+- Engine overheating
+= The flasher senses lower current.
+?? Charging voltage of 15.8 V indicates:
++ Regulator failure / overcharging
+- Normal operation
+- Low battery
+- Weak alternator belt
+= Overcharging damages batteries and electronics.
+?? What is the correct way to repair a damaged wire?
++ Solder or crimp with the correct connector and seal with adhesive heat-shrink
+- Twist wires and wrap with tape
+- Use chewing gum
+- Tie with string
+= Proper joints resist vibration and moisture.
+?? Yellow connectors and wiring in modern vehicles usually belong to:
++ Airbag (SRS) circuits
+- Radio
+- Fuel pump
+- Horn
+= Never probe or splice airbag wiring without procedure; risk of accidental deployment.
+?? A whining noise in the radio that changes with engine speed may indicate:
++ A failing alternator diode creating AC ripple
+- A low coolant level
+- New tyres
+- Low fuel
+= Measure AC voltage at the battery to confirm.

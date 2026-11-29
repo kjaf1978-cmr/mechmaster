@@ -1,0 +1,151 @@
+%LEVEL HYU | Hyundai specialist module | Hyundai cars, SUVs, vans and light trucks in Cameroon 1995–2025: identification, CRDi and petrol engines, gearboxes and known faults.
+
+# HYU-01 | Hyundai | Identifying Hyundai vehicles and engines
+@practical Find the VIN and engine code (stamped on the block, often near the gearbox flange); identify engine family; read codes with a scan tool (GDS-compatible).
+Hyundai models common in Cameroon: **Accent**, **Elantra**, **Sonata**, **i10/i20/i30**, **Tucson** (JM, LM/ix35, TL, NX4), **Santa Fe** (SM, CM, DM, TM), **Creta**, **H-1/Starex** vans, **Porter (H-100)** light trucks, **HD65/HD72/HD78** trucks, **Galloper/Terracan** (older 4×4), and Kia sister models (Sportage, Sorento, Rio, Cerato, K2700) which share engines and parts.
+
+## Hyundai engine families
+| Family | Examples | Type | Used in | Timing |
+|---|---|---|---|---|
+| **D4BA/D4BB/D4BF/D4BH** | 2.5 TCI | Diesel IDI (Mitsubishi 4D56-derived) | H-100/Porter, Galloper, Starex, Terracan | Belt + balance belt |
+| **D4CB** (A-engine) | 2.5 CRDi | Common rail | H-1/Starex, Porter II, Sorento, Terracan | **Chain** |
+| **D4EA / D4EB** | 2.0 / 2.2 CRDi | Common rail | Santa Fe SM/CM, Tucson JM | Belt (D4EA) / chain (D4EB) |
+| **D4HA/D4HB** (R-engine) | 2.0 / 2.2 CRDi | Common rail | Tucson LM/TL, Santa Fe DM/TM, Sorento | Chain |
+| **D4FB/D4FC** (U-engine) | 1.6 / 1.4 CRDi | Common rail | Accent, i20, i30, Creta | Chain |
+| **D4DD/D4DB/D4GA** | 3.9 / 3.3 | Truck diesel | HD65/HD72/HD78, County bus | Gears |
+| **G4EC/G4EE** (Alpha) | 1.5 / 1.4 | Petrol | Accent (older) | Belt |
+| **G4FA/G4FC/G4FG** (Gamma) | 1.4 / 1.6 | Petrol | Accent, i20, i30, Elantra, Creta | Chain |
+| **G4GC** (Beta) | 2.0 | Petrol | Elantra, Tucson JM, Coupé | Belt |
+| **G4KD/G4KE/G4KJ** (Theta II) | 2.0 / 2.4 | Petrol (MPI/GDI) | Sonata, Santa Fe, Tucson ix35 | Chain |
+| **G6EA/G6BA** | 2.7 V6 | Petrol | Santa Fe, Tucson, Sonata | Belt |
+
+## Diagnostics
+Hyundai/Kia dealer software: **GDS** (Global Diagnostic System). Many multi-brand scanners support Hyundai including injector code entry (CRDi), DPF regeneration, and immobiliser functions.
+
+?? Which Hyundai diesel uses a timing chain?
++ D4CB 2.5 CRDi
+- D4BH 2.5 TCI
+- G4EC
+- G6BA
+= The D4B family uses belts like the Mitsubishi 4D56 it derives from.
+?? The Hyundai D4BH is derived from:
++ The Mitsubishi 4D56 design
+- Toyota 1HZ
+- Mercedes OM651
+- Caterpillar C9
+= Same belt + balance belt layout.
+?? Hyundai dealer diagnostic software is:
++ GDS
+- HDS
+- Xentry
+- ODIS
+= Global Diagnostic System.
+?? The Theta II G4KE 2.4 petrol is found in:
++ Sonata, Santa Fe, Tucson ix35
+- HD72 trucks
+- Porter diesel only
+- Galloper diesel
+= 2.4 L chain-driven petrol (MPI or GDI).
+?? Kia models often share engines with Hyundai, so:
++ Parts and procedures are frequently interchangeable by engine code
+- Nothing is shared
+- Kia uses only Toyota engines
+- Only paint is shared
+= E.g. Sorento and Santa Fe share R-engines.
+?? HD72/HD78 trucks use which engine family?
++ D4DB/D4DD/D4GA truck diesels
+- G4FA petrol
+- D4FB 1.6
+- G6EA V6
+= Gear-driven heavy-duty diesels.
+?? Where is the Hyundai engine code usually stamped?
++ On the engine block, often near the gearbox flange
+- On the roof
+- On a tyre
+- On the seat belt
+= Also on the VIN/data label sometimes.
+?? D4HB (R-engine) uses:
++ Common rail and a timing chain
+- Mechanical pump and belt
+- Carburettor
+- Electric only
+= Used in Santa Fe DM/TM and Tucson TL.
+
+# HYU-02 | Hyundai | Hyundai known faults, gearboxes and service
+@practical On a D4CB or D4EA, inspect injector seals and perform an injector back-leak test; on a Theta II engine, check oil level and listen for bearing knock; check recall status by VIN.
+## Known faults by engine
+- **D4BH/D4BF (2.5 TCI)**: belts (timing and balance) – replace together; head cracking after overheating; injection pump leaks; glow plugs.
+- **D4CB 2.5 CRDi**: **timing chain and tensioner wear** (rattle – important to address early), injector seal leaks, injector wear, EGR, DMF on manuals, VGT turbo sticking (later versions).
+- **D4EA 2.0 CRDi**: timing belt interval, injectors, swirl flaps, EGR.
+- **D4HA/D4HB**: EGR and DPF (on DPF versions), injectors; generally reliable chain.
+- **Theta II G4KD/G4KJ (2.0/2.4 GDI, ~2011–2019)**: **connecting rod bearing failure** (knocking, engine seizure, risk of fire) led to large recalls and extended warranties in several markets (knock sensor software update + engine replacement where damaged) – check VIN and listen for knock; oil consumption.
+- **Gamma 1.4/1.6**: generally reliable; chain rattle on some at high mileage.
+- **G6EA/G6BA 2.7 V6**: timing belt interval; oil leaks.
+
+## Gearboxes
+- 4- and 5-speed automatics (A4CF, F4A, A5SR) and 6-speed (A6MF/A6LF): fluid condition (SP-III / SP-IV), solenoid faults; Hyundai often calls fluid "lifetime" – change in severe use.
+- **DCT** (7-speed dry, newer i30/Tucson/Creta): judder at low speed, clutch wear – software updates.
+- **4WD**: Tucson/Santa Fe on-demand coupling (Magna/Dymos); identical tyres required; Galloper/Terracan part-time transfer cases.
+
+## Known faults by model
+| Model | Known issues |
+|---|---|
+| **Accent** | Front suspension bushes, ignition coils, A/C compressor |
+| **Elantra** | Steering column coupler noise (EPS), A/C |
+| **Tucson JM/LM** | D4EA injectors/belt, rear coupling, A/C, rear suspension bushes |
+| **Santa Fe SM/CM/DM** | D4EA/D4EB/D4HB injectors, timing (D4EA belt), 2.7 V6 belt, Theta II knock (petrol 2.4 GDI versions) |
+| **H-1/Starex** | D4CB timing chain, injectors, DMF, rear springs overload |
+| **Porter/H-100** | Overloading (springs, clutch, brakes), D4BH/D4CB issues |
+| **HD65/HD72** | Overloading, brakes (air-over-hydraulic on some), cooling on hills |
+
+## Service rules
+Use the specified oil (API/ACEA grades in the manual; low-SAPS for DPF diesels), shorten intervals in severe use, replace D4B and D4EA timing belts at interval, keep fuel filtration excellent on CRDi engines.
+
+?? A known serious issue on Hyundai Theta II 2.0/2.4 GDI engines is:
++ Connecting rod bearing failure leading to knocking and seizure (recalls/extended warranties)
+- Air suspension leaks
+- Track tension
+- Leaf spring breakage
+= Check VIN and listen for knock.
+?? A rattle from the front of a D4CB engine should be checked for:
++ Timing chain and tensioner wear
+- Loose number plate only
+- Normal operation
+- Low washer fluid
+= Address early to avoid engine damage.
+?? On D4BH engines, belt service must include:
++ Timing belt and balance shaft belt together with tensioners
+- Only the alternator belt
+- No belts
+- Chain replacement
+= Same principle as the Mitsubishi 4D56.
+?? Hyundai automatic fluids are often labelled "lifetime". In severe use you should:
++ Change the fluid periodically anyway, with the specified type (SP-III/SP-IV)
+- Never change it
+- Use engine oil
+- Drain it completely and drive
+= Heat and dust shorten fluid life.
+?? Porter / H-100 trucks commonly suffer from:
++ Overload damage to springs, clutch and brakes
+- No issues
+- Turbo petrol failures
+- Air suspension
+= Respect payload.
+?? Hyundai DCT gearboxes may show:
++ Judder at low speed and clutch wear
+- Diesel leaks
+- Water in air tanks
+- Track wear
+= Software updates help.
+?? Tucson/Santa Fe AWD with mismatched tyres risks:
++ Coupling overheating and damage
+- Better grip
+- No effect
+- Lower consumption
+= Identical tyres all round.
+?? What should be checked on any imported Hyundai?
++ Open recalls by VIN (e.g. Theta II engines)
+- Seat colour
+- Radio presets
+- Floor mats only
+= Recalls can mean free repairs.

@@ -1,0 +1,157 @@
+%LEVEL VW | Volkswagen specialist module | Volkswagen cars, SUVs and vans in Cameroon 1995–2025: identification, TDI/TSI engines, DSG gearboxes and known faults.
+
+# VW-01 | Volkswagen | Identifying Volkswagen vehicles; TDI and TSI engines
+@practical Find the VIN, engine code (on the block and on the data sticker in the spare wheel well or service book) and PR codes; read all modules with a VAG-compatible scan tool.
+Volkswagen models found in Cameroon: **Golf** (Mk3–Mk8), **Passat** (B5–B8), **Polo**, **Jetta**, **Touareg** (7L, 7P, CR), **Tiguan**, **Amarok** pickup (2010–2022, and 2023+ Ranger-based), **Transporter T4/T5/T6** vans, **Crafter**, plus older **Santana**/Beetle types. Many are used imports from Europe.
+
+## Identification
+- The **data sticker** (Fahrzeugdatenträger) in the spare wheel well or service book shows VIN, engine code, gearbox code, paint code and **PR codes** (option codes).
+- VW engine codes are **3–4 letters** (e.g. **AJM, ASZ, BKD, BXE, CFFB, CAYC, CJZA, CZEA, DFGA**). The same 1.9 TDI exists in many codes: always order by engine code.
+- VW group shares engines with Audi, Skoda and Seat.
+
+## Diesel: TDI
+| Family | Examples | Notes |
+|---|---|---|
+| **1.9 TDI VE pump** | 1Z, AHU, ALH | Very durable, mechanical/electronic VE pump |
+| **1.9/2.0 TDI PD (Pumpe-Düse, unit injectors)** | AJM, ASZ, AVF, BKD, BXE | Camshaft-driven unit injectors; **camshaft and lifter wear** with wrong oil – must use VW 505.01/506.01 oil; timing belt |
+| **2.0 TDI CR (EA189/EA288)** | CFFB, CAYC, CBAB, CR**, DFGA | Common rail; DPF, EGR cooler, swirl flaps; EA189 was the engine affected by the 2015 emissions case |
+| **2.5 TDI R5** | AXD, AXE (T5, Touareg) | Camshaft/lifter wear, injectors |
+| **3.0 TDI V6** | Touareg, Amarok V6 (CDUC/DDXC) | Timing chains at rear, EGR, oil cooler |
+| **2.0 BiTDI** | Amarok (CDCA, CNEA) | Injectors, EGR, DPF, timing belt |
+
+## Petrol: TSI/TFSI and older
+- **EA111 1.2/1.4 TSI** (CBZB, CAXA, CTHA): **timing chain stretch** and tensioner problems on early engines; oil consumption.
+- **EA888 1.8/2.0 TSI/TFSI** (CDAA, CCZA): early versions high oil consumption (piston rings) and timing chain tensioner failures (can cause engine damage); water pump/thermostat housing leaks (plastic).
+- Older: 1.6 8V, 2.0 8V, 1.8T (AWT), 2.8/3.6 VR6 (chain at rear).
+
+## Diagnostics
+VW dealer software: **ODIS**; independent workshops widely use **VCDS** (VAG-COM) or multi-brand tools. Many service functions need it: service reset, DPF regeneration, EPB (electric parking brake) service mode, DSG basic settings, throttle adaptation, battery registration.
+
+?? VW engine codes typically consist of:
++ Three or four letters (e.g. BKD, CFFB)
+- A number only
+- Two digits
+- The VIN
+= Always order parts by engine code.
+?? PD (Pumpe-Düse) TDI engines require:
++ Specified VW oil (e.g. 505.01/506.01) to prevent camshaft and lifter wear
+- Any cheap oil
+- Petrol
+- No oil changes
+= Unit injectors are driven by the camshaft under very high loads.
+?? A known problem on early EA888 TSI engines is:
++ High oil consumption and timing chain tensioner failure
+- Leaf spring failure
+- Air brakes
+- Track tension
+= Updated tensioner and pistons/rings exist.
+?? Where is the VW data sticker with PR codes usually found?
++ In the spare wheel well or service book
+- On the roof
+- Under the battery only
+- On the tyre
+= It lists engine, gearbox and option codes.
+?? Which tool is widely used by independents for VW group vehicles?
++ VCDS (VAG-COM)
+- Techstream
+- MUT-III
+- Cat ET
+= Dealer software is ODIS.
+?? EA189 2.0 TDI engines are known for:
++ Being the engines affected by the 2015 emissions case; also DPF/EGR issues
+- Having no electronics
+- Running on petrol
+- Air suspension only
+= Check that recall/updates were applied.
+?? Early EA111 1.2/1.4 TSI engines often suffer from:
++ Timing chain stretch / tensioner problems
+- Diesel injector leaks
+- Air brake leaks
+- Track wear
+= Rattle at start-up is a warning sign.
+?? The Amarok 2.0 BiTDI uses:
++ Twin-turbo 2.0 TDI common-rail with timing belt
+- A petrol V8
+- A rotary VE pump
+- Electric motor only
+= Injectors, EGR and DPF are maintenance points.
+
+# VW-02 | Volkswagen | DSG gearboxes, 4MOTION, electronics and known faults
+@practical Perform a DSG oil and filter service (DQ250 wet clutch) with the correct temperature fill procedure; perform DSG basic settings with a scan tool; diagnose a window/door fault from the door control module.
+## DSG (Direct Shift Gearbox – dual clutch)
+- **DQ200 (0AM) 7-speed dry clutch** (Polo, Golf, Jetta 1.2/1.4 TSI): mechatronic unit failures (accumulator cracks, pressure loss), clutch judder, jerky low-speed driving. Sensitive to heat and stop-and-go traffic.
+- **DQ250 (02E) 6-speed wet clutch** (Golf/Passat/Tiguan 2.0): needs oil and filter change about every 60 000 km (shorter in severe use); mechatronic faults.
+- **DQ381/DQ500** (newer, larger engines, T5/T6).
+- After repairs: **basic settings / adaptation** with scan tool.
+
+## Other gearboxes and drivetrain
+- **Tiptronic** (Aisin/ZF automatics in Touareg, Passat, Amarok 8-speed ZF 8HP).
+- **4MOTION** AWD with **Haldex** coupling (Golf, Tiguan, Passat): Haldex pump and filter need service; old oil clogs the pump → AWD stops working.
+- **Touareg** permanent AWD with transfer case; air suspension on some.
+- **Amarok** part-time or permanent 4MOTION with Torsen centre diff.
+
+## Known faults by model
+| Model | Known issues |
+|---|---|
+| **Golf Mk4 / Bora / Passat B5** | Window regulators, ignition coils (1.8T), central locking, PD camshaft wear |
+| **Golf Mk5/Mk6, Jetta** | DSG DQ200 mechatronic, TSI chain, EGR on TDI, water pump |
+| **Passat B6/B7** | EPB motors, DQ250 mechatronic, 2.0 TDI PD/CR issues, Haldex |
+| **Polo** | DQ200, chain on 1.2 TSI, suspension bushes |
+| **Touareg 7L** | Air suspension, 2.5 R5 camshaft, V6/V10 TDI injectors and oil cooler, prop shaft centre bearing |
+| **Tiguan** | TSI chain, Haldex, DSG, rear suspension bushes |
+| **Amarok** | BiTDI injectors/EGR/DPF, clutch/DMF, leaf springs under overload, rear diff lock actuator |
+| **Transporter T4/T5** | 2.5 TDI R5 camshafts, DMF, front suspension, rust, overload |
+
+## VW electronics
+- CAN-based **gateway**; many modules need **coding** when replaced (SVM online coding for some).
+- Battery replacement requires **battery adaptation/coding** on many models (charging strategy).
+- **EPB service mode** must be activated with a scan tool before changing rear pads.
+
+?? The DQ200 7-speed DSG is known for:
++ Mechatronic unit failures and clutch judder in heat and stop-and-go traffic
+- Being indestructible
+- Using air brakes
+- Having no clutches
+= Dry dual-clutch design.
+?? What happens if the Haldex coupling oil and filter are never changed?
++ The pump clogs and AWD stops working
+- Better fuel economy
+- Nothing
+- The engine stops
+= Service at intervals.
+?? Before changing rear pads on a VW with electric parking brake you must:
++ Activate EPB service mode with a scan tool
+- Disconnect the fuel pump
+- Remove the gearbox
+- Nothing
+= Forcing the piston damages the motor.
+?? After replacing a battery on many modern VWs you should:
++ Code/adapt the new battery in the energy management module
+- Do nothing
+- Replace the alternator
+- Bleed the brakes
+= Otherwise charging strategy is wrong.
+?? DQ250 wet-clutch DSG needs:
++ Regular oil and filter changes (about every 60 000 km or sooner)
+- No maintenance
+- Engine oil
+- Coolant
+= Wet clutches run in oil that degrades.
+?? Touareg 7L 2.5 R5 TDI engines can suffer from:
++ Camshaft and lifter wear
+- Leaf spring failure
+- Track wear
+- Fifth wheel wear
+= Use correct oil and check valve train.
+?? After DSG repairs, the gearbox requires:
++ Basic settings / adaptation with a diagnostic tool
+- Nothing
+- New tyres
+- A new radiator
+= Clutch engagement points must be learned.
+?? VW 4MOTION on Golf/Tiguan uses:
++ A Haldex multi-plate coupling to the rear axle
+- A part-time transfer case only
+- Air brakes
+- A CVT belt
+= Electronically controlled on-demand AWD.

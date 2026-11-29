@@ -1,0 +1,727 @@
+%LEVEL D | Driver course – Help yourself | For every driver: understand warning signs, do basic checks and roadside fixes, drive to protect your vehicle, and judge whether a mechanic's recommendation makes sense.
+
+# D-01 | Driver | Dashboard warning lights: what they mean and how urgent they are
+@diagram warning-lights
+Your dashboard is the car talking to you. Colours follow a simple rule, like traffic lights:
+- **Red = stop safely as soon as possible** (danger or serious damage).
+- **Orange/amber/yellow = a fault; have it checked soon**; drive gently.
+- **Green/blue = information** (a system is on, e.g. headlights, cruise control).
+When you turn the ignition on, most lights glow briefly as a **bulb check**, then go out after the engine starts. A light that stays on or comes on while driving is a message.
+
+## The red lights
+| Light (symbol) | Meaning | What to do |
+|---|---|---|
+| Oil can (dripping) | Low oil pressure | **Stop the engine immediately.** Check oil level. Do not drive if the light stays on with oil at correct level – call a mechanic/tow. |
+| Thermometer in water / high temp gauge | Engine overheating | Stop safely, switch off, wait 30+ min, never open the radiator cap hot. See D-05. |
+| Battery | Not charging | Switch off non-essential electrics (A/C, radio), drive directly to a mechanic; the car will stop when the battery is empty (often 20–60 min). Belt may be broken – if the temperature also rises, stop (the same belt may drive the water pump). |
+| (!) in a circle / BRAKE | Brake fluid low, handbrake on, or brake system fault | Check handbrake released. If still on: check brake fluid level; if low or pedal feels soft – do not drive. |
+| Person with circle (airbag) / SRS | Airbag system fault | The airbags may not work in a crash. Have it checked soon. |
+| Seat belt | Belt not fastened | Fasten. |
+
+## The amber lights
+| Light | Meaning | What to do |
+|---|---|---|
+| Engine outline (check engine, MIL) – steady | Engine management/emission fault | Drive gently, have the code read soon. |
+| Engine outline – **flashing** | Severe misfire | Reduce speed and load; get help soon – the catalytic converter can be destroyed. |
+| Coil symbol (diesel) | Glow plugs preheating | Wait until it goes out before starting (cold engine). If it flashes while driving: engine fault on some models. |
+| ABS | ABS not working; normal brakes still work | Brake gently on gravel and wet roads; repair soon. |
+| Skidding car (VSC/ESP/TRC) | Steady: system fault; flashing: system working on a slippery road | Drive carefully. |
+| Tyre with ! (TPMS) | Low tyre pressure | Check all tyres. |
+| Drop with fuel symbol / water in fuel | Water in diesel filter | Drain the water separator soon (D-07). |
+| Steering wheel ! (EPS) | Power steering fault | Steering may become heavy; drive carefully to a mechanic. |
+| DPF symbol | Particle filter filling | Drive at steady speed above ~60 km/h for 15–20 min or use the DPF button if fitted (see manual). |
+| AdBlue/DEF symbol | AdBlue low or fault | Refill AdBlue; the engine will lose power if ignored. |
+| 4WD / diff lock indicator flashing | Shift incomplete | Roll slowly forward/backward or follow the manual. |
+| Key/car with lock flashing (when locked) | Normal security indicator | – |
+
+?? A red warning light means:
++ Stop safely as soon as possible – risk of danger or serious damage
+- Information only
+- The radio is on
+- Fuel is full
+= Red = stop; amber = check soon; green/blue = information.
+?? The oil pressure light comes on while driving. You should:
++ Stop the engine immediately and check the oil
+- Drive faster to the next town
+- Turn on the A/C
+- Ignore it if the engine sounds normal
+= Without oil pressure the engine can be destroyed in minutes.
+?? The check-engine light is flashing. This means:
++ A severe misfire – reduce load and get it checked soon
+- The engine is perfect
+- Time for a car wash
+- The fuel tank is full
+= Unburnt fuel overheats the catalytic converter.
+?? The battery light comes on while driving. Best action:
++ Switch off unneeded electrics and drive straight to help; stop if temperature rises too
+- Disconnect the battery while driving
+- Speed up to charge it
+- Nothing
+= The alternator is not charging; the same belt may drive the water pump.
+?? The coil-shaped light on a cold diesel dashboard before starting means:
++ Glow plugs are preheating – wait until it goes out, then start
+- Engine is broken
+- Low oil
+- Door open
+= Starting before it goes out makes cold starts harder.
+?? Only the ABS light is on. Your brakes:
++ Still work normally, but without anti-lock function – repair soon
+- Do not work at all
+- Are stronger
+- Work only in reverse
+= If the red brake light is on too, do not drive.
+?? A flashing skidding-car light while driving on a wet road means:
++ The stability/traction system is actively working – drive carefully
+- The system is broken
+- You must stop immediately
+- The car is out of fuel
+= Steady light = fault; flashing = active intervention.
+?? Most warning lights glow briefly when you turn on the ignition because:
++ It is a bulb check, they should go out after starting
+- The car is broken
+- The battery is flat
+- It saves fuel
+= If a light does not glow at all during bulb check, someone may have removed its bulb to hide a fault (check when buying used).
+
+# D-02 | Driver | Daily and weekly checks anyone can do (10 minutes)
+@diagram fluids
+@photo dipstick
+Use the word **F.L.O.W.E.R.S.** to remember weekly checks:
+- **F – Fuel**: enough for the trip; diesel water warning light off.
+- **L – Lights**: headlights, brake lights (use a wall reflection or helper), indicators, hazard lights.
+- **O – Oil**: engine off on level ground for 5 min, pull dipstick, wipe, insert, pull: level between MIN and MAX marks. Top up the same grade a little at a time.
+- **W – Water (coolant) and washer**: cold engine only. Coolant level between MIN and MAX on the plastic reservoir. Washer fluid full.
+- **E – Electrics**: horn, wipers, no warning lights after starting.
+- **R – Rubber**: tyres – pressure (cold) from the door sticker, tread depth, cuts or bulges, nails; wiper blades; visible belts.
+- **S – Safety/self**: seat belts, mirrors, brakes feel normal, first-aid kit, warning triangle, fire extinguisher, spare wheel and jack, documents.
+
+## Brake fluid
+Find the small reservoir near the driver side, at the back of the engine bay, marked with the brake symbol. The level slowly drops as pads wear; a sudden drop means a leak – **do not drive**. Never top up with oil or water – only the brake fluid type written on the cap (DOT 3/DOT 4).
+
+## Under the car
+Look at the ground where you park every morning. A few drops of water from the air-conditioning drain (front, clear, odourless) are normal. Other fluids are not (see D-05 for the colour guide).
+
+## Before a long trip (in addition)
+Spare wheel pressure, wheel nuts tight, jack and wheel brace work, belts and hoses visually OK, cooling fins of radiator not blocked with dust/insects, fuel filter water drained (diesel), cash for tolls and fuel, phone charger, water.
+
+?? When should you check the engine oil level?
++ Engine off for a few minutes, car on level ground
+- While the engine runs
+- Only when the light comes on
+- With the car on a slope
+= Oil must drain back into the sump for an accurate reading.
+?? Coolant level should be checked:
++ With a cold engine, on the reservoir between MIN and MAX
+- With the engine hot by opening the radiator cap
+- Never
+- Only at the fuel station with engine running
+= Hot coolant under pressure can burn you.
+?? A sudden drop in brake fluid level means:
++ A possible leak – do not drive until checked
+- Normal wear
+- The car needs fuel
+- The A/C is working
+= Pads wear slowly; a sudden drop is a leak.
+?? Where do you find the correct tyre pressure?
++ On the door pillar sticker or owner's manual
+- The maximum value written on the tyre
+- Ask any passer-by
+- It does not matter
+= Measure when tyres are cold.
+?? Clear, odourless water dripping under the front of the car after using the A/C is:
++ Normal condensation from the air conditioning
+- A dangerous brake leak
+- Engine oil
+- Fuel
+= It comes from the evaporator drain.
+?? What fluid can be used to top up brake fluid?
++ Only the brake fluid type on the cap (e.g. DOT 4)
+- Engine oil
+- Water
+- Any red fluid
+= Wrong fluids destroy brake seals.
+?? What does the S in F.L.O.W.E.R.S. stand for?
++ Safety equipment and self-check (belts, mirrors, triangle, spare)
+- Speed
+- Sound
+- Sun
+= Be ready for an emergency.
+?? Before a long trip, you should also check:
++ The spare wheel pressure and that the jack and wheel brace work
+- Only the radio
+- Only the paint
+- Nothing more
+= A flat spare is useless.
+
+# D-03 | Driver | Changing a wheel and handling tyres safely
+@diagram jackstand
+@photo tyre-change
+## Changing a wheel – step by step
+1. Pull off the road to flat, firm ground, far from traffic; hazard lights on; warning triangle 30–50 m behind (more on fast roads); passengers out to a safe place away from the road.
+2. Handbrake on, gear in 1st/Reverse (manual) or P (automatic). Chock the wheel diagonally opposite with a stone or chock.
+3. Remove the wheel cover; **loosen the wheel nuts half a turn while the wheel is still on the ground** (anticlockwise; if stuck, stand carefully on the wheel brace – never jump).
+4. Place the jack at the **correct lifting point** (see manual: usually a reinforced notch under the sill; on pickups under the axle or frame). Lift until the tyre is just off the ground.
+5. **Never put any part of your body under the car.** Lay the spare wheel under the sill beside you as protection.
+6. Remove the nuts and wheel; fit the spare; screw in the nuts by hand with the tapered side toward the wheel.
+7. Lower the car, then tighten nuts in a **star (crossing) pattern** firmly. Check again after 50 km, and have the correct torque applied at a workshop.
+8. Check spare tyre pressure as soon as possible. Repair or replace the damaged tyre quickly – you no longer have a spare.
+
+## Tyre facts every driver should know
+- Check pressure monthly and before trips, cold. Under-inflation is the main cause of blow-outs in heat.
+- Replace tyres when tread reaches the wear bars (1.6 mm), or earlier for rain safety, or when older than about 6 years, cracked, or bulging.
+- Buying tyres: check the date code (DOT, last 4 digits = week/year). Old "new" tyres stored for years are common; refuse tyres older than about 2–3 years at purchase if possible.
+- On sand you can lower pressure (e.g. to about 1.2–1.5 bar) for traction – drive slowly and re-inflate before returning to tarmac.
+
+## Blow-out while driving
+Hold the steering firmly, **do not brake hard**, ease off the accelerator, let the car slow down, steer gently to the roadside, then brake gently.
+
+?? When should you loosen the wheel nuts?
++ Slightly, before lifting, while the wheel is on the ground
+- After lifting
+- After removing the wheel
+- Never
+= The ground stops the wheel turning.
+?? During a wheel change, where must your body never be?
++ Under the vehicle supported only by the jack
+- Next to the car
+- At the boot
+- In the passenger seat
+= Jacks can slip.
+?? Wheel nuts should be tightened in:
++ A star (crossing) pattern
+- A circle clockwise
+- Any random order
+- Only one nut
+= This centres the wheel evenly.
+?? During a tyre blow-out you should:
++ Hold the steering firmly, ease off the accelerator, slow down gently, then brake gently
+- Brake as hard as possible immediately
+- Turn sharply to the roadside
+- Accelerate
+= Hard braking can cause loss of control.
+?? A tyre with a sidewall bulge should be:
++ Replaced – it can burst at any time
+- Driven until it bursts
+- Inflated more
+- Painted
+= Internal cords are broken.
+?? Where should the warning triangle be placed?
++ 30–50 m (or more on fast roads) behind the vehicle
+- On the roof
+- Inside the car
+- 1 m behind
+= Gives other drivers time to react.
+?? How do you check a tyre's production date?
++ Read the last 4 digits of the DOT code: week and year
+- By the colour
+- By the smell
+- It is not possible
+= E.g. 3122 = week 31 of 2022.
+?? After fitting the spare wheel, you should:
++ Re-check nuts after about 50 km and repair the punctured tyre soon
+- Never think about it again
+- Drive at maximum speed
+- Remove the jack from the car permanently
+= Wheels can settle and you have no spare anymore.
+
+# D-04 | Driver | Battery, jump-starting, fuses and bulbs
+@diagram starter-circuit
+## Signs of a weak battery
+Slow cranking in the morning, clicking, dim lights at start, warning lights flickering, battery older than 2–3 years in hot climates, white/green powder on terminals.
+## Cleaning terminals
+Engine off. Remove the **negative (–, black)** clamp first, then positive (+, red). Clean with a brush and a little baking soda in water, dry, refit **positive first, then negative**, tighten, apply a little petroleum jelly.
+## Jump-starting (12 V car to 12 V car only)
+1. Both engines off. Red cable: dead battery **+** → good battery **+**.
+2. Black cable: good battery **–** → a bare unpainted metal part of the dead car's engine, away from the battery.
+3. Start the good car, wait 2–3 minutes, then start the dead car.
+4. Remove cables in reverse order. Drive at least 30 minutes or charge the battery. If it happens again: battery or charging system test.
+**Never jump-start a 12 V car from a 24 V truck.**
+## Push-starting (manual gearbox only)
+Ignition on, 2nd gear, clutch pressed, push to walking speed, release clutch quickly, press clutch again once started. Not for automatics; not recommended on catalytic-converter cars repeatedly.
+## Fuses
+If one electrical item stops working (radio, lighter, wipers): look for the fuse box (under dashboard and in engine bay; layout on the lid or in the manual). Pull the fuse with the plastic puller. A blown fuse has a broken wire inside. Replace with **exactly the same amperage** (same colour). If it blows again immediately: short circuit – see a mechanic. Keep a spare fuse set in the car.
+## Bulbs
+Headlight bulbs (H4, H7 – check manual) can often be changed by hand from the back of the headlamp. **Do not touch halogen bulb glass with fingers** (skin oil causes hot spots and early failure). Indicators flashing fast = a bulb on that side is blown.
+
+?? When disconnecting a battery, which terminal do you remove first?
++ Negative (–)
+- Positive (+)
+- Either
+- Both at once with one spanner
+= Removing negative first avoids short circuits if the spanner touches the body.
+?? When jump-starting, the final black clamp goes to:
++ Bare metal on the dead car's engine, away from the battery
+- The dead battery's positive
+- The fuel tank
+- The tyre
+= Prevents sparks near battery gas.
+?? A fuse blows again immediately after replacement. You should:
++ Have the short circuit found by a mechanic – do not fit a bigger fuse
+- Fit a bigger fuse
+- Use a piece of wire
+- Ignore it
+= A bigger fuse can start a fire.
+?? Why not touch halogen bulb glass?
++ Skin oil creates hot spots that shorten the bulb's life
+- It is cold
+- It gives an electric shock
+- It changes colour
+= Hold by the metal base or use a clean cloth.
+?? Can you push-start an automatic car?
++ No
+- Yes, always
+- Only in rain
+- Only uphill
+= Automatics have no direct mechanical connection without engine oil pressure.
+?? Is it safe to jump-start a 12 V car from a 24 V truck?
++ No – it can destroy the car's electronics
+- Yes
+- Only at night
+- Only if quick
+= Always match voltages.
+?? Fast-flashing indicators mean:
++ A bulb on that side has failed or has a bad contact
+- Battery fully charged
+- Hazard switch on
+- Normal operation
+= Replace the bulb.
+?? White/green powder on battery terminals indicates:
++ Corrosion that should be cleaned for good contact
+- A new battery
+- Normal shine
+- Fuel leak
+= Corrosion increases resistance and causes starting problems.
+
+# D-05 | Driver | Overheating and identifying leaks
+@diagram cooling
+## If the temperature gauge rises or the red temperature light comes on
+1. Turn off the A/C. Turn the **heater to maximum hot and fan to maximum** – this removes some heat from the engine.
+2. As soon as safely possible, stop, switch off the engine. (Exception: some mechanics advise idling briefly if the fan is running and there is no leak – but if steam or boiling is seen, switch off.)
+3. **Do not open the radiator cap or reservoir cap while hot.** Wait at least 30 minutes until the upper hose is cool and soft.
+4. Look for: broken belt, leaking hose, steam source, fan not turning, dirty radiator front.
+5. When cool: top up coolant slowly (or clean water in an emergency – replace with correct coolant later), start the engine with the cap off only if cool, and watch.
+6. If the engine overheated badly (needle in red for minutes, loss of power, knocking), do not continue – tow it. Driving further can warp the head or seize the engine.
+
+## Leak colour guide
+| Colour / feel | Probably | Urgency |
+|---|---|---|
+| Clear, like water, no smell, near front passenger side | A/C condensation | Normal |
+| Green, pink, orange, blue; sweet smell; watery | Coolant | Fix soon; check level before driving |
+| Amber to black, slippery | Engine oil | Check level; fix soon |
+| Red or brown, slippery, near middle of car | Automatic gearbox fluid or power steering | Check and fix soon |
+| Clear to yellow-brown, slippery, near a wheel or under brake reservoir | **Brake fluid** | **Do not drive** |
+| Thick, dark, strong smell, under gearbox/axles | Gear oil | Fix soon |
+| Strong fuel smell, evaporates | Petrol or diesel | **Do not start; fire risk** |
+| Light blue, watery | Windscreen washer | Low priority |
+Put a white sheet of paper or cardboard under the car overnight to see the colour and position.
+
+?? What should you never do when the engine is overheated?
++ Open the radiator cap while hot
+- Turn the heater on
+- Stop the car
+- Switch off the A/C
+= Boiling coolant can spray out and burn you.
+?? Turning the heater to maximum hot during overheating helps because:
++ The heater core removes some heat from the engine coolant
+- It cools the cabin
+- It adds coolant
+- It charges the battery
+= Uncomfortable but useful in an emergency.
+?? A pink, sweet-smelling, watery leak is most likely:
++ Coolant
+- Brake fluid
+- Engine oil
+- Petrol
+= Toyota coolant is pink/red.
+?? A clear to yellowish slippery fluid near a wheel is likely:
++ Brake fluid – do not drive
+- A/C water
+- Washer fluid
+- Fuel
+= A brake leak is dangerous.
+?? A strong fuel smell under the car means:
++ Do not start the engine; fire risk – get help
+- Normal
+- Drive faster
+- Add oil
+= Fuel vapour can ignite.
+?? Clear water dripping near the front passenger side after A/C use is:
++ Normal condensation
+- A coolant leak
+- Brake fluid
+- Gear oil
+= Water from the evaporator drain.
+?? If the engine knocked and lost power while overheating, you should:
++ Not continue; have it towed for inspection
+- Drive on carefully
+- Add oil and continue
+- Pour cold water on the engine block
+= Severe damage may have occurred; continuing makes it worse.
+?? An easy way to identify a leak's colour and location is:
++ Put white paper or cardboard under the car overnight
+- Taste it
+- Light a match
+- Ask a stranger
+= Colour and position identify the fluid.
+
+# D-06 | Driver | Noises, smells and vibrations: what they mean
+@diagram noise-map
+Describe noises precisely to your mechanic: **when** (cold, braking, turning, accelerating, at a certain speed), **where** (front left, under you, engine), **what kind** (squeal, grind, click, clunk, hum, knock, hiss, rattle).
+| Symptom | Likely cause | Urgency |
+|---|---|---|
+| High squeal when braking | Brake pad wear indicator | Soon (this week) |
+| Grinding when braking | Pads worn to metal | **Urgent – brakes damaged** |
+| Squeal at start or when turning steering fully | Slipping belt | Soon |
+| Clicking when turning sharply (front-drive) | CV joint (torn boot) | Soon |
+| Clunk over bumps | Suspension links, bushes, shock mounts | Check soon |
+| Hum/drone increasing with speed, changes when steering left/right | Wheel bearing | Soon |
+| Knocking from engine rising with rpm | Engine bearings or low oil | **Stop – check oil** |
+| Metallic pinging on acceleration (petrol) | Knocking: poor fuel, overheating | Use better fuel; check |
+| Hissing under bonnet | Vacuum or coolant leak, A/C after shutdown (normal briefly) | Check |
+| Whistle that increases with acceleration (turbo diesel) | Boost leak (split hose) or turbo | Check soon |
+| Rattle under car | Loose exhaust heat shield | Low |
+| Smell of burning rubber | Slipping belt, rubbing tyre, clutch slipping | Check |
+| Burnt oil smell | Oil leak onto exhaust | Fix soon (fire risk) |
+| Sweet smell inside car, fogging windows | Heater core coolant leak | Fix soon |
+| Rotten egg smell | Catalytic converter overheating, rich mixture | Check |
+| Petrol/diesel smell | Fuel leak | **Stop; fire risk** |
+| Vibration at 80–110 km/h | Wheel balance, bent rim, tyre | Soon |
+| Vibration when braking | Brake discs uneven | Soon |
+| Vibration on acceleration (4×4/RWD) | Propeller shaft U-joint | Soon |
+| Car pulls to one side | Tyre pressure, alignment, sticking brake | Check pressures; then mechanic |
+
+?? Grinding noise when braking means:
++ Pads are worn to the metal – urgent repair
+- Normal
+- Low oil
+- The radio
+= Discs are being damaged and braking is weaker.
+?? A deep knocking from the engine that increases with speed means:
++ Stop and check oil – possible bearing damage
+- Normal
+- Low tyre pressure
+- Dirty windscreen
+= Continuing can destroy the engine.
+?? A hum that increases with speed and changes when you steer left or right:
++ Wheel bearing
+- Engine oil
+- Battery
+- Radio
+= Load changes on the bearing change the noise.
+?? Sweet smell in the cabin and fogged windows indicates:
++ A coolant leak from the heater core
+- Normal
+- Petrol leak
+- New car smell
+= Coolant vapour is unhealthy; repair soon.
+?? Car pulls to one side. First thing a driver can check:
++ Tyre pressures
+- Engine oil
+- Battery
+- Fuel
+= Unequal pressure is the easiest cause to fix.
+?? Clicking when turning sharply on a front-wheel-drive car comes from:
++ A worn CV joint
+- The horn
+- The radiator
+- The battery
+= Torn boots let dirt in.
+?? Burning oil smell after driving often comes from:
++ An oil leak dripping on the hot exhaust
+- New tyres
+- Air conditioning
+- Washer fluid
+= Fix it to avoid fire.
+?? A whistle that rises with acceleration on a turbo diesel suggests:
++ A boost air leak or turbo problem
+- Brakes
+- Wipers
+- Normal
+= Check intake/intercooler hoses for splits.
+
+# D-07 | Driver | Fuel, water in diesel, and wrong fuel
+@photo fuel-filter
+## Buying fuel
+Buy from reliable stations, especially for modern common-rail diesels. Avoid fuel sold in bottles and jerrycans by the roadside when possible: water, dirt and mixtures are frequent. If you must, filter through a clean funnel with a fine mesh or filter cloth.
+## Water in diesel
+If the **water-in-fuel light** (drop symbol) appears: find the fuel filter (manual: often on the frame rail or in the engine bay), place a container under it, open the drain screw at the bottom, pump the primer if needed until clean diesel comes out, close it. Re-prime if the engine hesitates. Do it at every service anyway.
+## Running out of diesel
+Older and many modern diesels need **priming** after running dry: fill at least 5–10 L, pump the hand primer (on the filter head) 20–50 times until firm, then crank in short bursts (10 seconds, then rest).
+## Wrong fuel
+Petrol in a diesel (or diesel in petrol car): **do not start the engine, do not even turn the ignition on** (the fuel pump may run). Push the car aside, call a mechanic to drain the tank. If you already drove and the engine stutters: stop immediately.
+## Saving fuel
+Correct tyre pressures, clean air filter, smooth acceleration, steady speed (fuel use rises sharply above about 100 km/h), no unnecessary roof loads, and A/C use moderate. Long idling uses fuel and fouls diesels.
+
+?? The drop-shaped water-in-fuel warning means you should:
++ Drain the water separator under the fuel filter soon
+- Add water
+- Ignore it
+- Change tyres
+= Water destroys diesel injection parts.
+?? After running out of diesel, you usually need to:
++ Refill and pump the hand primer until firm before cranking
+- Crank for 5 minutes non-stop
+- Add petrol
+- Remove the battery
+= Air must be removed.
+?? If you put petrol in a diesel car, you should:
++ Not start the engine or switch on the ignition; have the tank drained
+- Drive normally
+- Add oil
+- Start and rev high
+= Turning on ignition can prime the pump with wrong fuel.
+?? Fuel consumption rises sharply above about:
++ 100 km/h
+- 20 km/h
+- 40 km/h
+- It never changes
+= Air resistance increases with the square of speed.
+?? Why avoid roadside bottled fuel when possible?
++ It often contains water, dirt or mixtures that damage engines
+- It is too clean
+- It is too cold
+- It is illegal everywhere
+= If unavoidable, filter it.
+?? Cranking a diesel that won't start should be done:
++ In short bursts (about 10 s) with rests between
+- Continuously for minutes
+- With the accelerator floored only
+- Never
+= Protects starter and battery.
+?? Which simple habit saves fuel?
++ Keeping tyres at the correct pressure
+- Driving with the boot open
+- Idling for long periods
+- Using low gears at high speed
+= Under-inflated tyres increase rolling resistance.
+?? Draining the water separator at every service is:
++ Good practice, especially with uncertain fuel quality
+- Dangerous
+- Useless
+- Only for petrol cars
+= Prevention is cheaper than injectors.
+
+# D-08 | Driver | Driving to protect your vehicle on Cameroonian roads
+@photo river-crossing
+## Warm-up and cool-down
+Drive gently for the first few minutes (no high rpm when cold); there is no need for long idling. After long hard drives with turbo diesels, idle 30–60 s before switching off.
+## Bad roads and potholes
+Slow down before potholes and speed bumps – brake **before**, release brakes as you go over (lets the suspension work). Avoid hitting holes at speed: bent rims, broken shock absorbers, tie rods and ball joints are typical damage. Watch for laterite dust: change air filters often in dry season.
+## Overloading
+Overloading pickups, Hiace buses and trucks breaks leaf springs, frames, axles, tyres and brakes and is dangerous (longer braking distance, rollovers). Respect the payload in the manual or on the door plate.
+## Long descents (e.g. on mountain roads in West and North-West regions)
+Use a lower gear so the engine brakes; brake firmly in short periods rather than riding the brake continuously; on trucks use exhaust brake/retarder. Smell of hot brakes or a soft pedal = brake fade → stop and let cool.
+## Water and floods
+Before crossing water: walk it or watch others to know the depth; maximum safe wading depth is in the manual (e.g. ~700 mm for Hilux, more with snorkel). Drive slowly and steadily in low gear to create a small bow wave; **never stop or change gear midway**. Water in the air intake destroys the engine instantly (hydrolock). After crossing: dry brakes by pressing lightly while driving slowly; have gearbox and axle oils checked for water.
+## 4WD use
+Part-time 4×4 (Hilux, LC70): use 4H only on loose/slippery surfaces, not on dry tar. Use 4L for steep, slow, difficult terrain. Use diff locks only when stuck, at walking speed, in a straight line.
+## Parking
+Shade protects battery, dashboard and paint. Rodents chew wiring in cars parked long periods – check engine bays.
+
+?? How should you drive over a speed bump?
++ Brake before it, release brakes while crossing slowly
+- Brake hard while on it
+- Accelerate over it
+- Turn off the engine
+= Releasing allows the suspension to absorb the bump.
+?? On a long steep descent you should:
++ Use a lower gear for engine braking and brake in firm short periods
+- Ride the brake continuously
+- Coast in neutral
+- Switch off the engine
+= Prevents brake fade.
+?? While crossing water, you must not:
++ Stop or change gears in the middle
+- Drive slowly
+- Use low gear
+- Know the depth
+= Water may enter the exhaust/intake.
+?? After a water crossing you should:
++ Dry the brakes by pressing lightly while moving slowly, and have oils checked
+- Drive fast immediately
+- Do nothing
+- Add water to the engine
+= Wet brakes are weak; water can enter oils.
+?? Overloading a pickup causes:
++ Broken springs, frames, tyres, brake overheating and danger
+- Better fuel economy
+- Faster acceleration
+- No effect
+= Respect the payload.
+?? 4H on a part-time 4×4 should be used:
++ On loose or slippery surfaces, not on dry tarmac
+- Always on highways
+- Only for parking
+- Never
+= Dry tar causes driveline wind-up.
+?? Long idling to warm up a modern engine is:
++ Unnecessary – drive gently instead
+- Required for 30 minutes
+- Good for diesels
+- Required by law
+= Engines warm faster under light load.
+?? Why check the engine bay of a car parked for a long time?
++ Rodents may have chewed wiring or built nests
+- To admire it
+- For coolant boiling
+- Not needed
+= Rodent damage causes faults and fires.
+
+# D-09 | Driver | Understanding repairs: how to judge a mechanic's recommendation
+@diagram decision
+You do not need to be a mechanic to make good decisions. You need the right questions.
+## Ten questions to ask
+1. **What exactly is wrong, and how did you find it?** (A good technician explains the test: "the disc measures 23 mm, minimum is 24 mm".)
+2. **Can you show me?** (The worn part, the leak, the measurement, a photo, the fault code.)
+3. **What happens if I wait?** Is it safety-critical, will it cause more damage, or is it optional?
+4. **What does the manufacturer's service schedule say?** (Is the timing belt due at this mileage/age?)
+5. **What are the part options and prices** – genuine, quality aftermarket, used? What warranty?
+6. **How many hours of labour, and at what rate?**
+7. **Will you return the old parts?**
+8. **Is this the cause or a symptom?** ("Why did the turbo fail?")
+9. **What else did you check?** (A full inspection, not just one part.)
+10. **Can I have it written down** (quote with total before the work)?
+## Red flags
+- "Your engine needs to be opened" without any measurement (compression test, leak test).
+- Replacing many parts "to try" (parts-swapping) without diagnosis.
+- Recommending to remove or disable safety or emission systems.
+- Refusing to show old parts.
+- Pressure to decide immediately on non-safety items.
+- Suspiciously cheap parts (counterfeit pads, filters and bearings are dangerous).
+## Green flags
+- Uses a scan tool and explains codes **and** tests.
+- Gives priorities: now / soon / later.
+- Keeps records and gives a written invoice with part numbers.
+- Explains how to prevent the problem returning.
+## Typical intervals (general guide – always check your own manual)
+| Item | Typical interval (severe/dusty conditions) |
+|---|---|
+| Engine oil and filter | 5 000 km (diesel/petrol severe) – up to 10 000 km normal |
+| Air filter | inspect every service; replace 10 000–20 000 km or earlier in dust |
+| Diesel fuel filter | 10 000–20 000 km (poor fuel: shorter) |
+| Brake fluid | every 2 years |
+| Coolant (long life) | 4–5 years / 100 000–160 000 km (check) |
+| Timing belt | per manual, often 90 000–150 000 km or 5–6 years |
+| Spark plugs (iridium) | 60 000–100 000 km |
+| Gearbox/differential oil | 40 000–80 000 km (more often after water crossings) |
+| Brake pads | as worn (check every service) |
+If a mechanic recommends something far outside these, ask why – there may be a good reason (e.g. a known model weakness, contamination found), or there may not.
+## Use this app
+Use the **Diagnose** tab to enter the symptoms you notice. It will show the likely causes and what tests confirm them – compare with what your mechanic tells you.
+
+?? A mechanic says your brake discs need replacing. The best question is:
++ "What is the measured thickness and the minimum specified?"
+- "Can you do it cheaper without checking?"
+- "What colour are they?"
+- None; just agree
+= Measurement-based decisions are reliable.
+?? Which is a red flag?
++ Replacing many parts "to try" without testing
+- Showing you the old parts
+- Giving a written quote
+- Explaining priorities
+= Parts-swapping wastes money.
+?? Why ask "what happens if I wait?"
++ To prioritise safety-critical work vs. work that can be planned later
+- To delay payment forever
+- To annoy the mechanic
+- It is not useful
+= Helps you budget responsibly.
+?? A recommendation to remove the DPF or airbags permanently is:
++ A red flag – it disables safety/emission systems
+- Normal maintenance
+- Required
+- A green flag
+= It may be illegal and dangerous.
+?? A turbo is being replaced. The important extra question is:
++ "Why did it fail, and how will you prevent it happening again?"
+- "Is it shiny?"
+- "Can I keep the box?"
+- None
+= Oil supply, oil quality and air filtration cause most turbo failures.
+?? Typical brake fluid replacement interval is:
++ Every 2 years
+- Never
+- Every week
+- Every 200 000 km only
+= It absorbs water over time.
+?? Suspiciously cheap brake pads may be:
++ Counterfeit and dangerous
+- Better quality
+- Always genuine
+- Lighter and safer
+= Buy from reputable suppliers.
+?? A good mechanic gives:
++ Priorities, evidence and a written invoice with part numbers
+- Only a verbal price
+- No explanation
+- A refusal to show parts
+= Transparency builds trust.
+
+# D-10 | Driver | Breakdown and accident safety, and checking a used car before buying
+@practical Use the used-car checklist on a real vehicle with the seller's permission and write down your findings.
+## Breakdown
+Move off the road if possible; hazard lights on; triangle 30–50 m behind; everyone out of the vehicle on the safe side away from traffic; at night use a torch and reflective vest. On highways do not stand between vehicles. Call for help; know your location (kilometre marker, landmark).
+## Accident
+Secure the scene (hazards, triangle, switch off engine – no smoking). Call emergency services. Do not move injured people unless there is fire or other immediate danger. Do not remove a motorcyclist's helmet. Take photos and details of vehicles, plates, insurance, witnesses.
+## First aid kit and extinguisher
+Keep both in the vehicle and know how to use them (PASS for extinguishers: Pull the pin, Aim at the base, Squeeze, Sweep).
+## Used car checklist (imported "venant" or local)
+**Documents**: registration matches the VIN on the car (check windscreen, door pillar, chassis), customs papers, service history.
+**Cold start (insist the engine is cold)**: listen for rattles (timing chain), knocks; watch smoke (blue = oil, white persistent = coolant, black = fuel/air problems); all warning lights must light at ignition on and go out after start.
+**Engine bay**: oil level and colour (milky = bad), coolant clean (no oil film), no fresh paint or sealant on the head, belts, leaks, battery date. Oil cap underside: thick white mayonnaise or heavy sludge are bad signs.
+**Underneath**: oil leaks, rust (frame on pickups), damaged exhaust, CV boots, shock absorber leaks, signs of welding on frame.
+**Body**: uneven panel gaps and different paint shades (accident repairs), bubbles (rust under paint), water lines or silt under carpets (flood car), tyres worn unevenly (alignment or bent suspension).
+**Test drive**: straight driving without pulling, brakes straight and firm, no vibration, gear changes smooth (automatic: no slip or harsh shift), 4WD engages (on loose surface), A/C cold, all electrics work.
+**Scan**: have codes read (cleared codes can be detected by incomplete readiness monitors).
+**Mileage**: worn pedals, steering wheel and seat inconsistent with low kilometres suggest odometer tampering (common on imports).
+Use this app's Toyota (and later other brand) modules to check known weaknesses of the specific model and engine you are buying.
+
+?? At an accident scene, you should not:
++ Move injured people unless there is immediate danger like fire
+- Call emergency services
+- Switch on hazard lights
+- Place the warning triangle
+= Moving can worsen spinal injuries.
+?? PASS for a fire extinguisher means:
++ Pull, Aim at the base, Squeeze, Sweep
+- Push, Aim high, Stop, Spray
+- Pass to someone else
+- Pump, Apply, Smother, Stop
+= Aim at the base of the flames.
+?? When checking a used car, insist that the engine is:
++ Cold, to hear and see cold-start problems
+- Hot from a long drive
+- Removed
+- Already running when you arrive
+= Some problems hide when warm.
+?? Different paint shades and uneven gaps between panels suggest:
++ Accident repair
+- New car
+- Correct factory finish
+- Good maintenance
+= Inspect the structure and ask for history.
+?? Readiness monitors showing "incomplete" on a used car may indicate:
++ Fault codes were recently cleared
+- The car is perfect
+- New tyres
+- Full fuel tank
+= Ask why; it can hide faults.
+?? Silt under the carpets and corroded seat rails suggest:
++ A flood-damaged vehicle
+- A clean car
+- Recent oil change
+- Good paint
+= Flood cars develop electrical problems.
+?? Worn pedals and steering wheel on a car showing very low mileage may indicate:
++ Odometer tampering
+- Careful owner
+- New tyres
+- Nothing
+= Wear should match the claimed mileage.
+?? Where should passengers wait after a breakdown on a highway?
++ Outside the vehicle, away from traffic, behind a barrier if possible
+- Inside the car in the traffic lane
+- Standing in the road behind the car
+- Under the car
+= Vehicles can be hit by passing traffic.

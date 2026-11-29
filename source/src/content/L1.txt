@@ -1,0 +1,598 @@
+%LEVEL L1 | Level 1 – Apprentice I | The engine and routine maintenance: how engines work, lubrication, cooling, air, fuel, belts and the periodic service.
+
+# L1-01 | Engine | The four-stroke cycle: petrol and diesel
+@diagram four-stroke
+@photo piston-crank
+@practical Turn an engine slowly by hand (spark plugs or glow plugs removed, using a socket on the crankshaft pulley bolt, clockwise) and feel and observe the compression strokes. Identify TDC (top dead centre) using the timing marks.
+Almost every car, truck and machine engine is a **four-stroke internal combustion engine**. Fuel burns inside a closed chamber (the cylinder); the hot gas expands and pushes a **piston**, which turns a **crankshaft** via a **connecting rod**. "Four-stroke" means the piston makes four movements (strokes) – down, up, down, up – to complete one cycle. The crankshaft turns twice (720°) per cycle.
+
+## The four strokes
+1. **Intake (suction)**: piston moves down, the intake valve is open, air (diesel) or air-fuel mixture (older petrol) is drawn in.
+2. **Compression**: both valves closed, piston moves up and compresses the charge. **Compression ratio** = volume when piston is at bottom ÷ volume at top. Petrol: about 9:1 to 13:1. Diesel: about 15:1 to 22:1.
+3. **Power (combustion)**: near the top, the charge ignites. Petrol: a **spark plug** fires. Diesel: fuel is injected into air that compression has heated to 500–700 °C, and it ignites by itself (**compression ignition**). The expanding gas pushes the piston down – this is the only stroke that produces work.
+4. **Exhaust**: the exhaust valve opens, the piston moves up and pushes burnt gases out.
+**TDC** (top dead centre) is the piston's highest point; **BDC** (bottom dead centre) its lowest.
+
+## Petrol vs diesel at a glance
+| | Petrol (gasoline) | Diesel |
+|---|---|---|
+| Ignition | Spark plug | Heat of compression |
+| Power control | Throttle valve limits air | Amount of fuel injected (air mostly unthrottled) |
+| Cold start aid | Richer mixture | Glow plugs (cars) / intake heater (trucks) |
+| Typical use in Cameroon | Corolla, Yaris, RAV4 petrol, Camry | Hilux, Land Cruiser, Hiace, all trucks, Caterpillar machines |
+| Typical failure themes | Ignition misfire, sensors, catalytic converter | Injector wear, fuel contamination, turbo, EGR clogging |
+
+## Firing order and multi-cylinder engines
+Engines have 3, 4, 5, 6, 8 or more cylinders to deliver smoother power. Cylinders fire in a set **firing order**, e.g. 1-3-4-2 for most inline 4-cylinder engines, 1-5-3-6-2-4 for inline 6 (Mercedes OM906, MAN D26, Toyota 1HZ). Cylinder 1 is usually at the timing-belt/chain end (check the manual).
+
+## Two-stroke engines
+Found in some motorbikes, chainsaws and very large ship engines. Not used in modern cars and trucks in this course.
+
+?? How many crankshaft revolutions does one four-stroke cycle take?
+- One
++ Two
+- Four
+- Half
+= Four strokes × 180° = 720° = 2 revolutions.
+?? Which stroke produces work?
+- Intake
+- Compression
++ Power (combustion)
+- Exhaust
+= The other three strokes consume energy stored in the flywheel.
+?? How does diesel fuel ignite?
+- With a spark plug
++ By the heat of highly compressed air
+- With a glow plug all the time
+- With a battery heater
+= Glow plugs only help cold starts; normal ignition is compression heat.
+?? Typical diesel compression ratio is:
+- 5:1
+- 9:1
++ 15:1 to 22:1
+- 50:1
+= High compression is needed to heat the air enough.
+?? TDC means:
++ Top dead centre – the highest piston position
+- Total diesel consumption
+- Turbo delivery control
+- Timing disc chain
+= At TDC the piston momentarily stops before reversing.
+?? A common firing order for an inline 4-cylinder engine is:
++ 1-3-4-2
+- 1-2-3-4
+- 4-3-2-1
+- 1-4-2-3-5
+= 1-3-4-2 balances forces on the crankshaft.
+?? In a petrol engine, engine power is controlled mainly by:
++ The throttle valve controlling air flow
+- The glow plugs
+- The radiator
+- The exhaust valve size
+= Opening the throttle lets in more air; the ECU adds matching fuel.
+?? During the compression stroke, the valves are:
+- Both open
++ Both closed
+- Intake open only
+- Exhaust open only
+= Closed valves seal the chamber so pressure can build.
+
+# L1-02 | Engine | Engine mechanical parts: block, head, valves, timing
+@diagram engine-parts
+@photo cylinder-head
+@practical Identify on a dismantled engine (or clear pictures): block, cylinder, piston, rings, connecting rod, crankshaft, main bearings, camshaft, valves, springs, timing belt or chain, tensioner, head gasket.
+## Bottom end
+- **Cylinder block**: the main casting (cast iron or aluminium) containing the cylinders, coolant passages (water jacket) and oil galleries.
+- **Pistons**: aluminium plugs moving in the cylinders, sealed by **piston rings**: two compression rings (seal gas) and one oil control ring (scrapes oil off the wall). Worn rings → low compression, blue smoke, oil consumption, crankcase pressure (blow-by).
+- **Connecting rods** link pistons to the **crankshaft**, which turns the reciprocating (up-and-down) motion into rotation. The crankshaft runs in **main bearings**; rods run on **big-end bearings** – thin shells lubricated by an oil film only 0.02–0.08 mm thick. Low oil pressure destroys them in seconds: the result is a deep knocking noise ("big-end knock").
+- **Flywheel**: heavy disc on the crankshaft end, smoothing rotation and carrying the clutch or torque converter. Many modern diesels (Toyota 1KD/2KD, Hyundai D4CB, Nissan YD25) use a **dual-mass flywheel (DMF)** on manual versions, which wears out and rattles.
+- **Sump (oil pan)**: oil reservoir at the bottom.
+
+## Top end
+- **Cylinder head**: bolted on top of the block, contains combustion chambers, valves, ports, injector or spark-plug holes. Between head and block is the **head gasket**, which seals combustion gas, coolant and oil from each other. Overheating warps heads and blows head gaskets.
+- **Valves**: intake (larger) and exhaust. Modern engines have 4 valves per cylinder (Toyota code letter "F"). Valves are opened by the **camshaft** (a shaft with egg-shaped lobes) and closed by **springs**.
+- **DOHC/SOHC/OHV**: double overhead cam (two camshafts in the head), single overhead cam, or overhead valve (camshaft in the block, pushrods – e.g. Toyota 1HZ uses SOHC; many trucks and Caterpillar engines use pushrods).
+- **Valve clearance**: a small gap ensuring valves close fully when hot. Adjusted with screws or shims; checked with feeler gauges. Hydraulic lifters adjust automatically.
+
+## Timing drive
+The camshaft must turn exactly half crankshaft speed and stay synchronised. Three methods:
+- **Timing belt**: toothed rubber belt. Must be replaced at a fixed interval (often 90 000–150 000 km or 5–6 years; in hot, dusty conditions follow the shorter severe-duty schedule). Examples: Toyota 1KZ-TE, 5L-E, 2L, 3L, 1HD-FTE, Hyundai D4BH, Mitsubishi 4D56, Honda J35.
+- **Timing chain**: steel chain, lasts longer but tensioners and guides wear: rattling on cold start. Examples: Toyota 1GD/2GD, 2TR, 1GR, 2ZR, Nissan YD25 and QR25, Mercedes OM651.
+- **Gears**: on trucks and heavy diesels (MAN D20/D26, Mercedes OM906/OM457, Caterpillar C-series, Toyota 1HZ injection drive partly, 1VD has chains and gears).
+**Interference engine**: if the timing belt breaks, pistons hit open valves → major damage. Most modern diesels are interference engines. **Never exceed belt change intervals.**
+
+?? What do the piston's compression rings do?
++ Seal combustion gas pressure in the cylinder
+- Cool the radiator
+- Hold the valves
+- Produce the spark
+= Compression rings seal; the oil ring controls oil on the cylinder wall.
+?? A deep rhythmic knock that rises with engine speed and appears after low oil pressure suggests:
++ Worn or damaged big-end (connecting-rod) bearings
+- A loose wheel cover
+- New spark plugs
+- Low tyre pressure
+= Lost oil film causes metal-to-metal contact in the bearing.
+?? The camshaft rotates at:
+- Twice crankshaft speed
++ Half crankshaft speed
+- The same speed as the wheels
+- Only when braking
+= Each valve opens once per cycle (2 crank revolutions).
+?? What is an interference engine?
++ An engine where pistons and valves can collide if the timing drive fails
+- An engine with radio interference
+- A diesel with two turbos
+- An engine without valves
+= Broken belts on interference engines bend valves and can break pistons.
+?? The head gasket seals:
++ Combustion gases, coolant and oil passages between head and block
+- The fuel tank
+- The gearbox
+- The windscreen
+= Failure lets these mix or escape.
+?? A rattling noise for a few seconds after a cold start on a chain-driven engine may indicate:
++ A worn timing chain, tensioner or guides
+- Normal oil level
+- New brake pads
+- A full fuel tank
+= Hydraulic tensioners lose pressure overnight; worn chains slap until oil pressure builds.
+?? Which engine type typically uses gear-driven timing?
++ Heavy truck diesels such as MAN D26 or Caterpillar C-series
+- Small petrol city cars
+- Motorcycle 2-strokes
+- Electric motors
+= Gears are durable and precise for heavy-duty engines.
+?? Toyota engine code letter "F" (e.g. 1KD-FTV) indicates:
++ 4 valves per cylinder (narrow-angle DOHC)
+- Front-wheel drive
+- Ford-built
+- Fuel-injected only
+= In Toyota codes: F = economy 4-valve DOHC, T = turbo, V = common-rail (diesel), E = electronic injection (petrol).
+
+# L1-03 | Lubrication | Engine lubrication and the oil change
+@diagram lubrication
+@photo oil-filter
+@practical Perform a complete engine oil and filter change: warm engine, drain, inspect drained oil, replace drain plug washer, fit new filter (oil on the seal, tighten by hand ¾ turn after contact or per spec), refill to correct level, run, check for leaks, recheck level, reset service indicator.
+## Purpose of oil
+1. Reduce friction and wear (oil film separates metal parts).
+2. Cool pistons, bearings and the turbocharger (turbo shafts spin up to 200 000 rpm and run very hot).
+3. Clean: detergents hold soot and dirt in suspension until the filter traps them.
+4. Seal: helps rings seal.
+5. Protect against corrosion.
+
+## The oil circuit
+Sump → oil strainer (pickup) → **oil pump** (driven by the crankshaft) → **pressure relief valve** (limits maximum pressure) → **oil filter** (with bypass valve if clogged) → main gallery → crankshaft bearings, camshaft, valve train, turbo, piston-cooling jets → drains back to sump. Many diesels have an **oil cooler** (a heat exchanger using coolant; a leaking cooler puts oil into coolant or vice versa).
+**Oil pressure** is monitored by a pressure switch (red oil-can warning light) or sensor. Typical values: 0.5–1.5 bar at hot idle, 3–5 bar at higher rpm (check spec). **If the oil warning light comes on while driving, stop the engine immediately.**
+
+## Checking oil level
+Car on level ground, engine off for 5 minutes (or per manual), pull dipstick, wipe, reinsert fully, pull again. Level between MIN and MAX marks (the gap is usually ~1 litre on cars). Overfilling is also harmful: the crankshaft whips the oil into foam and seals can leak.
+
+## Oil change procedure (car)
+1. Warm the engine briefly (warm oil drains better) – careful: hot oil burns.
+2. Lift safely (L0-01), place drain pan.
+3. Remove drain plug; inspect oil colour, smell (fuel smell = injector or dilution problem), look for metal particles or milky emulsion.
+4. Fit a **new sealing washer** (copper or aluminium) on the drain plug; tighten to spec (often 30–40 N·m on aluminium sumps – do not over-tighten, the thread strips easily).
+5. Remove old filter (filter wrench); make sure the old rubber seal came off with it (a double seal leaks massively).
+6. Lubricate the new filter's seal with clean oil; screw on by hand until contact, then the specified extra turn (often ¾ turn). Cartridge-type filters (paper element in a housing, e.g. Toyota 1GD/2GD, many Mercedes) need new O-rings and the housing cap tightened to spec (often 25 N·m).
+7. Refill with the correct grade and quantity from the manual, start, check the warning light goes out within seconds, check for leaks, stop, wait, check level again.
+8. Record mileage and date; reset service reminder.
+
+## Oil consumption
+Some consumption is normal (up to about 0.5 L per 1 000 km in older engines is commonly tolerated; check manufacturer). Causes of higher consumption: worn rings (blue smoke under load), worn valve stem seals (blue smoke at start or after idling), turbo seal leakage, PCV (positive crankcase ventilation) valve stuck, external leaks.
+
+?? If the oil pressure warning light comes on while driving, you should:
++ Stop the engine as soon as safely possible and investigate
+- Continue to the next town
+- Increase engine speed
+- Turn on the air conditioning
+= Without pressure, bearings and the turbo fail within minutes.
+?? Why must the drain plug washer be replaced?
++ It is a crush washer that seals by deforming; reused it may leak
+- It is decorative
+- It contains the oil grade
+- It is magnetic
+= Copper/aluminium washers deform once to seal.
+?? Which component limits maximum oil pressure?
+- Oil filter
++ Pressure relief valve
+- Dipstick
+- Oil cooler
+= The relief valve opens to return oil to the sump when pressure is too high.
+?? Fuel smell in drained engine oil suggests:
++ Fuel dilution – e.g. leaking injectors, excessive DPF regeneration, or misfires
+- Perfect condition
+- Coolant leak
+- Too much air filter
+= Fuel thins the oil and reduces protection.
+?? Why is overfilling oil harmful?
++ The crankshaft whips oil into foam, reducing lubrication and pushing oil past seals
+- It makes oil cheaper
+- It improves pressure
+- There is no harm
+= Aerated oil cannot be pumped effectively.
+?? What must you check when removing an old spin-on oil filter?
++ That the old rubber seal came off with it
+- That it is warm
+- The filter colour
+- That it contains water
+= A doubled seal will blow out and drain the engine.
+?? Blue smoke mainly at start-up after standing indicates:
++ Worn valve stem seals
+- Coolant burning
+- Rich fuel mixture
+- Normal condensation
+= Oil seeps past worn stem seals while standing and burns at start.
+?? Why does a turbocharged engine need especially good oil?
++ The turbo shaft spins extremely fast and hot and depends entirely on engine oil
+- Turbos use their own fuel
+- Turbos do not need oil
+- Oil makes the turbo quiet
+= Carbonised oil in turbo bearings is a leading cause of turbo failure.
+
+# L1-04 | Cooling | The cooling system
+@diagram cooling
+@photo radiator
+@practical Perform a cooling system check: cold engine, inspect hoses, check level and concentration (refractometer or hydrometer), pressure-test the system and cap, check fan operation, and bleed air after refilling.
+Burning fuel produces much more heat than useful work: about one third of the fuel energy goes into the coolant. Without cooling, the engine overheats in minutes.
+
+## Components
+- **Water pump**: driven by belt or timing belt, circulates coolant. Failure signs: leak from the weep hole, bearing noise, overheating.
+- **Thermostat**: a valve that stays closed until the engine reaches operating temperature (typically opens at 82–90 °C), letting the engine warm quickly, then opens to send coolant to the radiator. Stuck closed → overheating; stuck open → engine stays cold, poor heater, higher fuel use.
+- **Radiator**: thin tubes and fins exchange heat with air. Clogged fins (dust, insects, mud – very common on Cameroonian roads) or internal scale reduce cooling.
+- **Fan**: mechanical viscous fan (Hilux, Land Cruiser, trucks; a fluid coupling locks up when hot) or electric fan controlled by a temperature switch or ECU.
+- **Pressure cap**: holds the system at about 0.9–1.4 bar, raising boiling point to around 120 °C.
+- **Expansion tank (reservoir)**: holds the extra coolant as it expands.
+- **Hoses, heater core** (small radiator inside the dashboard for cabin heat), **temperature sensor** (for gauge and ECU).
+
+## Coolant
+Antifreeze concentrate (ethylene glycol + inhibitors) mixed with water. Even in hot climates it is needed: it raises the boiling point and prevents corrosion. Toyota uses pink "Super Long Life Coolant" (pre-mixed 50 %). Never mix different coolant technologies without flushing (some react and form sludge).
+
+## Overheating – causes (also see Diagnostics)
+Low coolant (leak), failed thermostat, blocked radiator, broken fan or viscous coupling, failed water pump, slipping belt, air lock after refilling, head gasket leak pushing combustion gas into coolant, wrong ignition/injection timing, overloading in heat.
+**If the gauge climbs to red: stop, switch off, wait.** Continuing destroys head gaskets and can seize the engine. (In an emergency you can turn on the cabin heater to full hot and fan to full to remove some heat while finding a safe place to stop.)
+
+## Bleeding air
+After refilling, air pockets cause overheating and a cold heater. Many engines have **bleed screws**; otherwise run with the cap off (cold start only), heater on hot, squeezing hoses until no more bubbles, then top up and close.
+
+?? What does the thermostat do?
++ Keeps coolant from the radiator until the engine reaches operating temperature
+- Measures oil pressure
+- Controls fuel injection
+- Charges the battery
+= It lets the engine warm up fast and stay at a stable temperature.
+?? Why does the cooling system run under pressure?
++ To raise the coolant's boiling point to about 120 °C
+- To push coolant into the cylinders
+- To make the radiator lighter
+- To avoid using a water pump
+= Each 0.1 bar adds roughly 2–3 °C to the boiling point.
+?? A thermostat stuck open causes:
++ Engine running too cold, weak cabin heat, higher fuel consumption
+- Immediate overheating
+- Brake failure
+- No start
+= Coolant goes to the radiator all the time.
+?? Coolant leaking from a small hole under the water pump indicates:
++ The pump seal is failing (weep hole)
+- Normal operation
+- Head gasket failure
+- Low fuel
+= The weep hole shows seal wear before the bearing fails.
+?? On a Hilux with a mechanical fan, overheating at low speed and in traffic may be caused by:
++ A failing viscous fan coupling that no longer locks up
+- New tyres
+- A full fuel tank
+- Clean radiator fins
+= When hot, the viscous fan should become hard to turn with the engine off (use a rag, never with engine running).
+?? What should a driver do if the temperature gauge reaches red?
++ Stop safely, switch off, let it cool; do not open the cap hot
+- Drive faster for more airflow
+- Pour cold water on the hot engine
+- Remove the thermostat while driving
+= Continuing risks head gasket and engine seizure.
+?? Why is antifreeze needed even in tropical climates?
++ It raises the boiling point and contains corrosion inhibitors
+- It is not needed
+- Only for colour
+- To freeze the radiator
+= Water alone rusts the engine and boils earlier.
+?? Air bubbles constantly in the expansion tank with a running engine can indicate:
++ Combustion gas leaking into coolant (head gasket or cracked head)
+- Normal circulation
+- Too much oil
+- A good thermostat
+= Confirm with a block (combustion leak) tester using blue fluid that turns yellow.
+
+# L1-05 | Air intake | Air intake, filters and turbochargers
+@diagram turbo
+@photo turbocharger
+@practical Remove, inspect and clean/replace an air filter; inspect intake hoses for cracks after the filter (unfiltered dust entry). Check turbo shaft play by hand with engine off and cold.
+An engine needs about 14.7 kg of air to burn 1 kg of petrol. A 2.5 L diesel at full load can breathe several cubic metres of air per minute. Every grain of dust that enters acts like sandpaper on pistons, rings and cylinder walls: this is called **dusting**, and it can destroy an engine in a few thousand kilometres.
+
+## Air filter
+Paper element in a box. In dusty conditions (Harmattan, laterite roads in the East and North regions), inspect every 2 500–5 000 km. Many trucks and Caterpillar machines have a **pre-cleaner** (cyclone), a **dust valve** (rubber flap that empties collected dust) and a **restriction indicator** (shows red when the filter is blocked). A clogged filter causes black smoke on diesels, loss of power and higher fuel consumption. **Never run without a filter and never blow it out with high-pressure air from the inside** – that tears the paper.
+After the filter, every hose and clamp must be airtight: a split hose lets in unfiltered air.
+
+## Snorkels
+Raised air intakes on Land Cruisers and Hilux take cleaner air from roof height and allow wading; but water entering the intake (**hydrolock**) bends connecting rods immediately. Water cannot be compressed.
+
+## Turbocharger
+A turbocharger uses exhaust gas energy to spin a **turbine**, which drives a **compressor** on the same shaft, pushing extra air into the engine (**boost pressure**, typically 0.8–2.0 bar above atmosphere). More air allows more fuel → more power from a smaller engine.
+- **Wastegate**: a valve that lets exhaust bypass the turbine to limit boost (e.g. Toyota 1KZ-TE, 2KD-FTV early).
+- **VGT/VNT (variable geometry turbo)**: movable vanes adjust boost; can stick from soot (e.g. Toyota 1KD-FTV later, 1GD, Nissan YD25 later, Hyundai D4CB later). Symptom: limp mode, loss of power, overboost codes.
+- **Intercooler**: radiator that cools compressed air (cooler air is denser), on top of the engine (Hilux) or in front of the radiator.
+### Turbo care
+Warm up gently, avoid switching off immediately after hard driving (idle 30–60 s so oil can cool the bearings, unless the engine has an automatic system), change oil on time, keep air filter perfect.
+### Turbo failure signs
+Blue/grey smoke, oil in the intercooler and hoses, whistling or siren noise, shaft play with blade contact against the housing, low boost.
+**Important**: most turbos fail because of oil starvation, dirty oil or dust/foreign objects – find and fix the cause before fitting a new turbo or it will fail again.
+
+?? Why is dust entering the engine so destructive?
++ It acts as an abrasive, wearing rings, pistons and cylinders rapidly
+- It cools the engine too much
+- It improves combustion
+- It only affects paint
+= "Dusting" can ruin an engine in a short distance.
+?? What powers a turbocharger's turbine?
+- The battery
++ Exhaust gas energy
+- The cam belt
+- Brake pressure
+= Exhaust gas spins the turbine, which drives the compressor.
+?? A wastegate's job is to:
++ Limit boost pressure by bypassing exhaust around the turbine
+- Increase fuel
+- Filter oil
+- Cool the intercooler
+= Without it boost would rise uncontrollably.
+?? What is hydrolock?
++ Engine damage when water enters cylinders; water cannot be compressed
+- A type of hydraulic clutch
+- A gearbox lock
+- A brake fluid test
+= Wading too deep without a snorkel is a classic cause.
+?? Why should a turbo engine idle briefly after hard driving?
++ To let oil and coolant remove heat from the turbo bearings
+- To charge the air conditioning
+- To fill the fuel tank
+- To warm the tyres
+= Switching off a red-hot turbo can carbonise the oil in its bearings.
+?? Before fitting a replacement turbo, you must:
++ Find and fix the cause of failure (oil supply, oil quality, air filter, foreign objects)
+- Remove the air filter
+- Use thicker brake fluid
+- Nothing else
+= Otherwise the new turbo will fail the same way.
+?? An intercooler:
++ Cools the compressed intake air to increase its density
+- Heats the cabin
+- Cools engine oil only
+- Is part of the exhaust
+= Denser air allows more fuel and lower combustion temperatures.
+?? Correct way to clean a lightly dusty air filter (if cleaning allowed at all):
++ Tap gently or blow low-pressure air from the clean side outward; replace if damaged or heavily clogged
+- Wash with diesel
+- Blow high-pressure air from the outside in
+- Hit it with a hammer
+= Air must flow opposite to normal flow; high pressure tears the paper.
+
+# L1-06 | Fuel | Fuel basics, fuel quality and water separation
+@diagram fuel-diesel-basic
+@photo fuel-filter
+@practical Drain water from a diesel fuel filter/sedimenter, replace the fuel filter, and prime (bleed) the system using the hand pump until no air remains.
+## Petrol
+Rated by **octane number** (RON: research octane number): resistance to knocking (uncontrolled early ignition). Use at least the octane the manufacturer specifies. Low octane or contaminated petrol → knocking (metallic pinging under load), power loss, and in modern engines the knock sensor retards timing.
+
+## Diesel
+Rated by **cetane number** (ignition quality) and sulphur content (ppm = parts per million). Modern common-rail engines with DPF (diesel particulate filter) require low-sulphur fuel (e.g. 10–50 ppm). In Cameroon and much of the region, diesel quality varies and higher-sulphur diesel exists: for this reason, many vehicles sold new in Africa are "Euro 2/3" versions without DPF (e.g. Hilux and Land Cruiser for general markets). Importing a European-spec Euro 5/6 vehicle with DPF and AdBlue can lead to repeated failures on high-sulphur fuel.
+
+## Water and dirt: the number-one diesel killer
+Diesel injection systems are built to tolerances of 2–3 micrometres (0.002–0.003 mm). Water causes corrosion and seizure of pumps and injectors; dirt erodes them. Common sources: tanks at roadside sellers, condensation in half-empty tanks, contaminated jerrycans, rusty storage drums.
+- **Water separator / sedimenter**: a bowl in the fuel filter where water sinks. Many vehicles have a **water-in-fuel warning light** (a drop symbol). **Drain it at every service and whenever the light comes on**.
+- **Fuel filter**: replace on schedule – more often with poor fuel (e.g. every 10 000 km or less). Use quality filters; fake filters are common and let dirt through.
+- **Priming**: after a filter change or running out of fuel, air must be pumped out with the hand primer (a plunger or rubber bulb on top of the filter). Air in a diesel system causes hard starting, stalling or no start.
+
+## Adulterated fuel
+Mixing petrol into diesel (or kerosene/paraffin) reduces lubrication and damages injection pumps. Diesel in a petrol engine causes heavy smoke and misfire. If a wrong fuel was filled: **do not start the engine**; drain the tank.
+
+## Fuel storage good practice
+Buy from reputable stations, keep tanks above a quarter full (less condensation), filter fuel from drums through a fine filter funnel, fit an additional pre-filter with water separator on vehicles used in remote areas (a very common upgrade for Land Cruisers and trucks).
+
+?? Octane number describes petrol's:
++ Resistance to knocking (uncontrolled ignition)
+- Colour
+- Energy price
+- Sulphur content
+= Higher octane resists pre-ignition under compression.
+?? Why is water so harmful in diesel injection systems?
++ Precision parts with micrometre tolerances corrode and seize; water does not lubricate
+- Water increases power
+- Water blocks the exhaust
+- It is not harmful
+= Pumps and injectors depend on diesel for lubrication.
+?? When the water-in-fuel warning light comes on, you should:
++ Drain the water separator as soon as possible
+- Ignore it
+- Add engine oil to the tank
+- Replace the battery
+= The bowl is full; water will soon pass to the pump.
+?? What must you do after changing a diesel fuel filter?
++ Prime/bleed the system with the hand pump to remove air
+- Nothing
+- Add petrol to the filter
+- Disconnect the injectors permanently
+= Air prevents fuel delivery and causes no-start.
+?? Why can European Euro 5/6 diesels with DPF have trouble in regions with high-sulphur fuel?
++ Sulphur and ash damage the DPF and catalysts and increase regeneration problems
+- They run on petrol
+- The tyres are different
+- Their radios do not work
+= Low-sulphur fuel and low-ash oil are required for DPF systems.
+?? If a driver filled petrol into a diesel car, what is the best action?
++ Do not start the engine; drain the tank and lines
+- Start and drive fast to burn it
+- Add engine oil to compensate
+- Add sugar
+= Running circulates petrol through the pump and injectors, damaging them.
+?? Why keep a diesel tank above a quarter full when parked for long periods?
++ It reduces condensation of moisture inside the tank
+- It makes the car heavier and safer
+- The fuel gauge works better
+- It is required by law
+= Less air space means less water condensation.
+?? Knocking (pinging) under acceleration on a petrol engine can be caused by:
++ Low-octane or contaminated petrol, carbon deposits, or overheating
+- New tyres
+- A clean air filter
+- Full fuel tank
+= Knock sensors reduce timing but power drops and damage can occur.
+
+# L1-07 | Maintenance | Belts, hoses and the complete periodic service
+@photo serpentine-belt
+@practical Carry out a complete minor service on a vehicle following the checklist in this lesson, record results on a job card, and present findings to a "customer" in plain language.
+## Drive belts
+- **V-belt**: older, wedge-shaped (e.g. Hilux 5th gen, 1HZ Land Cruiser), needs tension adjustment.
+- **Poly-V (serpentine, ribbed) belt**: one wide flat belt with ribs driving alternator, water pump, power steering pump, A/C compressor, often with an automatic tensioner.
+Inspect for cracks across the ribs, glazing (shiny surface), fraying, missing chunks, oil contamination. Squealing at start or when turning the steering on full lock = slipping belt or worn tensioner. Check pulleys for wobble and noise.
+
+## Hoses
+Squeeze coolant hoses when cold: they must be firm, not soft/spongy or hard/cracked. Swollen ends near clamps signal internal breakdown. Check fuel hoses, vacuum hoses, brake hoses (cracks, bulges) and turbo/intercooler hoses (oil wetness is a turbo seal sign).
+
+## Periodic service checklist (minor service)
+1. Read the customer complaint, check warning lights on the dash with ignition on and engine running.
+2. Engine oil and filter (L1-03).
+3. Air filter check/replace (L1-05). Cabin filter.
+4. Fuel filter / water drain (diesel) (L1-06).
+5. Coolant level and condition, hoses (L1-04).
+6. Brake fluid level and colour; brake pads and discs thickness, drums (Level 2).
+7. Belts and tensioners.
+8. Battery terminals clean and tight; battery voltage/test (Level 2).
+9. Lights, horn, wipers, washer fluid.
+10. Tyres: pressure, tread depth, uneven wear, sidewall damage, spare wheel, wheel-nut torque.
+11. Steering and suspension: ball joints, tie rod ends, bushes, shock absorber leaks (Level 2).
+12. Underbody: leaks (engine, gearbox, axles), exhaust mountings, propeller shaft joints, greasing of grease nipples (trucks and 4×4s: propeller shaft U-joints, slip yokes, leaf-spring shackles, king pins on trucks).
+13. Gearbox, transfer and differential oil levels (and change per schedule).
+14. Road test, re-check for leaks, reset service light, fill the job card and service booklet.
+
+## Major service additions
+Spark plugs (petrol), valve clearance check (where specified), timing belt and water pump (at interval), coolant replacement, brake fluid replacement (every 2 years typically), automatic transmission fluid, differential and transfer oils, injector check, A/C service.
+
+## Grease
+Use lithium-complex or calcium-sulphonate grease for chassis points; pump until fresh grease appears at the seal, wipe off excess. Do not over-grease sealed CV-joint boots or wheel bearings without the correct procedure.
+
+?? Squealing from the engine at start-up that stops after warm-up usually indicates:
++ A slipping or worn drive belt / tensioner
+- Low tyre pressure
+- Engine bearing failure
+- Fuel pump noise
+= Belts slip more when cold and damp.
+?? A coolant hose that feels soft and spongy when squeezed cold:
++ Is deteriorating inside and should be replaced
+- Is perfect
+- Needs more pressure
+- Is a fuel hose
+= Rubber breaks down from heat and oil contamination.
+?? Oil wetness inside the intercooler hoses suggests:
++ Turbo seal leakage or excessive crankcase blow-by
+- Normal condensation only
+- Coolant leak
+- Brake fluid leak
+= A thin film can be normal from the breather; pools of oil are not.
+?? Which item belongs to a major service rather than a minor service on most vehicles?
++ Timing belt and water pump replacement at the specified interval
+- Checking tyre pressure
+- Topping up washer fluid
+- Checking lights
+= Timing belt replacement is interval-based and time-consuming.
+?? What is a serpentine (poly-V) belt?
++ One ribbed belt driving several accessories, often with an automatic tensioner
+- A timing chain
+- A seat belt
+- A type of tyre
+= Its ribs grip pulleys efficiently.
+?? Why grease propeller shaft U-joints on 4×4s and trucks?
++ To prevent wear and failure of the needle bearings
+- To make them quieter only
+- To improve fuel economy dramatically
+- They never need grease
+= Dry U-joints wear, vibrate and can break.
+?? The last steps of a service are:
++ Road test, re-check for leaks, reset indicator, document on job card and service booklet
+- Leave immediately
+- Disconnect the battery
+- Remove the air filter
+= Verification and documentation complete the job.
+?? Belt cracks across the ribs indicate:
++ Age and fatigue – plan replacement
+- A new belt
+- Correct tension
+- That it is a timing belt
+= Several cracks per inch means the belt is near the end of its life.
+
+# L1-08 | Exhaust | Exhaust system and smoke colours
+@diagram smoke
+@practical Inspect an exhaust system for leaks (listen at cold start, feel for pulses with a gloved hand at a safe distance), check mountings, and record smoke colour at start, idle and under load.
+## Components
+Exhaust manifold (collects gas from cylinders) → turbo (if fitted) → **catalytic converter** (converts harmful gases: CO, HC – hydrocarbons, NOx – nitrogen oxides – into CO₂, water and nitrogen) → **DPF** (diesel particulate filter, on modern Euro 5/6 diesels) → silencers (mufflers) → tail pipe. **Lambda (oxygen) sensors** before and after the catalytic converter on petrol cars tell the ECU the mixture quality.
+Exhaust leaks before the oxygen sensor confuse the ECU; leaks under the cabin can let carbon monoxide into the vehicle. A ticking noise at cold start that disappears when warm often means a cracked manifold or blown manifold gasket.
+
+## Reading smoke – a quick diagnostic tool
+| Colour | Meaning | Common causes |
+|---|---|---|
+| **Black** | Too much fuel for the air (incomplete combustion) | Clogged air filter, leaking or worn injectors, turbo not boosting, boost hose split, EGR stuck open, overloading, wrong injection timing |
+| **Blue / blue-grey** | Burning engine oil | Worn rings, valve stem seals, turbo seals, overfilled oil, PCV fault |
+| **White (thick, sweet smell, persists hot)** | Burning coolant | Head gasket, cracked head, leaking EGR cooler (common on some diesels) |
+| **White/grey (cold diesel, disappears when warm)** | Unburnt fuel at low temperature | Weak glow plugs, low compression, late timing, water in fuel |
+| **Thin white vapour on cold mornings** | Normal water condensation | Disappears after warm-up |
+
+Smoke must always be judged in context: at cold start, at idle, under acceleration, and hot.
+
+?? What does a catalytic converter do?
++ Converts CO, hydrocarbons and NOx into less harmful gases
+- Increases boost pressure
+- Cools the coolant
+- Silences the engine only
+= Platinum, palladium and rhodium catalysts trigger chemical reactions.
+?? Thick black smoke under acceleration on a diesel usually means:
++ Too much fuel for the available air (e.g. clogged air filter, leaking injectors, boost leak)
+- Burning coolant
+- Burning oil only
+- Perfect combustion
+= Black smoke is soot from incomplete combustion.
+?? Blue smoke indicates:
++ Engine oil being burnt
+- Excess fuel
+- Coolant burning
+- Normal condensation
+= Rings, valve seals or turbo seals are the usual suspects.
+?? Thick white sweet-smelling smoke that continues when the engine is hot suggests:
++ Coolant entering combustion (head gasket, cracked head, EGR cooler)
+- Normal condensation
+- Rich mixture
+- Clean injectors
+= Check coolant level loss and combustion gas in coolant.
+?? A ticking exhaust noise at cold start that fades when warm often comes from:
++ A cracked manifold or blown manifold gasket that seals when expanded hot
+- Tyres
+- The horn
+- The battery
+= Metal expansion closes small cracks.
+?? Why are exhaust leaks under the cabin dangerous?
++ Carbon monoxide can enter the cabin
+- They improve fuel economy
+- They damage the radio
+- They are not dangerous
+= CO poisoning causes headaches, drowsiness and death.
+?? What do oxygen (lambda) sensors measure?
++ Remaining oxygen in the exhaust to judge air-fuel mixture
+- Tyre pressure
+- Oil temperature
+- Battery charge
+= The ECU corrects fuel quantity based on their signal.
+?? Grey-white smoke on a cold diesel that clears when warm is commonly caused by:
++ Weak glow plugs, low compression or late injection timing
+- A blown head gasket only
+- Too much air
+- Brake wear
+= Unburnt fuel vapour appears white/grey when combustion is cold.

@@ -1,0 +1,211 @@
+%LEVEL HON | Honda specialist module | Honda cars and SUVs in Cameroon 1995–2025: identification, i-VTEC engines, gearboxes, hybrids and known faults.
+
+# HON-01 | Honda | Identifying Honda vehicles and engines; VTEC explained
+@practical Locate the VIN, model code and engine code on a Honda (e.g. CR-V or Civic); read codes with a scan tool; check valve clearance on a D/B/K-series engine following the manual.
+Honda vehicles common in Cameroon: **Civic** (EK, EU/EP, FD, FB, FC, FE), **Accord** (CG/CF, CL/CM, CP, CR, CV), **CR-V** (RD1, RD4–7, RE, RM, RW, RS), **Pilot**, **Fit/Jazz** (GD, GE, GK), **HR-V** (GH, RU), **City**, **Odyssey** and some **Ridgeline** imports (USA).
+
+## Honda engine codes
+Honda engine codes are letter + number series: the letters are the family, numbers the displacement, then version code.
+| Family | Examples | Used in |
+|---|---|---|
+| **D-series** (1.3–1.7 L) | D15, D16, D17 | Civic 1990s–2005 |
+| **B-series** (1.6–2.0 L) | B18, B20 | CR-V RD1, Civic/Integra |
+| **F-series** (2.0–2.3 L) | F20, F22, F23 | Accord 1990s |
+| **K-series** (2.0–2.4 L, chain) | K20, K24 | CR-V 2002+, Accord 2003+, Civic Si |
+| **L-series** (1.2–1.5 L) | L13, L15 | Fit/Jazz, City, HR-V |
+| **R-series** (1.8–2.0 L) | R18, R20 | Civic FD/FB, CR-V (some markets) |
+| **J-series** (V6, belt) | J30, J35 | Accord V6, Pilot, Odyssey, Ridgeline |
+| **N-series** (i-DTEC diesel) | N22, N16 | Europe CR-V/Civic/Accord diesel |
+| **Earth Dreams** (turbo/direct) | L15B turbo, K20C | Civic FC, CR-V RW |
+
+## VTEC and i-VTEC
+**VTEC** (Variable valve Timing and lift Electronic Control) switches between two cam profiles using oil pressure: a mild cam for economy and a high-lift cam for power at higher rpm. **i-VTEC** adds continuous camshaft phasing (VTC). Oil level and quality are critical – low oil causes VTEC codes (e.g. P2646/P2647 VTEC oil pressure switch) and noisy VTC actuators (rattle at cold start on K-series).
+
+## Diagnostics
+Honda dealer software is **HDS** (Honda Diagnostic System, i-HDS). Older pre-1996 Hondas show flash codes on the ECU LED or via the service check connector.
+
+?? VTEC switches between cam profiles using:
++ Engine oil pressure controlled by a solenoid
+- A cable
+- Coolant
+- Brake fluid
+= Low oil level stops VTEC working.
+?? Which Honda engine family uses a timing belt (V6)?
++ J-series (J30/J35)
+- K-series
+- L-series
+- R-series
+= K, L and R use chains.
+?? Honda dealer diagnostic software is:
++ HDS
+- Xentry
+- Techstream
+- MUT-III
+= Honda Diagnostic System.
+?? The K24 engine is found in:
++ CR-V and Accord (2002+)
+- Fit 1.3
+- Civic 1995 only
+- Trucks
+= 2.4 L DOHC i-VTEC with timing chain.
+?? A rattle for 1–2 seconds at cold start on a K-series often comes from:
++ The VTC actuator (cam phaser)
+- Wheel bearing
+- Exhaust tip
+- Wipers
+= Known item; check oil level and replace actuator if persistent.
+?? Many Honda engines need periodic:
++ Valve clearance checks/adjustment (screw-type adjusters)
+- Timing chain replacement every 10 000 km
+- Turbo rebuilds
+- Air brake service
+= Tight exhaust valves cause poor idle and burnt valves.
+?? i-VTEC adds to VTEC:
++ Continuous camshaft phasing (VTC)
+- A turbocharger
+- A diesel pump
+- An extra gearbox
+= Variable timing plus lift switching.
+?? The L15 engine is found in:
++ Fit/Jazz, City, HR-V
+- Pilot V6
+- Ridgeline
+- Accord V6
+= 1.5 L SOHC/DOHC i-VTEC.
+
+# HON-02 | Honda | Honda gearboxes, AWD and known faults by model
+@practical Change Honda automatic fluid with genuine ATF DW-1 by drain-and-fill (repeat as specified); check CR-V rear differential fluid (Dual Pump Fluid); diagnose an A/C compressor clutch gap on a CR-V.
+## Gearboxes
+- **Honda automatics** use their own design (parallel shafts with clutches, not planetary sets on older models). They are very sensitive to fluid type: use **Honda ATF DW-1** (formerly Z1). Wrong fluid causes shuddering and harsh shifts.
+- Early 2000s V6 Accord/Odyssey/Pilot 5-speed automatics had known failures (overheating of clutch packs, 3rd/4th gear); updates and an external filter/cooler help.
+- **CVT** (Fit, Civic FC, HR-V, CR-V RW): use Honda HCF-2; judder at low speed is often cured by software updates and fluid change.
+- **Real Time 4WD** (CR-V, HR-V, Pilot): dual-pump rear differential engages rear wheels when the front slips. Needs **Honda Dual Pump Fluid II** changed at intervals; old fluid causes a groaning/shudder when turning at low speed.
+
+## Known faults by model
+| Model | Known issues |
+|---|---|
+| **Civic EK/EU (D-series)** | Distributor/igniter, main relay (no start when hot), rust in rear arches |
+| **Civic FD (R18)** | Rear camber (tyre inner wear), engine mount, A/C compressor clutch |
+| **Civic FB/FC** | CVT judder, A/C condenser leaks (stone damage), 1.5 turbo fuel dilution in cold/short trips |
+| **Accord CL/CM, CP** | Automatic gearbox wear (V6), power steering hoses, A/C compressor |
+| **CR-V RD1 (B20)** | Rust, rear differential fluid neglected, distributor |
+| **CR-V RE/RM (K24 / R20)** | A/C compressor clutch failure (air gap too large), VTC rattle, door lock actuators, rear diff fluid |
+| **CR-V RW (1.5 turbo)** | Oil dilution with fuel (check oil level rising, smell) – software updates |
+| **Fit/Jazz GD/GE** | CVT (GD) judder/failure, ignition coils, EPS |
+| **Pilot/Odyssey (J35)** | Timing belt interval, VCM (cylinder deactivation) causing oil consumption and misfires on some, gearbox |
+| **HR-V** | CVT, suspension noise |
+
+## Honda service rules
+- Follow the **Maintenance Minder** codes (A = oil change, B = oil + inspection; sub-codes 1–9 for tyres, filters, fluids, belts, spark plugs, coolant, brake fluid) – shorten in severe use.
+- Main relay (older Hondas): failure causes no-start when hot; resolder or replace.
+- Use genuine Honda fluids (ATF DW-1, CVT HCF-2, Dual Pump Fluid, Honda power steering fluid).
+
+?? Which ATF must Honda automatics use?
++ Honda ATF DW-1 (formerly Z1) or exactly specified Honda fluid
+- Any red Dexron fluid
+- Engine oil
+- Brake fluid
+= Honda gearboxes are very fluid-sensitive.
+?? A CR-V groans or shudders turning at low speed. Likely cause:
++ Old rear differential (Dual Pump) fluid
+- Engine oil too new
+- Clean air filter
+- Low washer fluid
+= Change with Honda Dual Pump Fluid.
+?? A common CR-V RE/RM A/C problem is:
++ Compressor clutch air gap too large / clutch failure
+- DPF clogging
+- Air brakes
+- Track tension
+= Shimming or clutch replacement restores cooling.
+?? Older Hondas that won't start when hot (cranks OK) often have:
++ A failing main relay (cracked solder joints)
+- Flat tyres
+- Too much oil
+- Bad radio
+= The fuel pump loses power when the relay heats.
+?? 1.5 turbo Honda engines (CR-V RW/Civic) may suffer from:
++ Fuel dilution of the oil (rising oil level)
+- Leaf spring breakage
+- Air suspension leaks
+- No known issue
+= Software updates and checking oil level.
+?? Honda Maintenance Minder code "A" means:
++ Oil change
+- Replace timing belt
+- Air brake check
+- Tyre change only
+= B = oil change + inspection.
+?? Pilot/Odyssey J35 engines with VCM may show:
++ Oil consumption and misfires on some versions
+- No faults
+- Diesel injector leaks
+- Air brake failures
+= Variable Cylinder Management deactivates cylinders.
+?? Civic FD rear tyres wearing on the inside edge often come from:
++ Rear camber setting
+- Engine misfire
+- Low coolant
+- Old battery
+= Adjust alignment (adjustable arms on some).
+
+# HON-03 | Honda | Honda hybrids and electronics
+@practical Identify the high-voltage components of a Honda hybrid (IMA or i-MMD); check the 12 V battery and IMA battery status codes with a scan tool under supervision.
+## IMA (Integrated Motor Assist) – Civic Hybrid, Insight, CR-Z, Jazz Hybrid (2000s)
+A thin electric motor between engine and gearbox assists the engine; battery about 100–200 V (NiMH). Common fault: **IMA battery degradation** (IMA light, no assist, recalibration cycles).
+## i-MMD / e:HEV (Accord Hybrid, CR-V Hybrid, Jazz e:HEV, HR-V e:HEV, Civic e:HEV)
+Two electric motors; the engine mostly drives a generator; a clutch connects the engine directly at highway speed. High voltage up to ~500–700 V. Same safety rules as Toyota hybrids (orange cables, service plug, wait time, verify zero voltage).
+## Honda electronics notes
+- **Immobiliser**: keys must be programmed with HDS; "immobiliser light flashing" = key not recognised.
+- **SRS**: Takata inflator recalls affected many Honda models (Civic, Accord, CR-V, Fit, Pilot from the 2000s) – check by VIN.
+- **EPS** (electric power steering) faults with low voltage.
+- **Idle relearn** after battery disconnection or throttle body cleaning is required on many models.
+
+?? Honda's early hybrid system is called:
++ IMA – Integrated Motor Assist
+- KDSS
+- PowerShift
+- Super Select
+= Motor between engine and gearbox.
+?? Which recall affected many Honda models from the 2000s?
++ Takata airbag inflators
+- Leaf springs
+- Air dryers
+- Track rollers
+= Check by VIN.
+?? Honda i-MMD hybrids reach high voltages of about:
++ 500–700 V
+- 12 V
+- 24 V
+- 48 V only
+= HV training required.
+?? A flashing immobiliser light on a Honda means:
++ The key is not recognised
+- Fuel tank full
+- Low tyre pressure
+- Normal operation
+= Programming with HDS.
+?? After disconnecting the battery on many Hondas you should:
++ Perform an idle relearn
+- Replace the ECU
+- Change tyres
+- Add coolant
+= Otherwise idle may be unstable.
+?? A common failure on older IMA hybrids is:
++ IMA battery degradation
+- Timing belt on L-series
+- Air brakes
+- Leaf spring
+= IMA warning light and loss of assist.
+?? In i-MMD hybrids, at highway speed the engine can:
++ Drive the wheels directly through a clutch
+- Never drive the wheels
+- Run on diesel
+- Charge only the 12 V battery
+= At other times it mainly drives a generator.
+?? Before working on a Honda hybrid HV system you must:
++ Follow the HV isolation procedure and verify zero voltage
+- Nothing special
+- Remove the tyres
+- Pour water on the battery
+= Same principles as any hybrid.

@@ -1,0 +1,351 @@
+%LEVEL MIT | Mitsubishi specialist module | Mitsubishi and Mitsubishi Fuso vehicles sold in Cameroon 1995–2025: identification, engines, 4WD systems, service and known faults. Complete Levels 0–2 first for best results.
+
+# MIT-01 | Mitsubishi | Mitsubishi in Cameroon and how to identify the vehicle and engine
+@practical Find the VIN, model code, engine code and colour code on two Mitsubishi vehicles (e.g. an L200 and a Pajero or Canter) and decode the engine code.
+Mitsubishi pickups (L200/Triton), SUVs (Pajero, Pajero Sport, Outlander) and the light trucks and buses of **Mitsubishi Fuso** (Canter, Rosa – Fuso has been a Daimler Truck company since the 2000s but parts and engines remain Mitsubishi-derived) are common in Cameroon, both new through distributors and as used imports. Many L200s and Pajeros are used in NGO, mining, forestry and government fleets.
+
+## Mitsubishi engine codes
+Mitsubishi codes are easy to read: **first digit = number of cylinders**, **letter = engine type**, **digits = family/size**.
+| Letter | Meaning | Examples |
+|---|---|---|
+| **G** | Petrol (gasoline), older families | 4G63, 4G64, 4G93, 4G15, 6G72, 6G74, 6G75 |
+| **D** | Diesel, older families | 4D56 (2.5 L), 4D33, 4D34, 4D35 (Fuso) |
+| **M** | Newer diesel family | 4M40 (2.8 L), 4M41 (3.2 L), 4M42, 4M50, 4M51 (Fuso) |
+| **B / A** | Newer petrol families | 4B11, 4B12 (Lancer, Outlander, ASX), 4A92 |
+| **N** | Newest diesel family | 4N14 (2.3 L), 4N15 (2.4 L) – L200 KL/Triton, Pajero Sport KS |
+| **P** | Fuso truck diesel | 4P10 (3.0 L, Canter from ~2010) |
+So **4M41** = 4 cylinders, M-family diesel, 3.2 L; **6G75** = 6 cylinders, petrol, 3.8 L V6.
+
+## Model codes
+Mitsubishi model codes on the identification plate also identify the line, generation and drive: e.g. **K74T** (L200 3rd gen, 4WD, 2.5 diesel, "T" truck), **KB4T** (Triton/L200 4th gen 4WD), **KL1T/KL2T** (5th gen L200), **V46W/V26W** (Pajero 2nd gen), **V68W/V78W** (Pajero 3rd gen), **V88W/V98W** (Pajero 4th gen), **KH4W** (Pajero Sport 2nd gen), **KS1W** (Pajero Sport 3rd gen), **FE/FB** (Canter). Always order parts by full model code and VIN/frame number – engine and brake variants differ inside the same model name.
+
+## Diagnostic access
+Mitsubishi dealer software is **MUT-III** (Mitsubishi Universal Tester); Fuso uses its own tools. Most professional multi-brand scan tools read Mitsubishi engine, ABS, SRS and 4WD systems, and can perform injector code entry on common-rail engines. Older (pre-1997) Mitsubishis use a diagnostic connector with flash codes read by a voltmeter or LED (see the vehicle manual).
+
+?? In the engine code 4M41, the first digit "4" means:
++ Four cylinders
+- Fourth generation
+- 4.1 litres
+- Four-wheel drive
+= Mitsubishi codes start with the number of cylinders.
+?? The letter "G" in 6G74 indicates:
++ A petrol (gasoline) engine family
+- Gear-driven timing
+- Generation G
+- A diesel
+= D and M/N families are diesel.
+?? What does 6G75 describe?
++ A six-cylinder petrol V6 (3.8 L)
+- A 6-speed gearbox
+- A four-cylinder diesel
+- A truck axle
+= Used in Pajero 3rd/4th generation.
+?? Which software is Mitsubishi's dealer diagnostic tool?
++ MUT-III
+- Techstream
+- Xentry
+- Consult
+= Techstream = Toyota, Xentry = Mercedes, Consult = Nissan.
+?? The 4N15 engine is found in:
++ L200/Triton 5th generation and Pajero Sport 3rd generation
+- Pajero 1st generation
+- Canter 1990s
+- Lancer 1995
+= New-generation 2.4 L diesel with timing chain.
+?? Why order parts by model code and VIN, not just "L200"?
++ Engines, brakes and parts differ between generations and versions of the same model name
+- For colour only
+- It is required for tax
+- It does not matter
+= E.g. K74T and KB4T have different engines and chassis parts.
+?? Mitsubishi Fuso builds:
++ Light and medium trucks and buses such as the Canter and Rosa
+- Only motorcycles
+- Only sedans
+- Excavators only
+= Fuso is the truck and bus arm (today part of Daimler Truck).
+?? 4D56 means:
++ 4-cylinder D-family diesel (2.5 L)
+- 4-door, 56 kW
+- 4WD, 56th model
+- Petrol V6
+= Very common in L200, Pajero Sport, L300 and older Pajero.
+
+# MIT-02 | Mitsubishi | Mitsubishi diesel engines: 4D56, 4M40, 4M41, 4N15 and Fuso engines
+@practical On a 4D56 or 4M41, inspect timing/balance belt or chain condition per manual, drain the fuel water separator, check glow plugs, and record injector correction values on a common-rail version.
+| Engine | Size / type | Vehicles | Timing drive | Known issues to check first |
+|---|---|---|---|---|
+| **4D56 (non-turbo / turbo, indirect injection)** | 2.5 L, rotary pump | L200 K14–K74, L300, Pajero V20/V40, Pajero Sport K90 | **Timing belt + separate balance shaft belt** | Cylinder head cracks after overheating; **both belts must be replaced together at interval** – a failed balance belt can jump into the timing belt and destroy it; injection pump leaks; valve clearance adjustment |
+| **4D56 DI-D / CRDi (common rail, "HP" high-power)** | 2.5 L | L200/Triton KB4T, Pajero Sport KH | **Timing belt + balance belt** | Injector sealing washer leaks and carbon around injectors; injector wear from poor fuel; EGR/intake carbon; turbo VGT sticking on HP versions; DMF on manuals |
+| **4M40** | 2.8 L IDI turbo | Pajero V40/V60 (some), Delica, Canter (some) | **Timing chain** | Cylinder head cracking under overheating (known weakness); chain and tensioner wear; electronic pump on later versions |
+| **4M41 / 4M41 CRDi** | 3.2 L DI (mechanical/electronic pump, later common rail) | Pajero V60/V70/V80/V90, Pajero Sport (some), Triton (some markets) | **Chain** | Injector seat/washer leaks and carbon ("chuffing") on CR versions; injector wear; valve clearance (where adjustable); EGR |
+| **4N15 / 4N14** | 2.4 / 2.3 L CR, MIVEC variable valve timing | L200/Triton KL (2015+), Pajero Sport KS (2015+), Outlander/ASX diesel (4N14) | **Chain** | EGR and intake carbon; DPF on DPF versions (Euro markets); injector sensitivity to fuel quality; use specified low-ash oil where DPF |
+| **4D33 / 4D34 / 4D34T / 4D35 (Fuso)** | 4.2 / 3.9 / 4.6 L DI | Canter (older), Rosa bus | Gears | Overheating when overloaded, injector nozzle wear, injection pump maintenance; robust otherwise |
+| **4M50 / 4M51 (Fuso)** | 4.9 / 5.2 L | Canter (2000s), Rosa | Gears | Injection system (electronic/CR on later), turbo, EGR |
+| **4P10 (Fuso)** | 3.0 L CR | Canter (2010+), Rosa (some) | Chain | DPF/SCR on Euro versions, injectors, AdBlue where fitted |
+
+## Mitsubishi diesel service essentials
+- **4D56 belts**: replace the timing belt **and** balance shaft belt and both tensioners together (often every 90 000–100 000 km; follow the shorter severe-duty figure for dusty, heavy-load use). Inspect for oil contamination (crank or cam seal leaks).
+- Indirect-injection 4D56/4M40: keep the cooling system perfect – head cracks between valve seats and pre-chambers after overheating are the most expensive common failure.
+- Common rail (4D56 DI-D, 4M41 CR, 4N15): absolute cleanliness, new injector washers and hold-down bolts as specified, enter injector codes after replacement, check fuel filter and water separator often.
+- Oil: follow the manual (older engines often API CF-4/CH-4 15W-40; newer DPF engines low-SAPS 5W-30). In severe use, 5 000 km oil changes.
+
+?? On a 4D56, why must the balance shaft belt be replaced together with the timing belt?
++ A failed balance belt can get caught in the timing belt drive and cause the timing belt to fail
+- It is decorative
+- It drives the radio
+- It is never replaced
+= Replace both belts and tensioners as a set.
+?? Which Mitsubishi diesel uses a timing chain rather than a belt?
++ 4M41
+- 4D56
+- 4D56 DI-D
+- None of them
+= The 4M40/4M41 and 4N families use chains.
+?? A known weakness of the 4M40 is:
++ Cylinder head cracking after overheating
+- Air suspension failure
+- DPF clogging only
+- Petrol injector failure
+= Monitor coolant and temperature closely.
+?? Carbon deposits around 4M41 CR injectors usually mean:
++ Leaking injector sealing washers
+- Normal clean engine
+- Coolant overfill
+- Brake fluid leak
+= Repair before the injector seizes in its bore.
+?? The 4N15 engine features:
++ Common-rail injection, timing chain and MIVEC variable valve timing
+- Carburettor
+- Timing belt with balance belt
+- Mechanical inline pump
+= Used in the newest L200/Triton and Pajero Sport.
+?? Fuso 4D34T engines use which timing drive?
++ Gears
+- Rubber belt
+- Chain only
+- No timing drive
+= Typical of truck diesels.
+?? What must be done after replacing a common-rail injector on a 4D56 DI-D?
++ Enter the injector correction code into the ECU
+- Nothing
+- Replace the balance belt
+- Change tyres
+= Uncoded injectors cause uneven running and smoke.
+?? In severe use (dust, heat, loads), oil changes on Mitsubishi diesels should be about every:
++ 5 000 km
+- 40 000 km
+- 100 000 km
+- Never
+= Check the manual's severe schedule.
+
+# MIT-03 | Mitsubishi | Mitsubishi petrol engines and cars: 4G, 6G, 4B, 4A families
+@practical Replace spark plugs and check the timing belt condition on a 6G72/6G74 V6; clean the throttle body and perform idle learning on a 4B11.
+| Engine | Size | Vehicles | Timing | Known issues |
+|---|---|---|---|---|
+| **4G13 / 4G15 / 4G18** | 1.3 / 1.5 / 1.6 L | Lancer, Colt, Mirage | Belt | Robust; oil leaks with age; belt interval |
+| **4G63 / 4G64** | 2.0 / 2.4 L | L200 petrol, L300, Galant, Space Wagon, Outlander 1st gen | Belt + balance belt (most) | Balance and timing belts together; hydraulic lifter tick with old oil |
+| **4G93 / 4G94** | 1.8 / 2.0 L (some GDI) | Lancer, Space Star, Pajero iO/Pinin | Belt | GDI (direct injection) versions: intake carbon, high-pressure pump |
+| **6G72** | 3.0 L V6 | Pajero V20/V40, L200 (some), Galant | Belt | Belt interval critical; valve stem seals (blue smoke on start) |
+| **6G74 / 6G75** | 3.5 / 3.8 L V6 | Pajero V60/V70/V80, Pajero Sport (some), Challenger | Belt | Belt interval critical; GDI 6G74 versions intake carbon; ignition coils |
+| **4B11 / 4B12** | 2.0 / 2.4 L | Lancer (2007+), Outlander 2nd/3rd gen, ASX | Chain | CVT (Jatco) fluid care on cars with CVT; oil consumption on some 4B12 |
+| **4A92** | 1.6 L | ASX, Lancer (some) | Chain | Generally reliable |
+| **Plug-in hybrid (PHEV)** | 2.0/2.4 L + electric motors | Outlander PHEV | Chain | High-voltage system – hybrid training required |
+
+## Mitsubishi cars and SUVs in use
+- **Lancer (CK/CS/CY)** and **Galant**: common taxis and private cars; suspension bushes, CVT on later Lancer.
+- **Outlander (CU/CW/GF)** and **ASX**: on-demand 4WD/AWD with electronic coupling; use identical tyres; CVT fluid changes.
+- **Space Wagon / Grandis, Colt**: less common.
+
+?? The 6G72 V6 uses which timing drive?
++ Timing belt
+- Chain
+- Gears
+- None
+= Respect the belt interval.
+?? On a 4G63/4G64 with balance shafts, when replacing the timing belt you should also:
++ Replace the balance shaft belt and tensioners
+- Replace the gearbox
+- Leave the balance belt forever
+- Remove the balance shafts
+= Same principle as the 4D56.
+?? GDI petrol engines (e.g. some 4G93, 6G74) are prone to:
++ Intake valve carbon deposits
+- Diesel injector leaks
+- Air brake failure
+- DPF clogging
+= Direct injection does not wash intake valves.
+?? Why must an Outlander with on-demand AWD have identical tyres?
++ Different rolling sizes make the coupling slip constantly and overheat
+- For appearance
+- To reduce noise
+- It doesn't matter
+= Same size, brand and wear on all four.
+?? Which Mitsubishi family uses a timing chain?
++ 4B11/4B12
+- 4G63
+- 6G72
+- 4G15
+= The newer B family uses chains.
+?? Blue smoke at start-up on an old 6G72 suggests:
++ Worn valve stem seals
+- Coolant burning
+- Rich mixture
+- Clean engine
+= Oil seeps past seals while parked.
+?? Outlander PHEV requires:
++ High-voltage (hybrid/EV) safety training for HV work
+- No precautions
+- Diesel fuel
+- Air brakes
+= Orange cables = high voltage.
+?? A Lancer with a CVT gearbox needs:
++ The specified CVT fluid changed per schedule (shorter in severe use)
+- Engine oil in the gearbox
+- No maintenance ever
+- Brake fluid in the gearbox
+= CVT fluid degradation causes judder and slipping.
+
+# MIT-04 | Mitsubishi | Mitsubishi 4WD systems: Easy Select, Super Select, AWC and Fuso drivelines
+@practical On an L200 or Pajero, demonstrate correct use of 2H, 4H, 4HLc and 4LLc (Super Select) or 2H/4H/4L (Easy Select); check transfer case and front hub actuator function; inspect free-wheel clutch (vacuum) operation.
+| System | Vehicles | Modes | Notes |
+|---|---|---|---|
+| **Part-time 4WD (manual hubs)** | Older L200 (K14/K34), Pajero V20 (some) | 2H, 4H, 4L with manual hub locks | No centre diff: no 4WD on dry tar |
+| **Easy Select 4WD** | L200 K74/KB4T base versions, Pajero Sport (some) | 2H, 4H, 4L; shift 2H↔4H on the move up to ~100 km/h (per manual) | No centre diff: **4H only on loose surfaces**; front axle engaged by a vacuum/electric **free-wheel clutch** |
+| **Super Select 4WD (SS4 / SS4-II)** | Pajero V40–V90, L200 KB4T/KL higher grades, Pajero Sport (higher grades) | **2H, 4H (centre diff open – usable on tar), 4HLc (centre diff locked), 4LLc (low range, locked)** | Viscous coupling or Torsen centre diff; rear diff lock on many; the most versatile system |
+| **AWC / S-AWC** | Outlander, ASX, Lancer Evolution | Electronic on-demand / torque vectoring | Coupling or active centre diff; tyre matching essential |
+| **Fuso Canter 4×4** | Canter 4WD versions | Part-time with transfer | Truck-type |
+
+## Typical faults
+- **4WD light flashing / front not engaging**: vacuum hoses or solenoids of the front free-wheel clutch, actuator, or shift motor/position switch; on Super Select, a faulty transfer case position switch or actuator.
+- **Transfer case noise**: low or contaminated oil; chain stretch.
+- **Clunks**: propeller shaft U-joints and slip yokes (grease regularly), centre bearing on long-wheelbase L200 double cabs.
+- **L200 rear leaf springs and spring hangers**: overload breakage, worn shackle bushes; frame cracks behind the cab under severe overload.
+- **Pajero V60–V90 monocoque body with integrated frame**: very strong but do not overload; check rear suspension bushes and front lower arms.
+- **Canter**: king pins, leaf springs, air-over-hydraulic or full-air brakes depending on version (see Level 4 heavy vehicles).
+
+?? Which Mitsubishi system allows 4WD (4H) on dry tarmac?
++ Super Select (centre differential open in 4H)
+- Easy Select
+- Manual hubs part-time
+- None
+= Easy Select has no centre diff.
+?? On Easy Select, 4H should be used:
++ Only on loose or slippery surfaces
+- On dry highways always
+- Only when parked
+- Never
+= Driveline wind-up otherwise.
+?? 4HLc on Super Select means:
++ High range with the centre differential locked
+- Low range unlocked
+- Two-wheel drive
+- Lights on
+= For mud, sand, gravel with poor grip.
+?? A flashing 4WD indicator with no front drive on an L200 is commonly caused by:
++ Vacuum hose/solenoid faults of the front free-wheel clutch
+- Air filter
+- Radiator
+- Spark plugs
+= Check vacuum supply and the actuator.
+?? Which Mitsubishi uses S-AWC electronic all-wheel control?
++ Outlander (and Lancer Evolution)
+- Canter
+- L300
+- Rosa
+= Electronic on-demand system.
+?? Overloading an L200 typically damages:
++ Rear leaf springs, spring hangers and frame behind the cab
+- Radio
+- Paint only
+- Wipers
+= Respect payload.
+?? Propeller shaft clunks on an L200 double cab are often:
++ Worn U-joints, slip yoke or the centre support bearing
+- Engine bearings
+- Brake fluid
+- Coolant
+= Grease regularly.
+?? Canter trucks may use:
++ Air-over-hydraulic or full-air brakes depending on version
+- No brakes
+- Bicycle brakes
+- Only engine braking
+= Check the exact version.
+
+# MIT-05 | Mitsubishi | Mitsubishi service plans and known faults by model
+@practical Prepare a severe-duty service plan for an L200 KB4T 4D56 DI-D and a Pajero V80 4M41; list the known-fault checks before purchase.
+## Example severe-duty plan (general guide – check the vehicle's booklet)
+| Item | L200 / Pajero / Pajero Sport diesel | Canter / Rosa |
+|---|---|---|
+| Engine oil & filter | 5 000 km | 5 000 km or per hours/booklet |
+| Fuel filter / water drain | Drain every service; replace 10 000–20 000 km | Same; pre-filter recommended |
+| Air filter | Inspect every 2 500–5 000 km | Inspect every service |
+| Timing + balance belts (4D56, 4G6x, 6G7x) | Per booklet (often ~90 000–100 000 km); earlier in severe use | – (gears) |
+| Valve clearance | Per booklet (4D56 adjustable) | Per booklet |
+| Gear/transfer/differential oils | 20 000–40 000 km; after water crossings | Per booklet |
+| Chassis greasing | Every service | Every service |
+| Brake fluid | 2 years | 2 years / air system checks daily |
+| Coolant | Per booklet (long-life) | Per booklet |
+
+## Known faults by model (check first)
+- **L200 3rd gen (K74T, 4D56 IDI)**: head cracking after overheating, belts, injection pump leaks, leaf springs, rust in coastal areas.
+- **L200/Triton 4th gen (KB4T, 4D56 DI-D/HP)**: injector washer leaks and injector wear, EGR carbon, turbo VGT sticking (HP), DMF/clutch, Easy/Super Select actuator faults, rear springs.
+- **L200/Triton 5th gen (KL, 4N15)**: EGR carbon, DPF on DPF versions, injector sensitivity to fuel; generally robust chassis.
+- **Pajero 2nd gen (V20/V40, 4D56/4M40/6G72)**: 4M40 head cracks; 6G72 belt; ageing wiring.
+- **Pajero 3rd/4th gen (V60–V90, 4M41/6G75)**: 4M41 injector washers and injectors; Super Select actuator/switches; rear suspension bushes.
+- **Pajero Sport (K90 / KH / KS)**: K90 4D56 IDI head and belts; KH 4D56 DI-D injectors; KS 4N15 EGR/DPF.
+- **L300 (4D56 / 4G63)**: overload damage (springs, clutch), belts.
+- **Canter (4D33/4D34/4M50/4P10)**: overloading (springs, king pins, brakes), injector/injection pump, overheating in hilly terrain under load.
+- **Rosa bus**: brakes (heavy use), suspension, cooling.
+- **Lancer / Outlander / ASX**: CVT fluid, suspension bushes, AWD coupling with mismatched tyres.
+Also check: open recalls by VIN (e.g. airbag inflator recalls on some 2000s models), flood damage and odometer tampering on imports.
+
+?? Before buying a used L200 K74T with a 4D56 IDI engine, a key check is:
++ Signs of overheating/head cracking and when the timing and balance belts were last replaced
+- The radio brand
+- Seat colour
+- Number of keys only
+= Belt failure and head cracks are the costly risks.
+?? A Pajero V80 4M41 showing black smoke and rough idle should be checked first for:
++ Injector washer leaks and injector condition
+- Radio fault
+- Tyre colour
+- Window tint
+= Common-rail injector issues are the classic 4M41 problem.
+?? Canter trucks in hilly terrain under heavy load are prone to:
++ Overheating and brake/king pin/spring wear from overload
+- Too little weight
+- Better fuel economy
+- No wear
+= Respect payload and use engine braking.
+?? Pajero Sport KS with 4N15 diesel commonly needs attention to:
++ EGR carbon and (on DPF versions) DPF regeneration
+- Carburettor tuning
+- Balance belts
+- Air brakes
+= 4N15 uses chain, CR and EGR.
+?? The general severe-duty oil interval for an L200 diesel is about:
++ 5 000 km
+- 30 000 km
+- 60 000 km
+- Never
+= Always check the booklet.
+?? Why check differential and transfer oils after a deep water crossing on a Pajero?
++ Water can enter through breathers and ruin bearings
+- To change the colour
+- It is not needed
+- To add fuel
+= Milky oil must be replaced.
+?? Lancer and Outlander CVT gearboxes need:
++ Correct CVT fluid changes at intervals
+- No service
+- Engine oil
+- Diesel
+= Overheated fluid leads to judder and slipping.
+?? On imported Mitsubishis, which checks apply regardless of model?
++ Open recalls by VIN, flood damage and odometer tampering
+- Only the paint colour
+- Only the radio
+- None
+= Same rules as for all imports.
