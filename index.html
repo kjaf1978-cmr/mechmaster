@@ -95,12 +95,25 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 .toast{position:fixed;left:50%;bottom:92px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:10px;font-weight:700;z-index:50;max-width:90vw}
 @media(max-width:600px){.hero{grid-template-columns:1fr}table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:700;color:var(--muted)}.stack td:empty{display:none}}
 @media print{header.top,nav.tabs,.noprint{display:none!important}body{padding:0}}
+.report{background:#fff;color:#14161a;border:1px solid #c9cdd3;border-radius:10px;padding:18px 18px 22px;font-size:14px;line-height:1.45;color-scheme:light}
+.report *{color:inherit}.report h1{font-size:21px;margin:0}.report h2{font-size:16px;margin:18px 0 6px;padding-bottom:3px;border-bottom:2px solid #c8102e;color:#14161a}
+.report .rp-head{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:3px solid #14161a;padding-bottom:8px}
+.report .rp-meta{font-size:12px;text-align:right;color:#444}
+.report table.rp-kv{border-collapse:collapse;width:100%;font-size:13px}.report table.rp-kv td{border:1px solid #d5d8dd;padding:4px 7px;vertical-align:top}.report table.rp-kv td:first-child{width:34%;background:#f3f4f6;font-weight:600}
+.report .rp-cause{border:1px solid #d5d8dd;border-left:5px solid #2e7d32;border-radius:6px;padding:8px 10px;margin:8px 0;break-inside:avoid;page-break-inside:avoid}
+.report .rp-cause.u1{border-left-color:#e08a00}.report .rp-cause.u2{border-left-color:#c8102e}
+.report .rp-bar{display:inline-block;height:8px;background:#1d56b8;border-radius:4px;vertical-align:middle;margin-right:6px}
+.report .rp-warn{background:#fde8eb;border:1px solid #c8102e;border-radius:6px;padding:6px 9px;margin:6px 0}
+.report .rp-sm{font-size:12px;color:#444}.report ol,.report ul{margin:.3em 0;padding-left:1.3em}.report .rp-sign{display:flex;gap:24px;margin-top:26px}.report .rp-sign div{flex:1;border-top:1px solid #14161a;padding-top:4px;font-size:12px}
+.rp-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:8px;margin-bottom:12px}
+@media print{@page{size:A4;margin:12mm}:root{color-scheme:light}body{background:#fff!important}.report{border:0;padding:0;font-size:11.5pt}.report h2{break-after:avoid}*{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+
 @media(prefers-reduced-motion:no-preference){.fade{animation:f .25s ease-out}@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1}}}
 </style>
 <script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
 </head>
 <body>
-<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.13.0</span><button class="hsearch" id="hsearch" aria-label="Search: describe the situation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button><select id="langsel" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="de">DE</option></select><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
+<header class="top"><span class="logo">MechMaster</span><span class="ver">v1.14.0</span><button class="hsearch" id="hsearch" aria-label="Search: describe the situation"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="10" cy="10" r="6.5"/><path d="M15 15l6 6"/></svg></button><select id="langsel" aria-label="Language"><option value="en">EN</option><option value="fr">FR</option><option value="de">DE</option></select><button class="brandchip" id="brandchip" aria-label="Change active brand">Toyota</button></header>
 <main id="app"><p>Loading…</p></main>
 <nav class="tabs" id="tabs">
 <button data-tab="learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6l9-4 9 4-9 4z"/><path d="M7 8v5c0 2 10 2 10 0V8"/></svg>Learn</button>
@@ -109,13 +122,13 @@ details summary{cursor:pointer;font-weight:700;min-height:40px;display:flex;alig
 <button data-tab="driver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M3.5 10h17M12 14v7"/></svg>Driver</button>
 <button data-tab="progress"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Progress</button>
 </nav>
-<script src="diagrams.js?v=1.13.0"></script>
-<script src="diagrams2.js?v=1.13.0"></script>
-<script src="diagrams3.js?v=1.13.0"></script>
-<script src="data.js?v=1.13.0"></script>
-<script src="search.js?v=1.13.0"></script>
-<script src="stats.js?v=1.13.0"></script>
-<script>(function(){var L;try{L=(JSON.parse(localStorage.getItem('mechmaster.v1'))||{}).lang;}catch(e){}if(!L){var n=(navigator.language||'en').slice(0,2).toLowerCase();L=(n==='fr'||n==='de')?n:'en';}window.APPLANGCODE=L;document.documentElement.lang=L;if(L!=='en')document.write('<script src="lang.'+L+'.js?v=1.13.0"><\/script>');})();</script>
+<script src="diagrams.js?v=1.14.0"></script>
+<script src="diagrams2.js?v=1.14.0"></script>
+<script src="diagrams3.js?v=1.14.0"></script>
+<script src="data.js?v=1.14.0"></script>
+<script src="search.js?v=1.14.0"></script>
+<script src="stats.js?v=1.14.0"></script>
+<script>(function(){var L;try{L=(JSON.parse(localStorage.getItem('mechmaster.v1'))||{}).lang;}catch(e){}if(!L){var n=(navigator.language||'en').slice(0,2).toLowerCase();L=(n==='fr'||n==='de')?n:'en';}window.APPLANGCODE=L;document.documentElement.lang=L;if(L!=='en')document.write('<script src="lang.'+L+'.js?v=1.14.0"><\/script>');})();</script>
 <script>
 {
 const D = window.APPDATA;
@@ -500,7 +513,7 @@ function vDiag(){
   if(DX.cat) h+=`<div class="card"><div class="chips">${ST().symOrder(vctx, learnData(), DX.cat).map(s=>`<button class="chip ${DX.sel.has(s.id)?'on':''}" data-act="sym" data-v="${s.id}">${esc(s.t)}</button>`).join('')}</div></div>`;
   h+=`<h3>When does it happen?</h3><div class="chips">${CONDS.map(c=>`<button class="chip ${DX.cond.has(c[0])?'on':''}" data-act="cond" data-v="${c[0]}">${esc(c[1])}</button>`).join('')}</div>`;
   const r=rank();
-  h+=`<div class="row" style="margin:16px 0"><button class="btn" data-act="dclear" ${DX.sel.size?'':'disabled'}>Clear</button>${r.length?'<button class="btn sec" data-act="dsave">Save this case</button>':''}</div>`;
+  h+=`<div class="row" style="margin:16px 0"><button class="btn" data-act="dclear" ${DX.sel.size?'':'disabled'}>Clear</button>${r.length?'<button class="btn sec" data-act="dsave">Save this case</button><button class="btn blue" data-act="report">Report / PDF</button>':''}</div>`;
   if(r.length){ const model=DX.model!==''?b.models[+DX.model]:null;
     h+=`<h2>Most likely causes</h2>`;
     if(model) h+=`<div class="card flat"><b>${esc(b.name)} ${esc(model.name)}</b> <span class="muted small">${esc(model.code)} · ${esc(model.years)} · engines: ${esc(model.engines.join(', '))}</span><p class="small" style="margin:.4em 0 0"><b>Known issues for this model:</b> ${esc(model.issues.join('; '))}.</p></div>`;
@@ -531,6 +544,39 @@ function learnCard(){ const L=learnData();
   <div class="row"><button class="btn blue" data-act="statsupd">Update statistics now</button><button class="btn sec" data-act="learnreset" ${L.n?'':'disabled'}>Reset learning</button></div></div>`; }
 function recCard(){ const ctx=vehCtx(); const r=ST().recLessons(ctx, learnData(), lessonPassed, 4); if(!r.length) return '';
   return `<h2>Recommended for your vehicle</h2><p class="small muted">${esc(brandById(S.brand).name)} · ${ctxLine(ctx)}</p>${r.map(x=>`<button class="item" data-act="lesson" data-v="${x.l}"><span class="grow"><span class="t">${esc(x.l)} · ${esc(LESSON[x.l]?.title||'')}</span><br><span class="s"><span>Common fault:</span> ${esc(x.c.n)} (${CATN(x.cat)})</span></span></button>`).join('')}`; }
+
+// ---- printable diagnostic report (print / save as PDF) ----
+function procHTML(c){ const li=a=>a.map(t=>`<li>${esc(t)}</li>`).join(''); if(!c.x) return `<p><b>How to fix</b></p><ul>${li(c.f)}</ul>`; const x=c.x;
+  return (x.s.length?`<div class="rp-warn"><b>Safety first</b><ul>${li(x.s)}</ul></div>`:'')+(x.k.length?`<p style="margin:.4em 0 0"><b>You need</b></p><ul>${li(x.k)}</ul>`:'')+`<p style="margin:.4em 0 0"><b>Steps</b></p><ol>${li(x.p)}</ol><p style="margin:.4em 0 0"><b>Check the repair</b></p><ul>${li(x.v)}</ul>`+(x.x.length?`<p style="margin:.4em 0 0"><b>Prevent it coming back</b></p><ul>${li(x.x)}</ul>`:''); }
+function reportView(){ const b=brandById(S.brand); const m=DX.model!==''?b.models[+DX.model]:null; const ctx=vehCtx(); const r=rank().slice(0,5); const R=S.rep||(S.rep={}); const C=DX.cust||(DX.cust={});
+  const now=new Date(); const ref='MM-'+now.toISOString().slice(0,16).replace(/[-:T]/g,'').replace(/^(\d{8})/,'$1-');
+  const kv=rows=>`<table class="rp-kv">${rows.filter(x=>x[1]).map(([k,v])=>`<tr><td>${k}</td><td>${v}</td></tr>`).join('')}</table>`;
+  const sp=ST().sysProbs(ctx, learnData()).slice(0,3);
+  const ox=DX.obd?obdMatches(DX.obd).filter(x=>x.c===DX.obd.toUpperCase()):[]; const oj=DX.obd?j1939HTML(DX.obd):'';
+  const urgent=r.slice(0,3).filter(x=>x.c.u===2);
+  const lessons=[...new Set(r.map(x=>x.c.l).filter(l=>l&&LESSON[l]))].slice(0,4);
+  const inp=(k,lab,obj,val)=>`<label class="small"><b>${lab}</b><input data-rp="${k}" data-o="${obj}" value="${esc(val||'')}"></label>`;
+  let h=`<div class="noprint">${backBtn()}<h1>Diagnostic report</h1><p class="small muted">Fill in the details, then print or save as PDF (in the print dialog choose "Save as PDF").</p>
+   <div class="rp-form">${inp('shop','Workshop','R',R.shop)}${inp('mech','Mechanic','R',R.mech||S.name)}${inp('name','Customer','C',C.name)}${inp('plate','Registration plate','C',C.plate)}${inp('km','Mileage (km)','C',C.km)}</div>
+   <div class="row" style="margin-bottom:12px"><button class="btn" data-act="print">Print / save as PDF</button></div></div>
+  <div class="report">
+   <div class="rp-head"><div><h1>Diagnostic report</h1><div class="rp-sm">MechMaster v${esc(D.v)}${R.shop?' · '+esc(R.shop):''}</div></div><div class="rp-meta"><div><span>Date</span>: ${esc(now.toLocaleDateString(document.documentElement.lang||'en'))} ${esc(now.toTimeString().slice(0,5))}</div><div><span>Reference</span>: ${esc(ref)}</div>${R.mech||S.name?`<div><span>Mechanic</span>: ${esc(R.mech||S.name)}</div>`:''}</div></div>
+   <h2>1. Vehicle</h2>${kv([['<span>Brand</span>',esc(b.name)],['<span>Model</span>',m?esc(m.name)+' ('+esc(m.years)+')':'<span>Not specified</span>'],['<span>Engines</span>',m?esc(m.engines.join(', ')):''],['<span>Vehicle class</span>',`<span>${CLSN[ctx.cls]}</span>`],['<span>Year of the vehicle</span>',ctx.yearGuess?`${ctx.year} (<span>typical for this model</span>)`:String(ctx.year)],['<span>Region</span>',`<span>${REGN[ctx.region]}</span>`],['<span>Roads driven</span>',`<span>${ROADN[ctx.road]}</span>`],['<span>Customer</span>',esc(C.name||'')],['<span>Registration plate</span>',esc(C.plate||'')],['<span>Mileage (km)</span>',esc(C.km||'')]])}
+   <h2>2. Problem reported</h2>${kv([['<span>Description</span>',DX.text?esc(DX.text):'<span>Not described</span>'],['<span>Observed symptoms</span>',DX.sel.size?'<ul>'+[...DX.sel].map(id=>`<li>${esc(SYM[id].t)}</li>`).join('')+'</ul>':'<span>None selected</span>'],['<span>When it happens</span>',DX.cond.size?CONDS.filter(c=>DX.cond.has(c[0])).map(c=>`<span>${esc(c[1])}</span>`).join(', '):''],['<span>Fault code</span>',DX.obd?esc(DX.obd.toUpperCase()):'']])}
+   ${ox.length?ox.map(x=>`<div class="rp-cause u1"><b>${esc(x.c)}</b> – ${esc(x.d)}${obdExplain(x)}<div class="rp-sm"><span>Typical causes:</span> ${esc(x.x)}</div></div>`).join(''):''}${oj}
+   <h2>3. Diagnosis – most likely causes</h2>
+   ${r.length?r.map((x,i)=>{const c=x.c;return `<div class="rp-cause u${c.u}"><b>${i+1}. ${esc(c.n)}</b><div class="rp-sm"><span class="rp-bar" style="width:${Math.round(x.pct*0.9)}px"></span>${x.pct} % <span>relative likelihood</span> · <span>${esc(URG[c.u][1])}</span> · <span>${c.who==='DIY'?'Driver can check':c.who==='Mechanic'?'Mechanic job':'Specialist / special tools'}</span></div>${c.b[S.brand]?`<p class="rp-sm"><b>${esc(b.name)}</b>: ${esc(c.b[S.brand])}</p>`:''}<p style="margin:.4em 0 0"><b>How to confirm (tests)</b></p><ol>${c.t.map(t=>`<li>${esc(t)}</li>`).join('')}</ol>${i<3?procHTML(c):''}</div>`;}).join(''):'<p><span>No symptoms selected – the causes cannot be ranked.</span></p>'}
+   <h2>4. Recommendations</h2><ol>
+    ${urgent.length?`<li class="rp-warn"><b>Do not drive until these are ruled out:</b> ${urgent.map(x=>esc(x.c.n)).join('; ')}</li>`:''}
+    ${r.length?`<li><b>Confirm before replacing parts, in this order:</b><ol>${r.slice(0,3).map(x=>`<li>${esc(x.c.n)} – ${esc(x.c.t[0]||'')}</li>`).join('')}</ol></li>`:''}
+    ${m&&m.issues.length?`<li><b>Known issues for this model:</b> ${m.issues.map(esc).join('; ')}</li>`:''}
+    <li><b>Most likely systems for this vehicle:</b> ${sp.map(x=>`${CATN(x.id)} (${Math.round(x.p*100)} %)`).join(', ')} <span class="rp-sm">(<span>statistics</span> ${esc(STINFO.ver)})</span></li>
+    ${lessons.length?`<li><b>Training for the mechanic:</b> ${lessons.map(l=>`${esc(l)} ${esc(LESSON[l].title)}`).join('; ')}</li>`:''}
+    <li><span>After the repair, record the confirmed cause in the app (Progress → Saved diagnoses) so the statistics learn.</span></li></ol>
+   <p class="rp-sm"><span>This report ranks likely causes from the symptoms; it is a guide, not a guarantee. Always confirm with tests before replacing parts and follow the manufacturer's data for torques and fluids.</span></p>
+   <div class="rp-sign"><div><span>Mechanic signature</span></div><div><span>Customer signature</span></div></div></div>`;
+  after=()=>{ document.querySelectorAll('[data-rp]').forEach(el=>el.addEventListener('change',()=>{ const o=el.dataset.o==='R'?(S.rep||(S.rep={})):(DX.cust||(DX.cust={})); o[el.dataset.rp]=el.value.trim(); save(); render(); })); };
+  return h; }
 function vBrands(){ const b=brandById(S.brand);
   let h=`<h1>Brands</h1><p>Study one brand at a time. The active brand adds model-specific notes in Diagnose.</p><div class="chips">${ST().brandOrder(D.brands).map(x=>`<button class="chip ${x.id===S.brand?'on':''}" data-act="setbrand" data-v="${x.id}">${esc(x.name)}</button>`).join('')}</div>`;
   const lv=b.level; const n=levelLessonsPassed(lv);
@@ -562,7 +608,7 @@ function vProgress(){ const m=mastery(); const c=certs(); const all=Object.keys(
   <div class="card"><b>Practical tasks logged</b><div style="font:700 34px 'Barlow Condensed'">${pr}</div><span class="small muted">Your documented portfolio</span></div></div>`;
   h+=`<h2>Certificates</h2>${c.length?c.map(x=>`<button class="item" data-act="cert" data-v="${x.id}"><span class="grow"><span class="t">${esc(x.name)}</span><br><span class="s">${esc(x.date)} · ${Math.round(x.sc*100)} %</span></span><span class="badge ok">view</span></button>`).join(''):'<p class="muted">No certificates yet – pass a level, brand or driver exam.</p>'}`;
   h+=`<h2>Portfolio</h2>${pr?Object.entries(S.prac).map(([id,p])=>`<div class="card flat"><b>${esc(id)} · ${esc(LESSON[id]?.title||'')}</b><br><span class="small">${esc(p.date)}${p.by?' · supervised by '+esc(p.by):''}</span><p style="margin:.3em 0 0">${esc(p.note||'(no note)')}</p></div>`).join(''):'<p class="muted">Log practical tasks at the end of each lesson.</p>'}`;
-  h+=`<h2>Saved diagnoses</h2>${S.cases.length?S.cases.slice().reverse().map(k=>`<div class="card flat"><b>${esc(k.date)} · ${esc(k.brand)}${k.model?' '+esc(k.model):''}</b><br><span class="small">${esc(k.syms.join('; '))}</span><br><span class="small muted">Top causes: ${esc(k.top.join('; '))}</span>${caseConfirm(k)}</div>`).join(''):'<p class="muted">Save a case from the Diagnose tab to keep a record.</p>'}`;
+  h+=`<h2>Saved diagnoses</h2>${S.cases.length?S.cases.slice().reverse().map(k=>`<div class="card flat"><b>${esc(k.date)} · ${esc(k.brand)}${k.model?' '+esc(k.model):''}</b><br><span class="small">${esc(k.syms.join('; '))}</span><br><span class="small muted">Top causes: ${esc(k.top.join('; '))}</span>${caseConfirm(k)}${k.st?`<div class="row" style="margin-top:6px"><button class="btn sec small" data-act="casereport" data-v="${S.cases.indexOf(k)}">Report / PDF</button></div>`:''}</div>`).join(''):'<p class="muted">Save a case from the Diagnose tab to keep a record.</p>'}`;
   h+=learnCard();
   h+=`<h2>Real photos</h2><div class="card"><p class="small">Download the licensed photos for all ${Object.keys(D.ptopics).length} topics now (Wi-Fi recommended), so lessons and the photo drill work offline. ${Object.keys(PM.t).length} topics already loaded.</p><button class="btn blue" data-act="dlphotos">Download photos</button></div>`;
   h+=`<h2>Backup</h2><div class="card"><p class="small">Your progress is stored on this device only. Copy the backup code to keep it safe or move it to another phone.</p><div class="row"><button class="btn sec" data-act="export">Copy backup code</button><button class="btn sec" data-act="importshow">Restore from code</button><button class="btn sec" data-act="reset">Reset progress</button></div><div id="bk"></div></div>
@@ -597,8 +643,10 @@ const ACT = {
   unconfirm:v=>{ const k=S.cases[+v]; if(k){ delete k.ok; save(); render(); } },
   learnreset:(v,t)=>{ if(t.dataset.sure){ S.cases.forEach(k=>delete k.ok); save(); toast('Learning reset'); render(); } else { t.dataset.sure='1'; t.textContent='Tap again to confirm reset'; } },
   statsupd:()=>refreshStats(true),
+  report:()=>push(reportView),
+  casereport:v=>{ const k=S.cases[+v]; if(!k||!k.st) return; S.brand=k.st.b; DX={catAuto:true,cat:null,sel:new Set(k.st.sel.filter(id=>SYM[id])),cond:new Set(k.st.cond),text:k.st.text||'',model:k.st.m||'',obd:k.st.obd||'',show:false}; push(reportView); },
   dclear:()=>{ DX={catAuto:true,cat:null,sel:new Set(),cond:new Set(),text:'',model:''}; render(); },
-  dsave:()=>{ const b=brandById(S.brand); const r=rank(); S.cases.push({date:today(),brand:b.name,model:DX.model!==''?b.models[+DX.model].name:'',syms:[...DX.sel].map(id=>SYM[id].t),top:r.slice(0,3).map(x=>x.c.n),tid:r.slice(0,3).map(x=>x.c.id),cls:vehCtx().cls}); S.cases=S.cases.slice(-50); save(); toast('Case saved in Progress'); },
+  dsave:()=>{ const b=brandById(S.brand); const r=rank(); S.cases.push({date:today(),brand:b.name,model:DX.model!==''?b.models[+DX.model].name:'',syms:[...DX.sel].map(id=>SYM[id].t),top:r.slice(0,3).map(x=>x.c.n),tid:r.slice(0,3).map(x=>x.c.id),cls:vehCtx().cls,st:{b:S.brand,m:DX.model,sel:[...DX.sel],cond:[...DX.cond],text:DX.text,obd:DX.obd||''}}); S.cases=S.cases.slice(-50); save(); toast('Case saved in Progress'); },
   logprac:v=>{ const note=$('#pn').value.trim(), by=$('#pb').value.trim(); if(!note) return toast('Describe what you did first'); S.prac[v]={date:today(),note,by}; save(); toast('Practical task logged'); render(); },
   cert:v=>push(certView(v)),
   opensearch:()=>openSearch(),

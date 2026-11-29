@@ -419,3 +419,41 @@ failure mode || mode de défaillance || Fehlerart
 Unknown SPN – look it up in the engine maker's list || SPN inconnu – le chercher dans la liste du motoriste || Unbekannte SPN – in der Liste des Motorherstellers nachsehen
 Not a standard FMI number || Pas un numéro FMI standard || Keine Standard-FMI-Nummer
 No match in the offline list. The first letter shows the system (P powertrain, C chassis, B body, U network); a second digit 1 means manufacturer-specific. || Aucun résultat dans la liste hors ligne. La première lettre indique le système (P motopropulseur, C châssis, B carrosserie, U réseau) ; un deuxième chiffre 1 signifie spécifique constructeur. || Kein Treffer in der Offline-Liste. Der erste Buchstabe zeigt das System (P Antrieb, C Fahrwerk, B Karosserie, U Netzwerk); eine 1 an zweiter Stelle bedeutet herstellerspezifisch.
+Report / PDF || Rapport / PDF || Bericht / PDF
+Diagnostic report || Rapport de diagnostic || Diagnosebericht
+Fill in the details, then print or save as PDF (in the print dialog choose "Save as PDF"). || Remplissez les informations, puis imprimez ou enregistrez en PDF (dans la fenêtre d'impression, choisir « Enregistrer au format PDF »). || Angaben ausfüllen, dann drucken oder als PDF speichern (im Druckdialog „Als PDF speichern“ wählen).
+Workshop || Atelier || Werkstatt
+Mechanic || Mécanicien || Mechaniker
+Customer || Client || Kunde
+Registration plate || Immatriculation || Kennzeichen
+Mileage (km) || Kilométrage (km) || Kilometerstand (km)
+Date || Date || Datum
+Reference || Référence || Referenz
+1. Vehicle || 1. Véhicule || 1. Fahrzeug
+Brand || Marque || Marke
+Model || Modèle || Modell
+Engines || Moteurs || Motoren
+Vehicle class || Catégorie de véhicule || Fahrzeugklasse
+Not specified || Non précisé || Nicht angegeben
+typical for this model || typique pour ce modèle || typisch für dieses Modell
+2. Problem reported || 2. Problème signalé || 2. Gemeldetes Problem
+Description || Description || Beschreibung
+Not described || Non décrit || Nicht beschrieben
+Observed symptoms || Symptômes observés || Beobachtete Symptome
+None selected || Aucun sélectionné || Keine ausgewählt
+When it happens || Quand cela arrive || Wann es auftritt
+Fault code || Code défaut || Fehlercode
+3. Diagnosis – most likely causes || 3. Diagnostic – causes les plus probables || 3. Diagnose – wahrscheinlichste Ursachen
+relative likelihood || probabilité relative || relative Wahrscheinlichkeit
+No symptoms selected – the causes cannot be ranked. || Aucun symptôme sélectionné – les causes ne peuvent pas être classées. || Keine Symptome ausgewählt – die Ursachen können nicht eingestuft werden.
+4. Recommendations || 4. Recommandations || 4. Empfehlungen
+Do not drive until these are ruled out: || Ne pas rouler avant d'avoir écarté : || Nicht fahren, bis diese ausgeschlossen sind:
+Confirm before replacing parts, in this order: || Confirmer avant de remplacer des pièces, dans cet ordre : || Vor dem Teiletausch in dieser Reihenfolge bestätigen:
+Known issues for this model: || Problèmes connus de ce modèle : || Bekannte Probleme dieses Modells:
+Most likely systems for this vehicle: || Systèmes les plus probables pour ce véhicule : || Wahrscheinlichste Systeme für dieses Fahrzeug:
+statistics || statistiques || Statistik
+Training for the mechanic: || Formation pour le mécanicien : || Schulung für den Mechaniker:
+After the repair, record the confirmed cause in the app (Progress → Saved diagnoses) so the statistics learn. || Après la réparation, enregistrez la cause confirmée dans l'application (Progrès → Diagnostics enregistrés) pour que les statistiques apprennent. || Nach der Reparatur die bestätigte Ursache in der App erfassen (Fortschritt → Gespeicherte Diagnosen), damit die Statistik lernt.
+This report ranks likely causes from the symptoms; it is a guide, not a guarantee. Always confirm with tests before replacing parts and follow the manufacturer's data for torques and fluids. || Ce rapport classe les causes probables à partir des symptômes ; c'est un guide, pas une garantie. Toujours confirmer par des tests avant de remplacer des pièces et suivre les données du constructeur pour les couples de serrage et les fluides. || Dieser Bericht ordnet wahrscheinliche Ursachen anhand der Symptome; er ist eine Hilfe, keine Garantie. Vor dem Teiletausch immer durch Prüfungen bestätigen und die Herstellerdaten für Anzugsmomente und Flüssigkeiten beachten.
+Mechanic signature || Signature du mécanicien || Unterschrift Mechaniker
+Customer signature || Signature du client || Unterschrift Kunde

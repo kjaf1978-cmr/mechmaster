@@ -49,6 +49,9 @@ The OBD-II fault code lookup links each of its 63 codes to the matching causes a
 
 Procedures live in `source/src/content/fixes.txt` (English) and `source/src/i18n/{fr,de}/fixes.txt`. The build stops if any cause has no procedure, or if a translation has a different number of lines in any section.
 
+## Diagnostic report / PDF (since v1.14.0)
+Diagnose → "Report / PDF" (also for every saved case in Progress) opens a formatted A4 report: workshop, mechanic, customer, plate, mileage; vehicle (brand, model, engines, year, region, roads); problem reported (description, symptoms, conditions, fault code with explanation); the 5 most likely causes with likelihood, urgency, tests and full repair procedure for the top 3; recommendations (do-not-drive warnings, order of checks, known model issues, most likely systems, training) and signature lines. "Print / save as PDF" uses the phone's print dialog ("Save as PDF"). Test: `tests/report.js` (EN/FR/DE, real PDF output).
+
 ## Fault codes (since v1.13.0)
 149 codes with a detailed explanation in EN/FR/DE: what the system does and how the computer watches it, what the type of fault means (circuit, low/high signal, range/performance, correlation, value too low/high, lost communication…), how to test, typical causes and linked repair procedures. Any other code is decoded by its SAE J2012 structure (letter = system, 2nd digit = generic or manufacturer-specific, 3rd digit = subsystem). Truck codes (J1939) are decoded as SPN (parameter, 35 common ones) + FMI (failure mode, full standard table). Data: `source/src/content/obd.txt` and `obdsys.txt`.
 
