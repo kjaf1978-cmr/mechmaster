@@ -1196,3 +1196,154 @@ C steercoupling
  p Marquer la position de l'arbre (direction en ligne droite), remplacer l'arbre intermédiaire ou le flector, poser des vis de serrage neuves serrées au couple prescrit (la vis doit passer dans la gorge des cannelures).
  v Plus de cognement ni de jeu dans la colonne de direction ; volant centré.
  x Contrôler vis de fixation et accouplements à chaque entretien.
+
+# ---------- CLIMATISATION ET HABITACLE ----------
+C acleak
+ ! Le fluide frigorigène provoque des gelures et ne doit pas être rejeté dans l'air (interdit dans beaucoup de pays) : la récupération et la charge exigent un technicien et une station de climatisation agréés. Porter lunettes et gants.
+ k Station de climatisation (récupération, tirage au vide, charge à la pesée), manomètres, traceur UV et lampe ou détecteur électronique de fuites, joints toriques neufs (matériau adapté au fluide), bouteille déshydratante ou accumulateur neuf si le circuit a été ouvert.
+ p Lire le type de fluide et la quantité de charge sur l'étiquette sous le capot (p. ex. R134a 500 g ou R1234yf 450 g). Ne jamais mélanger les fluides.
+ p Trouver la fuite : le traceur UV brille en vert à l'endroit de la fuite ; ou détecteur électronique autour des raccords, du joint de compresseur, du condenseur (impacts de cailloux), de l'évacuation de l'évaporateur (fuite intérieure).
+ p Récupérer le fluide restant, réparer la fuite (joints toriques neufs lubrifiés avec la bonne huile, condenseur ou flexible neuf), remplacer la bouteille déshydratante si le circuit est resté ouvert longtemps.
+ p Tirer au vide au moins 30 minutes et vérifier que le vide tient 10–15 minutes (une fuite le fait remonter), puis charger la quantité exacte à la pesée et la bonne quantité d'huile.
+ v Température de l'air à l'aérateur central d'environ 4–8 °C (moteur à 1 500 tr/min, recyclage, froid maximal) ; pressions dans les valeurs ; pas de perte après un mois.
+ x Faire fonctionner la climatisation 10 minutes chaque semaine même par temps frais (l'huile garde les joints souples).
+
+C accompressor
+ ! Les travaux sur le fluide exigent un technicien agréé ; l'embrayage du compresseur peut s'enclencher brusquement – garder les doigts à distance.
+ k Multimètre, jeu de cales, kit de cales ou kit d'embrayage, compresseur neuf (prérempli avec la bonne quantité d'huile), bouteille déshydratante et détendeur/orifice calibré neufs, kit de rinçage, station de climatisation.
+ p Vérifier si l'embrayage s'enclenche : climatisation en marche, le plateau avant du compresseur doit tourner avec la poulie. Sinon, contrôler la tension au connecteur de l'embrayage (environ 12 V) : présente = défaut de bobine ou d'entrefer ; absente = pressostat, relais ou commande.
+ p Mesurer l'entrefer de l'embrayage entre plateau et poulie au jeu de cales : en général 0,3–0,6 mm (voir le manuel). Trop grand (fréquent sur CR-V et d'autres) = l'embrayage patine ou ne colle pas : retirer des cales pour corriger, ou poser un embrayage neuf.
+ p Mesurer la résistance de la bobine (souvent 3–5 ohms) ; circuit ouvert = remplacer la bobine d'embrayage.
+ p Si le compresseur lui-même est grippé ou bruyant, ou si l'on trouve des débris : remplacer le compresseur, rincer le circuit, remplacer bouteille et détendeur, tirer au vide et charger.
+ v L'embrayage colle franchement, air froid aux aérateurs, pas de bruit du compresseur.
+ x Ne pas faire fonctionner le circuit avec peu de fluide – le compresseur perd sa lubrification.
+
+C condenser
+ ! Les ailettes du condenseur sont fines : nettoyer à l'eau basse pression depuis le côté moteur ; le ventilateur du condenseur peut démarrer à tout moment.
+ k Tuyau d'arrosage, brosse souple, peigne à ailettes, multimètre, fil de pontage avec fusible, moteur de ventilateur/relais neuf ou condenseur neuf.
+ p Examiner le condenseur (devant le radiateur) : saleté, insectes, ailettes tordues et taches huileuses (fuite).
+ p Laver depuis le côté moteur vers l'extérieur à l'eau basse pression ; redresser les ailettes tordues au peigne.
+ p Climatisation en marche, le ventilateur du condenseur doit tourner. Sinon, contrôler fusible et relais et tester le moteur du ventilateur directement avec un fil de pontage à fusible.
+ p Remplacer un condenseur qui fuit (travail sur le fluide par un technicien agréé).
+ v Air froid même dans les embouteillages ; pression haute dans les valeurs.
+ x Nettoyer le condenseur à chaque entretien sur routes poussiéreuses.
+
+C cabinfilter
+ k Filtre d'habitacle neuf (à charbon actif si possible), mousse de nettoyage d'évaporateur avec long tube, lampe.
+ p Trouver le filtre d'habitacle (souvent derrière la boîte à gants – pincer les côtés pour l'abaisser, ou sous la planche de bord côté passager).
+ p Retirer l'ancien filtre, noter la flèche du sens de l'air, nettoyer feuilles et saleté du logement.
+ p En cas d'odeur de moisi : pulvériser la mousse de nettoyage par le tuyau d'évacuation ou par l'ouverture du filtre sur l'évaporateur selon les instructions, laisser agir, faire tourner la ventilation à fond.
+ p Poser le filtre neuf avec la flèche dans le sens de l'air.
+ v Débit d'air fort aux aérateurs et pas de mauvaise odeur.
+ x Remplacer le filtre d'habitacle tous les 10 000–15 000 km ou chaque année ; couper la climatisation quelques minutes avant l'arrivée en laissant la ventilation tourner pour sécher l'évaporateur.
+
+C blowerres
+ k Multimètre, résistance de pulseur (ou module de commande du pulseur) neuve, moteur de pulseur neuf s'il consomme trop, pince ampèremétrique.
+ p Symptôme : la ventilation ne fonctionne qu'à la vitesse maximale = la résistance est défectueuse (la vitesse maxi ne passe pas par la résistance).
+ p Trouver la résistance (en général dans la gaine d'air près du pulseur, derrière la boîte à gants). Contrôler le connecteur (broches brûlées ou fondues).
+ p Mesurer le courant du moteur de pulseur en vitesse maxi : nettement supérieur à la valeur prescrite (p. ex. plus d'environ 20–25 A sur une voiture) = le moteur est usé et va brûler la résistance neuve – remplacer aussi le moteur.
+ p Poser la résistance neuve (et le connecteur s'il est brûlé) et le moteur si nécessaire.
+ v Toutes les vitesses de ventilation fonctionnent ; résistance et connecteur ne chauffent pas excessivement après 15 minutes.
+ x Garder le filtre d'habitacle propre – un filtre bouché surcharge le pulseur.
+
+C acdrain
+ k Fil souple ou fin tube plastique, air comprimé (basse pression), serviettes ou aspirateur à eau, ventilateur ou déshumidificateur pour sécher.
+ p Trouver la sortie du tuyau d'évacuation de l'évaporateur (en général sous le véhicule près du tablier côté passager).
+ p La dégager doucement avec un fil souple ou à l'air basse pression ; de l'eau doit couler. Vérifier que le clapet caoutchouc de sortie n'est pas bouché par de la boue ou des insectes.
+ p Sécher complètement les moquettes (les soulever si nécessaire) pour éviter moisissures et corrosion du câblage en dessous.
+ v Climatisation en marche, de l'eau goutte sous le véhicule ; les moquettes restent sèches.
+ x Contrôler l'évacuation après avoir roulé sur des routes boueuses.
+
+C fogging
+ k Filtre d'habitacle, outils pour dégager les évacuations, serviettes ou aspirateur à eau, sachets déshumidificateurs, nettoyant vitres.
+ p Trouver la source d'humidité : moquettes mouillées (évacuation de climatisation bouchée, joint de porte ou de pare-brise qui fuit, évacuations de caisse bouchées), odeur de liquide de refroidissement (radiateur de chauffage qui fuit – film gras sur les vitres), volet de recyclage bloqué.
+ p Dégager les évacuations, réparer joints ou radiateur de chauffage, sécher complètement les moquettes.
+ p Remplacer un filtre d'habitacle colmaté ; vérifier que le volet de recyclage passe en air extérieur.
+ p Nettoyer l'intérieur des vitres pour enlever le film.
+ p Utiliser la climatisation en air extérieur pour désembuer : elle assèche l'air.
+ v Les vitres restent claires en roulant ; pas d'odeur d'humidité.
+ x Garder les évacuations dégagées ; éviter de laisser des affaires mouillées dans le véhicule.
+
+# ---------- CARROSSERIE ----------
+C seals
+ k Tuyau d'arrosage, talc ou craie (pour trouver les fuites), joints de portes/coffre neufs, kit polyuréthane de pare-brise (ou spécialiste vitrage), fil pour déboucher les évacuations de caisse, mastic de carrosserie, ruban butyle pour les films de portes.
+ p Trouver le point d'entrée : un aide arrose section par section (commencer en bas, remonter) pendant que vous regardez à l'intérieur avec une lampe. De la craie sur un joint montre les endroits où la porte ne l'écrase pas.
+ p Déboucher les évacuations de caisse : bas de portes, tuyaux d'évacuation du toit ouvrant, auvent sous le pare-brise, gouttières de coffre.
+ p Remplacer les joints durcis ou déchirés ; recoller les films plastique des portes au ruban butyle ; refaire l'étanchéité des joints de feux arrière.
+ p Un pare-brise qui fuit doit être déposé et recollé au polyuréthane par un spécialiste vitrage (primaire et temps de séchage indispensables).
+ v Pas d'eau à l'intérieur après un arrosage complet ; moquettes sèches après la pluie.
+ x Garder les évacuations dégagées ; remplacer les joints quand ils perdent leur élasticité.
+
+C corrosion
+ ! Soudure près des conduites et réservoirs de carburant : les déposer d'abord ; garder un extincteur prêt. Les réparations de structure (châssis, fixations de suspension) exigent les méthodes de réparation du constructeur.
+ k Meuleuse avec brosse métallique et disque à tronçonner, poste à souder (MIG), tôle neuve de même épaisseur, convertisseur de rouille, apprêt époxy, mastic d'étanchéité, cire de corps creux, protection de soubassement.
+ p Évaluer : tapoter au tournevis – la rouille de surface qui s'écaille peut se traiter ; les trous ou le métal mou doivent être découpés. Contrôler soigneusement les zones de structure (bas de caisse, longerons, mains de ressort, fixations de suspension).
+ p Découper jusqu'au métal sain et propre ; faire une pièce de même épaisseur ; la souder par points courts pour éviter les déformations.
+ p Meuler les soudures, traiter l'envers au convertisseur de rouille, appliquer apprêt époxy, mastic d'étanchéité, puis peindre.
+ p Pulvériser de la cire de corps creux dans les parties fermées (bas de caisse, portes, longerons) et une protection de soubassement là où c'est utile.
+ v Métal sain sans écaillage ; les pièces de structure respectent les cotes du constructeur.
+ x Laver boue et sel ; retoucher les impacts de cailloux ; refaire la cire des corps creux tous les 2 ans.
+
+C accident
+ k Marbre et système de mesure (carrossier), fiche de cotes de caisse du constructeur, éléments de remplacement.
+ p Inspecter : jeux d'ouvrants inégaux, nuances de peinture différentes, peinture sur les caoutchoucs, panneaux intérieurs froissés, pneus qui s'usent de façon inégale sans usure de suspension.
+ p Mesurer les diagonales et points de référence de la caisse/du châssis et les comparer à la fiche de cotes du constructeur (des écarts de plus de quelques millimètres indiquent une déformation).
+ p Faire redresser la structure au marbre par un carrossier ; remplacer les pièces de structure pliées plutôt que de les redresser ; contrôler et remplacer après un choc les capteurs d'airbag et ceintures comme prescrit.
+ p Régler la géométrie après la réparation de carrosserie.
+ v Cotes de caisse dans les tolérances, jeux réguliers, le véhicule roule droit avec une usure de pneus normale.
+ x N'acheter un véhicule d'occasion qu'après inspection et mesure de la caisse.
+
+C frameoverload
+ ! Ne jamais souder les ailes d'un longeron en travers (cela crée des fissures) ; suivre uniquement les méthodes de réparation approuvées par le constructeur. Déposer conduites de carburant et câblage voisins avant de souder.
+ k Spray de ressuage (détection de fissures), perceuse, poste à souder, plaques de renfort approuvées par le constructeur, boulons haute résistance.
+ p Nettoyer le châssis et inspecter : derrière la cabine, aux mains de ressort, autour des trous et aux jonctions des traverses. Le ressuage révèle les fissures fines.
+ p Percer un petit trou (environ 6–8 mm) au bout de chaque fissure pour l'empêcher de s'étendre.
+ p Réparer selon les directives carrossiers du constructeur : chanfreiner en V et souder le long de la fissure (pas en travers des ailes), puis poser une plaque de renfort boulonnée (de préférence) ou soudée approuvée.
+ p Trouver et supprimer la cause : surcharge, charge mal répartie, carrosserie ou grue montée sans faux-châssis.
+ v Pas de nouvelle fissure aux inspections suivantes (contrôler après 1 000 km et à chaque entretien).
+ x Respecter la charge utile et les charges par essieu ; répartir les charges uniformément.
+
+C trim
+ k Outils de dégarnissage (plastique), agrafes neuves, ruban feutre, bandes de mousse, spray silicone.
+ p Trouver le bruit : rouler sur mauvaise route avec un aide qui écoute ; appuyer sur les panneaux pour voir si le bruit s'arrête.
+ p Déposer le panneau avec des outils plastique ; remplacer les agrafes cassées ; mettre du ruban feutre là où du plastique frotte sur du plastique, de la mousse là où des panneaux vibrent contre le métal.
+ p Lubrifier au spray silicone les joints caoutchouc qui frottent.
+ v Plus de bruit de vibration sur mauvaise route.
+ x Utiliser les bons outils pour déposer les garnitures afin de ne pas casser les agrafes.
+
+C doorlock
+ ! Travail dans une porte près des airbags latéraux : débrancher la batterie et suivre le manuel avant de déposer la garniture si des airbags latéraux sont dans la porte.
+ k Outils de dégarnissage, multimètre, actionneur de serrure neuf (ou serrure complète), pièces de réparation de câblage pour le faisceau de charnière de porte.
+ p Contrôler : les autres portes se verrouillent, celle-ci non = actionneur ou son câblage. En actionnant la commande de verrouillage, mesurer la tension au connecteur de l'actionneur (la polarité s'inverse entre verrouillage et déverrouillage).
+ p Tension présente mais pas de mouvement = actionneur défectueux : déposer la garniture et remplacer l'actionneur/la serrure.
+ p Pas de tension : examiner le câblage dans le soufflet caoutchouc entre porte et caisse – les fils y cassent à force d'ouvertures. Réparer par soudure et gaine thermorétractable.
+ v La porte se verrouille et se déverrouille à chaque fois avec la télécommande et la commande.
+ x Lubrifier serrures et charnières chaque année.
+
+C windowreg
+ ! Garder les doigts loin de la coulisse de la vitre pendant les essais : les moteurs de lève-vitres sont puissants.
+ k Outils de dégarnissage, multimètre, lève-vitre/moteur neuf, spray silicone pour les coulisses, rivets ou vis.
+ p Symptôme : bruit mais la vitre ne bouge pas = mécanisme cassé (câble ou dents) ; mouvement lent = coulisses sales ou moteur faible ; rien du tout = commande, câblage ou moteur.
+ p Contrôler la commande et le câblage dans le soufflet de charnière ; mesurer la tension au moteur quand on appuie sur la commande (la polarité s'inverse entre montée et descente).
+ p Déposer la garniture, maintenir la vitre avec du ruban adhésif, remplacer le mécanisme et/ou le moteur.
+ p Nettoyer les coulisses et les pulvériser au silicone ; faire l'initialisation de la vitre (réinitialisation de l'impulsionnel) selon le manuel.
+ v La vitre se déplace en douceur à vitesse normale ; l'impulsionnel et l'anti-pincement fonctionnent.
+ x Garder les coulisses propres ; ne pas actionner sans cesse une vitre bloquée.
+
+C paintfail
+ k Polisseuse et pâtes (pour les dégâts superficiels), papier abrasif, apprêt, base teintée selon le code peinture (sur la plaque constructeur), vernis, cabine de peinture ou endroit sans poussière.
+ p Évaluer la profondeur : si le dégât n'est qu'un vernis terne ou décoloré, un polissage à la machine avec pâte et lustrant peut le rattraper. Si le vernis s'écaille ou si la teinte montre des taches farineuses, il faut repeindre.
+ p Poncer le panneau pour enlever le vernis qui s'écaille, estomper les bords, appliquer de l'apprêt si le métal nu ou le mastic apparaît.
+ p Appliquer la base de la bonne teinte (code peinture) et le vernis en couches fines ; fondre sur les panneaux voisins si nécessaire pour l'accord de teinte.
+ p Après séchage, polir légèrement.
+ v Teinte et brillance uniformes, pas d'écaillage après lavage.
+ x Se garer à l'ombre ou utiliser une housse ; cirer tous les quelques mois pour protéger des UV.
+
+C glassdamage
+ ! Un pare-brise fissuré affaiblit la structure du toit et l'appui de l'airbag passager : le remplacer si la fissure est grande ou dans le champ de vision du conducteur.
+ k Spécialiste vitrage avec kit de réparation à la résine (petits impacts), ou pare-brise neuf avec polyuréthane, primaire et temps de séchage correct.
+ p Petit impact (plus petit qu'une pièce d'environ 2 cm, pas au bord, pas dans le champ de vision direct du conducteur) : le faire réparer rapidement par injection de résine – saleté et eau font échouer les réparations.
+ p Fissures plus grandes ou au bord : remplacer le pare-brise. L'ancien polyuréthane est découpé, le cadre nettoyé et apprêté, le verre neuf collé au polyuréthane et laissé sécher comme prescrit avant de rouler (souvent 1–2 heures minimum, plus par temps froid).
+ p Recalibrer la caméra de pare-brise (s'il y en a une) après le remplacement.
+ v Pas de fuite d'eau après arrosage ; pas de déformation dans le champ de vision ; les systèmes à caméra fonctionnent.
+ x Garder ses distances derrière les camions sur les pistes en gravier ; réparer les impacts tout de suite.

@@ -1198,3 +1198,154 @@ C steercoupling
  p Mark the shaft position (steering straight-ahead), replace the intermediate shaft or coupling, fit new pinch bolts tightened to specification (the bolt must pass through the groove in the splines).
  v No knock or play in the steering column; steering wheel centred.
  x Check mounting bolts and couplings at every service.
+
+# ---------- AIR CONDITIONING & CABIN ----------
+C acleak
+ ! Refrigerant causes frostbite and must not be released into the air (illegal in many countries): recovery and charging need a certified A/C technician and station. Wear glasses and gloves.
+ k A/C station (recovery, vacuum, charge by weight), manifold gauges, UV dye and lamp or electronic leak detector, new O-rings (correct material for the refrigerant), new receiver-drier or accumulator if the system was open.
+ p Read the refrigerant type and charge quantity on the label under the bonnet (e.g. R134a 500 g or R1234yf 450 g). Never mix refrigerants.
+ p Find the leak: UV dye shows as glowing green at the leak; or electronic detector around joints, compressor seal, condenser (stone damage), evaporator drain (inside leak).
+ p Recover any remaining refrigerant, repair the leak (new O-rings lubricated with the correct oil, new condenser or hose), replace the drier if the system was open for a long time.
+ p Evacuate (vacuum) for at least 30 minutes and check the vacuum holds for 10–15 minutes (a leak makes it rise), then charge the exact quantity by weight and the correct oil amount.
+ v Outlet air temperature about 4–8 °C at the centre vent (engine at 1 500 rpm, recirculation, maximum cold); pressures within specification; no loss after a month.
+ x Run the A/C for 10 minutes every week even in cooler weather (oil keeps the seals moist).
+
+C accompressor
+ ! Refrigerant work needs a certified technician; the compressor clutch can engage suddenly – keep fingers away.
+ k Multimeter, feeler gauge, clutch shim kit or clutch kit, new compressor (pre-filled with the correct oil quantity), new drier and expansion valve/orifice tube, flush kit, A/C station.
+ p Check whether the clutch engages: with A/C on, the front plate of the compressor must turn with the pulley. If not, check voltage at the clutch connector (about 12 V): present = clutch coil or air gap fault; absent = pressure switch, relay or control.
+ p Measure the clutch air gap between the plate and the pulley with a feeler gauge: typically 0.3–0.6 mm (see manual). Too large (common on CR-V and others) = the clutch slips or will not pull in: remove shims to correct, or fit a new clutch.
+ p Measure coil resistance (often 3–5 ohms); open circuit = replace the clutch coil.
+ p If the compressor itself is seized or noisy, or debris is found: replace the compressor, flush the system, replace the drier and expansion valve, evacuate and charge.
+ v Clutch engages firmly, cold air at the vents, no noise from the compressor.
+ x Do not run the system with low refrigerant – the compressor loses lubrication.
+
+C condenser
+ ! Condenser fins are thin: clean with low-pressure water from the engine side; the condenser fan can start any time.
+ k Garden hose, soft brush, fin comb, multimeter, fused jumper wire, new fan motor/relay or new condenser.
+ p Inspect the condenser (in front of the radiator) for dirt, insects, bent fins and oily spots (leak).
+ p Wash from the engine side outwards with low-pressure water; straighten bent fins with a fin comb.
+ p With A/C on, the condenser fan must run. If not, check fuse and relay and test the fan motor directly with a fused jumper.
+ p Replace a leaking condenser (refrigerant work by a certified technician).
+ v Cold air even in slow traffic; high-side pressure within specification.
+ x Clean the condenser at every service on dusty roads.
+
+C cabinfilter
+ k New cabin filter (activated carbon type if available), A/C evaporator cleaning foam with a long tube, torch.
+ p Locate the cabin filter (often behind the glove box – squeeze the sides to lower it, or under the dashboard on the passenger side).
+ p Remove the old filter, note the airflow arrow, clean leaves and dirt from the housing.
+ p For a musty smell: spray evaporator cleaning foam through the drain tube or the filter opening onto the evaporator as instructed, let it work, run the fan on high.
+ p Fit the new filter with the arrow in the airflow direction.
+ v Strong airflow from the vents and no bad smell.
+ x Replace the cabin filter every 10 000–15 000 km or yearly; switch off the A/C a few minutes before arrival and keep the fan running to dry the evaporator.
+
+C blowerres
+ k Multimeter, new blower resistor (or blower control module), new blower motor if it draws high current, clamp meter.
+ p Symptom: fan works only on the highest speed = the resistor is faulty (the top speed bypasses the resistor).
+ p Locate the resistor (usually in the air duct near the blower, behind the glove box). Check the connector for burnt or melted pins.
+ p Measure the blower motor current on high speed: much higher than specification (e.g. above about 20–25 A on a car) = the motor is worn and will burn the new resistor – replace the motor too.
+ p Fit the new resistor (and connector if burnt) and the motor if needed.
+ v All fan speeds work; the resistor and connector are not overheating after 15 minutes.
+ x Keep the cabin filter clean – a blocked filter overloads the blower.
+
+C acdrain
+ k Flexible wire or thin plastic tube, compressed air (low pressure), towels or wet vacuum, fan or dehumidifier for drying.
+ p Find the evaporator drain tube outlet (usually under the vehicle near the firewall on the passenger side).
+ p Gently clear it with a flexible wire or blow it out with low-pressure air; water should pour out. Check the rubber outlet valve is not blocked by mud or insects.
+ p Dry the carpets completely (lift them if needed) to prevent mould and corrosion of wiring under the carpet.
+ v With A/C running, water drips under the vehicle; carpets stay dry.
+ x Check the drain after driving on muddy roads.
+
+C fogging
+ k Cabin filter, drain clearing tools, towels or wet vacuum, dehumidifier bags, glass cleaner.
+ p Find the source of moisture: wet carpets (blocked A/C drain, leaking door or windscreen seal, blocked body drains), coolant smell (heater core leak – greasy film on glass), recirculation flap stuck.
+ p Clear drains, repair seals or the heater core, dry the carpets completely.
+ p Replace a clogged cabin filter; check the recirculation flap switches to fresh air.
+ p Clean the inside of the glass to remove the film.
+ p Use the A/C with fresh air to demist: the A/C dries the air.
+ v Windows stay clear while driving; no damp smell.
+ x Keep drains clear; avoid leaving wet items in the vehicle.
+
+# ---------- BODY ----------
+C seals
+ k Water hose, talc or chalk (to find leaks), new door/boot seals, windscreen urethane kit (or a glass specialist), body drain cleaning wire, body sealer, butyl tape for door membranes.
+ p Find the entry point: a helper sprays water section by section (start low, move up) while you watch inside with a torch. Chalk on a seal shows gaps where the door does not press it.
+ p Clear body drains: door bottoms, sunroof drain tubes, scuttle under the windscreen, boot gutters.
+ p Replace hardened or torn seals; reseal door plastic membranes with butyl tape; reseal tail light gaskets.
+ p A leaking windscreen must be removed and re-bonded with urethane by a glass specialist (primer and curing time are essential).
+ v No water inside after a full hose test; carpets dry after rain.
+ x Keep drains clear; replace seals when they lose elasticity.
+
+C corrosion
+ ! Welding near fuel lines and tanks: remove them first; have an extinguisher ready. Structural repairs (frame, suspension mounts) need the manufacturer's repair methods.
+ k Grinder with wire wheel and cutting disc, welder (MIG), new sheet metal of the same thickness, rust converter, epoxy primer, seam sealer, cavity wax, underbody protection.
+ p Assess: tap with a screwdriver – flaking surface rust can be treated; holes or soft metal must be cut out. Check structural areas (sills, frame rails, spring hangers, suspension mounts) carefully.
+ p Cut back to clean, solid metal; make a patch of the same thickness; weld in with short stitches to avoid warping.
+ p Grind welds, treat the back with rust converter, apply epoxy primer, seam sealer, then paint.
+ p Spray cavity wax into enclosed sections (sills, doors, frame rails) and underbody protection where appropriate.
+ v Solid metal with no flaking; structural parts meet the manufacturer's dimensions.
+ x Wash off mud and salt; touch up stone chips; re-wax cavities every 2 years.
+
+C accident
+ k Frame bench and measuring system (body shop), manufacturer's body dimension sheet, replacement panels.
+ p Inspect: uneven panel gaps, different paint shades, overspray on rubbers, wrinkled inner panels, tyres wearing unevenly without suspension wear.
+ p Measure the body/frame diagonals and reference points against the manufacturer's dimension sheet (differences of more than a few millimetres indicate distortion).
+ p Have the structure straightened on a frame bench by a body shop; replace kinked structural parts rather than straightening them; check and replace airbag sensors and seat belts after a collision as specified.
+ p Align the wheels after body repair.
+ v Body dimensions within tolerance, even gaps, vehicle drives straight with normal tyre wear.
+ x Buy used vehicles only after a body inspection and measurement.
+
+C frameoverload
+ ! Never weld frame flanges across the width (this creates cracks); follow manufacturer-approved repair methods only. Remove nearby fuel lines and wiring before welding.
+ k Crack detection spray (dye penetrant), drill, welder, reinforcement plates as approved by the manufacturer, high-strength bolts.
+ p Clean the frame and inspect: behind the cab, at spring hangers, around holes and cross-member joints. Dye penetrant shows fine cracks.
+ p Drill a small hole (about 6–8 mm) at the end of each crack to stop it spreading.
+ p Repair according to the manufacturer's body builder guidelines: V-groove and weld along the crack (not across flanges), then fit a bolted (preferred) or approved welded reinforcement plate.
+ p Find and fix the cause: overload, uneven load, a body or crane fitted without a sub-frame.
+ v No new cracks at the next inspections (check after 1 000 km and at each service).
+ x Respect the payload and axle loads; spread loads evenly.
+
+C trim
+ k Trim removal tools (plastic), new clips, felt tape, foam strips, silicone spray.
+ p Find the noise: drive on rough roads with a helper listening; press on panels to see if the noise stops.
+ p Remove the panel with plastic tools; replace broken clips; place felt tape where plastic rubs on plastic, foam where panels vibrate against metal.
+ p Lubricate rubbing rubber seals with silicone spray.
+ v No rattle over rough roads.
+ x Use the right tools when removing trim so clips do not break.
+
+C doorlock
+ ! Door work near side airbags: disconnect the battery and follow the manual before removing door trim if side airbags are in the door.
+ k Trim tools, multimeter, new lock actuator (or complete lock), wiring repair parts for the door hinge harness.
+ p Check: other doors lock, this one does not = actuator or its wiring. With the lock switch operated, measure voltage at the actuator connector (polarity reverses between lock and unlock).
+ p Voltage present but no movement = actuator faulty: remove the door trim and replace the actuator/lock.
+ p No voltage: inspect the wiring in the rubber boot between door and body – wires break here from repeated opening. Repair with solder and heat-shrink.
+ v The door locks and unlocks with the remote and the switch every time.
+ x Lubricate locks and hinges yearly.
+
+C windowreg
+ ! Keep fingers away from the glass channel when testing: window motors are strong.
+ k Trim tools, multimeter, new regulator/motor, silicone spray for the channels, rivets or bolts.
+ p Symptom: noise but the glass does not move = regulator (cable or teeth) broken; slow movement = dirty channels or weak motor; nothing at all = switch, wiring or motor.
+ p Check the switch and wiring in the door hinge boot; measure voltage at the motor when the switch is pressed (polarity reverses up/down).
+ p Remove the door trim, support the glass with tape, replace the regulator and/or motor.
+ p Clean the glass channels and spray with silicone; perform the window initialisation (one-touch reset) as in the manual.
+ v The window moves smoothly at normal speed; one-touch function and anti-pinch work.
+ x Keep channels clean; do not operate frozen or stuck windows repeatedly.
+
+C paintfail
+ k Polisher and compounds (for shallow damage), sandpaper, primer, basecoat matched to the paint code (on the vehicle data plate), clearcoat, spray booth or dust-free area.
+ p Assess depth: if the damage is only dull or faded clearcoat, machine polishing with compound and polish can restore it. If clearcoat peels or the colour shows chalky spots, repainting is needed.
+ p Sand the panel to remove peeling clearcoat, feather the edges, apply primer if bare metal or filler shows.
+ p Apply basecoat in the matching colour (paint code) and clearcoat in thin layers; blend into adjacent panels if needed for colour match.
+ p After curing, polish lightly.
+ v Uniform colour and gloss, no peeling after washing.
+ x Park in the shade or use a cover; wax every few months for UV protection.
+
+C glassdamage
+ ! A cracked windscreen weakens the roof structure and the passenger airbag support: replace it if the crack is large or in the driver's view.
+ k Glass specialist with resin repair kit (for small chips), or a new windscreen with urethane, primer and correct curing time.
+ p Small chip (smaller than about a 2 cm coin, not at the edge, not in the driver's direct line of sight): have it repaired with resin injection quickly – dirt and water make repairs fail.
+ p Larger cracks or edge cracks: replace the windscreen. The old urethane is cut, the frame cleaned and primed, the new glass bonded with urethane and left to cure as specified before driving (often 1–2 hours minimum, longer in cold weather).
+ p Recalibrate the windscreen camera (if fitted) after replacement.
+ v No water leaks after a hose test; no distortion in the driver's view; camera systems work.
+ x Keep distance behind trucks on gravel roads; repair chips at once.

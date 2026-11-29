@@ -1196,3 +1196,154 @@ C steercoupling
  p Lage der Welle markieren (Lenkung geradeaus), Zwischenwelle oder Kupplung ersetzen, neue Klemmschrauben mit vorgeschriebenem Drehmoment anziehen (die Schraube muss durch die Nut in der Verzahnung gehen).
  v Kein Klopfen und kein Spiel in der Lenksäule; Lenkrad mittig.
  x Befestigungsschrauben und Kupplungen bei jeder Wartung prüfen.
+
+# ---------- KLIMAANLAGE UND INNENRAUM ----------
+C acleak
+ ! Kältemittel verursacht Erfrierungen und darf nicht in die Luft abgelassen werden (in vielen Ländern verboten): Absaugen und Befüllen erfordern eine zertifizierte Klimafachkraft und ein Klimaservicegerät. Schutzbrille und Handschuhe tragen.
+ k Klimaservicegerät (Absaugen, Evakuieren, Befüllen nach Gewicht), Manometerbatterie, UV-Kontrastmittel und Lampe oder elektronischer Lecksucher, neue O-Ringe (für das Kältemittel geeignetes Material), neuer Trockner oder Akkumulator, wenn das System offen war.
+ p Kältemitteltyp und Füllmenge auf dem Aufkleber unter der Motorhaube ablesen (z. B. R134a 500 g oder R1234yf 450 g). Kältemittel nie mischen.
+ p Leck finden: UV-Kontrastmittel leuchtet an der Leckstelle grün; oder elektronischer Lecksucher an Verbindungen, Kompressordichtung, Kondensator (Steinschlag), Verdampferablauf (Leck innen).
+ p Restliches Kältemittel absaugen, das Leck reparieren (neue O-Ringe mit dem richtigen Öl geschmiert, neuer Kondensator oder Schlauch), den Trockner ersetzen, wenn das System lange offen war.
+ p Mindestens 30 Minuten evakuieren und prüfen, ob das Vakuum 10–15 Minuten hält (ein Leck lässt es steigen), dann genau die Füllmenge nach Gewicht und die richtige Ölmenge einfüllen.
+ v Ausblastemperatur an der Mittendüse etwa 4–8 °C (Motor bei 1 500 1/min, Umluft, maximale Kühlung); Drücke im Sollbereich; nach einem Monat kein Verlust.
+ x Die Klimaanlage auch bei kühlerem Wetter jede Woche 10 Minuten laufen lassen (Öl hält die Dichtungen geschmeidig).
+
+C accompressor
+ ! Arbeiten am Kältemittel erfordern eine zertifizierte Fachkraft; die Kompressorkupplung kann plötzlich einrücken – Finger fernhalten.
+ k Multimeter, Fühlerlehre, Kupplungs-Beilagensatz oder Kupplungssatz, neuer Kompressor (mit der richtigen Ölmenge vorbefüllt), neuer Trockner und neues Expansionsventil/neue Drossel, Spülsatz, Klimaservicegerät.
+ p Prüfen, ob die Kupplung einrückt: bei eingeschalteter Klimaanlage muss sich die vordere Scheibe des Kompressors mit der Riemenscheibe drehen. Wenn nicht, Spannung am Kupplungsstecker prüfen (etwa 12 V): vorhanden = Fehler an Spule oder Luftspalt; fehlt = Druckschalter, Relais oder Ansteuerung.
+ p Luftspalt der Kupplung zwischen Scheibe und Riemenscheibe mit der Fühlerlehre messen: typisch 0,3–0,6 mm (siehe Handbuch). Zu groß (häufig bei CR-V und anderen) = die Kupplung rutscht oder zieht nicht an: Beilagen entfernen, um zu korrigieren, oder neue Kupplung einbauen.
+ p Spulenwiderstand messen (oft 3–5 Ohm); Unterbrechung = Kupplungsspule ersetzen.
+ p Ist der Kompressor selbst fest oder laut oder finden sich Späne: Kompressor ersetzen, System spülen, Trockner und Expansionsventil ersetzen, evakuieren und befüllen.
+ v Die Kupplung rückt fest ein, kalte Luft an den Düsen, kein Geräusch vom Kompressor.
+ x Die Anlage nicht mit zu wenig Kältemittel betreiben – der Kompressor verliert die Schmierung.
+
+C condenser
+ ! Die Kondensatorlamellen sind dünn: mit Niederdruckwasser von der Motorseite reinigen; der Kondensatorlüfter kann jederzeit anlaufen.
+ k Gartenschlauch, weiche Bürste, Lamellenkamm, Multimeter, abgesichertes Überbrückungskabel, neuer Lüftermotor/neues Relais oder neuer Kondensator.
+ p Den Kondensator (vor dem Kühler) auf Schmutz, Insekten, verbogene Lamellen und ölige Stellen (Leck) prüfen.
+ p Von der Motorseite nach außen mit Niederdruckwasser spülen; verbogene Lamellen mit dem Lamellenkamm richten.
+ p Bei eingeschalteter Klimaanlage muss der Kondensatorlüfter laufen. Wenn nicht, Sicherung und Relais prüfen und den Lüftermotor direkt mit abgesichertem Kabel testen.
+ p Einen undichten Kondensator ersetzen (Arbeiten am Kältemittel durch zertifizierte Fachkraft).
+ v Kalte Luft auch im Stop-and-go; Hochdruck im Sollbereich.
+ x Den Kondensator auf staubigen Straßen bei jeder Wartung reinigen.
+
+C cabinfilter
+ k Neuer Innenraumfilter (wenn möglich mit Aktivkohle), Verdampferreinigungsschaum mit langem Röhrchen, Taschenlampe.
+ p Den Innenraumfilter finden (oft hinter dem Handschuhfach – Seiten zusammendrücken, um es abzusenken, oder unter dem Armaturenbrett auf der Beifahrerseite).
+ p Alten Filter entnehmen, Luftstrompfeil beachten, Laub und Schmutz aus dem Gehäuse entfernen.
+ p Bei muffigem Geruch: Verdampferreinigungsschaum laut Anleitung durch den Ablaufschlauch oder die Filteröffnung auf den Verdampfer sprühen, einwirken lassen, Gebläse auf höchster Stufe laufen lassen.
+ p Neuen Filter mit dem Pfeil in Luftstromrichtung einsetzen.
+ v Kräftiger Luftstrom aus den Düsen und kein schlechter Geruch.
+ x Den Innenraumfilter alle 10 000–15 000 km oder jährlich ersetzen; die Klimaanlage einige Minuten vor dem Ziel ausschalten und das Gebläse weiterlaufen lassen, um den Verdampfer zu trocknen.
+
+C blowerres
+ k Multimeter, neuer Gebläsevorwiderstand (oder neues Gebläsesteuergerät), neuer Gebläsemotor bei zu hoher Stromaufnahme, Stromzange.
+ p Symptom: das Gebläse läuft nur auf höchster Stufe = der Vorwiderstand ist defekt (die höchste Stufe umgeht den Widerstand).
+ p Den Vorwiderstand finden (meist im Luftkanal nahe dem Gebläse, hinter dem Handschuhfach). Den Stecker auf verbrannte oder geschmolzene Pins prüfen.
+ p Stromaufnahme des Gebläsemotors auf höchster Stufe messen: deutlich über dem Sollwert (z. B. über etwa 20–25 A beim Pkw) = der Motor ist verschlissen und verbrennt den neuen Widerstand – den Motor ebenfalls ersetzen.
+ p Neuen Vorwiderstand (und Stecker, falls verbrannt) und bei Bedarf den Motor einbauen.
+ v Alle Gebläsestufen funktionieren; Widerstand und Stecker überhitzen nach 15 Minuten nicht.
+ x Den Innenraumfilter sauber halten – ein verstopfter Filter überlastet das Gebläse.
+
+C acdrain
+ k Biegsamer Draht oder dünner Kunststoffschlauch, Druckluft (niedriger Druck), Handtücher oder Nasssauger, Ventilator oder Luftentfeuchter zum Trocknen.
+ p Den Auslass des Verdampfer-Ablaufschlauchs finden (meist unter dem Fahrzeug nahe der Spritzwand auf der Beifahrerseite).
+ p Vorsichtig mit biegsamem Draht freimachen oder mit Niederdruckluft ausblasen; Wasser sollte herauslaufen. Prüfen, dass das Gummiventil am Auslass nicht durch Schlamm oder Insekten verstopft ist.
+ p Teppiche vollständig trocknen (bei Bedarf anheben), um Schimmel und Korrosion an der Verkabelung darunter zu vermeiden.
+ v Bei laufender Klimaanlage tropft Wasser unter dem Fahrzeug; Teppiche bleiben trocken.
+ x Den Ablauf nach Fahrten auf schlammigen Straßen prüfen.
+
+C fogging
+ k Innenraumfilter, Werkzeug zum Freimachen der Abläufe, Handtücher oder Nasssauger, Entfeuchterbeutel, Glasreiniger.
+ p Die Feuchtigkeitsquelle finden: nasse Teppiche (verstopfter Klimaablauf, undichte Tür- oder Scheibendichtung, verstopfte Karosserieabläufe), Kühlmittelgeruch (undichter Heizungswärmetauscher – schmieriger Film auf den Scheiben), hängende Umluftklappe.
+ p Abläufe freimachen, Dichtungen oder Wärmetauscher reparieren, Teppiche vollständig trocknen.
+ p Einen zugesetzten Innenraumfilter ersetzen; prüfen, ob die Umluftklappe auf Frischluft schaltet.
+ p Die Scheiben innen reinigen, um den Film zu entfernen.
+ p Zum Entfeuchten die Klimaanlage mit Frischluft verwenden: sie trocknet die Luft.
+ v Die Scheiben bleiben während der Fahrt klar; kein feuchter Geruch.
+ x Abläufe frei halten; keine nassen Sachen im Fahrzeug liegen lassen.
+
+# ---------- KAROSSERIE ----------
+C seals
+ k Wasserschlauch, Talkum oder Kreide (zum Finden von Lecks), neue Tür-/Kofferraumdichtungen, Scheiben-Polyurethan-Satz (oder Glasspezialist), Draht zum Reinigen der Karosserieabläufe, Karosseriedichtmasse, Butylband für Türfolien.
+ p Eintrittsstelle finden: ein Helfer spritzt abschnittsweise Wasser (unten beginnen, nach oben arbeiten), während Sie innen mit einer Taschenlampe beobachten. Kreide auf einer Dichtung zeigt Stellen, an denen die Tür sie nicht andrückt.
+ p Karosserieabläufe freimachen: Türunterkanten, Ablaufschläuche des Schiebedachs, Windlauf unter der Scheibe, Kofferraumrinnen.
+ p Verhärtete oder eingerissene Dichtungen ersetzen; Kunststofffolien der Türen mit Butylband neu abdichten; Rückleuchtendichtungen erneuern.
+ p Eine undichte Windschutzscheibe muss von einem Glasspezialisten ausgebaut und mit Polyurethan neu verklebt werden (Primer und Aushärtezeit sind entscheidend).
+ v Nach vollständigem Schlauchtest kein Wasser im Innenraum; Teppiche nach Regen trocken.
+ x Abläufe frei halten; Dichtungen ersetzen, wenn sie ihre Elastizität verlieren.
+
+C corrosion
+ ! Schweißen nahe Kraftstoffleitungen und Tanks: diese zuerst ausbauen; Feuerlöscher bereithalten. Strukturreparaturen (Rahmen, Fahrwerksaufnahmen) erfordern die Reparaturmethoden des Herstellers.
+ k Winkelschleifer mit Drahtbürste und Trennscheibe, Schweißgerät (MIG/MAG), neues Blech gleicher Stärke, Rostumwandler, Epoxid-Grundierung, Nahtabdichtung, Hohlraumwachs, Unterbodenschutz.
+ p Beurteilen: mit dem Schraubendreher klopfen – abblätternder Oberflächenrost kann behandelt werden; Löcher oder weiches Metall müssen herausgeschnitten werden. Strukturbereiche (Schweller, Rahmenlängsträger, Federböcke, Fahrwerksaufnahmen) sorgfältig prüfen.
+ p Bis auf sauberes, festes Metall zurückschneiden; ein Reparaturblech gleicher Stärke anfertigen; mit kurzen Nähten einschweißen, um Verzug zu vermeiden.
+ p Schweißnähte schleifen, die Rückseite mit Rostumwandler behandeln, Epoxid-Grundierung, Nahtabdichtung, dann Lack auftragen.
+ p Hohlraumwachs in geschlossene Profile sprühen (Schweller, Türen, Rahmenlängsträger) und wo sinnvoll Unterbodenschutz auftragen.
+ v Festes Metall ohne Abblättern; Strukturteile entsprechen den Herstellermaßen.
+ x Schlamm und Salz abwaschen; Steinschläge ausbessern; Hohlräume alle 2 Jahre neu konservieren.
+
+C accident
+ k Richtbank und Messsystem (Karosseriewerkstatt), Karosseriemaßblatt des Herstellers, Ersatzbleche.
+ p Prüfen: ungleiche Spaltmaße, unterschiedliche Lacktöne, Sprühnebel auf Gummiteilen, gestauchte Innenbleche, ungleichmäßig verschleißende Reifen ohne Fahrwerksverschleiß.
+ p Diagonalen und Messpunkte von Karosserie/Rahmen messen und mit dem Maßblatt des Herstellers vergleichen (Abweichungen von mehr als einigen Millimetern deuten auf Verzug).
+ p Die Struktur von einer Karosseriewerkstatt auf der Richtbank richten lassen; geknickte Strukturteile ersetzen statt richten; Airbagsensoren und Gurte nach einem Unfall wie vorgeschrieben prüfen und ersetzen.
+ p Nach der Karosseriereparatur die Achsvermessung durchführen.
+ v Karosseriemaße in der Toleranz, gleichmäßige Spalten, das Fahrzeug fährt geradeaus mit normalem Reifenverschleiß.
+ x Gebrauchtfahrzeuge nur nach Karosserieprüfung und -vermessung kaufen.
+
+C frameoverload
+ ! Rahmengurte nie quer schweißen (das erzeugt Risse); nur vom Hersteller freigegebene Reparaturmethoden anwenden. Vor dem Schweißen nahe Kraftstoffleitungen und Kabel ausbauen.
+ k Risserkennungsspray (Farbeindringprüfung), Bohrmaschine, Schweißgerät, vom Hersteller freigegebene Verstärkungsbleche, hochfeste Schrauben.
+ p Rahmen reinigen und prüfen: hinter dem Fahrerhaus, an Federböcken, um Bohrungen und an Querträgerverbindungen. Die Farbeindringprüfung zeigt feine Risse.
+ p Am Ende jedes Risses ein kleines Loch (etwa 6–8 mm) bohren, damit er sich nicht weiter ausbreitet.
+ p Nach den Aufbaurichtlinien des Herstellers reparieren: V-Naht vorbereiten und entlang des Risses schweißen (nicht quer über Gurte), dann ein verschraubtes (bevorzugt) oder freigegebenes geschweißtes Verstärkungsblech anbringen.
+ p Die Ursache finden und beheben: Überladung, ungleiche Beladung, Aufbau oder Kran ohne Hilfsrahmen montiert.
+ v Keine neuen Risse bei den nächsten Prüfungen (nach 1 000 km und bei jeder Wartung kontrollieren).
+ x Nutzlast und Achslasten einhalten; Lasten gleichmäßig verteilen.
+
+C trim
+ k Verkleidungswerkzeug (Kunststoff), neue Clips, Filzband, Schaumstoffstreifen, Silikonspray.
+ p Das Geräusch finden: mit einem Helfer, der hinhört, auf schlechter Straße fahren; auf Verkleidungen drücken, um zu sehen, ob das Geräusch aufhört.
+ p Die Verkleidung mit Kunststoffwerkzeug abnehmen; gebrochene Clips ersetzen; Filzband dort anbringen, wo Kunststoff auf Kunststoff reibt, Schaumstoff dort, wo Verkleidungen gegen Metall schwingen.
+ p Reibende Gummidichtungen mit Silikonspray schmieren.
+ v Kein Klappern auf schlechter Straße.
+ x Beim Abnehmen von Verkleidungen das richtige Werkzeug verwenden, damit Clips nicht brechen.
+
+C doorlock
+ ! Arbeiten in der Tür nahe Seitenairbags: Batterie abklemmen und das Handbuch befolgen, bevor die Türverkleidung abgenommen wird, wenn Seitenairbags in der Tür sitzen.
+ k Verkleidungswerkzeug, Multimeter, neuer Schlossstellmotor (oder komplettes Schloss), Reparaturteile für den Kabelbaum im Türscharnierbereich.
+ p Prüfen: andere Türen verriegeln, diese nicht = Stellmotor oder dessen Verkabelung. Beim Betätigen der Verriegelung die Spannung am Stecker des Stellmotors messen (die Polarität wechselt zwischen Ver- und Entriegeln).
+ p Spannung vorhanden, aber keine Bewegung = Stellmotor defekt: Türverkleidung abnehmen und Stellmotor/Schloss ersetzen.
+ p Keine Spannung: die Verkabelung in der Gummitülle zwischen Tür und Karosserie prüfen – dort brechen Kabel durch häufiges Öffnen. Mit Lötverbindung und Schrumpfschlauch reparieren.
+ v Die Tür ver- und entriegelt jedes Mal mit Fernbedienung und Schalter.
+ x Schlösser und Scharniere jährlich schmieren.
+
+C windowreg
+ ! Beim Testen die Finger vom Scheibenkanal fernhalten: Fensterhebermotoren sind kräftig.
+ k Verkleidungswerkzeug, Multimeter, neuer Fensterheber/Motor, Silikonspray für die Führungen, Nieten oder Schrauben.
+ p Symptom: Geräusch, aber die Scheibe bewegt sich nicht = Fensterheber (Seil oder Zähne) gebrochen; langsame Bewegung = verschmutzte Führungen oder schwacher Motor; gar nichts = Schalter, Verkabelung oder Motor.
+ p Schalter und Verkabelung in der Scharniertülle prüfen; Spannung am Motor bei gedrücktem Schalter messen (Polarität wechselt zwischen auf und ab).
+ p Türverkleidung abnehmen, Scheibe mit Klebeband sichern, Fensterheber und/oder Motor ersetzen.
+ p Scheibenführungen reinigen und mit Silikon einsprühen; die Fensterinitialisierung (Antipp-Funktion neu anlernen) laut Handbuch durchführen.
+ v Die Scheibe bewegt sich gleichmäßig mit normaler Geschwindigkeit; Antipp-Funktion und Einklemmschutz funktionieren.
+ x Führungen sauber halten; eine klemmende Scheibe nicht wiederholt betätigen.
+
+C paintfail
+ k Poliermaschine und Polituren (für oberflächliche Schäden), Schleifpapier, Grundierung, Basislack nach Farbcode (auf dem Typenschild), Klarlack, Lackierkabine oder staubfreier Bereich.
+ p Tiefe beurteilen: ist nur der Klarlack matt oder ausgebleicht, kann maschinelles Polieren mit Schleifpaste und Politur ihn wiederherstellen. Blättert der Klarlack ab oder zeigt der Farbton kreidige Stellen, muss neu lackiert werden.
+ p Das Teil schleifen, um abblätternden Klarlack zu entfernen, Kanten auslaufen lassen, Grundierung auftragen, wenn blankes Metall oder Spachtel sichtbar wird.
+ p Basislack im passenden Farbton (Farbcode) und Klarlack in dünnen Schichten auftragen; bei Bedarf in die Nachbarteile einblenden, damit der Farbton passt.
+ p Nach dem Aushärten leicht polieren.
+ v Gleichmäßiger Farbton und Glanz, kein Abblättern nach dem Waschen.
+ x Im Schatten parken oder eine Abdeckung verwenden; alle paar Monate wachsen als UV-Schutz.
+
+C glassdamage
+ ! Eine gerissene Windschutzscheibe schwächt die Dachstruktur und die Abstützung des Beifahrerairbags: ersetzen, wenn der Riss groß ist oder im Sichtfeld des Fahrers liegt.
+ k Glasspezialist mit Harz-Reparatursatz (für kleine Steinschläge) oder neue Windschutzscheibe mit Polyurethan, Primer und korrekter Aushärtezeit.
+ p Kleiner Steinschlag (kleiner als eine Münze von etwa 2 cm, nicht am Rand, nicht im direkten Sichtfeld des Fahrers): schnell durch Harzinjektion reparieren lassen – Schmutz und Wasser lassen Reparaturen scheitern.
+ p Größere Risse oder Randrisse: Windschutzscheibe ersetzen. Das alte Polyurethan wird ausgeschnitten, der Rahmen gereinigt und grundiert, die neue Scheibe mit Polyurethan verklebt und vor der Fahrt wie vorgeschrieben aushärten gelassen (oft mindestens 1–2 Stunden, bei Kälte länger).
+ p Die Frontkamera (falls vorhanden) nach dem Ersatz neu kalibrieren.
+ v Keine Wasserlecks nach Schlauchtest; keine Verzerrung im Sichtfeld des Fahrers; Kamerasysteme funktionieren.
+ x Auf Schotterpisten Abstand zu Lkw halten; Steinschläge sofort reparieren.
