@@ -130,6 +130,7 @@ const PACK = (LANG !== 'en' && window.APPLANG) ? window.APPLANG : null;
       if(q.html){ l.html=q.html; l.translated=true; } if(q.prac) l.prac=q.prac;
       if(q.q && q.q.length===l.q.length) l.q.forEach((x,i)=>{ const y=q.q[i]; if(y && y.o.length===4){ x.q=y.q; x.o=y.o; x.e=y.e; } }); } }
   for(const o of D.obd){ const p=PACK.obd?.[o.c]; if(p){ o.d=p[0]; o.x=p[1]; } }
+  if(PACK.models){ const tm=s=>PACK.models[s]||s; for(const b of D.brands){ b.note=tm(b.note); for(const m of b.models){ m._en=JSON.stringify(m).toLowerCase(); const rr=s=>(PACK.mrules||[]).reduce((x,[p,r])=>x.replace(new RegExp(p,'g'),r),s); m.name=rr(m.name); m.engines=m.engines.map(rr); m.years=rr(m.years); m.code=rr(m.code); m.drive=tm(m.drive); m.issues=m.issues.map(tm); } } }
   for(const [k,v] of Object.entries(PACK.ptopics||{})) if(D.ptopics[k]) D.ptopics[k].n=v;
   D.lang=LANG;
   if(PACK.sections){ const tr=new Set(PACK.sections.map(x=>x.l)); D.sections=D.sections.filter(x=>!tr.has(x.l)).concat(PACK.sections); }
@@ -473,7 +474,7 @@ function vBrands(){ const b=brandById(S.brand);
 function modelsView(){ const b=brandById(S.brand);
   return `${backBtn(b.name)}<h1>${esc(b.name)} models</h1><input id="msearch" type="search" placeholder="Search model, engine or fault (e.g. 1KD, Hilux, injector)"><div id="mlist"></div><p class="small muted">${esc(b.note)}</p>`; }
 function modelCards(q){ const b=brandById(S.brand); q=(q||'').toLowerCase();
-  return b.models.filter(m=>!q||JSON.stringify(m).toLowerCase().includes(q)).map(m=>`<div class="card"><h3 style="margin-top:0">${esc(m.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(m.type.split(/\s*\/\s*/).map(x=>t(x)).join(' / '))} · ${esc(m.years)} · ${t('code')} ${esc(m.code)}</p><p style="margin:.2em 0"><b>Engines:</b> ${esc(m.engines.join(' · '))}</p><p style="margin:.2em 0"><b>Drive:</b> ${esc(m.drive)}</p><p style="margin:.4em 0 .2em"><b>Known issues to check first:</b></p><ul style="margin:0">${m.issues.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('') || '<p class="muted">No match.</p>'; }
+  return b.models.filter(m=>!q||JSON.stringify(m).toLowerCase().includes(q)||(m._en||'').includes(q)).map(m=>`<div class="card"><h3 style="margin-top:0">${esc(m.name)}</h3><p class="small muted" style="margin:0 0 8px">${esc(m.type.split(/\s*\/\s*/).map(x=>t(x)).join(' / '))} · ${esc(m.years)} · ${t('code')} ${esc(m.code)}</p><p style="margin:.2em 0"><b>Engines:</b> ${esc(m.engines.join(' · '))}</p><p style="margin:.2em 0"><b>Drive:</b> ${esc(m.drive)}</p><p style="margin:.4em 0 .2em"><b>Known issues to check first:</b></p><ul style="margin:0">${m.issues.map(i=>`<li>${esc(i)}</li>`).join('')}</ul></div>`).join('') || '<p class="muted">No match.</p>'; }
 
 // ---------- DRIVER tab
 function vDriver(){ const lv=D.driver; const n=levelLessonsPassed(lv); const all=lv.lessons.every(l=>lessonPassed(l.id));

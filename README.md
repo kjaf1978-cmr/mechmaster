@@ -58,7 +58,9 @@ Translated (v1.7.0):
 - All 87 lessons in full: the driver course, the mechanic course (Levels 0–5) and the ten brand modules (Toyota, Mitsubishi, Mercedes-Benz, Honda, Volkswagen, Hyundai, BMW, Nissan, MAN, Caterpillar) – lesson text, practical tasks, tables and every quiz question with its explanation.
 - Search vocabulary for German and French descriptions (compound words such as "Öldruckleuchte" are understood).
 
-Not yet translated (shown in English): the model database texts and the labels inside the diagrams.
+- The vehicle model database (v1.9.0): known issues, drive types, brand notes, and model names and engine notes ("6th generation" → "6e génération" / "6. Generation"). Searching a model list in English still works in French and German.
+
+Not yet translated (shown in English): the labels inside the diagrams.
 
 Translations live in `source/src/i18n/` (`ui.txt` for the interface, then one folder per language). The build checks every translation against the English data (same symptoms, causes, number of tests and fixes, same correct-answer position in each quiz question) and stops if anything does not match.
 

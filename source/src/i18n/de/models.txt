@@ -1,0 +1,484 @@
+# Modelldatenbank: englischer Text || Übersetzung. Eine Zeile pro Text (bekannte Probleme, Antriebsarten, Markenhinweise).
+1.2 3-cyl chain || Kette beim 1.2-Dreizylinder
+1.5 turbo oil dilution || Ölverdünnung beim 1.5 Turbo
+10-speed automatic adaptation || Adaption der 10-Gang-Automatik
+1AD/2AD head gasket on some diesels || Zylinderkopfdichtung 1AD/2AD bei manchen Dieseln
+1CD injectors/DMF || Injektoren/Zweimassenschwungrad beim 1CD
+1HD-FTE electronic pump/ECU || Elektronische Pumpe/Steuergerät beim 1HD-FTE
+1HZ overheating under heavy loads uphill || Überhitzung des 1HZ bergauf unter schwerer Last
+1KD injector washers and injectors || Injektordichtscheiben und Injektoren beim 1KD
+1KD/1GD injectors and EGR || Injektoren und AGR bei 1KD/1GD
+1KZ-TE head cracking after overheating || Zylinderkopfrisse beim 1KZ-TE nach Überhitzung
+1MZ sludge || Ölschlamm beim 1MZ
+1MZ sludge if oil changes neglected || Ölschlamm beim 1MZ bei vernachlässigten Ölwechseln
+1VD injector problems, oil consumption, coolant loss on some || 1VD: Injektorprobleme, Ölverbrauch, Kühlmittelverlust bei manchen
+1VD oil consumption on some engines || Ölverbrauch beim 1VD bei manchen Motoren
+2.5 TDI injectors || Injektoren beim 2.5 TDI
+2AD head gasket on some diesels || Zylinderkopfdichtung 2AD bei manchen Dieseln
+2AZ head bolt threads (coolant loss) || Kopfschraubengewinde beim 2AZ (Kühlmittelverlust)
+2AZ oil consumption || Ölverbrauch beim 2AZ
+2AZ oil consumption (some) || Ölverbrauch beim 2AZ (manche)
+2GR VVT oil line || VVT-Ölleitung beim 2GR
+2UZ timing belt interval || Zahnriemenintervall beim 2UZ
+4D56 / 4M40 head cracks || Zylinderkopfrisse 4D56 / 4M40
+4D56 belts and head || Riemen und Zylinderkopf beim 4D56
+4D56 head cracking after overheating || Zylinderkopfrisse beim 4D56 nach Überhitzung
+4M40 head cracking || Zylinderkopfrisse beim 4M40
+4M41 injector washers/injectors || Injektordichtscheiben/Injektoren beim 4M41
+4M41 injectors and washers || Injektoren und Dichtscheiben beim 4M41
+4WD actuator/vacuum faults || Fehler an Allradsteller/Unterdruck
+5-speed automatic (early) || 5-Gang-Automatik (frühe)
+5VZ timing belt || Zahnriemen beim 5VZ
+6G72/6G74 belts || Riemen bei 6G72/6G74
+722.6 connector leak || Steckerleck am 722.6
+722.6 gearbox connector oil leak || Ölleck am Getriebestecker des 722.6
+7G-Tronic conductor plate || Leiterplatte der 7G-Tronic
+8-speed ZF fluid || Öl der ZF-8-Gang-Automatik
+8-speed automatic adaptation || Adaption der 8-Gang-Automatik
+8HP fluid || Öl der 8HP
+A/C || Klimaanlage
+A/C compressor || Klimakompressor
+A/C compressor clutch || Klimakompressorkupplung
+A/C compressor clutch gap || Luftspalt der Klimakompressorkupplung
+A/C condenser || Klimakondensator
+A340/A750 automatic fluid condition || Ölzustand der Automatikgetriebe A340/A750
+AC60 automatic fluid temperature under heavy load/towing || Öltemperatur der AC60-Automatik bei schwerer Last/Anhängerbetrieb
+ADD actuator / vacuum faults || Fehler am ADD-Steller / Unterdruck
+AHC hydraulic suspension leaks (where fitted) || Lecks der hydraulischen AHC-Federung (falls verbaut)
+AVR faults || Fehler am AVR (Spannungsregler)
+AWD coupling with mismatched tyres || Allradkupplung bei unterschiedlichen Reifen
+AZ head bolt threads || Kopfschraubengewinde bei AZ-Motoren
+Active steering/electronics || Aktivlenkung/Elektronik
+AdBlue (Euro 4/5) || AdBlue (Euro 4/5)
+AdBlue/SCR and DPF (Euro V/VI) || AdBlue/SCR und DPF (Euro V/VI)
+AdBlue/SCR, DPF (Euro 6) || AdBlue/SCR, DPF (Euro 6)
+Age-related bushes || Altersbedingt verschlissene Buchsen
+Age-related wiring and seals || Altersbedingte Verkabelung und Dichtungen
+Ageing distributor ignition || Alternde Verteilerzündung
+Ageing wiring and seals || Alternde Verkabelung und Dichtungen
+Ageing, rust || Alterung, Rost
+Air brakes || Druckluftbremsen
+Air dryer / TipMatic || Lufttrockner / TipMatic
+Air springs || Luftfedern
+Air suspension || Luftfederung
+Air suspension (ECAS) || Luftfederung (ECAS)
+Air system || Druckluftanlage
+Air system water || Wasser in der Druckluftanlage
+Air system/dryer || Druckluftanlage/Lufttrockner
+Airmatic (W164) || Airmatic (W164)
+Airmatic struts/compressor || Airmatic-Federbeine/Kompressor
+Alpha timing belt || Zahnriemen der Alpha-Motoren
+Articulation pins || Knickgelenkbolzen
+As Hilux Revo: DPF (where fitted), EGR, fuel-quality sensitivity || Wie Hilux Revo: DPF (falls verbaut), AGR, Empfindlichkeit gegen Kraftstoffqualität
+As Hilux Vigo: injector washers, EGR, SCV || Wie Hilux Vigo: Injektordichtscheiben, AGR, SCV
+Automatic fluid || Automatikgetriebeöl
+Automatic gearbox || Automatikgetriebe
+Automatic gearbox wear || Verschleiß des Automatikgetriebes
+Axle oil/brakes || Achsöl/Bremsen
+Battery charger || Batterieladegerät
+Belt interval || Riemenintervall
+Belt intervals || Riemenintervalle
+Belts || Riemen
+Belts (4D56) || Riemen (4D56)
+Belts (D4B) || Riemen (D4B)
+Belts on 4D56 || Riemen beim 4D56
+Belts on 4G engines || Riemen bei 4G-Motoren
+Beta timing belt || Zahnriemen der Beta-Motoren
+Birfield joints || Birfield-Gelenke (Gleichlaufgelenke)
+Blade lift cylinders || Hubzylinder des Schilds
+Boom harness chafing || Durchgescheuerter Kabelbaum am Ausleger
+Boot water ingress (E60) || Wassereintritt im Kofferraum (E60)
+Brake sensors / ESP || Bremssensoren / ESP
+Brake wear under heavy use || Bremsverschleiß bei schwerem Einsatz
+Brakes || Bremsen
+Brakes (air-over-hydraulic) || Bremsen (luftunterstützte Hydraulik)
+Brakes under heavy use || Bremsen bei schwerem Einsatz
+CDI injector seals || Injektordichtungen beim CDI
+CVT || CVT
+CVT (CY versions) || CVT (CY-Versionen)
+CVT (GD) judder || CVT-Rupfen (GD)
+CVT (newer) || CVT (neuere)
+CVT fluid || CVT-Öl
+CVT fluid care (CVT versions) || CVT-Ölpflege (CVT-Versionen)
+CVT judder || CVT-Rupfen
+CVT judder/failure (fluid care) || CVT-Rupfen/-Ausfall (Ölpflege)
+CVT versions: fluid || CVT-Versionen: Öl
+Cab corrosion || Korrosion am Fahrerhaus
+Cab harness chafing || Durchgescheuerter Kabelbaum am Fahrerhaus
+Cab tilt pump || Fahrerhaus-Kipppumpe
+Central locking || Zentralverriegelung
+Chassis fatigue || Rahmenermüdung
+Chassis frame cracks/corrosion on some early units || Rahmenrisse/-korrosion bei manchen frühen Fahrzeugen
+Chassis/fifth wheel wear || Verschleiß an Rahmen/Sattelkupplung
+Circle/drawbar wear || Verschleiß an Drehkranz/Zugdeichsel
+Clutch / DMF || Kupplung / Zweimassenschwungrad
+Clutch and DMF wear || Verschleiß von Kupplung und Zweimassenschwungrad
+Clutch and leaf springs from overloading || Kupplung und Blattfedern durch Überladung
+Clutch under overload || Kupplung bei Überladung
+Clutch/DMF || Kupplung/Zweimassenschwungrad
+Coolant/radiator clogging || Kühlmittel/Kühler zugesetzt
+Cooling || Kühlung
+Cooling (debris) || Kühlung (Verschmutzung)
+Cooling on hills || Kühlung an Steigungen
+Cooling on long climbs || Kühlung an langen Steigungen
+Cooling package clogging || Zugesetztes Kühlpaket
+Cooling plastics || Kunststoffteile der Kühlung
+D-4 GDI carbon || Ölkohle beim D-4 GDI (Direkteinspritzung)
+D2066 unit pump wiring || Verkabelung der Einzelpumpen beim D2066
+D4CB timing chain || Steuerkette beim D4CB
+D4EA belt || Riemen beim D4EA
+D4EA injectors/belt || Injektoren/Riemen beim D4EA
+DCT judder (TL) || Rupfen des DCT-Getriebes (TL)
+DMF || Zweimassenschwungrad
+DMF and clutch || Zweimassenschwungrad und Kupplung
+DPF clogging on DPF versions || DPF-Verstopfung bei DPF-Versionen
+DPF on DPF versions || DPF bei DPF-Versionen
+DPF on dCi (Europe) || DPF beim dCi (Europa)
+DPF/AdBlue on BlueTEC || DPF/AdBlue bei BlueTEC
+DPF/AdBlue on Euro 5/6 || DPF/AdBlue bei Euro 5/6
+DPF/SCR on Euro versions || DPF/SCR bei Europa-Versionen
+DQ200 DSG || DSG DQ200
+DQ200 DSG mechatronic || Mechatronik des DSG DQ200
+DQ250 mechatronic || Mechatronik des DQ250
+DSG || DSG
+Diff lock actuators || Stellmotoren der Differentialsperre
+Distributor || Zündverteiler
+Distributor/igniter || Zündverteiler/Zündmodul
+Door lock actuators || Türschloss-Stellmotoren
+Door/vacuum locks (older) || Tür-/Unterdruckschlösser (ältere)
+Drum drive motors || Antriebsmotoren der Bandage
+Duonic dual-clutch gearbox (some) || Duonic-Doppelkupplungsgetriebe (manche)
+EA111 timing chain || Steuerkette beim EA111
+EA888 oil consumption/tensioner || Ölverbrauch/Kettenspanner beim EA888
+EGR || AGR
+EGR / DPF (Euro) || AGR / DPF (Europa)
+EGR carbon || Ruß im AGR
+EGR cooler (some recalls) || AGR-Kühler (einige Rückrufe)
+EGR on TDI || AGR beim TDI
+EGR/DPF (diesel) || AGR/DPF (Diesel)
+EGR/DPF diesel || AGR/DPF Diesel
+EGR/intake carbon || Ruß in AGR/Ansaugtrakt
+EPB motors || Motoren der elektrischen Parkbremse
+EPS || Elektrische Servolenkung
+EPS column coupler noise || Geräusch der Lenksäulenkupplung (elektrische Servolenkung)
+EPS faults || Fehler der elektrischen Servolenkung
+Early 1KD-FTV piston cracking (~2005–2008) || Kolbenrisse bei frühen 1KD-FTV (~2005–2008)
+Early 1ZZ-FE oil consumption || Ölverbrauch bei frühen 1ZZ-FE
+Electric water pump || Elektrische Wasserpumpe
+Electrical modules || Elektronische Steuergeräte
+Electronic injection pump on 1KZ-TE || Elektronische Einspritzpumpe beim 1KZ-TE
+Electronics || Elektronik
+Electronics coding || Elektronik-Codierung
+Electronics coding after repairs || Elektronik-Codierung nach Reparaturen
+Engine mounts || Motorlager
+Engine under front seats: cooling and access sensitivity || Motor unter den Vordersitzen: empfindliche Kühlung, schwieriger Zugang
+Engine wiring harness insulation breakdown (early 1990s) || Zerfallende Isolierung des Motorkabelbaums (frühe 1990er)
+FFR/electrical connectors || FFR/elektrische Stecker
+Final drive Duo-Cone seals || Duo-Cone-Dichtungen der Endantriebe
+Final drives || Endantriebe
+Follow TSBs || Technische Mitteilungen des Herstellers beachten
+Follow recalls || Rückrufe beachten
+Free-wheel hubs || Freilaufnaben
+Front CV boots || Vordere Gelenkmanschetten
+Front IFS bushes, ball joints, CV boots || Buchsen, Traggelenke, Gelenkmanschetten der Einzelradaufhängung vorne
+Front axle || Vorderachse
+Front brake disc vibration || Vibration der vorderen Bremsscheiben
+Front bushes || Vordere Buchsen
+Front lower arm bushes || Buchsen der vorderen unteren Querlenker
+Front spring breakage || Bruch der vorderen Federn
+Front suspension || Vorderradaufhängung
+Front suspension arms (B5) || Vordere Querlenker (B5)
+Front swivel hub seal leaks and bearing preload || Undichte Achsschenkeldichtungen vorne und Lagervorspannung
+Fuel consumption || Kraftstoffverbrauch
+Fuel quality sensitivity (X-Pulse CR) || Empfindlichkeit gegen Kraftstoffqualität (X-Pulse Common Rail)
+GDI carbon (6G74 GDI) || Ölkohle beim GDI (6G74 GDI)
+Gearbox || Getriebe
+Generally reliable || Im Allgemeinen zuverlässig
+HBMC hydraulic suspension leaks || Lecks der hydraulischen HBMC-Federung
+Haldex pump || Haldex-Pumpe
+Haldex service || Haldex-Wartung
+Head cracks after overheating || Zylinderkopfrisse nach Überhitzung
+Hybrid battery health on used imports || Zustand der Hybridbatterie bei Gebrauchtimporten
+Hybrid battery on used imports || Hybridbatterie bei Gebrauchtimporten
+Hybrid system (used imports) || Hybridsystem (Gebrauchtimporte)
+Hybrid system on used imports || Hybridsystem bei Gebrauchtimporten
+Hydraulic hoses || Hydraulikschläuche
+Hydraulics || Hydraulik
+IDI diesel head cracking after overheating || Zylinderkopfrisse bei Vorkammerdieseln nach Überhitzung
+IDI head cracking after overheating || Zylinderkopfrisse (Vorkammer) nach Überhitzung
+IFS CV boots || Gelenkmanschetten der Einzelradaufhängung vorne
+IFS CV boots and torsion bar settings || Gelenkmanschetten und Drehstabeinstellung der Einzelradaufhängung vorne
+IFS bushes || Buchsen der Einzelradaufhängung vorne
+IVT/CVT on newer || IVT/CVT bei neueren
+Ignition coils || Zündspulen
+Ignition coils 1.8T || Zündspulen beim 1.8T
+Injection pump leaks || Undichte Einspritzpumpe
+Injection pump seal leaks || Undichte Dichtungen der Einspritzpumpe
+Injection pump/injector service || Wartung von Einspritzpumpe/Injektoren
+Injection pump/injectors service || Wartung von Einspritzpumpe/Injektoren
+Injector copper washer leaks and injector wear (KD) || Undichte Kupferdichtscheiben und Injektorverschleiß (KD)
+Injector sensitivity to fuel || Empfindlichkeit der Injektoren gegen Kraftstoff
+Injector sensitivity to fuel quality || Empfindlichkeit der Injektoren gegen Kraftstoffqualität
+Injector service || Injektorwartung
+Injector washer leaks and injectors (CR) || Undichte Injektordichtscheiben und Injektoren (Common Rail)
+Injector washers/injectors || Injektordichtscheiben/Injektoren
+Injectors || Injektoren
+Injectors and fuel quality || Injektoren und Kraftstoffqualität
+Injectors with poor fuel || Injektoren bei schlechtem Kraftstoff
+Injectors/EGR/DPF (BiTDI) || Injektoren/AGR/DPF (BiTDI)
+Inline pump service || Wartung der Reiheneinspritzpumpe
+Intarder || Intarder (Retarder)
+KD injector issues || Injektorprobleme bei KD-Motoren
+KDSS leaks || KDSS-Lecks
+Leaf spring breakage when overloaded || Blattfederbruch bei Überladung
+Leaf spring/frame damage from overloading || Blattfeder-/Rahmenschäden durch Überladung
+Leaf springs (BB) overload || Blattfedern (BB) bei Überladung
+Leaf springs and frame under overload || Blattfedern und Rahmen bei Überladung
+Leaf springs overload || Blattfedern bei Überladung
+Level control air suspension || Luftfederung mit Niveauregulierung
+M271 timing chain stretch || Steuerkettenlängung beim M271
+M272 balance shaft gear || Ausgleichswellenrad beim M272
+M274 camshaft adjuster || Nockenwellenversteller beim M274
+MEUI injectors || MEUI-Injektoren
+Main relay (hot no-start) || Hauptrelais (springt warm nicht an)
+N20 chain guides || Kettenführungen beim N20
+N47 chain || Kette beim N47
+OM642 oil cooler seals || Ölkühlerdichtungen beim OM642
+OM642 oil cooler, swirl flaps || Ölkühler, Drallklappen beim OM642
+OM651 chain/injectors || Kette/Injektoren beim OM651
+OM651 injectors (early Delphi) || Injektoren beim OM651 (frühe Delphi)
+OM651 timing chain/injectors || Steuerkette/Injektoren beim OM651
+Oil consumption || Ölverbrauch
+Oil consumption (QR25 some) || Ölverbrauch (manche QR25)
+Oil consumption (some K24) || Ölverbrauch (manche K24)
+Oil dilution (1.5 turbo) || Ölverdünnung (1.5 Turbo)
+Oil filter housing gasket || Ölfiltergehäusedichtung
+Oil leaks || Öllecks
+Overheating on hills under load || Überhitzung bergauf unter Last
+Overload || Überladung
+Overload damage || Überladungsschäden
+Overload on coil-sprung rear || Überladung bei Schraubenfedern hinten
+Overload: springs, clutch || Überladung: Federn, Kupplung
+Overload: springs, clutch, brakes || Überladung: Federn, Kupplung, Bremsen
+Overload: springs, king pins || Überladung: Federn, Achsschenkelbolzen
+Overloading || Überladung
+Overloading damage || Überladungsschäden
+Overloading: springs, king pins, brakes || Überladung: Federn, Achsschenkelbolzen, Bremsen
+PD camshaft wear (ASZ) || Nockenwellenverschleiß beim PD (ASZ)
+PHEV high-voltage system || Hochvoltsystem des Plug-in-Hybrids (PHEV)
+PLD unit pump wiring/solenoids || Verkabelung/Magnetventile der PLD-Einzelpumpen
+PLD wiring || PLD-Verkabelung
+Pin and bushing wear (grease daily) || Verschleiß von Bolzen und Buchsen (täglich abschmieren)
+Power steering hoses || Servolenkungsschläuche
+Power steering rack || Servolenkgetriebe
+PowerShift 3 || PowerShift 3
+Powershuttle clutches || Kupplungen der Powershuttle-Wendeschaltung
+Propeller shaft U-joints || Kreuzgelenke der Kardanwelle
+Propshaft centre bearing || Mittellager der Kardanwelle
+Pump and pilot circuit contamination || Verschmutzung von Pumpe und Vorsteuerkreis
+R5 camshaft wear || Nockenwellenverschleiß beim R5
+R5 camshafts || Nockenwellen beim R5
+Radiator transmission cooler leak (coolant into ATF) || Undichter Getriebeölkühler im Kühler (Kühlmittel im ATF)
+Rear air springs (some) || Hintere Luftfedern (manche)
+Rear bushes || Hintere Buchsen
+Rear camber tyre wear || Reifenverschleiß durch Sturz hinten
+Rear coil springs || Hintere Schraubenfedern
+Rear coupling || Hinterachskupplung
+Rear diff Dual Pump fluid || Dual-Pump-Öl im Hinterachsdifferential
+Rear diff fluid neglect || Vernachlässigtes Hinterachsdifferentialöl
+Rear diff lock actuator || Stellmotor der Hinterachssperre
+Rear leaf springs || Hintere Blattfedern
+Rear springs overload || Hintere Federn bei Überladung
+Rear springs, chassis under overload || Hintere Federn, Rahmen bei Überladung
+Rear subframe mounts (E46) || Aufnahmen des Hinterachsträgers (E46)
+Rear suspension bushes || Buchsen der Hinterradaufhängung
+Recent model: follow recalls and TSBs || Neueres Modell: Rückrufe und technische Mitteilungen beachten
+Recent model: follow recalls/TSBs || Neueres Modell: Rückrufe/technische Mitteilungen beachten
+Recent: follow TSBs; DPF where fitted || Neuer: technische Mitteilungen beachten; DPF falls verbaut
+Rust || Rost
+Rust (W202) || Rost (W202)
+Rust (W906 sills/arches) || Rost (Schweller/Radläufe W906)
+Rust (older) || Rost (ältere)
+Rust (wings, jacking points) || Rost (Kotflügel, Wagenheberaufnahmen)
+Rust in bed and frame near the coast || Rost an Ladefläche und Rahmen in Küstennähe
+Rust rear arches || Rost an den hinteren Radläufen
+SBC brake unit (2002–2006) || SBC-Bremseinheit (2002–2006)
+SCV sticking (P1229) || Hängendes SCV (P1229)
+Severe rust (wings, boot lid, springs) || Starker Rost (Kotflügel, Kofferraumdeckel, Federn)
+Simplified electrics || Vereinfachte Elektrik
+Spring bushes and shackles || Federbuchsen und Federlaschen
+Steering box || Lenkgetriebe
+Steering box play || Spiel im Lenkgetriebe
+Steering intermediate shaft clunk || Klopfen der Lenkzwischenwelle
+Super Select actuator/switches || Super-Select-Steller/-Schalter
+Suspension || Fahrwerk
+Suspension and cooling || Fahrwerk und Kühlung
+Suspension bushes || Fahrwerksbuchsen
+Suspension noise || Fahrwerksgeräusche
+Swing drive oil || Öl des Schwenkgetriebes
+Swirl flap actuators || Drallklappensteller
+Swirl flaps M57 || Drallklappen beim M57
+Swivel hub seals || Achsschenkeldichtungen
+Swivel hubs || Achsschenkel
+TSI chain || Kette beim TSI
+Tandem chains/oil || Tandemketten/-öl
+Telligent gearshift air faults || Luftfehler der Telligent-Schaltung
+Telligent/PowerShift gearbox and clutch calibration || Kalibrierung von Getriebe und Kupplung bei Telligent/PowerShift
+Theta II (2.0/2.4 GDI) knock || Klopfen beim Theta II (2.0/2.4 GDI)
+Theta II recall (petrol GDI) || Theta-II-Rückruf (Benzin-GDI)
+Theta II rod bearing recall (GDI) || Theta-II-Rückruf Pleuellager (GDI)
+Timing + balance belts together || Zahnriemen und Ausgleichswellenriemen zusammen
+Timing belt interval || Zahnriemenintervall
+Timing chain || Steuerkette
+TipMatic actuators/air quality || TipMatic-Steller/Luftqualität
+Track adjusters || Kettenspanner
+Transfer case || Verteilergetriebe
+Transfer case actuator || Stellmotor des Verteilergetriebes
+Transfer case and rear axle (W163) || Verteilergetriebe und Hinterachse (W163)
+Transfer case servo/fluid || Stellmotor/Öl des Verteilergetriebes
+Transmission clutch packs || Lamellenpakete des Getriebes
+Turbo VGT || Turbo VTG (variable Geometrie)
+Turbo VGT sticking (HP) || Klemmender VTG-Turbo (HP)
+Turbo oil leaks || Öllecks am Turbo
+Tyres || Reifen
+U-series automatic with old ATF || Automatik der U-Serie mit altem ATF
+Undercarriage || Laufwerk
+Undercarriage wear || Laufwerksverschleiß
+Unit pumps || Einzelpumpen
+V6 TDI EGR, oil cooler || AGR, Ölkühler beim V6 TDI
+V6 automatic gearbox failures || Ausfälle der Automatikgetriebe bei V6
+V6 belt || Riemen beim V6
+V6 timing belt || Zahnriemen beim V6
+VANOS seals || VANOS-Dichtungen
+VCM oil consumption/misfire || VCM: Ölverbrauch/Zündaussetzer
+VTC actuator rattle (K24) || Rasseln des VTC-Verstellers (K24)
+VTC rattle || VTC-Rasseln
+VVT rattle at cold start || VVT-Rasseln beim Kaltstart
+Vacuum system leaks (locks, climate, engine stop) || Lecks im Unterdrucksystem (Schlösser, Klima, Motorabstellung)
+Vibration bearings || Lager des Vibrationsantriebs
+Water pump || Wasserpumpe
+Water pump (UR) || Wasserpumpe (UR)
+Water pump leaks || Undichte Wasserpumpe
+Wet stacking at low load || „Wet Stacking“ bei geringer Last
+Window regulators || Fensterheber
+Wiring age || Gealterte Verkabelung
+YD25 chain || Kette beim YD25
+YD25 timing chain || Steuerkette beim YD25
+ZD30 cooling || Kühlung beim ZD30
+ZD30 overheating damage || Überhitzungsschäden beim ZD30
+ZF Ecosplit manual gearbox wear || Verschleiß des ZF-Ecosplit-Schaltgetriebes
+2WD / 4WD, torque converter + powershuttle || Zweirad-/Allradantrieb, Drehmomentwandler + Powershuttle-Wendeschaltung
+4WD articulated, powershift || Allrad, knickgelenkt, Lastschaltgetriebe
+4×2 / 4×4 || 4×2 / 4×4
+4×2 / 4×4 / 6×4 || 4×2 / 4×4 / 6×4
+4×2 / 6×2 / 6×4 || 4×2 / 6×2 / 6×4
+4×2 / 6×4 || 4×2 / 6×4
+4×2 / 6×4 / 6×6 / 8×4; HydroDrive option || 4×2 / 6×4 / 6×6 / 8×4; Option HydroDrive
+4×2 / 6×4 / 8×4 || 4×2 / 6×4 / 8×4
+4×2 / Easy Select / Super Select II || 4×2 / Easy Select / Super Select II
+4×2 / part-time 4×4 || 4×2 / zuschaltbarer 4×4
+4×2 / part-time 4×4 (manual hubs) / Easy Select on later || 4×2 / zuschaltbarer 4×4 (manuelle Naben) / Easy Select bei späteren
+4×2 / part-time 4×4 electric shift; rear diff lock (some) || 4×2 / zuschaltbarer 4×4 mit elektrischer Schaltung; Hinterachssperre (manche)
+4×2 / part-time 4×4 electronic transfer, ADD, rear e-locker on many || 4×2 / zuschaltbarer 4×4, elektronisches Verteilergetriebe, ADD, elektrische Hinterachssperre bei vielen
+4×2 / part-time 4×4 with ADD; rear diff lock on some || 4×2 / zuschaltbarer 4×4 mit ADD; Hinterachssperre bei manchen
+4×2 / part-time 4×4 with manual or automatic hubs || 4×2 / zuschaltbarer 4×4 mit manuellen oder automatischen Naben
+4×2 / part-time 4×4, manual hubs || 4×2 / zuschaltbarer 4×4, manuelle Naben
+4×2 / part-time 4×4, manual or auto hubs || 4×2 / zuschaltbarer 4×4, manuelle oder automatische Naben
+4×2 / part-time 4×4; coil rear (double cab, some markets) || 4×2 / zuschaltbarer 4×4; hinten Schraubenfedern (Doppelkabine, manche Märkte)
+Drum drive + axle || Bandagenantrieb + Achse
+Easy Select / Super Select || Easy Select / Super Select
+Easy Select / Super Select II || Easy Select / Super Select II
+FWD || Frontantrieb
+FWD / 4MOTION || Frontantrieb / 4MOTION
+FWD / 4MOTION Haldex || Frontantrieb / 4MOTION Haldex
+FWD / 4WD || Frontantrieb / Allrad
+FWD / ALL MODE || Frontantrieb / ALL MODE
+FWD / ALL MODE 4×4 || Frontantrieb / ALL MODE 4×4
+FWD / ALL MODE 4×4-i || Frontantrieb / ALL MODE 4×4-i
+FWD / AWD || Frontantrieb / Allrad
+FWD / AWD (some) || Frontantrieb / Allrad (manche)
+FWD / AWD / E-Four hybrid || Frontantrieb / Allrad / E-Four-Hybrid
+FWD / AWD / S-AWC || Frontantrieb / Allrad / S-AWC
+FWD / Real Time 4WD || Frontantrieb / Real Time 4WD
+FWD / VTM-4 AWD || Frontantrieb / VTM-4-Allrad
+FWD / full-time 4WD || Frontantrieb / permanenter Allrad
+FWD / on-demand 4WD || Frontantrieb / Allrad nach Bedarf
+FWD / on-demand AWD || Frontantrieb / Allrad nach Bedarf
+Full-time 4MATIC || Permanenter 4MATIC
+Full-time 4WD || Permanenter Allrad
+Full-time 4WD (most), IFS torsion bars || Permanenter Allrad (die meisten), Einzelradaufhängung vorne mit Drehstäben
+Full-time 4WD (most), coil springs, solid axles || Permanenter Allrad (die meisten), Schraubenfedern, Starrachsen
+Full-time 4WD Torsen centre diff, KDSS, Crawl Control || Permanenter Allrad mit Torsen-Mittendifferential, KDSS, Crawl Control
+Full-time 4WD Torsen, KDSS on higher grades || Permanenter Allrad Torsen, KDSS bei höheren Ausstattungen
+Full-time 4WD with three diff locks || Permanenter Allrad mit drei Differentialsperren
+Full-time 4WD, HBMC (some) || Permanenter Allrad, HBMC (manche)
+Full-time 4WD, centre diff lock || Permanenter Allrad, Mitteldifferentialsperre
+Full-time 4WD, e-KDSS (some) || Permanenter Allrad, e-KDSS (manche)
+Full-time 4WD; 100 = IFS torsion bars; 105 = solid front axle || Permanenter Allrad; 100 = Einzelradaufhängung vorne mit Drehstäben; 105 = Starrachse vorne
+Part-time / ALL MODE 4×4 || Zuschaltbar / ALL MODE 4×4
+Part-time / Super Select || Zuschaltbar / Super Select
+Part-time / Super Select 4WD-II || Zuschaltbar / Super Select 4WD-II
+Part-time 4WD || Zuschaltbarer Allrad
+Part-time 4×4, solid axles front and rear, manual or automatic hubs, diff locks on many || Zuschaltbarer 4×4, Starrachsen vorne und hinten, manuelle oder automatische Naben, Differentialsperren bei vielen
+Part-time 4×4, solid axles, coil springs || Zuschaltbarer 4×4, Starrachsen, Schraubenfedern
+Part-time 4×4, solid axles, rear diff lock (some) || Zuschaltbarer 4×4, Starrachsen, Hinterachssperre (manche)
+Part-time or full-time 4WD depending on version || Zuschaltbarer oder permanenter Allrad je nach Version
+Permanent 4MOTION || Permanenter 4MOTION
+RWD || Hinterradantrieb
+RWD (4WD versions exist) || Hinterradantrieb (Allradversionen vorhanden)
+RWD / 4MATIC || Hinterradantrieb / 4MATIC
+RWD / 4WD || Hinterradantrieb / Allrad
+RWD / 4×4 || Hinterradantrieb / 4×4
+RWD / 4×4 versions || Hinterradantrieb / 4×4-Versionen
+RWD / FWD / 4MOTION || Hinterradantrieb / Frontantrieb / 4MOTION
+RWD / part-time / permanent 4MOTION || Hinterradantrieb / zuschaltbarer / permanenter 4MOTION
+RWD / xDrive || Hinterradantrieb / xDrive
+RWD / xDrive (E46 x) || Hinterradantrieb / xDrive (E46 x)
+Stationary || Stationär
+Super Select II || Super Select II
+Super Select II, monocoque with integrated frame || Super Select II, selbsttragende Karosserie mit integriertem Rahmen
+Tandem drive, 6WD AWD on some || Tandemantrieb, Sechsradantrieb bei manchen
+Tracks || Ketten
+Tracks, differential steering / steering clutches || Ketten, Differentiallenkung / Lenkkupplungen
+Tracks, travel motors + final drives || Ketten, Fahrmotoren + Endantriebe
+xDrive || xDrive
+Engine availability varies by market (general-market Africa, Europe, Middle East, Japan imports). Always confirm the exact engine and model code on the vehicle's identification plate. || Das Motorangebot hängt vom Markt ab („General Market“ Afrika, Europa, Naher Osten, Importe aus Japan). Immer den genauen Motor und Modellcode auf dem Typenschild des Fahrzeugs bestätigen.
+Includes Mitsubishi Fuso light trucks and buses. Engine availability varies by market; always confirm on the identification plate. || Einschließlich leichter Lkw und Busse von Mitsubishi Fuso. Das Motorangebot hängt vom Markt ab; immer auf dem Typenschild bestätigen.
+Cars, vans and trucks. Many cars are used European imports; always check the data card (SA codes) and engine number. || Pkw, Transporter und Lkw. Viele Pkw sind Gebrauchtimporte aus Europa; immer die Datenkarte (SA-Codes) und die Motornummer prüfen.
+Many Hondas are used imports from the USA and Europe; check recalls (Takata) by VIN. || Viele Hondas sind Gebrauchtimporte aus den USA und Europa; Rückrufe (Takata) per FIN prüfen.
+Most are European used imports. Order parts by engine and gearbox code from the data sticker. || Die meisten sind Gebrauchtimporte aus Europa. Teile nach Motor- und Getriebecode vom Datenaufkleber bestellen.
+Kia sister models share many engines and parts (Sportage, Sorento, Rio, Cerato, K2700). || Kia-Schwestermodelle teilen viele Motoren und Teile (Sportage, Sorento, Rio, Cerato, K2700).
+Mostly European used imports. Use the last 7 VIN characters for parts and register batteries after replacement. || Meist Gebrauchtimporte aus Europa. Für Teile die letzten 7 Zeichen der FIN verwenden und Batterien nach dem Ersatz anmelden.
+Machines are identified by model + serial prefix. Intervals are in SMU hours. Engines are also used in gensets. || Maschinen werden über Modell + Seriennummernpräfix identifiziert. Intervalle in SMU-Stunden. Die Motoren werden auch in Stromerzeugern verwendet.
+Engine availability varies by market. Confirm engine and chassis code on the identification plate. || Das Motorangebot hängt vom Markt ab. Motor und Fahrgestellcode auf dem Typenschild bestätigen.
+MAN Truck & Bus. Read the model name: first number = gross weight (t), second = power (PS); axle code and suspension suffix (BB/BL/LL). || MAN Truck & Bus. Die Typbezeichnung lesen: erste Zahl = zulässiges Gesamtgewicht (t), zweite = Leistung (PS); Achsformel und Federungszusatz (BB/BL/LL).
+# Regeln (Regex-Muster || Ersatz, $1 = Gruppe), der Reihe nach auf Namen, Motoren, Baujahre und Codes angewendet.
+~ \b(\d) Series\b || $1er
+~ \bL-series\b || L-Serie
+~ \binline pump diesels\b || Diesel mit Reiheneinspritzpumpe
+~ \b(\d+)(?:st|nd|rd|th)/(\d+)(?:st|nd|rd|th) generation\b || $1./$2. Generation
+~ \b(\d+)(?:st|nd|rd|th) gen(?:eration)?\b || $1. Generation
+~ \b(\d+) series\b || $1er-Serie
+~ \bOld trucks\b || Alte Lkw
+~ \bsome general markets\b || manche „General Market“-Märkte
+~ \blater in some markets\b || in manchen Märkten später
+~ \bmild hybrid in some markets\b || Mildhybrid in manchen Märkten
+~ \bsome markets\b || manche Märkte
+~ \bmarket dependent\b || marktabhängig
+~ \bstandard and HP\b || Standard und HP
+~ \bnon-turbo / turbo\b || Sauger / Turbo
+~ \bunit pumps\b || Einzelpumpen
+~ \bde-rated\b || leistungsreduziert
+~ \bsolid axle\b || Starrachse
+~ \bcontinuous\b || laufend
+~ \bIndia\b || Indien
+~ \bdiesel\b || Diesel
+~ \bversions\b || Versionen
+~ \bolder\b || ältere
+~ \bnewer\b || neuere
+~ \bearly\b || frühe
+~ \blate\b || späte
+~ \bsome\b || manche
+~ \bbuses\b || Busse
+~ \bbus\b || Bus
+~ \bvan\b || Transporter
