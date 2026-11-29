@@ -61,7 +61,7 @@ const path = require('path');
     await click('#tabs [data-tab="brands"]');
     await click(`[data-act="setbrand"][data-v="${id}"]`);
     const first = await p.$eval('[data-act="lesson"]', e => e.dataset.v);
-    await click(`[data-act="lesson"][data-v="${first}"]`);
+    await p.$eval(`[data-act="lesson"][data-v="${first}"]`, e => e.click()); await new Promise(r => setTimeout(r, 150));
     errs.push('BRAND ' + id + ' lesson ' + first + ' h1=' + await p.$eval('h1', e => e.textContent));
   }
   await click('#tabs [data-tab="driver"]'); await shot('09-driver');

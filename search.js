@@ -80,7 +80,8 @@ function build(D) {
       if (!hit && (dm < 0.6 || (symSel.length && !isCode))) continue;
       let cond = 0; for (const k of conds) if (c.c[k]) cond += c.c[k] * 0.5;
       const cover = symSel.length ? hit / symSel.length : 0;
-      const score = (base + cond) * (0.55 + 0.45 * cover) * (0.85 + 0.075 * c.pr) + dm * (symSel.length && !isCode ? 1 : 4);
+      let score = (base + cond) * (0.55 + 0.45 * cover) * (0.85 + 0.075 * c.pr) + dm * (symSel.length && !isCode ? 1 : 4);
+      if (opts.prior) score *= opts.prior(c.id);
       res.push({ c, score, hit });
     }
     res.sort((a, b) => b.score - a.score); const top = res[0]?.score || 1; res.forEach(r => r.pct = Math.max(5, Math.round(r.score / top * 100)));

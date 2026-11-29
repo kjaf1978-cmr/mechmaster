@@ -340,3 +340,53 @@ You need || Il vous faut || Sie brauchen
 Steps || Étapes || Arbeitsschritte
 Check the repair || Contrôler la réparation || Reparatur prüfen
 Prevent it coming back || Éviter que cela revienne || Wiederholung vermeiden
+Year of the vehicle || Année du véhicule || Baujahr des Fahrzeugs
+Typical for this model || Typique pour ce modèle || Typisch für dieses Modell
+Region || Région || Region
+Roads driven || Routes empruntées || Befahrene Straßen
+Coast (Littoral, South-West) || Côte (Littoral, Sud-Ouest) || Küste (Littoral, Südwest)
+Centre, South, East, West || Centre, Sud, Est, Ouest || Zentrum, Süden, Osten, Westen
+North (Adamawa, North, Far North) || Nord (Adamaoua, Nord, Extrême-Nord) || Norden (Adamaoua, Nord, Hoher Norden)
+Mostly paved roads || Surtout routes bitumées || Überwiegend asphaltierte Straßen
+Paved and dirt roads || Routes bitumées et pistes || Asphalt- und Schotterstraßen
+Mostly dirt roads || Surtout pistes en terre || Überwiegend unbefestigte Pisten
+Car || Voiture || Pkw
+Pickup / SUV / van || Pick-up / SUV / fourgon || Pick-up / SUV / Transporter
+Truck / bus || Camion / bus || Lkw / Bus
+Construction machine || Engin de chantier || Baumaschine
+rainy season || saison des pluies || Regenzeit
+dry season || saison sèche || Trockenzeit
+~^about (\d+) years old$ || environ $1 ans || etwa $1 Jahre alt
+~^(\d+) years old$ || $1 ans || $1 Jahre alt
+Pre-selected: || Présélectionné : || Vorausgewählt:
+Why this order? || Pourquoi cet ordre ? || Warum diese Reihenfolge?
+The systems are sorted by how often they cause problems for this kind of vehicle. Each % is the share of all faults expected for this system. || Les systèmes sont classés selon la fréquence de leurs pannes pour ce type de véhicule. Chaque % est la part de toutes les pannes attendue pour ce système. || Die Systeme sind danach sortiert, wie oft sie bei dieser Fahrzeugart Probleme verursachen. Jedes % ist der erwartete Anteil an allen Störungen für dieses System.
+base || base || Basis
+age || âge || Alter
+season || saison || Jahreszeit
+roads || routes || Straßen
+your confirmed cases || vos cas confirmés || Ihre bestätigten Fälle
+Estimate || Estimation || Schätzung
+base figures are breakdown statistics adapted by MechMaster to Cameroon (old fleet, heat, bad roads, fuel quality). Numbers marked as estimates are not measured in Cameroon. || les chiffres de base sont des statistiques de pannes adaptées au Cameroun par MechMaster (parc ancien, chaleur, mauvaises routes, qualité du carburant). Les valeurs marquées comme estimations ne sont pas mesurées au Cameroun. || die Grundwerte sind Pannenstatistiken, die MechMaster an Kamerun angepasst hat (alter Fahrzeugbestand, Hitze, schlechte Straßen, Kraftstoffqualität). Als Schätzung markierte Werte sind nicht in Kamerun gemessen.
+Learning on this phone: || Apprentissage sur ce téléphone : || Lernen auf diesem Telefon:
+Statistics || Statistiques || Statistik
+downloaded || téléchargées le || heruntergeladen am
+built into the app || intégrées à l'application || in die App eingebaut
+Sources || Sources || Quellen
+Confirmed cause: || Cause confirmée : || Bestätigte Ursache:
+Undo || Annuler || Rückgängig
+Which cause was it after the repair? This teaches the app. || Quelle était la cause après la réparation ? Cela fait apprendre l'application. || Welche Ursache war es nach der Reparatur? Damit lernt die App.
+Statistics and learning || Statistiques et apprentissage || Statistik und Lernen
+The app pre-selects the most likely system and weights the causes with breakdown statistics and Cameroon conditions. || L'application présélectionne le système le plus probable et pondère les causes avec des statistiques de pannes et les conditions du Cameroun. || Die App wählt das wahrscheinlichste System vor und gewichtet die Ursachen mit Pannenstatistiken und den Bedingungen in Kamerun.
+Confirmed cases used for learning on this phone: || Cas confirmés utilisés pour l'apprentissage sur ce téléphone : || Bestätigte Fälle, aus denen dieses Telefon lernt:
+Update statistics now || Mettre à jour les statistiques || Statistik jetzt aktualisieren
+Reset learning || Réinitialiser l'apprentissage || Lernen zurücksetzen
+Recommended for your vehicle || Recommandé pour votre véhicule || Empfohlen für Ihr Fahrzeug
+Common fault: || Panne fréquente : || Häufige Störung:
+Offline – using the built-in statistics || Hors ligne – statistiques intégrées utilisées || Offline – eingebaute Statistik wird verwendet
+Downloaded statistics were invalid – kept the current ones || Statistiques téléchargées invalides – les actuelles sont conservées || Heruntergeladene Statistik ungültig – die aktuelle bleibt
+Statistics are up to date || Les statistiques sont à jour || Die Statistik ist aktuell
+Statistics updated || Statistiques mises à jour || Statistik aktualisiert
+Could not download the statistics – using the stored ones || Téléchargement impossible – statistiques enregistrées utilisées || Download nicht möglich – gespeicherte Statistik wird verwendet
+Thank you – the app has learnt from this case || Merci – l'application a appris de ce cas || Danke – die App hat aus diesem Fall gelernt
+Learning reset || Apprentissage réinitialisé || Lernen zurückgesetzt

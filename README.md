@@ -49,6 +49,15 @@ The OBD-II fault code lookup links each of its 63 codes to the matching causes a
 
 Procedures live in `source/src/content/fixes.txt` (English) and `source/src/i18n/{fr,de}/fixes.txt`. The build stops if any cause has no procedure, or if a translation has a different number of lines in any section.
 
+## Statistics and pre-selection (since v1.11.0)
+Diagnose pre-selects the most likely system ("Pick by system") and sorts systems and symptoms by probability. Cause ranking, search results, brand/model lists and the "Recommended for your vehicle" lessons use the same statistics.
+
+- **Data:** `source/src/content/stats.json` (also served as `stats.json`). Every figure has a source or is marked `est` (estimate by MechMaster). Sources: ADAC breakdown statistics 2025, RAC business call-outs, FleetNet truck road calls, Cameroon customs (fleet age 18 years), Wariba survey (Toyota ≥ 57 % of the used market), MINTP road network (8.6–9 % paved, 71 % in bad condition), Midtronics battery life in heat, Cameroon climate data.
+- **Model:** probability of a system = base share for the vehicle class (car, pickup/SUV/van, truck/bus, machine) × age factor × season factor (rain by region and month) × road factor, normalised to 100 %. Cause weights = Cameroon multiplier × square root of the system factor; in the ranking this enters only as a gentle factor (0.7–1.5) so the symptoms stay decisive.
+- **Hybrid mode:** offline the built-in copy is used. When online, the app downloads `stats.json`, validates it, and keeps it in local storage when it is at least as new as the built-in copy. To publish new figures, edit `stats.json` and rebuild – phones pick it up on their next online start ("Progress → Update statistics now" forces it).
+- **Learning on the phone:** in Progress → Saved diagnoses, tap the cause that was confirmed after the repair. Each confirmed case counts like an observation (12 pseudo-observations for the statistics), so systems and causes that occur on your vehicles rise in the order. "Reset learning" removes it.
+- **Tests:** `priortest.js` (the statistics may not lower search accuracy), `stats_ui.js` (EN/FR/DE pre-selection, explanation, learning, cached/invalid online file), `stats_online.js` (download over HTTP).
+
 ## Languages (since v1.6.0, complete since v1.10.0)
 English, French and German. The phone's language is picked automatically on first start; change it with the EN / FR / DE selector in the header (the app reloads in the new language and keeps your progress).
 

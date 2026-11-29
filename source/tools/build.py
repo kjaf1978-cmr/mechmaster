@@ -2,7 +2,7 @@ import json, re, os, sys, shutil, html
 ROOT = "/home/claude"
 SRC = ROOT + "/src"
 DIST = ROOT + "/dist"
-VERSION = "1.10.0"
+VERSION = "1.11.0"
 
 def inline(s):
     s = html.escape(s, quote=False)
@@ -261,7 +261,31 @@ def main():
     for ln in open(f"{SRC}/content/synonyms.txt", encoding="utf-8"):
         if ln.strip() and not ln.startswith("#"):
             c, v = ln.split("|", 1); syn.append([c.strip(), [x.strip() for x in v.split(",") if x.strip()]])
-    data = {"v": VERSION, "ptopics": ptopics, "sections": sections, "syn": syn, "levels": levels, "driver": driver, "brands": brands, "diag": diag, "obd": obd,
+    stats = json.load(open(f"{SRC}/content/stats.json", encoding="utf-8"))
+    catids = {c["id"] for c in diag["cats"]}
+    for k in stats["classes"]:
+        assert set(stats["sys"][k]["w"]) == catids, ("stats.json: system weights must cover every category", k, catids ^ set(stats["sys"][k]["w"]))
+    for k in list(stats["cause"]["m"]) + list(stats["cause_src"]):
+        assert k in cids, ("stats.json: unknown cause", k)
+    for grp in [stats["age"]["m"], stats["season"]["rain"], stats["season"]["dry"]] + list(stats["road"]["m"].values()):
+        for k in grp: assert k in catids, ("stats.json: unknown category", k)
+    bids = {b["id"] for b in brands}
+    assert set(stats["brands"]["share"]) == bids, ("stats.json: brand shares must cover every brand", bids ^ set(stats["brands"]["share"]))
+    for b in brands:
+        assert b["id"] in stats["models"], ("stats.json: no model ranking", b["id"])
+        for pfx in stats["models"][b["id"]]:
+            assert any(m["name"].lower().startswith(pfx.lower()) for m in b["models"]), ("stats.json: model prefix matches nothing", b["id"], pfx)
+    srcs = set(stats["sources"])
+    def _srcs(o):
+        if isinstance(o, dict):
+            for kk, vv in o.items():
+                if kk == "src": assert vv in srcs, ("stats.json: unknown source", vv)
+                else: _srcs(vv)
+        elif isinstance(o, list):
+            for vv in o: _srcs(vv)
+    _srcs({k: v for k, v in stats.items() if k != "sources"})
+    for vv in stats["cause_src"].values(): assert vv in srcs
+    data = {"v": VERSION, "stats": stats, "ptopics": ptopics, "sections": sections, "syn": syn, "levels": levels, "driver": driver, "brands": brands, "diag": diag, "obd": obd,
             "photos": {k: {kk: v[kk] for kk in ("file", "artist", "license", "source", "title")} for k, v in photos.items()}}
     if os.path.exists(DIST): shutil.rmtree(DIST)
     os.makedirs(DIST + "/img")
@@ -269,7 +293,8 @@ def main():
         shutil.copy(ROOT + "/photos/" + v["file"], DIST + "/img/" + v["file"])
     with open(DIST + "/data.js", "w", encoding="utf-8") as f:
         f.write("window.APPDATA=" + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";")
-    shutil.copy(SRC + "/diagrams.js", DIST + "/diagrams.js"); shutil.copy(SRC + "/diagrams2.js", DIST + "/diagrams2.js"); shutil.copy(SRC + "/diagrams3.js", DIST + "/diagrams3.js"); shutil.copy(SRC + "/search.js", DIST + "/search.js")
+    shutil.copy(SRC + "/diagrams.js", DIST + "/diagrams.js"); shutil.copy(SRC + "/diagrams2.js", DIST + "/diagrams2.js"); shutil.copy(SRC + "/diagrams3.js", DIST + "/diagrams3.js"); shutil.copy(SRC + "/search.js", DIST + "/search.js"); shutil.copy(SRC + "/stats.js", DIST + "/stats.js")
+    json.dump(stats, open(DIST + "/stats.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     app = open(SRC + "/app.html", encoding="utf-8").read().replace("{{VERSION}}", VERSION)
     open(DIST + "/index.html", "w", encoding="utf-8").write(app)
     for extra in ["sw.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"]:
@@ -277,7 +302,7 @@ def main():
     for code in LANGS: build_lang(code, data, allless)
     sw = DIST + "/sw.js"
     if os.path.exists(sw):
-        files = ["./", "index.html", "data.js", "diagrams.js", "diagrams2.js", "diagrams3.js", "search.js", "manifest.webmanifest", "icon-192.png", "icon-512.png"] + [f"lang.{c}.js" for c in LANGS] + ["img/" + v["file"] for v in photos.values()]
+        files = ["./", "index.html", "data.js", "diagrams.js", "diagrams2.js", "diagrams3.js", "search.js", "stats.js", "stats.json", "manifest.webmanifest", "icon-192.png", "icon-512.png"] + [f"lang.{c}.js" for c in LANGS] + ["img/" + v["file"] for v in photos.values()]
         s = open(sw).read().replace("__FILES__", json.dumps(files)).replace("__VER__", VERSION)
         open(sw, "w").write(s)
     print(f"levels={len(levels)} brands={len(brands)} lessons={lessons_n} questions={q_n} symptoms={len(diag['syms'])} causes={len(diag['causes'])} obd={len(obd)} photos={len(photos)}")
