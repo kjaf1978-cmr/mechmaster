@@ -1,0 +1,151 @@
+%LEVEL MAN | Module spécialiste MAN Truck & Bus | Camions et bus MAN au Cameroun de 1995 à 2025 : identification, moteurs D08/D20/D26, TipMatic, EBS, circuit d'air, AdBlue et pannes connues. Terminer d'abord L4-08 (camions et freinage pneumatique).
+
+# MAN-01 | MAN | Identifier les camions et moteurs MAN ; diagnostic
+@practical Lire le VIN et la plaque de données d'un MAN TGS ou TGA ; identifier le moteur (D20/D26/D08), la boîte et la configuration des essieux ; brancher MAN-cats ou une valise camion compatible et lire tous les calculateurs.
+Les camions MAN sont courants au Cameroun dans l'exploitation forestière, les mines, le BTP (bennes), le transport de carburant et de conteneurs (corridor du port de Douala vers le Tchad et la République centrafricaine) et comme bus. Modèles : **F2000** (1994–2001), **TGA** (2000–2008), **TGS** et **TGX** (2007–2025), **TGM** et **TGL** (moyens et légers), **CLA** (camion simplifié pour les marchés émergents, construit en Inde), anciens **F90/M90/L2000**, et autocars/bus **Lion's Coach / Lion's City**.
+
+## Désignations et configuration
+Exemple : **MAN TGS 33.400 6×4 BB** :
+- **33** = poids total autorisé en charge en tonnes (33 t).
+- **400** = puissance du moteur en chevaux (ch/PS).
+- **6×4** = 6 positions de roues, dont 4 motrices.
+- Suffixes : **BB** = suspension à lames avant et arrière (Blatt-Blatt) pour le chantier/tout-terrain, **BL** = lames à l'avant + air à l'arrière, **LL** = suspension pneumatique avant et arrière, **BLS** tracteur.
+
+## Moteurs MAN
+| Moteur | Type | Véhicules |
+|---|---|---|
+| **D0826 / D0836** | 6 cylindres en ligne 6,9 L (D0836 common rail) | L2000, TGL, TGM |
+| **D2866 / D2876** | 6 cylindres en ligne 12 L / 12,8 L (pompe-conduite-injecteur, puis injection unitaire) | F2000, TGA |
+| **D2066** | 6 cylindres en ligne 10,5 L (pompes unitaires au début, puis common rail) | TGA, TGS |
+| **D2676** | 6 cylindres en ligne 12,4 L common rail | TGA, TGS, TGX |
+| **D3876** | 6 cylindres en ligne 15,2 L | TGX forte puissance |
+| **D0834 / D0836 / D1556 (CLA)** | Moteurs plus petits | TGL/TGM/CLA |
+Les niveaux d'émissions varient : beaucoup de camions destinés au Cameroun sont **Euro 2/3** (sans AdBlue) ; les TGS/TGX Euro 4/5 utilisent le **SCR à l'AdBlue** et l'Euro 6 ajoute un FAP.
+
+## Diagnostic
+Le logiciel concessionnaire MAN est **MAN-cats** (cats = computer aided testing system, système d'essai assisté par ordinateur). Les calculateurs centraux du camion (p. ex. **FFR** – calculateur de gestion du véhicule sur TGA/TGS, **EDC** – commande moteur, **EBS** – freinage, **TCU/TipMatic** – boîte, **ECAS** – suspension pneumatique) communiquent par CAN. Beaucoup de défauts se lisent sous forme de codes SPN/FMI (J1939) ou de codes propres à MAN.
+
+?? Dans MAN TGS 33.400, « 400 » désigne :
++ La puissance du moteur en ch (PS)
+- La charge utile en kg
+- L'empattement en cm
+- La taille du réservoir
+= 33 = poids total en tonnes.
+?? Le suffixe « BB » sur un camion MAN signifie :
++ Ressorts à lames avant et arrière (chantier/tout-terrain)
+- Suspension pneumatique partout
+- Carrosserie de bus
+- Couleur bleue
+= LL = ressorts pneumatiques avant et arrière.
+?? Le logiciel de diagnostic concessionnaire MAN est :
++ MAN-cats
+- Xentry
+- Consult
+- Techstream
+= Computer Aided Testing System.
+?? Le moteur D2676 est :
++ Un diesel 6 cylindres en ligne common rail de 12,4 L
+- Un essence 2,0 L
+- Un V8 essence
+- Un moteur électrique
+= Monté sur TGA, TGS, TGX.
+?? Pourquoi beaucoup de camions MAN au Cameroun n'utilisent-ils pas d'AdBlue ?
++ Ils sont construits aux normes Euro 2/3 sans SCR
+- L'AdBlue est interdit
+- MAN n'a jamais utilisé le SCR
+- Ils roulent à l'essence
+= Les versions Euro 4+ ont besoin d'AdBlue.
+?? Le FFR d'un MAN TGA/TGS est :
++ Le calculateur de gestion du véhicule qui coordonne les autres calculateurs
+- Un filtre à carburant
+- Un vase de frein
+- Une taille de pneu
+= Fahrzeugführungsrechner (calculateur de gestion du véhicule).
+?? Une benne MAN 6×4 a :
++ Trois essieux, dont deux moteurs
+- Six roues motrices et quatre freins
+- Six rapports et quatre essieux
+- Seulement la traction avant
+= Compter les positions de roues, pas les roues jumelées.
+?? Les camions MAN CLA sont :
++ Des camions simplifiés construits pour les marchés émergents
+- Des autocars de luxe
+- Des fourgons électriques
+- Des chars militaires
+= Construits en Inde pour des marchés comme l'Afrique et l'Asie.
+
+# MAN-02 | MAN | Systèmes MAN : TipMatic, EBS, suspension pneumatique, ralentisseurs et pannes connues
+@practical Faire l'apprentissage de l'embrayage TipMatic et l'étalonnage de la boîte avec l'outil de diagnostic après remplacement de l'embrayage ; inspecter le circuit d'air (dessiccateur, valve de protection quatre circuits, fuites) ; contrôler la hauteur de caisse ECAS ; passer en revue les codes défaut MAN typiques.
+## Boîtes de vitesses
+- Boîtes manuelles **ZF Ecosplit / Ecomid** (16 ou 9 rapports) avec relais et demi-rapports assistés par air (F2000, TGA).
+- **MAN TipMatic** (boîte manuelle robotisée basée sur la ZF AS-Tronic) : actionneur d'embrayage électronique et actionneur de passage commandés par air. Pannes : pression/qualité de l'air (eau dans l'air → panne d'actionneur), usure de l'embrayage (demande un **apprentissage** après remplacement de l'embrayage), capteurs de position des rapports, logiciel.
+- **MAN HydroDrive** (TGS) : traction avant hydrostatique enclenchable à la demande – utile sur les chantiers sans 6×6 complet.
+
+## Freinage
+- **EBS** (Knorr-Bremse/WABCO) avec ABS, ASR (antipatinage) et surveillance de l'usure des freins ; freins à disque sur TGS/TGX.
+- Frein moteur **EVBec / EVB** (frein sur soupape d'échappement), **Intarder** (ralentisseur hydraulique ZF) sur beaucoup de camions de longue distance.
+
+## Circuit d'air et suspension
+Cartouche du dessiccateur, valve de protection quatre circuits, ECAS (suspension pneumatique à commande électronique) sur les versions BL/LL : capteurs de hauteur, bloc d'électrovannes, coussins d'air.
+
+## Pannes connues en usage au Cameroun
+- **Refroidissement** : radiateurs/échangeurs bouchés sur les routes poussiéreuses ; visco-coupleur du ventilateur ; surchauffe dans les longues montées (p. ex. falaise de Ngaoundéré) – nettoyer les faisceaux, vérifier l'engagement du ventilateur.
+- **Circuit d'air** : eau dans les réservoirs quand la cartouche du dessiccateur est vieille → pannes des actionneurs TipMatic et corrosion des valves de frein.
+- **Carburant** : gasoil contaminé qui abîme les injecteurs et pompes haute pression common rail (D2066/D2676 CR) → monter des séparateurs d'eau supplémentaires, purger chaque jour.
+- **AdBlue/SCR** (Euro 4/5) : module de dosage cristallisé, pannes des capteurs NOx, réduction de puissance quand la qualité de l'AdBlue est mauvaise.
+- **Électricité** : connecteurs corrodés derrière la cabine et sur le châssis, faisceaux usés par frottement à la charnière de basculement de la cabine.
+- **Châssis** : ressorts à lames et mains de ressort sur les bennes BB surchargées, pivots de fusée, usure du verrou de sellette, fissures du cadre.
+- **Premières pompes unitaires du D2066** : pannes d'électrovannes et de câbles ; nez d'injecteurs.
+- **Cabine** : pompe de basculement, silentblocs de suspension de cabine.
+
+## Entretien
+Utiliser des huiles homologuées MAN (p. ex. **MAN M3277** pour les vidanges espacées, **M3477** pauvre en cendres pour les moteurs à FAP) ; suivre l'intervalle de l'ordinateur d'entretien mais le raccourcir en usage sévère ; contrôles quotidiens par le chauffeur (liquides, purge des réservoirs d'air si manuelle, pneus, écrous de roue, éclairage, fuites) ; graissage selon le tableau de graissage (pivots de fusée, arbres de transmission, axes de ressort, sellette).
+
+?? Après le remplacement de l'embrayage sur une MAN TipMatic, il faut :
++ Faire l'apprentissage / l'étalonnage de l'embrayage avec l'outil de diagnostic
+- Rien
+- Remplacer le moteur
+- Mettre du liquide de frein dans la boîte
+= Le calculateur doit apprendre la nouvelle position de l'embrayage.
+?? De l'eau dans les réservoirs d'air d'un MAN TGS peut provoquer :
++ Des pannes des actionneurs TipMatic et une corrosion des valves de frein
+- De meilleurs passages
+- Une consommation plus faible
+- Aucun problème
+= Changer la cartouche du dessiccateur selon le programme.
+?? Le MAN HydroDrive est :
++ Une traction avant hydrostatique enclenchable à la demande
+- Une pompe à eau
+- Un dessiccateur d'air
+- Un système de basculement de cabine
+= Il donne une motricité supplémentaire sans 6×6 mécanique complet.
+?? L'ECAS des camions MAN commande :
++ La hauteur de caisse de la suspension pneumatique
+- Le calage du moteur
+- Le volume de la radio
+- L'injection de carburant
+= Suspension pneumatique à commande électronique.
+?? Sur un camion MAN qui surchauffe dans les longues montées, il faut d'abord contrôler :
++ Les faisceaux de radiateur/d'échangeur bouchés et l'engagement du visco-coupleur
+- La couleur des pneus
+- La position du siège
+- Le réglage des rétroviseurs
+= La poussière et les insectes bouchent les faisceaux.
+?? Quelle norme d'huile MAN concerne les huiles pauvres en cendres pour les moteurs à FAP ?
++ MAN M3477
+- Seulement MAN M3277 pour tous
+- DOT 4
+- ATF Type T-IV
+= Une huile low-SAPS protège le FAP.
+?? Un MAN Euro 5 en puissance réduite avec des alertes AdBlue demande :
++ Le contrôle de la qualité de l'AdBlue, du doseur, des capteurs NOx et des codes défaut
+- Plus d'huile moteur
+- Des pneus neufs
+- Un réservoir plus grand
+= Les défauts SCR imposent une réduction de puissance.
+?? Les bennes MAN BB surchargées souffrent souvent :
++ De ressorts à lames cassés, de mains de ressort usées et de fissures du cadre
+- De trop de puissance
+- De meilleurs freins
+- D'une faible consommation
+= Respecter les charges par essieu.

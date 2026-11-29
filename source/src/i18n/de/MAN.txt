@@ -1,0 +1,151 @@
+%LEVEL MAN | MAN Truck & Bus-Spezialmodul | MAN-Lkw und Busse in Kamerun 1995–2025: Identifikation, Motoren D08/D20/D26, TipMatic, EBS, Druckluftanlage, AdBlue und bekannte Fehler. Zuerst L4-08 (Lkw und Druckluftbremsen) abschließen.
+
+# MAN-01 | MAN | MAN-Lkw und Motoren identifizieren; Diagnose
+@practical FIN und Fahrzeugdatenschild eines MAN TGS oder TGA lesen; Motor (D20/D26/D08), Getriebe und Achskonfiguration bestimmen; MAN-cats oder ein kompatibles Lkw-Diagnosegerät anschließen und alle Steuergeräte auslesen.
+MAN-Lkw sind in Kamerun verbreitet in Holzwirtschaft, Bergbau, Bau (Kipper), Kraftstoff- und Containertransport (Korridor vom Hafen Douala in den Tschad und die Zentralafrikanische Republik) und als Busse. Modelle: **F2000** (1994–2001), **TGA** (2000–2008), **TGS** und **TGX** (2007–2025), **TGM** und **TGL** (mittel und leicht), **CLA** (vereinfachter Lkw für Schwellenländer, in Indien gebaut), ältere **F90/M90/L2000** sowie Reise- und Stadtbusse **Lion's Coach / Lion's City**.
+
+## Typbezeichnung und Konfiguration
+Beispiel: **MAN TGS 33.400 6×4 BB**:
+- **33** = zulässiges Gesamtgewicht in Tonnen (33 t).
+- **400** = Motorleistung in PS.
+- **6×4** = 6 Radpositionen, davon 4 angetrieben.
+- Zusätze: **BB** = Blatt-Blatt-Federung (vorn und hinten Blattfedern) für Bau/Gelände, **BL** = vorn Blatt + hinten Luft, **LL** = vorn und hinten Luftfederung, **BLS** Sattelzugmaschine.
+
+## MAN-Motoren
+| Motor | Bauart | Fahrzeuge |
+|---|---|---|
+| **D0826 / D0836** | 6,9-L-Reihensechszylinder (D0836 Common Rail) | L2000, TGL, TGM |
+| **D2866 / D2876** | 12-L-/12,8-L-Reihensechszylinder (Pumpe-Leitung-Düse, dann Einzelpumpen-Einspritzung) | F2000, TGA |
+| **D2066** | 10,5-L-Reihensechszylinder (anfangs Einzelpumpen, dann Common Rail) | TGA, TGS |
+| **D2676** | 12,4-L-Reihensechszylinder Common Rail | TGA, TGS, TGX |
+| **D3876** | 15,2-L-Reihensechszylinder | TGX hohe Leistung |
+| **D0834 / D0836 / D1556 (CLA)** | Kleinere Motoren | TGL/TGM/CLA |
+Die Abgasstufen sind unterschiedlich: viele Lkw für Kamerun sind **Euro 2/3** (ohne AdBlue); TGS/TGX mit Euro 4/5 verwenden **AdBlue-SCR**, Euro 6 hat zusätzlich einen DPF.
+
+## Diagnose
+Die MAN-Händlersoftware ist **MAN-cats** (cats = computer aided testing system, computergestütztes Prüfsystem). Die zentralen Rechner des Lkw (z. B. **FFR** – Fahrzeugführungsrechner bei TGA/TGS, **EDC** – Motorsteuerung, **EBS** – Bremse, **TCU/TipMatic** – Getriebe, **ECAS** – Luftfederung) kommunizieren über CAN. Viele Fehler werden als SPN/FMI-Codes (J1939) oder MAN-spezifische Codes gelesen.
+
+?? In MAN TGS 33.400 bezeichnet „400“:
++ Die Motorleistung in PS
+- Die Nutzlast in kg
+- Den Radstand in cm
+- Die Tankgröße
+= 33 = Gesamtgewicht in Tonnen.
+?? Der Zusatz „BB“ an einem MAN-Lkw bedeutet:
++ Blattfedern vorn und hinten (Bau/Gelände)
+- Rundum Luftfederung
+- Busaufbau
+- Blaue Farbe
+= LL = Luftfedern vorn und hinten.
+?? Die MAN-Händler-Diagnosesoftware ist:
++ MAN-cats
+- Xentry
+- Consult
+- Techstream
+= Computer Aided Testing System.
+?? Der D2676-Motor ist ein:
++ 12,4-L-Reihensechszylinder-Common-Rail-Diesel
+- 2,0-L-Benziner
+- V8-Benziner
+- Elektromotor
+= Verbaut in TGA, TGS, TGX.
+?? Warum verwenden viele MAN-Lkw in Kamerun kein AdBlue?
++ Sie sind nach Euro 2/3 ohne SCR gebaut
+- AdBlue ist verboten
+- MAN hat nie SCR verwendet
+- Sie fahren mit Benzin
+= Versionen ab Euro 4 brauchen AdBlue.
+?? Der FFR an einem MAN TGA/TGS ist:
++ Der Fahrzeugführungsrechner, der die anderen Steuergeräte koordiniert
+- Ein Kraftstofffilter
+- Ein Bremszylinder
+- Eine Reifengröße
+= Fahrzeugführungsrechner.
+?? Ein MAN-Kipper 6×4 hat:
++ Drei Achsen, davon zwei angetrieben
+- Sechs angetriebene Räder und vier Bremsen
+- Sechs Gänge und vier Achsen
+- Nur Frontantrieb
+= Radpositionen zählen, nicht Zwillingsreifen.
+?? MAN-CLA-Lkw sind:
++ Vereinfachte Lkw, gebaut für Schwellenländer
+- Luxus-Reisebusse
+- Elektrotransporter
+- Militärpanzer
+= In Indien gebaut für Märkte wie Afrika und Asien.
+
+# MAN-02 | MAN | MAN-Systeme: TipMatic, EBS, Luftfederung, Retarder und bekannte Fehler
+@practical Nach einem Kupplungswechsel das Anlernen der TipMatic-Kupplung und die Getriebekalibrierung mit dem Diagnosegerät durchführen; die Druckluftanlage prüfen (Lufttrockner, Vierkreisschutzventil, Lecks); die ECAS-Fahrhöhe prüfen; typische MAN-Fehlercodes durchgehen.
+## Getriebe
+- **ZF Ecosplit / Ecomid** Schaltgetriebe (16 oder 9 Gänge) mit druckluftunterstützter Gruppen- und Splitschaltung (F2000, TGA).
+- **MAN TipMatic** (automatisiertes Schaltgetriebe auf Basis ZF AS-Tronic): elektronischer Kupplungssteller und Getriebesteller, mit Druckluft betätigt. Fehler: Luftdruck/-qualität (Wasser in der Luft → Ausfall des Stellers), Kupplungsverschleiß (nach Kupplungswechsel **Anlernen** nötig), Gangpositionssensoren, Software.
+- **MAN HydroDrive** (TGS): hydrostatischer Vorderradantrieb, bei Bedarf zuschaltbar – nützlich auf Baustellen ohne vollen 6×6.
+
+## Bremsen
+- **EBS** (Knorr-Bremse/WABCO) mit ABS, ASR (Antriebsschlupfregelung) und Bremsverschleißüberwachung; Scheibenbremsen bei TGS/TGX.
+- Motorbremse **EVBec / EVB** (Auslassventilbremse), **Intarder** (hydraulischer ZF-Retarder) bei vielen Fernverkehrs-Lkw.
+
+## Druckluftanlage und Federung
+Lufttrocknerpatrone, Vierkreisschutzventil, ECAS (elektronisch geregelte Luftfederung) bei BL/LL-Versionen: Höhensensoren, Magnetventilblock, Luftbälge.
+
+## Bekannte Fehler im Einsatz in Kamerun
+- **Kühlung**: verstopfte Kühler/Ladeluftkühler auf staubigen Straßen; Visco-Lüfterkupplung; Überhitzung an langen Steigungen (z. B. Steilhang von Ngaoundéré) – Netze reinigen, Zuschalten des Lüfters prüfen.
+- **Druckluftanlage**: Wasser in den Behältern bei alter Trocknerpatrone → Ausfälle der TipMatic-Steller und Korrosion der Bremsventile.
+- **Kraftstoff**: verunreinigter Diesel beschädigt Common-Rail-Injektoren und Hochdruckpumpen (D2066/D2676 CR) → zusätzliche Wasserabscheider einbauen, täglich entwässern.
+- **AdBlue/SCR** (Euro 4/5): auskristallisiertes Dosiermodul, Ausfälle der NOx-Sensoren, Leistungsreduzierung bei schlechter AdBlue-Qualität.
+- **Elektrik**: korrodierte Stecker hinter dem Fahrerhaus und am Rahmen, durchgescheuerte Kabelbäume am Kippgelenk des Fahrerhauses.
+- **Fahrgestell**: Blattfedern und Federböcke bei überladenen BB-Kippern, Achsschenkelbolzen, Verschleiß der Sattelkupplungsverriegelung, Rahmenrisse.
+- **Frühe Einzelpumpen des D2066**: Fehler an Magnetventilen und Kabeln; Einspritzdüsen.
+- **Fahrerhaus**: Kipppumpe, Buchsen der Fahrerhauslagerung.
+
+## Wartung
+MAN-freigegebene Öle verwenden (z. B. **MAN M3277** für lange Wechselintervalle, **M3477** aschearm für Motoren mit DPF); dem Intervall des Wartungsrechners folgen, ihn aber bei erschwertem Einsatz verkürzen; tägliche Fahrerkontrollen (Flüssigkeiten, Luftbehälter entwässern falls manuell, Reifen, Radmuttern, Beleuchtung, Lecks); Abschmieren nach Schmierplan (Achsschenkelbolzen, Kardanwellen, Federbolzen, Sattelkupplung).
+
+?? Nach dem Kupplungswechsel an einem MAN mit TipMatic muss man:
++ Das Anlernen / die Kalibrierung der Kupplung mit dem Diagnosegerät durchführen
+- Nichts
+- Den Motor ersetzen
+- Bremsflüssigkeit ins Getriebe füllen
+= Das Steuergerät muss die neue Kupplungsposition lernen.
+?? Wasser in den Luftbehältern eines MAN TGS kann verursachen:
++ Ausfälle der TipMatic-Steller und Korrosion der Bremsventile
+- Besseres Schalten
+- Geringeren Verbrauch
+- Keine Probleme
+= Trocknerpatrone planmäßig wechseln.
+?? MAN HydroDrive ist:
++ Ein hydrostatischer Vorderradantrieb, bei Bedarf zuschaltbar
+- Eine Wasserpumpe
+- Ein Lufttrockner
+- Ein Fahrerhaus-Kippsystem
+= Gibt zusätzliche Traktion ohne vollen mechanischen 6×6.
+?? ECAS bei MAN-Lkw regelt:
++ Die Fahrhöhe der Luftfederung
+- Die Motorsteuerzeiten
+- Die Radiolautstärke
+- Die Kraftstoffeinspritzung
+= Elektronisch geregelte Luftfederung.
+?? Bei MAN-Lkw, die an langen Steigungen überhitzen, zuerst prüfen:
++ Verstopfte Kühler-/Ladeluftkühlernetze und das Zuschalten der Lüfterkupplung
+- Reifenfarbe
+- Sitzposition
+- Spiegeleinstellung
+= Staub und Insekten verstopfen die Netze.
+?? Welche MAN-Ölnorm gilt für aschearme Öle bei Motoren mit DPF?
++ MAN M3477
+- Nur MAN M3277 für alle
+- DOT 4
+- ATF Type T-IV
+= Low-SAPS-Öl schützt den DPF.
+?? Ein MAN Euro 5 mit reduzierter Leistung und AdBlue-Warnungen braucht:
++ Prüfung von AdBlue-Qualität, Dosierer, NOx-Sensoren und Fehlercodes
+- Mehr Motoröl
+- Neue Reifen
+- Einen größeren Tank
+= SCR-Fehler erzwingen eine Leistungsreduzierung.
+?? Überladene MAN-BB-Kipper leiden häufig unter:
++ Gebrochenen Blattfedern, verschlissenen Federböcken und Rahmenrissen
+- Zu viel Leistung
+- Besseren Bremsen
+- Niedrigem Verbrauch
+= Achslasten einhalten.
