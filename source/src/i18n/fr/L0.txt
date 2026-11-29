@@ -1,0 +1,457 @@
+%LEVEL L0 | Niveau 0 – Découverte | Partir de zéro : sécurité, outils, mesures et organisation d'un véhicule. Aucune connaissance préalable nécessaire.
+
+# L0-01 | Sécurité | Sécurité à l'atelier : se protéger et protéger les autres
+@practical Préparer une zone de travail sûre autour d'un véhicule : cales de roue en place, frein à main serré, cric placé au bon point de levage, chandelles sous le châssis, extincteur à portée de main. Faire vérifier par une personne formée.
+Toute réparation commence par la sécurité. Une voiture pèse de 1 000 à 2 500 kg ; un camion comme un MAN TGS ou un Mercedes Actros pèse de 7 000 à 40 000 kg. Si un véhicule tombe sur une personne, elle est écrasée. La plupart des morts et blessures à l'atelier ont cinq causes : véhicules qui tombent d'un cric, incendie, brûlures par des pièces et liquides chauds, électrocution par les systèmes haute tension, et intoxication par les gaz d'échappement.
+
+## Règle 1 – Ne jamais travailler sous un véhicule tenu seulement par un cric
+Un **cric** est un outil qui soulève. Il n'est pas conçu pour tenir une charge longtemps ; son joint hydraulique peut fuir et le cric peut s'affaisser ou glisser sans prévenir. Après avoir levé, placez toujours des **chandelles** (supports en acier avec une goupille de verrouillage) sous une partie solide du châssis ou du pont, puis reposez le véhicule dessus. Avant de lever, placez des **cales de roue** contre les roues qui restent au sol, serrez le frein à main et engagez la première (boîte manuelle) ou P (automatique).
+
+## Règle 2 – Prévention des incendies
+L'essence dégage des vapeurs qui s'enflamment à la moindre étincelle, même celle d'un téléphone portable ou d'un interrupteur. Ne vidangez jamais de l'essence près d'une flamme, d'une cigarette, d'une meuleuse ou d'un poste de soudure. Gardez un **extincteur à poudre** (classe ABC) à moins de 5 mètres. Débranchez la borne négative de la batterie avant de travailler sur les conduites de carburant ou le câblage.
+
+## Règle 3 – Chaleur et pression
+Après avoir roulé, le liquide de refroidissement peut dépasser 100 °C (degrés Celsius) et être sous pression. **N'ouvrez jamais le bouchon du radiateur moteur chaud** : le liquide peut bouillir instantanément et vous jaillir au visage. Attendez que la durite supérieure du radiateur soit souple et froide au toucher. Les collecteurs d'échappement atteignent 400–700 °C.
+
+## Règle 4 – Équipements de protection individuelle (EPI)
+Les EPI sont les vêtements et dispositifs qui protègent votre corps : lunettes de sécurité (toujours pour meuler, percer, travailler sous une voiture ou sur des batteries), gants en nitrile contre l'huile et les produits chimiques (l'huile moteur usagée peut provoquer un cancer de la peau en cas de contact prolongé), chaussures de sécurité à embout acier, protection auditive près des compresseurs et des outils à chocs, et masque pour poncer de la peinture ou manipuler de la poussière de frein.
+
+## Règle 5 – Gaz d'échappement
+Les gaz d'échappement contiennent du **monoxyde de carbone (CO)**, incolore et inodore, qui tue en quelques minutes dans un local fermé. Ne faites jamais tourner un moteur dans un garage fermé. Ouvrez les portes ou utilisez un tuyau d'extraction des gaz.
+
+## Règle 6 – Batteries et haute tension
+Une batterie de 12 V (volts) ne peut normalement pas vous électrocuter, mais elle peut débiter des centaines d'ampères en court-circuit : une clé qui touche les deux bornes devient rouge et peut brûler la main ou faire exploser la batterie. Les batteries dégagent de l'**hydrogène** pendant la charge, qui explose au contact d'une étincelle. Les voitures hybrides (par exemple Toyota Prius, Camry Hybrid, RAV4 Hybrid) contiennent des batteries de 200–650 V. Les câbles orange signalent la haute tension : **ne touchez pas les câbles orange** sans formation spécifique aux hybrides.
+
+## Règle 7 – Pièces en rotation
+Éloignez les mains, cravates, vêtements amples et cheveux longs du ventilateur, des courroies et des poulies quand le moteur tourne. Un ventilateur électrique de radiateur peut démarrer seul, même moteur arrêté.
+
+?? Que devez-vous faire après avoir levé une voiture avec un cric et avant de passer dessous ?
+- Rien, un bon cric est sûr
++ Placer des chandelles sous un point solide du châssis ou du pont et reposer la voiture dessus
+- Mettre une brique sous le pneu
+- Garder une main sur le levier du cric
+= Un cric peut s'affaisser ou glisser sans prévenir. Seules les chandelles (ou un vrai pont élévateur avec verrous) permettent de travailler dessous en sécurité. Les briques peuvent s'effriter.
+?? Pourquoi ne faut-il jamais ouvrir le bouchon du radiateur moteur chaud ?
+- Le bouchon va casser
++ Le liquide est sous pression au-dessus de 100 °C et peut bouillir et jaillir instantanément
+- Le moteur va s'arrêter
+- Cela annule la garantie
+= La pression élève le point d'ébullition. À l'ouverture, la pression chute et le liquide chaud bout violemment.
+?? Quel gaz d'échappement, incolore et inodore, peut tuer dans un garage fermé ?
+- L'oxygène
+- L'azote
++ Le monoxyde de carbone (CO)
+- La vapeur d'eau
+= Le CO se fixe sur les globules rouges et empêche le transport de l'oxygène. Toujours aérer.
+?? Des gros câbles de couleur orange sur une voiture hybride signalent :
+- Des conduites de carburant
++ Des circuits haute tension (des centaines de volts) – ne pas toucher sans formation hybride
+- Des conduites de frein
+- L'antenne radio
+= L'orange est le code couleur international des câbles haute tension des véhicules hybrides et électriques.
+?? Quel type d'extincteur faut-il avoir dans un atelier automobile général ?
+- Un extincteur à eau
++ Un extincteur à poudre ABC
+- Aucun extincteur n'est nécessaire
+- Seulement un seau de sable
+= L'eau propage les feux de carburant et conduit l'électricité. La poudre ABC agit sur les feux de solides, de liquides et d'origine électrique.
+?? Quel gaz dégagé par une batterie en charge peut exploser avec une étincelle ?
+- Le dioxyde de carbone
++ L'hydrogène
+- L'hélium
+- L'argon
+= Les batteries au plomb dégagent de l'hydrogène et de l'oxygène pendant la charge. Éloigner les étincelles et aérer.
+?? Pourquoi porter des gants pour manipuler de l'huile moteur usagée ?
+- Pour garder les mains au chaud
++ L'huile usagée contient des composés nocifs qui peuvent abîmer la peau et provoquer un cancer en cas d'exposition prolongée
+- L'huile est radioactive
+- Les gants améliorent seulement la prise
+= L'huile usagée contient des résidus de combustion. Les gants en nitrile protègent la peau.
+?? Avant de lever une voiture, quelles roues faut-il caler ?
+- Les roues que l'on soulève
++ Les roues qui restent au sol
+- Aucune
+- Seulement la roue de secours
+= Les cales empêchent les roues au sol de rouler pendant que l'autre extrémité est en l'air.
+
+# L0-02 | Outils | Outils à main, instruments de mesure et leur utilisation
+@practical Identifier et nommer 20 outils d'une caisse à outils d'atelier. Desserrer puis resserrer un écrou de roue avec une clé dynamométrique réglée à la bonne valeur.
+Un mécanicien ne vaut que par ses outils et la façon dont il s'en sert. Le mauvais outil abîme les vis (il arrondit les angles de la tête) et blesse les mains.
+
+## Clés
+- **Clé plate** : mâchoires en U ; saisit 2 faces d'un écrou hexagonal. Rapide mais peut glisser et arrondir l'écrou.
+- **Clé polygonale (à œil)** : anneau fermé qui saisit les 6 angles ; glisse beaucoup moins. À utiliser pour desserrer les vis serrées.
+- **Clé mixte** : côté plat d'un côté, œil de l'autre, même taille.
+- **Clé à tuyauter** : un œil avec une fente, pour les raccords de conduites de frein et de carburant, qui sont tendres et s'arrondissent facilement.
+Les tailles sont indiquées en millimètres (mm) pour presque tous les véhicules japonais, coréens et européens : 8, 10, 12, 13, 14, 17, 19 et 22 mm sont les plus courantes. Les anciens véhicules américains utilisent des pouces (par exemple 1/2 pouce).
+
+## Douilles et cliquets
+Une **douille** est un tube court à empreinte hexagonale ou 12 pans qui s'emboîte sur l'écrou. Elle se monte sur un **cliquet**, qui entraîne dans un sens et tourne librement en cliquetant dans l'autre, ce qui évite de retirer et replacer l'outil à chaque tour. Les douilles existent en plusieurs **carrés d'entraînement** (taille du trou carré où se fixe le manche) : 1/4 pouce (petites vis), 3/8 pouce (travaux courants), 1/2 pouce (écrous de roue, suspension), 3/4 et 1 pouce (camions). Une **barre de force** est un long manche sans cliquet pour les vis très serrées. Une **clé à chocs** est un outil motorisé (pneumatique ou sur batterie) qui débloque la vis par coups.
+
+## Clé dynamométrique
+Le **couple** est la force de rotation appliquée à une vis. Il se mesure en **newtons-mètres (N·m)** : 1 N·m est le couple produit par une force de 1 newton (à peu près le poids de 100 g) au bout d'un levier de 1 mètre. Une **clé dynamométrique** déclenche (clic) ou affiche une valeur quand le couple réglé est atteint. Les constructeurs donnent le couple de chaque vis importante : par exemple, les écrous de roue d'une voiture particulière se serrent typiquement à 100–130 N·m, tandis que les vis de culasse suivent un ordre et un angle précis. Une vis pas assez serrée se desserre ; une vis trop serrée s'allonge, arrache le filetage ou fissure la pièce.
+
+## Tournevis, pinces, marteaux
+Tournevis : plat (à fente), Phillips (cruciforme), Pozidriv et Torx (en étoile, très courant sur Mercedes et les voitures modernes). Pinces : pince universelle, pince à becs longs, pince coupante, pince-étau (Vise-Grip), pince à circlips (pour anneaux élastiques). Marteaux : marteau de mécanicien (acier), maillet à embouts tendres (caoutchouc ou plastique) pour ne pas marquer les pièces.
+
+## Instruments de mesure
+- **Réglet et mètre ruban** : longueurs.
+- **Pied à coulisse** : mesure diamètres extérieurs, intérieurs et profondeurs à 0,02 mm près. Exemple : épaisseur d'un disque de frein.
+- **Micromètre** : mesure à 0,01 mm ou 0,001 mm près ; utilisé pour les tourillons de vilebrequin et le diamètre des pistons.
+- **Jeu de cales d'épaisseur** : fines lames d'acier d'épaisseur connue (p. ex. 0,20 mm) pour mesurer des jeux comme le jeu aux soupapes et l'écartement des bougies.
+- **Comparateur** : mesure un déplacement ou un voile, p. ex. de combien un disque de frein « danse ».
+- **Multimètre** : mesure les volts, les ohms (résistance) et les ampères (courant). Enseigné au niveau 2.
+- **Manomètre de pneus**, **compressiomètre**, **densimètre/réfractomètre de liquide de refroidissement**.
+
+## Entretien des outils
+Nettoyez les outils après usage, rangez-les en ordre (un panneau à silhouettes ou un plateau en mousse montre tout de suite qu'un outil manque – un outil oublié dans le compartiment moteur peut causer de graves dégâts), n'utilisez jamais une clé comme marteau, et ne rallongez jamais un cliquet avec un tube : utilisez une barre de force.
+
+?? Quel type de clé saisit les six angles d'un écrou et glisse le moins ?
+- La clé plate
++ La clé polygonale (à œil)
+- La clé à molette
+- La clé à tube serre-tubes
+= L'anneau fermé répartit l'effort sur les six angles.
+?? En quelle unité mesure-t-on le couple sur les véhicules modernes ?
+- En kilogrammes
+- En bars
++ En newtons-mètres (N·m)
+- En volts
+= Couple = force × longueur du levier, donc newtons × mètres.
+?? Quel outil est conçu pour les raccords de conduites de frein ?
+- La clé serre-tubes
++ La clé à tuyauter
+- La pince-étau
+- Le marteau et le burin
+= Les raccords de frein sont tendres ; la clé à tuyauter saisit cinq ou six faces tout en passant autour de la conduite.
+?? Un jeu de cales d'épaisseur sert à mesurer :
++ De petits jeux comme le jeu aux soupapes et l'écartement des bougies
+- La pression des pneus
+- La tension de la batterie
+- Le régime moteur
+= Les lames ont une épaisseur connue avec précision (p. ex. 0,20 mm).
+?? Quel carré d'entraînement est courant pour les écrous de roue des voitures particulières ?
+- 1/4 pouce
++ 1/2 pouce
+- 1 pouce
+- 3/16 pouce
+= Le carré de 1/2 pouce supporte le couple élevé des écrous de roue ; 3/4 et 1 pouce sont pour les camions.
+?? Que se passe-t-il si une vis est trop serrée ?
+- Rien, plus c'est serré mieux c'est
++ Elle peut s'allonger, arracher le filetage ou fissurer la pièce
+- Elle devient plus solide
+- Elle se desserre automatiquement
+= Les vis travaillent comme des ressorts dans leur domaine élastique. Au-delà, elles se déforment définitivement.
+?? Un pied à coulisse mesure en général avec une précision d'environ :
+- 1 cm
+- 1 mm
++ 0,02 mm
+- 0,0001 mm
+= Les pieds à coulisse à vernier ou numériques courants lisent à 0,02 mm ou 0,01 mm près.
+?? Pourquoi utiliser un panneau à silhouettes ou un plateau en mousse pour les outils ?
++ On voit tout de suite si un outil manque, p. ex. oublié dans le compartiment moteur
+- Cela rend les outils plus légers
+- C'est obligatoire pour la peinture
+- Pour aimanter les outils
+= Un outil laissé sur un moteur peut tomber dans les courroies ou bloquer un papillon.
+
+# L0-03 | Fondamentaux | Unités, nombres et physique de base pour mécaniciens
+@practical Convertir 32 psi en bar, 2,5 litres en cm³ et 90 km/h en m/s. Mesurer le diamètre et le pas de filetage d'une vis.
+Les manuels de réparation sont pleins de chiffres. Il est indispensable de les comprendre.
+
+## Longueur, volume, masse
+- 1 mètre (m) = 100 centimètres (cm) = 1 000 millimètres (mm). 1 pouce = 25,4 mm.
+- La cylindrée d'un moteur est donnée en **litres (L)** ou en **centimètres cubes (cm³, en anglais cc)** : 1 L = 1 000 cm³. Un moteur Toyota 2KD-FTV fait environ 2 494 cm³ = 2,5 L.
+- La masse en kilogrammes (kg) ; 1 tonne (t) = 1 000 kg.
+
+## Pression
+La pression est une force divisée par une surface. Unités :
+- **bar** : 1 bar ≈ pression atmosphérique au niveau de la mer.
+- **kPa (kilopascal)** : 100 kPa = 1 bar.
+- **psi (livres par pouce carré)** : 14,5 psi ≈ 1 bar. Un pneu à 32 psi ≈ 2,2 bar ≈ 220 kPa.
+La pression des pneus, la pression d'huile, la pression de carburant (l'injection diesel common rail atteint 1 600–2 500 bar !), la pression de compression et la pression de freinage pneumatique (camions : environ 8–10 bar) sont toutes des pressions.
+
+## Température
+Mesurée en degrés Celsius (°C). L'eau bout à 100 °C au niveau de la mer, mais vers 120 °C dans un circuit de refroidissement sous pression. Un moteur normal fonctionne avec un liquide de refroidissement à environ 85–105 °C.
+
+## Force, travail, puissance
+- **Force** en newtons (N).
+- **Couple** en N·m (voir L0-02). Les moteurs sont caractérisés par leur couple maximal, p. ex. 343 N·m entre 1 400 et 3 400 tr/min.
+- **tr/min** (en anglais rpm) : tours par minute – combien de fois le vilebrequin tourne en une minute. Le ralenti est typiquement de 650–900 tr/min.
+- **Puissance** = vitesse à laquelle un travail est fait, en **kilowatts (kW)** ou **chevaux (ch / PS)** : 1 kW ≈ 1,36 ch. Puissance = couple × vitesse : puissance (kW) = couple (N·m) × tr/min ÷ 9 549.
+
+## Électricité (aperçu)
+La tension (V) est la « pression » électrique, le courant (A, ampères) est le débit, la résistance (Ω, ohms) s'oppose au passage. Loi d'Ohm : U = I × R. Enseigné en détail au niveau 2.
+
+## Filetages
+Une vis se définit par son diamètre et son pas. M10 × 1,25 signifie filetage métrique, diamètre 10 mm, 1,25 mm entre deux sommets de filet. La plupart des vis ont un **pas à droite** : on tourne dans le sens des aiguilles d'une montre pour serrer. Certaines pièces ont un **pas à gauche** (certains visco-coupleurs de ventilateur sur Toyota et Nissan, certains goujons de roue côté gauche sur d'anciens camions).
+
+## Frottement et usure
+Le frottement est la résistance quand deux surfaces glissent l'une sur l'autre. Freins et embrayages utilisent le frottement volontairement. Dans le moteur, l'huile réduit frottement et usure. L'usure se mesure par un changement de dimension, d'où l'importance des instruments de mesure.
+
+?? 1 litre de cylindrée équivaut à :
+- 100 cm³
++ 1 000 cm³
+- 10 000 cm³
+- 10 cm³
+= 1 L = 1 000 cm³.
+?? Une pression de pneu de 2,2 bar fait environ :
+- 10 psi
++ 32 psi
+- 50 psi
+- 220 psi
+= 2,2 × 14,5 ≈ 32 psi.
+?? Que signifie tr/min ?
++ Tours du vilebrequin par minute
+- Rayon par mètre
+- Taux de mesure de pression
+- Tours par mile
+= Le compte-tours affiche les tr/min.
+?? L'indication M12 × 1,5 sur une vis signifie :
++ Filetage métrique, diamètre 12 mm, pas 1,5 mm
+- 12 vis à tête de 1,5 mm
+- 12 mm de long, 1,5 mm de diamètre
+- Référence Mercedes 12
+= Le pas est la distance entre deux sommets de filet voisins.
+?? Dans quel sens tourne-t-on un filetage normal (à droite), vu côté tête, pour le desserrer ?
+- Dans le sens des aiguilles d'une montre
++ Dans le sens inverse des aiguilles d'une montre
+- Cela dépend de la météo
+- En poussant tout droit
+= Serrer à droite, desserrer à gauche. Les exceptions à pas à gauche existent et sont signalées dans les manuels.
+?? La température normale du liquide de refroidissement de la plupart des moteurs est d'environ :
+- 30–40 °C
++ 85–105 °C
+- 150–180 °C
+- 250 °C
+= Les thermostats s'ouvrent typiquement vers 80–90 °C ; l'aiguille se tient au milieu.
+?? 100 kPa valent environ :
++ 1 bar
+- 10 bar
+- 0,1 bar
+- 100 bar
+= 1 bar = 100 kPa.
+?? La puissance en kW se calcule ainsi :
++ Couple (N·m) × tr/min ÷ 9 549
+- Couple + tr/min
+- Volts × ohms
+- Masse × température
+= 9 549 vient de 60 000 / 2π. Exemple : 343 N·m × 2 800 tr/min ÷ 9 549 ≈ 100 kW.
+
+# L0-04 | Fondamentaux | Organisation d'un véhicule : les systèmes principaux
+@practical Faire le tour d'une voiture et d'un camion en montrant chaque système de cette leçon ; ouvrir le capot et identifier le moteur, la batterie, le radiateur, le réservoir de liquide de frein et la jauge d'huile.
+Tout véhicule routier, d'une Toyota Yaris à une chargeuse sur pneus Caterpillar, possède les mêmes grands groupes de systèmes. Les connaître est la clé du diagnostic : quand un problème apparaît, on décide d'abord **à quel système** il appartient.
+
+1. **Moteur** : transforme l'énergie du carburant en mouvement de rotation. Sous-systèmes : mécanique (bloc, pistons, vilebrequin, soupapes), lubrification (huile), refroidissement (liquide, radiateur, ventilateur), alimentation (réservoir, pompe, injecteurs), admission d'air (filtre à air, turbocompresseur), allumage (essence uniquement : bougies), échappement et dépollution.
+2. **Transmission** : amène la rotation du moteur aux roues : embrayage ou convertisseur de couple, boîte de vitesses (manuelle, automatique, CVT), arbre de transmission, différentiel, arbres de roue, et sur les 4×4 une boîte de transfert.
+3. **Châssis (liaisons au sol)** : freins, suspension (ressorts, amortisseurs), direction, roues et pneus, châssis ou caisse.
+4. **Électricité et électronique** : batterie, alternateur (charge), démarreur, éclairage, câblage, fusibles, relais, calculateurs (en anglais ECU, Electronic Control Unit : petits ordinateurs qui commandent le moteur, la boîte, l'ABS, les airbags…), capteurs et actionneurs, et réseaux de données (bus CAN).
+5. **Carrosserie** : panneaux extérieurs, portes, capot, coffre, vitres, peinture, joints, intérieur, sièges et ceintures. Sur les camions : la cabine et la caisse de chargement.
+6. **Confort et sécurité** : climatisation (en anglais HVAC : chauffage, ventilation et climatisation), airbags (SRS : Supplementary Restraint System, système de retenue complémentaire), ABS (système antiblocage des roues), ESP/VSC (contrôle de stabilité), verrouillage centralisé, antidémarrage.
+7. **Particularités des poids lourds et engins** : freinage pneumatique, ralentisseurs, hydraulique de benne, prise de force (en anglais PTO), et sur les engins de chantier (Caterpillar) pompes hydrauliques, vérins, chenilles et train de roulement.
+
+## Châssis séparé ou caisse autoporteuse
+- **Châssis séparé** (châssis en échelle) : un solide châssis en acier porte le moteur et la suspension ; la carrosserie est boulonnée dessus. Utilisé sur Toyota Hilux, Land Cruiser, Fortuner, Nissan Patrol et Navara (anciens), Mitsubishi L200, et tous les camions. Robuste sur mauvaises routes, facile à réparer après un choc.
+- **Caisse autoporteuse (monocoque)** : la caisse elle-même est la structure. Utilisée sur Corolla, Camry, RAV4, Hyundai Tucson, Honda CR-V, la plupart des voitures. Plus légère, plus sûre en cas de choc, mais une structure endommagée nécessite un banc de mesure pour la réparer.
+
+## Types de transmission
+- Traction (en anglais FWD) : le moteur entraîne les roues avant – la plupart des petites voitures.
+- Propulsion (en anglais RWD) : roues arrière motrices – Hilux 4×2, voitures Mercedes, camions.
+- 4×4 (4WD) : les quatre roues peuvent être motrices – Land Cruiser, Hilux 4×4. Le 4×4 non permanent est enclenché par le conducteur ; la transmission intégrale permanente (AWD) est toujours active.
+- Camions : 4×2, 6×4, 8×4 signifie nombre total de positions de roues × positions motrices (un MAN 6×4 a 3 essieux, dont 2 moteurs).
+
+?? À quel système appartient le radiateur ?
+- Aux freins
++ Au refroidissement du moteur
+- À la direction
+- À la charge
+= Le radiateur évacue la chaleur du moteur dans l'air.
+?? Quelle construction utilise un Toyota Land Cruiser 70 ?
++ Châssis séparé (châssis en échelle)
+- Uniquement caisse autoporteuse
+- Structure tubulaire en aluminium
+- Châssis tubulaire de course
+= Les châssis en échelle équipent la plupart des pick-up, tout-terrain et camions.
+?? Que signifie ECU ?
++ Electronic Control Unit – un calculateur qui commande un système
+- Unité de refroidissement du moteur
+- Unité d'embrayage électrique
+- Unité de catalyseur d'échappement
+= Les véhicules modernes ont de quelques-uns à plus de 100 calculateurs.
+?? Un camion 6×4 a :
++ 3 essieux (6 positions de roues), dont 4 positions motrices (2 essieux moteurs)
+- 6 roues motrices et 4 freins
+- 6 vitesses et 4 essieux
+- 6 cylindres et 4 soupapes
+= On compte les positions de roues (pas les pneus jumelés un par un).
+?? L'arbre de transmission fait partie :
+- De la suspension
++ De la transmission
+- Du circuit de refroidissement
+- De la carrosserie
+= Il transmet le couple de la boîte de vitesses au pont arrière.
+?? SRS désigne :
++ Le système d'airbags (Supplementary Restraint System)
+- Le système de bougies
+- Le capteur de crémaillère de direction
+- Le système de régulation de vitesse
+= Le voyant d'airbag porte souvent l'inscription SRS.
+?? Quel type de transmission est typique d'une Toyota Corolla ?
++ Traction (roues avant motrices)
+- Propulsion
+- 6×4
+- Chenilles
+= La Corolla a un moteur transversal qui entraîne les roues avant.
+?? La première étape d'un diagnostic consiste à :
++ Identifier à quel système appartient le symptôme
+- Remplacer la batterie
+- Vidanger l'huile
+- Peindre la voiture
+= Raisonner d'abord par système réduit rapidement les causes possibles.
+
+# L0-05 | Fondamentaux | Lire la documentation technique et poser les bonnes questions
+@practical Trouver, dans un manuel constructeur ou une base de données fiable, la capacité d'huile et le couple de serrage des écrous de roue d'un véhicule auquel vous avez accès. Interroger un conducteur sur une panne avec la méthode des 5 questions.
+Un professionnel ne devine jamais les caractéristiques. Il utilise la **documentation technique** : le manuel d'atelier du constructeur (manuel de réparation), les schémas électriques, les notes techniques (en anglais TSB, Technical Service Bulletin : avis du constructeur sur des pannes connues et leur réparation) et les catalogues de pièces.
+
+## Où trouver l'identité du véhicule
+- **VIN (numéro d'identification du véhicule)** : 17 caractères, propre à chaque véhicule, au bas du pare-brise, sur l'étiquette du montant de portière ou sur le châssis. Il code le constructeur, le modèle, le moteur et l'année. Exemple : les VIN commençant par « JT » sont des Toyota fabriquées au Japon ; « MR0 » Toyota Thaïlande (beaucoup de Hilux au Cameroun viennent de Thaïlande ou d'Afrique du Sud « AHT »).
+- **Code moteur** : frappé sur le bloc, p. ex. 1KD-FTV, 2TR-FE (Toyota), YD25DDTi (Nissan), OM906 (Mercedes), D4CB (Hyundai), D20/D26 (MAN), C7/C9 (Caterpillar).
+- **Code modèle** : p. ex. KUN25 = Hilux à moteur 1KD, 4×4 double cabine ; GRJ79 = Land Cruiser 79 à moteur V6 essence 1GR.
+Les pièces doivent correspondre au VIN ou au code modèle : deux « Corolla » de la même année peuvent avoir des moteurs et des freins différents.
+
+## L'entretien avec le client : 5 questions
+1. **Quoi** exactement ? (bruit, odeur, voyant, vibration, fuite, pas de démarrage)
+2. **Quand** cela arrive-t-il ? (démarrage à froid, moteur chaud, freinage, virage, à une certaine vitesse, après la pluie)
+3. **D'où** cela vient-il ? (avant gauche, sous le siège, compartiment moteur)
+4. **Depuis quand**, et qu'est-ce qui a changé ? (réparation récente, nouvelle station-service, accident, inondation)
+5. **À quelle fréquence** ? (toujours, par intermittence, de pire en pire)
+Notez les réponses. C'est le début de tout diagnostic, et c'est exactement ainsi que fonctionne le module Diagnostic de cette application.
+
+## Vérifier la plainte
+Avant de réparer, reproduisez la panne vous-même (essai routier, observation). Beaucoup de « pannes » sont un fonctionnement normal (p. ex. un diesel cogne davantage à froid ; la pédale qui pulse lors d'un freinage d'urgence avec ABS est normale).
+
+## Documenter le travail
+Un ordre de réparation consigne : plainte du client, vérification, cause trouvée, réparation effectuée, pièces utilisées avec leurs références, couples de serrage, résultat de l'essai et prochain entretien conseillé. La documentation protège le client et le mécanicien.
+
+?? Combien de caractères compte un VIN moderne ?
+- 10
+- 12
++ 17
+- 21
+= La norme du VIN à 17 caractères est utilisée depuis 1981.
+?? Une note technique (TSB) est :
++ Un avis du constructeur décrivant une panne connue et sa réparation officielle
+- Une quittance de taxe routière
+- Une liste de prix du carburant
+- Un formulaire d'assurance
+= Les notes techniques font gagner des heures de diagnostic sur les problèmes connus.
+?? Pourquoi les pièces doivent-elles correspondre au VIN ou au code modèle plutôt qu'au seul nom du modèle ?
++ Un même nom de modèle peut avoir des moteurs, freins et pièces différents selon l'année et le marché
+- Les pièces sont toutes identiques
+- Seule la couleur compte
+- Le VIN ne sert qu'au code radio
+= Une Corolla peut avoir un moteur 1NZ, 1ZZ, 2ZR ou diesel selon le marché et l'année.
+?? Que faut-il faire avant de commencer une réparation ?
++ Reproduire et vérifier la plainte du client
+- Remplacer d'abord la pièce la plus chère
+- Demander seulement le paiement
+- Laver le moteur
+= La vérification évite de réparer la mauvaise panne.
+?? Une pédale de frein qui pulse lors d'un freinage appuyé est :
++ Le fonctionnement normal de l'ABS
+- Toujours un disque de frein cassé
+- Un problème de carburant
+- Un défaut d'airbag
+= L'ABS relâche et réapplique rapidement la pression, ce qu'on ressent dans la pédale.
+?? Quelle question aide à identifier les conditions d'apparition d'une panne ?
++ Quand cela arrive-t-il ? (à froid, à chaud, au freinage, à quelle vitesse)
+- De quelle couleur est la voiture ?
+- Combien a coûté la voiture ?
+- Qui est l'employeur du propriétaire ?
+= Les conditions orientent vers des systèmes précis.
+?? À quelle marque appartient le code moteur 1KD-FTV ?
++ Toyota
+- Nissan
+- MAN
+- Hyundai
+= Les codes moteur Toyota suivent un schéma : numéro de génération, lettres de famille, puis lettres de caractéristiques (F = 4 soupapes, T = turbo, V = common rail).
+?? L'ordre de réparation doit consigner :
++ Plainte, cause, réparation, pièces, couples de serrage, résultat de l'essai
+- Seulement le prix
+- Seulement le nom du client
+- Rien ; la mémoire suffit
+= La documentation est une obligation professionnelle et un outil de formation.
+
+# L0-06 | Fondamentaux | Fluides, filtres et plan d'entretien
+@practical Localiser et contrôler chaque niveau de fluide d'une voiture : huile moteur, liquide de refroidissement, liquide de frein, liquide de direction assistée, lave-glace et (si accessible) huile de boîte. Noter le niveau et la couleur.
+Un véhicule utilise plusieurs fluides. Chacun a un rôle, une spécification correcte, et une couleur et une odeur qui renseignent sur son état.
+
+| Fluide | Rôle | Aspect normal | Mauvais signes |
+|---|---|---|---|
+| Huile moteur | Lubrifier, refroidir, nettoyer le moteur | Ambre (neuve) à brun foncé | Laiteuse (contamination par le liquide de refroidissement), odeur de carburant, particules métalliques, niveau trop bas |
+| Liquide de refroidissement (antigel) | Porter la chaleur au radiateur, empêcher la corrosion | Vert, rose, rouge, bleu, limpide et vif | Brun/rouillé, film huileux, niveau bas, odeur sucrée dans l'habitacle |
+| Liquide de frein | Transmettre hydrauliquement l'effort de la pédale | Limpide à jaune clair | Brun foncé (a absorbé de l'eau – bout et rend la pédale molle), niveau qui baisse |
+| Huile de boîte automatique (ATF) | Lubrifier, refroidir, transmettre la pression | Rouge, limpide | Brune/noire, odeur de brûlé |
+| Huile de boîte manuelle / de pont | Lubrifier les engrenages | Couleur miel, épaisse | Paillettes de métal, laiteuse (entrée d'eau, fréquente après des passages de rivière) |
+| Liquide de direction assistée | Assistance hydraulique | Rouge ou limpide | Mousse, bruit, foncé |
+| Gasoil | Carburant + lubrifie la pompe d'injection | Limpide, jaunâtre | Eau, trouble, particules noires |
+
+## Les spécifications comptent
+- L'huile se classe par **viscosité** (épaisseur), comme **SAE 15W-40** : le chiffre avant W (« winter », hiver) décrit l'écoulement à froid, le chiffre après décrit l'épaisseur à 100 °C. Et par **qualité** : API CI-4 ou CK-4 pour le diesel, API SN/SP pour l'essence, classes ACEA en Europe, ou homologations constructeur (p. ex. MB 228.5 pour les camions Mercedes, MAN M3277).
+- Liquide de frein : DOT 3, DOT 4, DOT 5.1 (à base de glycol, mélangeables entre eux en dépannage) ; le DOT 5 est à base de silicone et **ne doit jamais être mélangé** aux autres.
+- Liquide de refroidissement : toujours mélanger le concentré avec de l'eau propre (de préférence déminéralisée), en général 50/50 – c'est-à-dire 50 % de concentré et 50 % d'eau en volume – sauf s'il est prêt à l'emploi. N'utilisez jamais uniquement de l'eau du robinet : elle provoque rouille et tartre.
+
+## Filtres
+Filtre à huile, filtre à air (très important en saison sèche au Cameroun : la poussière de l'harmattan colmate vite les filtres), filtre à carburant (essentiel pour le diesel : l'eau et la saleté détruisent les injecteurs), filtre d'habitacle (pollen) et, sur les boîtes automatiques, un filtre d'ATF.
+
+## Plan d'entretien
+Les constructeurs donnent des intervalles en kilomètres ou en mois, au premier des deux termes atteint, et un plan pour **conditions sévères** (routes poussiéreuses, trajets courts, fortes charges, remorquage, carburant médiocre) – ce qui décrit la plupart des usages au Cameroun. En conditions sévères, les intervalles sont typiquement divisés par deux, p. ex. huile moteur tous les 5 000 km au lieu de 10 000 km. Suivez toujours le manuel du véhicule concerné.
+
+?? Une huile moteur laiteuse, brun clair, indique généralement :
++ Du liquide de refroidissement ou de l'eau mélangé à l'huile (p. ex. joint de culasse défectueux)
+- Une huile neuve normale
+- Trop d'additif de carburant
+- Que l'huile est synthétique
+= L'eau et l'huile forment une émulsion comme une mayonnaise. Rechercher joint de culasse, refroidisseur d'huile ou entrée d'eau.
+?? Dans la viscosité 15W-40, « 15W » décrit :
++ Le comportement d'écoulement à froid (indice hiver)
+- 15 semaines de durée de vie
+- 15 % d'eau
+- Un poids de 15 kg
+= Plus le chiffre W est bas, mieux l'huile s'écoule à froid.
+?? Un liquide de frein brun foncé est dangereux parce que :
++ Il a absorbé de l'eau, ce qui abaisse son point d'ébullition et peut faire évanouir les freins
+- Il est trop épais
+- Il est radioactif
+- Il augmente la puissance du moteur
+= Le liquide de frein est hygroscopique : il absorbe l'humidité de l'air. On le remplace en général tous les 2 ans.
+?? Quel liquide de frein ne doit jamais être mélangé avec le DOT 3/4/5.1 ?
+- Le DOT 4
++ Le DOT 5 (silicone)
+- Le DOT 5.1
+- Le DOT 3
+= Le DOT 5 est à base de silicone et incompatible avec les liquides au glycol.
+?? Pourquoi le liquide de refroidissement ne doit-il pas être de l'eau du robinet pure ?
++ L'eau du robinet provoque corrosion et tartre et ne contient pas d'additifs anticorrosion
+- L'eau du robinet est trop froide
+- L'eau du robinet est interdite
+- Cela rend le moteur plus rapide
+= Le concentré contient des inhibiteurs qui protègent les métaux.
+?? En conditions sévères (poussière, trajets courts, fortes charges), les intervalles d'entretien sont typiquement :
++ Raccourcis (souvent environ divisés par deux)
+- Doublés
+- Inchangés
+- Supprimés
+= La poussière et la chaleur usent plus vite l'huile et les filtres.
+?? Une odeur de brûlé de l'huile de boîte automatique indique :
++ Une surchauffe et une usure interne des embrayages/freins de boîte
+- Un état normal
+- Trop de liquide de refroidissement
+- Une huile neuve
+= Un ATF brûlé signifie que les garnitures de friction ont surchauffé.
+?? Une huile de pont laiteuse après un passage de rivière indique :
++ Que de l'eau est entrée par le reniflard ou les joints
+- Un état normal
+- Trop de carburant
+- Une contamination par le liquide de frein
+= La remplacer rapidement ; l'eau fait rouiller et casser les roulements. Des reniflards rallongés l'évitent.

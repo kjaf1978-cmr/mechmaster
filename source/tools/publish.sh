@@ -1,0 +1,13 @@
+#!/bin/bash
+# usage: publish.sh "commit subject"
+set -e
+cd /home/claude && python3 tools/build.py | grep lang
+cd test && node langsearch.js >/dev/null && node langhold.js >/dev/null && node searchtest.js | sed -n 2p
+cd /home/claude/mechmaster
+find . -mindepth 1 -maxdepth 1 ! -name .git ! -name README.md -exec rm -r {} +
+cp -r /home/claude/dist/. . && mkdir -p source tests && cp -r /home/claude/src /home/claude/tools source/ && rm -rf source/tools/__pycache__
+(cd /home/claude/test && cp *.js *.json /home/claude/mechmaster/tests/); rm -f tests/package-lock.json
+git add -A
+git commit -q -m "$1" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01Jfsn5uq4rmupebfR1XWNob"
+git -c push.negotiate=true push -q origin main && git log --oneline -1

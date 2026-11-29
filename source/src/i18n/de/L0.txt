@@ -1,0 +1,457 @@
+%LEVEL L0 | Stufe 0 – Entdeckung | Bei null beginnen: Sicherheit, Werkzeuge, Messen und wie ein Fahrzeug aufgebaut ist. Keine Vorkenntnisse nötig.
+
+# L0-01 | Sicherheit | Sicherheit in der Werkstatt: sich und andere schützen
+@practical Einen sicheren Arbeitsplatz um ein Fahrzeug einrichten: Unterlegkeile angelegt, Handbremse angezogen, Wagenheber am richtigen Ansetzpunkt, Unterstellböcke unter dem Rahmen, Feuerlöscher in Reichweite. Von einer ausgebildeten Person prüfen lassen.
+Jede Reparatur beginnt mit Sicherheit. Ein Pkw wiegt 1 000 bis 2 500 kg; ein Lkw wie ein MAN TGS oder ein Mercedes Actros wiegt 7 000 bis 40 000 kg. Fällt ein Fahrzeug auf einen Menschen, wird er erdrückt. Die meisten Todesfälle und Verletzungen in Werkstätten haben fünf Ursachen: Fahrzeuge, die vom Wagenheber fallen, Feuer, Verbrennungen durch heiße Teile und Flüssigkeiten, Stromschlag durch Hochvoltsysteme und Vergiftung durch Abgas.
+
+## Regel 1 – Nie unter einem Fahrzeug arbeiten, das nur auf dem Wagenheber steht
+Ein **Wagenheber** ist ein Werkzeug zum Anheben. Er ist nicht dafür gebaut, Last lange zu halten; seine Hydraulikdichtung kann undicht werden und der Heber kann ohne Vorwarnung absinken oder abrutschen. Nach dem Anheben immer **Unterstellböcke** (Stahlböcke mit Sicherungsstift) unter einen stabilen Teil von Rahmen oder Achse stellen und das Fahrzeug darauf ablassen. Vor dem Anheben **Unterlegkeile** an die Räder legen, die auf dem Boden bleiben, die Handbremse anziehen und den ersten Gang (Schaltgetriebe) oder P (Automatik) einlegen.
+
+## Regel 2 – Brandschutz
+Benzin gibt Dämpfe ab, die sich durch einen einzigen Funken entzünden, sogar durch ein Handy oder einen Lichtschalter. Nie Benzin in der Nähe einer Flamme, einer Zigarette, eines Winkelschleifers oder von Schweißarbeiten ablassen. Einen **Pulverlöscher** (Brandklasse ABC) im Umkreis von 5 Metern bereithalten. Vor Arbeiten an Kraftstoffleitungen oder Verkabelung den Minuspol der Batterie abklemmen.
+
+## Regel 3 – Hitze und Druck
+Nach der Fahrt kann das Kühlmittel über 100 °C (Grad Celsius) heiß sein und unter Druck stehen. **Nie den Kühlerdeckel bei heißem Motor öffnen**: das Kühlmittel kann schlagartig sieden und ins Gesicht spritzen. Warten, bis der obere Kühlerschlauch weich und kühl ist. Abgaskrümmer erreichen 400–700 °C.
+
+## Regel 4 – Persönliche Schutzausrüstung (PSA)
+PSA bezeichnet Kleidung und Hilfsmittel, die den Körper schützen: Schutzbrille (immer beim Schleifen, Bohren, Arbeiten unter dem Auto oder an Batterien), Nitrilhandschuhe gegen Öl und Chemikalien (Altöl kann bei längerem Kontakt Hautkrebs verursachen), Sicherheitsschuhe mit Stahlkappe, Gehörschutz in der Nähe von Kompressoren und Schlagschraubern, und eine Maske beim Schleifen von Lack oder beim Umgang mit Bremsstaub.
+
+## Regel 5 – Abgas
+Abgas enthält **Kohlenmonoxid (CO)**, das farb- und geruchlos ist und in einem geschlossenen Raum innerhalb von Minuten tötet. Nie einen Motor in einer geschlossenen Garage laufen lassen. Tore öffnen oder einen Abgasabsaugschlauch verwenden.
+
+## Regel 6 – Batterien und Hochvolt
+Eine 12-V-Batterie (Volt) kann normalerweise keinen Stromschlag geben, aber im Kurzschluss Hunderte Ampere liefern: ein Schlüssel, der beide Pole berührt, glüht rot und kann die Hand verbrennen oder die Batterie explodieren lassen. Batterien geben beim Laden **Wasserstoff** ab, der durch einen Funken explodiert. Hybridautos (zum Beispiel Toyota Prius, Camry Hybrid, RAV4 Hybrid) haben Batterien mit 200–650 V. Orangefarbene Kabel bedeuten Hochvolt: **orangefarbene Kabel nicht berühren** ohne spezielle Hybridschulung.
+
+## Regel 7 – Drehende Teile
+Hände, Krawatten, weite Kleidung und lange Haare von Lüfter, Riemen und Riemenscheiben fernhalten, wenn der Motor läuft. Ein elektrischer Kühlerlüfter kann von selbst anlaufen, auch bei abgestelltem Motor.
+
+?? Was müssen Sie tun, nachdem Sie ein Auto mit dem Wagenheber angehoben haben und bevor Sie darunter gehen?
+- Nichts, ein guter Wagenheber ist sicher
++ Unterstellböcke unter einen stabilen Rahmen- oder Achspunkt stellen und das Auto darauf ablassen
+- Einen Ziegelstein unter den Reifen legen
+- Eine Hand am Heberhebel lassen
+= Wagenheber können ohne Vorwarnung absinken oder abrutschen. Nur Unterstellböcke (oder eine richtige Hebebühne mit Verriegelung) sind sicher zum Darunterarbeiten. Ziegel können zerbröckeln.
+?? Warum darf man den Kühlerdeckel bei heißem Motor nie öffnen?
+- Der Deckel bricht
++ Das Kühlmittel steht unter Druck über 100 °C und kann schlagartig sieden und herausspritzen
+- Der Motor geht aus
+- Die Garantie erlischt
+= Druck erhöht den Siedepunkt. Beim Öffnen fällt der Druck und die heiße Flüssigkeit siedet explosionsartig.
+?? Welches Abgas ist farb- und geruchlos und kann in einer geschlossenen Garage töten?
+- Sauerstoff
+- Stickstoff
++ Kohlenmonoxid (CO)
+- Wasserdampf
+= CO bindet sich an die roten Blutkörperchen und verhindert den Sauerstofftransport. Immer lüften.
+?? Dicke orangefarbene Kabel an einem Hybridauto zeigen an:
+- Kraftstoffleitungen
++ Hochvoltkreise (Hunderte Volt) – ohne Hybridschulung nicht berühren
+- Bremsleitungen
+- Radioantenne
+= Orange ist der internationale Farbcode für Hochvoltkabel in Hybrid- und Elektrofahrzeugen.
+?? Welcher Feuerlöscher gehört in eine allgemeine Kfz-Werkstatt?
+- Wasserlöscher
++ ABC-Pulverlöscher
+- Es ist kein Feuerlöscher nötig
+- Nur ein Eimer Sand
+= Wasser verteilt Kraftstoffbrände und leitet Strom. ABC-Pulver wirkt bei Feststoff-, Flüssigkeits- und Elektrobränden.
+?? Welches Gas aus einer ladenden Batterie kann durch einen Funken explodieren?
+- Kohlendioxid
++ Wasserstoff
+- Helium
+- Argon
+= Bleibatterien geben beim Laden Wasserstoff und Sauerstoff ab. Funken fernhalten und lüften.
+?? Warum sollte man beim Umgang mit Altöl Handschuhe tragen?
+- Um die Hände warm zu halten
++ Altöl enthält schädliche Stoffe, die die Haut schädigen und bei langer Einwirkung Krebs verursachen können
+- Öl ist radioaktiv
+- Handschuhe verbessern nur den Griff
+= Altöl enthält Verbrennungsrückstände. Nitrilhandschuhe schützen die Haut.
+?? Welche Räder bekommen vor dem Anheben Unterlegkeile?
+- Die Räder, die angehoben werden
++ Die Räder, die auf dem Boden bleiben
+- Keine
+- Nur das Ersatzrad
+= Keile verhindern, dass die Räder am Boden wegrollen, während das andere Ende in der Luft ist.
+
+# L0-02 | Werkzeuge | Handwerkzeuge, Messwerkzeuge und ihre Anwendung
+@practical 20 Werkzeuge aus einem Werkstattwerkzeugkasten erkennen und benennen. Eine Radmutter mit einem auf den richtigen Wert eingestellten Drehmomentschlüssel lösen und wieder anziehen.
+Ein Mechaniker ist nur so gut wie seine Werkzeuge und deren Anwendung. Falsches Werkzeug beschädigt Schrauben (rundet die Kanten des Kopfes ab) und verletzt die Hände.
+
+## Schraubenschlüssel
+- **Maulschlüssel**: U-förmige Backen; fasst 2 Flächen einer Sechskantmutter. Schnell, kann aber abrutschen und die Mutter rund drehen.
+- **Ringschlüssel**: geschlossener Ring, der alle 6 Ecken fasst; rutscht viel seltener ab. Zum Lösen fester Schrauben verwenden.
+- **Ring-Maulschlüssel**: Maul auf einer Seite, Ring auf der anderen, gleiche Größe.
+- **Offener Ringschlüssel (Bördelmutternschlüssel)**: ein Ring mit Schlitz, für Überwurfmuttern von Brems- und Kraftstoffleitungen, die weich sind und leicht rund werden.
+Die Größen sind bei fast allen japanischen, koreanischen und europäischen Fahrzeugen in Millimetern (mm) angegeben: 8, 10, 12, 13, 14, 17, 19 und 22 mm sind am häufigsten. Ältere amerikanische Fahrzeuge verwenden Zoll (zum Beispiel 1/2 Zoll).
+
+## Steckschlüssel und Ratschen
+Ein **Steckschlüsseleinsatz (Nuss)** ist ein kurzes Rohr mit Sechskant- oder Zwölfkantprofil innen, das über die Mutter passt. Er wird auf eine **Ratsche** gesteckt, die in eine Richtung antreibt und in die andere frei klickt, sodass man das Werkzeug nicht nach jeder Drehung abnehmen muss. Nüsse gibt es in **Antriebsgrößen** (Größe des Vierkantlochs für den Griff): 1/4 Zoll (kleine Schrauben), 3/8 Zoll (allgemeine Arbeiten), 1/2 Zoll (Radmuttern, Fahrwerk), 3/4 und 1 Zoll (Lkw). Ein **Gelenkgriff (Knebel)** ist ein langer Griff ohne Ratsche für sehr feste Schrauben. Ein **Schlagschrauber** ist ein angetriebenes Werkzeug (Druckluft oder Akku), das die Schraube losschlägt.
+
+## Drehmomentschlüssel
+**Drehmoment** ist die Drehkraft, die auf eine Schraube wirkt. Es wird in **Newtonmetern (N·m)** gemessen: 1 N·m ist das Drehmoment einer Kraft von 1 Newton (etwa das Gewicht von 100 g) am Ende eines 1 Meter langen Hebels. Ein **Drehmomentschlüssel** klickt oder zeigt einen Wert an, wenn das eingestellte Drehmoment erreicht ist. Hersteller geben für jede wichtige Schraube ein Drehmoment vor: zum Beispiel werden Pkw-Radmuttern typischerweise mit 100–130 N·m angezogen, während Zylinderkopfschrauben einer genauen Reihenfolge und einem Winkel folgen. Zu locker angezogene Schrauben lösen sich; zu fest angezogene dehnen sich, reißen das Gewinde aus oder lassen Teile reißen.
+
+## Schraubendreher, Zangen, Hämmer
+Schraubendreher: Schlitz, Phillips (Kreuz), Pozidriv und Torx (sternförmig, sehr häufig bei Mercedes und modernen Autos). Zangen: Kombizange, Spitzzange, Seitenschneider, Gripzange (Vise-Grip), Sicherungsringzange (für Federringe). Hämmer: Schlosserhammer (Stahl), Schonhammer (Gummi oder Kunststoff), um Teile nicht zu beschädigen.
+
+## Messwerkzeuge
+- **Stahlmaßstab und Maßband**: Längen.
+- **Messschieber**: misst Außen-, Innendurchmesser und Tiefen auf 0,02 mm genau. Beispiel: Dicke einer Bremsscheibe.
+- **Bügelmessschraube (Mikrometer)**: misst auf 0,01 mm oder 0,001 mm genau; für Kurbelwellenzapfen und Kolbendurchmesser.
+- **Fühlerlehre**: dünne Stahlblätter bekannter Dicke (z. B. 0,20 mm) zum Messen von Spalten wie Ventilspiel und Zündkerzen-Elektrodenabstand.
+- **Messuhr**: misst Bewegung oder Schlag, z. B. wie stark eine Bremsscheibe taumelt.
+- **Multimeter**: misst Volt, Ohm (Widerstand) und Ampere (Strom). Wird in Stufe 2 behandelt.
+- **Reifendruckprüfer**, **Kompressionsprüfer**, **Kühlmittel-Aräometer/Refraktometer**.
+
+## Werkzeugpflege
+Werkzeuge nach Gebrauch reinigen, geordnet aufbewahren (eine Schattenwand oder eine Schaumstoffeinlage zeigt sofort, wenn ein Werkzeug fehlt – ein im Motorraum vergessenes Werkzeug kann schwere Schäden verursachen), nie einen Schlüssel als Hammer benutzen und nie eine Ratsche mit einem Rohr verlängern: einen Gelenkgriff verwenden.
+
+?? Welcher Schlüsseltyp fasst alle sechs Ecken einer Mutter und rutscht am wenigsten ab?
+- Maulschlüssel
++ Ringschlüssel
+- Rollgabelschlüssel
+- Rohrzange
+= Der geschlossene Ring verteilt die Kraft auf alle sechs Ecken.
+?? In welcher Einheit wird bei modernen Fahrzeugen das Drehmoment angegeben?
+- Kilogramm
+- Bar
++ Newtonmeter (N·m)
+- Volt
+= Drehmoment = Kraft × Hebellänge, also Newton × Meter.
+?? Welches Werkzeug ist für Bremsleitungsmuttern gedacht?
+- Rohrzange
++ Offener Ringschlüssel (Bördelmutternschlüssel)
+- Gripzange
+- Hammer und Meißel
+= Bremsleitungsmuttern sind weich; ein offener Ringschlüssel fasst fünf oder sechs Flächen und passt dabei über die Leitung.
+?? Eine Fühlerlehre dient zum Messen von:
++ Kleinen Spalten wie Ventilspiel und Zündkerzen-Elektrodenabstand
+- Reifendruck
+- Batteriespannung
+- Motordrehzahl
+= Die Blätter haben genau bekannte Dicken (z. B. 0,20 mm).
+?? Welche Antriebsgröße ist bei Pkw-Radmuttern üblich?
+- 1/4 Zoll
++ 1/2 Zoll
+- 1 Zoll
+- 3/16 Zoll
+= Der 1/2-Zoll-Antrieb verträgt das hohe Drehmoment von Radmuttern; 3/4 und 1 Zoll sind für Lkw.
+?? Was passiert, wenn eine Schraube zu fest angezogen wird?
+- Nichts, fester ist immer besser
++ Sie kann sich dehnen, das Gewinde ausreißen oder das Teil reißen lassen
+- Sie wird stärker
+- Sie löst sich automatisch
+= Schrauben wirken in ihrem elastischen Bereich wie Federn. Darüber hinaus verformen sie sich bleibend.
+?? Ein Messschieber misst typischerweise mit einer Genauigkeit von etwa:
+- 1 cm
+- 1 mm
++ 0,02 mm
+- 0,0001 mm
+= Übliche Messschieber mit Nonius oder digital lesen auf 0,02 mm oder 0,01 mm ab.
+?? Warum eine Schattenwand oder Schaumstoffeinlage für Werkzeuge verwenden?
++ Man sieht sofort, ob ein Werkzeug fehlt, z. B. im Motorraum vergessen
+- Werkzeuge werden leichter
+- Es ist für Lack vorgeschrieben
+- Um Werkzeuge zu magnetisieren
+= Ein auf dem Motor vergessenes Werkzeug kann in Riemen fallen oder eine Drosselklappe blockieren.
+
+# L0-03 | Grundlagen | Einheiten, Zahlen und Grundlagen der Physik für Mechaniker
+@practical 32 psi in bar, 2,5 Liter in cm³ und 90 km/h in m/s umrechnen. Durchmesser und Gewindesteigung einer Schraube messen.
+Reparaturhandbücher sind voller Zahlen. Sie zu verstehen ist unverzichtbar.
+
+## Länge, Volumen, Masse
+- 1 Meter (m) = 100 Zentimeter (cm) = 1 000 Millimeter (mm). 1 Zoll = 25,4 mm.
+- Der Hubraum wird in **Litern (L)** oder **Kubikzentimetern (cm³, englisch cc)** angegeben: 1 L = 1 000 cm³. Ein Toyota-Motor 2KD-FTV hat etwa 2 494 cm³ = 2,5 L.
+- Masse in Kilogramm (kg); 1 Tonne (t) = 1 000 kg.
+
+## Druck
+Druck ist Kraft geteilt durch Fläche. Einheiten:
+- **bar**: 1 bar ≈ Luftdruck auf Meereshöhe.
+- **kPa (Kilopascal)**: 100 kPa = 1 bar.
+- **psi (Pfund pro Quadratzoll)**: 14,5 psi ≈ 1 bar. Ein Reifen mit 32 psi ≈ 2,2 bar ≈ 220 kPa.
+Reifendruck, Öldruck, Kraftstoffdruck (Common-Rail-Dieseleinspritzung erreicht 1 600–2 500 bar!), Kompressionsdruck und Druckluftbremsdruck (Lkw: etwa 8–10 bar) sind alles Drücke.
+
+## Temperatur
+Gemessen in Grad Celsius (°C). Wasser siedet auf Meereshöhe bei 100 °C, in einem Kühlsystem unter Druck aber bei etwa 120 °C. Ein normaler Motor läuft mit etwa 85–105 °C Kühlmitteltemperatur.
+
+## Kraft, Arbeit, Leistung
+- **Kraft** in Newton (N).
+- **Drehmoment** in N·m (siehe L0-02). Motoren werden mit ihrem maximalen Drehmoment angegeben, z. B. 343 N·m bei 1 400–3 400/min.
+- **/min** (englisch rpm): Umdrehungen pro Minute – wie oft sich die Kurbelwelle in einer Minute dreht. Die Leerlaufdrehzahl liegt typisch bei 650–900/min.
+- **Leistung** = wie schnell Arbeit verrichtet wird, in **Kilowatt (kW)** oder **Pferdestärken (PS)**: 1 kW ≈ 1,36 PS. Leistung = Drehmoment × Drehzahl: Leistung (kW) = Drehmoment (N·m) × Drehzahl (/min) ÷ 9 549.
+
+## Elektrizität (Vorschau)
+Spannung (V) ist der elektrische „Druck“, Strom (A, Ampere) ist der Fluss, Widerstand (Ω, Ohm) hemmt den Fluss. Ohmsches Gesetz: U = I × R. Wird in Stufe 2 ausführlich behandelt.
+
+## Gewinde
+Eine Schraube wird durch Durchmesser und Steigung beschrieben. M10 × 1,25 bedeutet metrisches Gewinde, 10 mm Durchmesser, 1,25 mm zwischen zwei Gewindespitzen. Die meisten Schrauben haben **Rechtsgewinde**: im Uhrzeigersinn drehen zum Anziehen. Manche Teile haben **Linksgewinde** (einige Visco-Lüfterkupplungen bei Toyota und Nissan, einige Radbolzen auf der linken Seite älterer Lkw).
+
+## Reibung und Verschleiß
+Reibung ist der Widerstand, wenn zwei Flächen aneinander reiben. Bremsen und Kupplungen nutzen Reibung absichtlich. Im Motor verringert Öl Reibung und Verschleiß. Verschleiß wird als Maßänderung gemessen, deshalb sind Messwerkzeuge wichtig.
+
+?? 1 Liter Hubraum entspricht:
+- 100 cm³
++ 1 000 cm³
+- 10 000 cm³
+- 10 cm³
+= 1 L = 1 000 cm³.
+?? Ein Reifendruck von 2,2 bar sind ungefähr:
+- 10 psi
++ 32 psi
+- 50 psi
+- 220 psi
+= 2,2 × 14,5 ≈ 32 psi.
+?? Was bedeutet /min (rpm)?
++ Umdrehungen der Kurbelwelle pro Minute
+- Radius pro Meter
+- Rate der Druckmessung
+- Umdrehungen pro Meile
+= Der Drehzahlmesser zeigt die Umdrehungen pro Minute.
+?? Die Angabe M12 × 1,5 auf einer Schraube bedeutet:
++ Metrisches Gewinde, 12 mm Durchmesser, 1,5 mm Steigung
+- 12 Schrauben mit 1,5-mm-Köpfen
+- 12 mm lang, 1,5 mm Durchmesser
+- Mercedes-Teilenummer 12
+= Die Steigung ist der Abstand zwischen benachbarten Gewindespitzen.
+?? In welche Richtung dreht man ein normales Rechtsgewinde, vom Kopf aus gesehen, zum Lösen?
+- Im Uhrzeigersinn
++ Gegen den Uhrzeigersinn
+- Das hängt vom Wetter ab
+- Gerade hineindrücken
+= Rechts fest, links los. Ausnahmen mit Linksgewinde gibt es und sie stehen in den Handbüchern.
+?? Die normale Kühlmitteltemperatur der meisten Motoren beträgt etwa:
+- 30–40 °C
++ 85–105 °C
+- 150–180 °C
+- 250 °C
+= Thermostate öffnen typischerweise bei etwa 80–90 °C; der Zeiger steht in der Mitte.
+?? 100 kPa entsprechen etwa:
++ 1 bar
+- 10 bar
+- 0,1 bar
+- 100 bar
+= 1 bar = 100 kPa.
+?? Die Leistung in kW berechnet man als:
++ Drehmoment (N·m) × Drehzahl (/min) ÷ 9 549
+- Drehmoment + Drehzahl
+- Volt × Ohm
+- Masse × Temperatur
+= 9 549 ergibt sich aus 60 000 / 2π. Beispiel: 343 N·m × 2 800/min ÷ 9 549 ≈ 100 kW.
+
+# L0-04 | Grundlagen | Aufbau eines Fahrzeugs: die Hauptsysteme
+@practical Um einen Pkw und einen Lkw herumgehen und jedes System dieser Lektion zeigen; die Motorhaube öffnen und Motor, Batterie, Kühler, Bremsflüssigkeitsbehälter und Ölmessstab erkennen.
+Jedes Straßenfahrzeug, vom Toyota Yaris bis zum Caterpillar-Radlader, hat dieselben grundlegenden Systemgruppen. Sie zu kennen ist der Schlüssel zur Diagnose: Tritt ein Problem auf, entscheidet man zuerst, **zu welchem System** es gehört.
+
+1. **Motor**: wandelt die Energie des Kraftstoffs in Drehbewegung um. Untersysteme: Mechanik (Block, Kolben, Kurbelwelle, Ventile), Schmierung (Öl), Kühlung (Kühlmittel, Kühler, Lüfter), Kraftstoffversorgung (Tank, Pumpe, Injektoren), Luftansaugung (Luftfilter, Turbolader), Zündung (nur Benziner: Zündkerzen), Abgas und Abgasreinigung.
+2. **Antriebsstrang**: überträgt die Motordrehung auf die Räder: Kupplung oder Drehmomentwandler, Getriebe (Schalt-, Automatik-, CVT-Getriebe), Kardanwelle, Differenzial, Antriebswellen und bei Allradfahrzeugen ein Verteilergetriebe.
+3. **Fahrwerk**: Bremsen, Federung (Federn, Stoßdämpfer), Lenkung, Räder und Reifen, Rahmen oder Karosserie.
+4. **Elektrik und Elektronik**: Batterie, Lichtmaschine (Ladung), Anlasser, Beleuchtung, Verkabelung, Sicherungen, Relais, Steuergeräte (englisch ECU, Electronic Control Unit: kleine Computer, die Motor, Getriebe, ABS, Airbags… steuern), Sensoren und Aktoren, und Datennetze (CAN-Bus).
+5. **Karosserie**: Außenteile, Türen, Motorhaube, Kofferraum, Scheiben, Lack, Dichtungen, Innenraum, Sitze und Gurte. Bei Lkw: das Fahrerhaus und der Aufbau.
+6. **Komfort und Sicherheit**: Klimaanlage (englisch HVAC: Heizung, Lüftung, Klima), Airbags (SRS: Supplementary Restraint System, Rückhaltesystem), ABS (Antiblockiersystem), ESP/VSC (Stabilitätskontrolle), Zentralverriegelung, Wegfahrsperre.
+7. **Besonderheiten von Nutzfahrzeugen und Maschinen**: Druckluftbremsen, Retarder, Kipperhydraulik, Nebenabtrieb (englisch PTO) und bei Baumaschinen (Caterpillar) Hydraulikpumpen, Zylinder, Ketten und Laufwerk.
+
+## Rahmenbauweise oder selbsttragende Karosserie
+- **Rahmenbauweise** (Leiterrahmen): ein starker Stahlrahmen trägt Motor und Federung; die Karosserie ist aufgeschraubt. Verwendet bei Toyota Hilux, Land Cruiser, Fortuner, Nissan Patrol und Navara (älter), Mitsubishi L200 und allen Lkw. Robust auf schlechten Straßen, nach Stößen leicht zu reparieren.
+- **Selbsttragende Karosserie (Monocoque)**: die Karosserie selbst ist die tragende Struktur. Verwendet bei Corolla, Camry, RAV4, Hyundai Tucson, Honda CR-V und den meisten Pkw. Leichter, sicherer bei Unfällen, aber eine beschädigte Struktur braucht zur Reparatur eine Richtbank mit Messsystem.
+
+## Antriebsarten
+- Frontantrieb (englisch FWD): der Motor treibt die Vorderräder – die meisten Kleinwagen.
+- Heckantrieb (englisch RWD): Hinterräder angetrieben – Hilux 4×2, Mercedes-Pkw, Lkw.
+- Allrad (4WD/4×4): alle vier Räder können angetrieben werden – Land Cruiser, Hilux 4×4. Zuschaltbarer Allrad wird vom Fahrer eingelegt; permanenter Allrad (AWD) ist ständig aktiv.
+- Lkw: 4×2, 6×4, 8×4 bedeutet Gesamtzahl der Radpositionen × angetriebene Positionen (ein MAN 6×4 hat 3 Achsen, davon 2 angetrieben).
+
+?? Zu welchem System gehört der Kühler?
+- Bremsen
++ Motorkühlung
+- Lenkung
+- Ladesystem
+= Der Kühler gibt die Motorwärme an die Luft ab.
+?? Welche Bauweise hat ein Toyota Land Cruiser 70?
++ Rahmenbauweise (Leiterrahmen)
+- Nur selbsttragende Karosserie
+- Aluminium-Gitterrohrrahmen
+- Rennsport-Rohrrahmen
+= Leiterrahmen haben die meisten Pick-ups, Geländewagen und Lkw.
+?? Was bedeutet ECU?
++ Electronic Control Unit – ein Steuergerät, das ein System steuert
+- Motorkühleinheit
+- Elektrische Kupplungseinheit
+- Abgaskatalysatoreinheit
+= Moderne Fahrzeuge haben von wenigen bis über 100 Steuergeräte.
+?? Ein als 6×4 bezeichneter Lkw hat:
++ 3 Achsen (6 Radpositionen), davon 4 Radpositionen angetrieben (2 Antriebsachsen)
+- 6 angetriebene Räder und 4 Bremsen
+- 6 Gänge und 4 Achsen
+- 6 Zylinder und 4 Ventile
+= Man zählt Radpositionen (nicht einzelne Zwillingsreifen).
+?? Die Kardanwelle gehört zu:
+- Der Federung
++ Dem Antriebsstrang
+- Dem Kühlsystem
+- Der Karosserie
+= Sie überträgt das Drehmoment vom Getriebe zur Hinterachse.
+?? SRS bezeichnet:
++ Das Airbagsystem (Supplementary Restraint System)
+- Das Zündkerzensystem
+- Den Lenkgetriebesensor
+- Die Geschwindigkeitsregelung
+= Die Airbag-Warnleuchte ist oft mit SRS beschriftet.
+?? Welche Antriebsart ist typisch für einen Toyota Corolla?
++ Frontantrieb
+- Heckantrieb
+- 6×4
+- Ketten
+= Der Corolla hat einen Quermotor, der die Vorderräder antreibt.
+?? Der erste Schritt der Diagnose ist:
++ Festzustellen, zu welchem System das Symptom gehört
+- Die Batterie ersetzen
+- Das Öl wechseln
+- Das Auto lackieren
+= Systemorientiertes Denken grenzt die möglichen Ursachen schnell ein.
+
+# L0-05 | Grundlagen | Serviceinformationen lesen und die richtigen Fragen stellen
+@practical In einem Herstellerhandbuch oder einer zuverlässigen Datenbank die Ölmenge und das Anzugsdrehmoment der Radmuttern eines Fahrzeugs finden, zu dem Sie Zugang haben. Einen Fahrer mit der 5-Fragen-Methode zu einem Fehler befragen.
+Ein Profi rät nie bei technischen Daten. Er nutzt **Serviceinformationen**: das Werkstatthandbuch des Herstellers (Reparaturleitfaden), Schaltpläne, technische Mitteilungen (englisch TSB, Technical Service Bulletin: Hinweise des Herstellers zu bekannten Fehlern und ihrer Behebung) und Teilekataloge.
+
+## Wo die Identität des Fahrzeugs zu finden ist
+- **FIN / VIN (Fahrzeug-Identifizierungsnummer)**: 17 Zeichen, für jedes Fahrzeug einmalig, unten an der Windschutzscheibe, auf dem Aufkleber an der Türsäule oder am Rahmen. Sie verschlüsselt Hersteller, Modell, Motor und Baujahr. Beispiel: FIN, die mit „JT“ beginnen, sind in Japan gebaute Toyota; „MR0“ Toyota Thailand (viele Hilux in Kamerun kommen aus Thailand oder Südafrika „AHT“).
+- **Motorcode**: am Block eingeschlagen, z. B. 1KD-FTV, 2TR-FE (Toyota), YD25DDTi (Nissan), OM906 (Mercedes), D4CB (Hyundai), D20/D26 (MAN), C7/C9 (Caterpillar).
+- **Modellcode**: z. B. KUN25 = Hilux mit 1KD-Motor, Allrad, Doppelkabine; GRJ79 = Land Cruiser 79 mit 1GR-V6-Benziner.
+Teile müssen zur FIN oder zum Modellcode passen: zwei „Corolla“ desselben Baujahrs können verschiedene Motoren und Bremsen haben.
+
+## Das Kundengespräch: 5 Fragen
+1. **Was** genau passiert? (Geräusch, Geruch, Warnleuchte, Vibration, Leck, springt nicht an)
+2. **Wann** passiert es? (Kaltstart, heißer Motor, Bremsen, Lenken, bei einer bestimmten Geschwindigkeit, nach Regen)
+3. **Wo** kommt es her? (vorne links, unter dem Sitz, Motorraum)
+4. **Seit wann**, und hat sich etwas verändert? (kürzliche Reparatur, neue Tankstelle, Unfall, Hochwasser)
+5. **Wie oft**? (immer, sporadisch, wird schlimmer)
+Die Antworten aufschreiben. Das ist der Beginn jeder Diagnose und genau so arbeitet das Diagnosemodul dieser App.
+
+## Die Beanstandung prüfen
+Vor der Reparatur den Fehler selbst nachvollziehen (Probefahrt, Beobachtung). Viele „Fehler“ sind normales Verhalten (z. B. nagelt ein Dieselmotor kalt stärker; ein pulsierendes Bremspedal bei einer Notbremsung mit ABS ist normal).
+
+## Die Arbeit dokumentieren
+Ein Arbeitsauftrag hält fest: Kundenbeanstandung, Prüfung, gefundene Ursache, durchgeführte Reparatur, verwendete Teile mit Nummern, Anzugsdrehmomente, Prüfergebnis und empfohlene nächste Wartung. Dokumentation schützt Kunde und Mechaniker.
+
+?? Wie viele Zeichen hat eine moderne FIN?
+- 10
+- 12
++ 17
+- 21
+= Die 17-stellige FIN ist seit 1981 Standard.
+?? Eine technische Mitteilung (TSB) ist:
++ Ein Herstellerhinweis, der einen bekannten Fehler und seine offizielle Behebung beschreibt
+- Eine Kfz-Steuerquittung
+- Eine Kraftstoffpreisliste
+- Ein Versicherungsformular
+= Technische Mitteilungen sparen bei bekannten Problemen Stunden an Diagnose.
+?? Warum müssen Teile nach FIN oder Modellcode statt nur nach Modellname ausgewählt werden?
++ Derselbe Modellname kann je nach Baujahr und Markt verschiedene Motoren, Bremsen und Teile haben
+- Alle Teile sind gleich
+- Nur die Farbe zählt
+- Die FIN wird nur für den Radiocode verwendet
+= Ein Corolla kann je nach Markt und Baujahr einen 1NZ-, 1ZZ-, 2ZR- oder Dieselmotor haben.
+?? Was sollten Sie vor Beginn einer Reparatur tun?
++ Die Beanstandung des Kunden nachvollziehen und bestätigen
+- Zuerst das teuerste Teil ersetzen
+- Nur nach der Bezahlung fragen
+- Den Motor waschen
+= Die Prüfung verhindert, dass der falsche Fehler repariert wird.
+?? Ein pulsierendes Bremspedal bei starkem Bremsen ist:
++ Normale Funktion des ABS
+- Immer eine gebrochene Bremsscheibe
+- Ein Kraftstoffproblem
+- Ein Airbagfehler
+= Das ABS baut den Druck schnell ab und wieder auf, was man im Pedal spürt.
+?? Welche Frage hilft, die Bedingungen eines Fehlers zu ermitteln?
++ Wann passiert es? (kalt, warm, beim Bremsen, bei welcher Geschwindigkeit)
+- Welche Farbe hat das Auto?
+- Wie viel hat das Auto gekostet?
+- Wer ist der Arbeitgeber des Besitzers?
+= Die Bedingungen weisen auf bestimmte Systeme hin.
+?? Zu welcher Marke gehört der Motorcode 1KD-FTV?
++ Toyota
+- Nissan
+- MAN
+- Hyundai
+= Toyota-Motorcodes folgen einem Muster: Generationsnummer, Familienbuchstaben, dann Merkmalsbuchstaben (F = Vierventiler, T = Turbo, V = Common Rail).
+?? Der Arbeitsauftrag sollte festhalten:
++ Beanstandung, Ursache, Reparatur, Teile, Anzugsdrehmomente, Prüfergebnis
+- Nur den Preis
+- Nur den Kundennamen
+- Nichts; das Gedächtnis reicht
+= Dokumentation ist eine berufliche Pflicht und ein Ausbildungswerkzeug.
+
+# L0-06 | Grundlagen | Betriebsstoffe, Filter und Wartungsplan
+@practical Jeden Flüssigkeitsstand an einem Pkw finden und prüfen: Motoröl, Kühlmittel, Bremsflüssigkeit, Servolenkungsöl, Scheibenwaschwasser und (falls zugänglich) Getriebeöl. Stand und Farbe aufschreiben.
+Fahrzeuge verwenden mehrere Flüssigkeiten. Jede hat eine Aufgabe, eine richtige Spezifikation und eine Farbe und einen Geruch, die etwas über ihren Zustand verraten.
+
+| Flüssigkeit | Aufgabe | Normales Aussehen | Schlechte Zeichen |
+|---|---|---|---|
+| Motoröl | Motor schmieren, kühlen, reinigen | Bernstein (neu) bis dunkelbraun | Milchig (Kühlmittel im Öl), riecht nach Kraftstoff, Metallpartikel, Stand zu niedrig |
+| Kühlmittel (Frostschutz) | Wärme zum Kühler transportieren, Korrosion verhindern | Grün, rosa, rot, blau, klar und leuchtend | Braun/rostig, Ölfilm, niedriger Stand, süßlicher Geruch im Innenraum |
+| Bremsflüssigkeit | Pedalkraft hydraulisch übertragen | Klar bis hellgelb | Dunkelbraun (hat Wasser aufgenommen – siedet, weiches Pedal), sinkender Stand |
+| Automatikgetriebeöl (ATF) | Schmieren, kühlen, Druck übertragen | Rot, klar | Braun/schwarz, verbrannter Geruch |
+| Schaltgetriebe-/Achsöl | Zahnräder schmieren | Honigfarben, dickflüssig | Metallspäne, milchig (Wassereintritt, häufig nach Flussdurchfahrten) |
+| Servolenkungsöl | Hydraulische Unterstützung | Rot oder klar | Schaum, Geräusche, dunkel |
+| Dieselkraftstoff | Kraftstoff + schmiert die Einspritzpumpe | Klar, gelblich | Wasser, trüb, schwarze Partikel |
+
+## Spezifikationen sind wichtig
+- Öl wird nach **Viskosität** (Zähigkeit) eingeteilt, etwa **SAE 15W-40**: die Zahl vor W („Winter“) beschreibt das Kaltfließverhalten, die Zahl danach die Zähigkeit bei 100 °C. Und nach **Qualität**: API CI-4 oder CK-4 für Diesel, API SN/SP für Benziner, ACEA-Klassen in Europa, oder Herstellerfreigaben (z. B. MB 228.5 für Mercedes-Lkw, MAN M3277).
+- Bremsflüssigkeit: DOT 3, DOT 4, DOT 5.1 (auf Glykolbasis, im Notfall untereinander mischbar); DOT 5 ist Silikon und **darf nie** mit den anderen **gemischt werden**.
+- Kühlmittel: Konzentrat immer mit sauberem (am besten entmineralisiertem) Wasser mischen, meist 50/50 – also 50 % Konzentrat und 50 % Wasser nach Volumen – außer es ist fertig gemischt. Nie nur Leitungswasser verwenden: es verursacht Rost und Kalk.
+
+## Filter
+Ölfilter, Luftfilter (sehr wichtig in den staubigen Trockenzeiten Kameruns: Harmattan-Staub setzt Filter schnell zu), Kraftstofffilter (entscheidend beim Diesel: Wasser und Schmutz zerstören Injektoren), Innenraumfilter (Pollenfilter) und bei Automatikgetrieben ein ATF-Filter.
+
+## Wartungsplan
+Hersteller geben Intervalle in Kilometern oder Monaten an, je nachdem, was zuerst eintritt, und einen Plan für **erschwerte Bedingungen** (staubige Straßen, Kurzstrecken, schwere Lasten, Anhängerbetrieb, schlechter Kraftstoff) – was den meisten Einsatz in Kamerun beschreibt. Unter erschwerten Bedingungen werden die Intervalle typischerweise halbiert, z. B. Motoröl alle 5 000 km statt alle 10 000 km. Immer das Handbuch des jeweiligen Fahrzeugs befolgen.
+
+?? Milchiges, hellbraunes Motoröl deutet meist auf:
++ Kühlmittel oder Wasser, das sich mit dem Öl mischt (z. B. defekte Zylinderkopfdichtung)
+- Normales neues Öl
+- Zu viel Kraftstoffzusatz
+- Das Öl ist synthetisch
+= Wasser und Öl bilden eine Emulsion wie Mayonnaise. Zylinderkopfdichtung, Ölkühler oder Wassereintritt untersuchen.
+?? Bei der Ölsorte 15W-40 beschreibt „15W“:
++ Das Fließverhalten bei Kälte (Winterklasse)
+- 15 Wochen Lebensdauer
+- 15 % Wasser
+- Ein Gewicht von 15 kg
+= Je niedriger die W-Zahl, desto besser fließt das Öl kalt.
+?? Dunkelbraune Bremsflüssigkeit ist gefährlich, weil:
++ Sie Wasser aufgenommen hat, was den Siedepunkt senkt, sodass die Bremsen nachlassen können
+- Sie zu dickflüssig ist
+- Sie radioaktiv ist
+- Sie die Motorleistung erhöht
+= Bremsflüssigkeit ist hygroskopisch: sie nimmt Feuchtigkeit aus der Luft auf. Typischerweise alle 2 Jahre wechseln.
+?? Welche Bremsflüssigkeit darf nie mit DOT 3/4/5.1 gemischt werden?
+- DOT 4
++ DOT 5 (Silikon)
+- DOT 5.1
+- DOT 3
+= DOT 5 ist auf Silikonbasis und nicht mit Glykolflüssigkeiten verträglich.
+?? Warum sollte Kühlmittel nicht reines Leitungswasser sein?
++ Leitungswasser verursacht Korrosion und Kalk und enthält keine Korrosionsschutzzusätze
+- Leitungswasser ist zu kalt
+- Leitungswasser ist verboten
+- Es macht den Motor schneller
+= Kühlmittelkonzentrat enthält Inhibitoren, die Metalle schützen.
+?? Unter erschwerten Bedingungen (Staub, Kurzstrecken, schwere Lasten) sind Wartungsintervalle typischerweise:
++ Verkürzt (oft etwa halbiert)
+- Verdoppelt
+- Unverändert
+- Gestrichen
+= Staub und Hitze belasten Öl und Filter schneller.
+?? Ein verbrannter Geruch des Automatikgetriebeöls deutet auf:
++ Überhitzung und inneren Verschleiß von Kupplungen/Bremsbändern
+- Normalen Zustand
+- Zu viel Kühlmittel
+- Neues Öl
+= Verbranntes ATF bedeutet, dass Reibbeläge überhitzt sind.
+?? Milchiges Achsöl nach einer Flussdurchfahrt bedeutet:
++ Wasser ist über die Entlüftung oder Dichtungen eingedrungen
+- Normaler Zustand
+- Zu viel Kraftstoff
+- Verunreinigung durch Bremsflüssigkeit
+= Umgehend wechseln; Wasser lässt Lager rosten und ausfallen. Verlängerte Entlüftungen verhindern das.
