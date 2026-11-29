@@ -37,17 +37,16 @@ All 30 diagrams are now detailed, labelled figures with numbered callouts, legen
 ## Search accuracy (v1.5.0)
 Tested on 89 realistic descriptions (English and French). The expected root cause is among the top 3 results in 89 of 89 cases and ranked first in 79 cases. Test sets and runner: `tests/` (`node tests/searchtest.js` after building).
 
-## Languages (since v1.6.0)
+## Languages (since v1.6.0, complete course since v1.7.0)
 English, French and German. The phone's language is picked automatically on first start; change it with the EN / FR / DE selector in the header (the app reloads in the new language and keeps your progress).
 
-Translated in this version:
+Translated (v1.7.0):
 - All screens, buttons, messages, certificates and model types.
 - The complete diagnosis knowledge base: 181 symptoms and 149 causes, with every test, fix and brand note.
-- All level and lesson titles (87 lessons).
-- The driver course in full: 10 lessons, 80 quiz questions with explanations.
+- All 87 lessons in full: the driver course, the mechanic course (Levels 0–5) and the ten brand modules (Toyota, Mitsubishi, Mercedes-Benz, Honda, Volkswagen, Hyundai, BMW, Nissan, MAN, Caterpillar) – lesson text, practical tasks, tables and every quiz question with its explanation.
 - Search vocabulary for German and French descriptions (compound words such as "Öldruckleuchte" are understood).
 
-Not yet translated (shown in English, with a notice in the lesson): the text and quizzes of the mechanic course (Levels 0–5) and the brand modules, the model database texts, and the labels inside the diagrams.
+Not yet translated (shown in English): the model database texts and the labels inside the diagrams.
 
 Translations live in `source/src/i18n/` (`ui.txt` for the interface, then one folder per language). The build checks every translation against the English data (same symptoms, causes, number of tests and fixes, same correct-answer position in each quiz question) and stops if anything does not match.
 

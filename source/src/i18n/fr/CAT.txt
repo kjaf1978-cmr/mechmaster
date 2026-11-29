@@ -1,0 +1,147 @@
+%LEVEL CAT | Module spécialiste Caterpillar | Engins, moteurs et groupes électrogènes Caterpillar au Cameroun : identification, familles de moteurs, hydraulique, train de roulement, électronique et entretien par heures. Terminer d'abord L4-09.
+
+# CAT-01 | Caterpillar | Identifier les engins et moteurs Caterpillar et le système d'entretien
+@practical Lire la plaque PIN/numéro de série d'un engin Cat et de son moteur ; relever les heures SMU ; ouvrir le tableau de graissage du manuel d'utilisation et d'entretien (OMM) et planifier le prochain entretien des 250 h / 500 h.
+Le matériel Caterpillar (Cat) est très utilisé au Cameroun dans la construction routière, les mines, les carrières, l'exploitation forestière, les ports (Douala, Kribi) et la production d'électricité : pelles hydrauliques (**320, 323, 330, 336**), chargeuses sur pneus (**950, 966, 980**), bouteurs (**D6, D7, D8**), niveleuses (**120, 140, 160, séries 12/14**), chargeuses-pelleteuses (**416, 420, 428, 432, 444**), compacteurs (**séries CS/CP**), tombereaux articulés et rigides, chariots télescopiques, et **groupes électrogènes** (p. ex. C9, C15, C18, 3412, 3512) et moteurs marins. Le réseau du concessionnaire (en Afrique centrale historiquement Tractafric Equipment) fournit les pièces, l'analyse d'huile S·O·S et les services Cat ET.
+
+## Identification
+- **PIN (Product Identification Number – numéro d'identification du produit)**, 17 caractères sur les engins récents (p. ex. CAT0320DCKGF01234) : il contient le modèle et un préfixe de série de 3 lettres qui définit la version exacte (p. ex. « KGF »). Les anciens engins utilisent un numéro de série de 8 caractères (préfixe + numéro).
+- Le **préfixe du numéro de série** est indispensable : les pièces et les informations d'entretien diffèrent entre les préfixes d'un même modèle.
+- Le moteur a son propre numéro de série et un **numéro d'arrangement**.
+## Moteurs Cat
+| Moteur | Type | Applications typiques | Remarques |
+|---|---|---|---|
+| **3304 / 3306** | Pompe en ligne mécanique, 4/6 cyl. | Anciens D6/D7, premiers 950/966, niveleuses, groupes électrogènes | Très durables ; pompe d'injection/calage, refroidissement |
+| **3116 / 3126** | Mécanique (3116) / HEUI (3126) | Camions, anciens engins | Le HEUI utilise la pression d'huile moteur pour actionner les injecteurs – la qualité de l'huile est critique |
+| **3406 / 3408 / 3412** | Gros moteurs | Grands engins, groupes électrogènes | Mécaniques/électroniques |
+| **C4.4 / C6.4 / C6.6 / C7.1** | ACERT électroniques (petits moteurs sur base Perkins) | Pelles 312–323, chargeuses-pelleteuses, chariots télescopiques | Common rail sur les versions récentes ; FAP/SCR en Tier 4 (souvent absents des versions pour l'Afrique) |
+| **C7 / C9 / C11 / C13 / C15 / C18** | ACERT électroniques (MEUI) / plus tard common rail | Pelles 330–390, chargeuses, bouteurs, groupes électrogènes | Injecteurs-pompes à commande mécanique et électronique (MEUI) ; douilles/puits d'injecteurs |
+| **Série 3500** | Gros moteurs en V | Gros groupes électrogènes, tombereaux de mine | Spécialiste |
+
+## Entretien par heures
+Les intervalles Cat utilisent les **SMU (service meter units = heures)** : toutes les **10 h / chaque jour** (tour de l'engin, niveaux, graissage des axes sur beaucoup d'engins), **50 h / chaque semaine**, **250 h** (huile et filtre moteur sur beaucoup d'engins, prélèvements S·O·S), **500 h** (filtres à carburant, filtres hydrauliques sur certains), **1 000 h**, **2 000 h** (huile hydraulique, réducteurs finaux, additifs de liquide de refroidissement), **6 000 h** (liquide de refroidissement longue durée). Toujours suivre l'OMM de l'engin ; raccourcir sur les chantiers très poussiéreux ou en conditions sévères.
+## S·O·S (Scheduled Oil Sampling – prélèvement d'huile programmé)
+L'analyse en laboratoire, à intervalles réguliers, des huiles moteur, hydraulique, de transmission et de réducteurs finaux révèle les métaux d'usure, la poussière (silicium), le liquide de refroidissement (sodium, potassium, glycol), la dilution par le carburant et l'état de l'huile – ce qui permet de détecter les pannes tôt.
+
+?? Les intervalles d'entretien Cat sont basés sur :
++ Les heures SMU (service meter units)
+- Les kilomètres
+- Seulement les semaines du calendrier
+- Les litres de carburant
+= P. ex. 250 h, 500 h, 2 000 h.
+?? Pourquoi le préfixe du numéro de série est-il important ?
++ Il définit la version exacte ; pièces et procédures diffèrent entre préfixes d'un même modèle
+- C'est le code peinture
+- C'est le code radio
+- Il n'a pas d'importance
+= Toujours donner le PIN/numéro de série complet.
+?? Les injecteurs HEUI du Cat 3126 sont actionnés par :
++ De l'huile moteur à haute pression
+- Le liquide de refroidissement
+- Le freinage pneumatique
+- L'huile hydraulique des équipements
+= La qualité et le niveau de l'huile sont critiques.
+?? L'analyse d'huile S·O·S peut détecter :
++ Les métaux d'usure, la poussière, la contamination par le liquide de refroidissement et le carburant
+- La pression des pneus
+- L'épaisseur de la peinture
+- Les pannes de radio
+= Outil de maintenance prédictive.
+?? MEUI sur les moteurs C9/C13/C15 signifie :
++ Injecteurs-pompes à actionnement mécanique et commande électronique
+- Allumage manuel du moteur
+- Interface multimoteur
+- Pas d'injecteurs
+= Injecteurs entraînés par l'arbre à cames avec commande électronique.
+?? Un intervalle typique de vidange moteur Cat sur beaucoup d'engins est :
++ D'environ 250 h (vérifier l'OMM ; varie selon l'huile et les conditions)
+- De 5 000 h
+- Toutes les 10 h
+- Jamais
+= Le S·O·S peut allonger ou raccourcir les intervalles.
+?? L'entretien quotidien (10 h) comprend en général :
++ Le tour d'inspection, les niveaux et le graissage des axes
+- La révision du moteur
+- Le remplacement des chenilles
+- La peinture
+= Suivre le tableau de graissage.
+?? Des moteurs de groupes électrogènes Cat courants sont :
++ Les C9, C15, C18, 3412, 3512
+- Le 1KD-FTV
+- Le M54
+- Le 4D56
+= Les groupes électrogènes sont des produits Cat majeurs au Cameroun.
+
+# CAT-02 | Caterpillar | Systèmes des engins Cat : hydraulique, transmission, train de roulement et électronique
+@practical Sur une pelle, lire les codes actifs et enregistrés avec Cat ET ; faire un test de temps de cycle hydraulique ; contrôler la flèche (tension) des chenilles ; inspecter les axes et bagues du godet ; examiner l'historique S·O·S de l'engin.
+## Hydraulique
+- Pelles : **pompes à pistons** à cylindrée variable entraînées par le moteur, **distributeur principal**, manipulateurs pilotés, moteur et réducteur de rotation, moteurs de translation et **réducteurs finaux**. Commande électronique des pompes (réglable avec Cat ET).
+- Chargeuses/bouteurs : pompes d'équipement, pompes de direction et, sur les chargeuses sur pneus, systèmes **load-sensing** (détection de charge).
+- **Test de temps de cycle** : chronométrer montée/descente de flèche, rentrée/sortie de bras, godet, rotation et translation avec l'huile à température de service ; comparer à la valeur prescrite – des temps lents indiquent un problème de pompe, de limiteurs de pression ou de puissance moteur.
+- **Maîtrise de la contamination** : les consignes de Cat insistent sur une huile propre ; utiliser des filtres Cat ou équivalents, stocker l'huile fermée, utiliser des groupes de filtration.
+- **Sécurité** : poser les équipements au sol, arrêter le moteur, faire tomber la pression (actionner les manipulateurs contact mis), ne jamais chercher une fuite à la main (risque d'injection sous la peau).
+
+## Transmission
+- Chargeuses sur pneus : convertisseur de couple + **boîte powershift** (épicycloïdale avec paquets d'embrayages), différentiels et **réducteurs finaux** dans chaque moyeu de roue.
+- Bouteurs : convertisseur de couple ou **direction différentielle**, réducteurs finaux (contrôler l'huile, les bouchons magnétiques pour le métal), châssis porte-galets.
+- Fuites d'huile des réducteurs finaux par les **joints Duo-Cone** (joints à faces métalliques) – abîmés par du fil de fer, des cordes ou des pierres coincés autour.
+
+## Train de roulement
+Maillons, axes, bagues, galets, roues folles, barbotins – jusqu'à la moitié du coût total d'entretien. Mesurer l'usure avec les méthodes Cat **CTS/Cat Inspect** (diamètre extérieur des bagues, hauteur des maillons, pas) et planifier les **retournements d'axes et de bagues** ou le remplacement. Garder la bonne tension des chenilles (flèche selon l'OMM), nettoyer la boue tassée, éviter la marche arrière rapide et les virages continus dans le même sens.
+
+## Électronique et diagnostic
+- **Cat ET** (Electronic Technician) lit les codes sous forme **CID/FMI** (identifiant du composant / mode de défaillance) sur les anciens modèles, **SPN/FMI** (J1939) sur les récents.
+- Télématique **Product Link / VisionLink** sur les engins récents (heures, position, codes défaut, consommation).
+- Pannes électriques courantes : faisceaux usés par frottement sur les flèches et aux articulations, eau dans les connecteurs, batteries et alternateurs (circuits 24 V).
+
+## Groupes électrogènes
+Moteur + alternateur (partie génératrice) + tableau de commande (EMCP). Contrôles essentiels : liquide de refroidissement et huile, chargeur de batterie, eau dans le carburant, essai sur banc de charge, AVR (régulateur automatique de tension), faire tourner chaque semaine en charge pour éviter le « wet stacking » (carburant imbrûlé/calamine dans l'échappement quand le groupe tourne longtemps à faible charge).
+
+?? Un temps de cycle lent sur toutes les fonctions d'une pelle indique :
++ Un problème de pompe, de limiteur principal ou de puissance moteur
+- Un seul joint de vérin
+- La pression des pneus
+- Une panne de radio
+= Une seule fonction lente = ce circuit ; tout lent = source commune.
+?? Les joints Duo-Cone des réducteurs finaux sont abîmés surtout par :
++ Du fil de fer, des cordes ou des pierres coincés autour
+- La peinture
+- Une huile propre
+- Seulement la pluie
+= Garder la zone propre et inspecter chaque jour.
+?? Les codes défaut Cat ET sur les engins récents utilisent :
++ SPN/FMI (J1939)
+- Seulement les codes OBD P0301
+- Le morse
+- Aucun code
+= Les anciens modèles utilisaient CID/FMI.
+?? Le train de roulement peut représenter environ quelle part du coût d'entretien des engins sur chenilles ?
++ Environ la moitié
+- 1 %
+- 5 %
+- Rien
+= Mesurer l'usure et planifier les retournements d'axes/bagues.
+?? Le « wet stacking » des groupes électrogènes diesel est causé par :
++ Un fonctionnement prolongé à très faible charge
+- Un fonctionnement à pleine charge
+- Un refroidissement excessif de l'alternateur
+- Des batteries neuves
+= Faire tourner sous une charge suffisante.
+?? Avant de travailler sur une conduite hydraulique de pelle, il faut :
++ Poser les équipements, arrêter le moteur et faire tomber la pression avec les manipulateurs, contact mis
+- Lever la flèche très haut
+- Laisser tourner le moteur
+- Chercher les fuites à la main
+= La pression résiduelle est dangereuse.
+?? Que signifie un bouchon de vidange magnétique couvert de métal sur un réducteur final de bouteur ?
++ Une usure interne des engrenages/roulements – à investiguer
+- C'est normal sur tous les engins
+- Une fuite de carburant
+- Du liquide de refroidissement
+= Comparer avec les données S·O·S.
+?? Les boîtes des chargeuses sur pneus sont en général :
++ Des boîtes powershift épicycloïdales avec paquets d'embrayages et convertisseur de couple
+- Des boîtes manuelles de voiture
+- Des courroies de CVT
+- Des demi-rapports à commande pneumatique
+= À commande électronique sur les chargeuses récentes.

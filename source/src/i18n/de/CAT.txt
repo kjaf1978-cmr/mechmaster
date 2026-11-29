@@ -1,0 +1,147 @@
+%LEVEL CAT | Caterpillar-Spezialmodul | Caterpillar-Maschinen, Motoren und Stromerzeuger in Kamerun: Identifikation, Motorfamilien, Hydraulik, Fahrwerk, Elektronik und Wartung nach Betriebsstunden. Zuerst L4-09 abschließen.
+
+# CAT-01 | Caterpillar | Caterpillar-Maschinen und Motoren identifizieren und das Wartungssystem
+@practical Das PIN-/Seriennummernschild einer Cat-Maschine und ihres Motors lesen; die SMU-Stunden ablesen; den Schmierplan im Betriebs- und Wartungshandbuch (OMM) öffnen und die nächste 250-h-/500-h-Wartung planen.
+Caterpillar-Geräte (Cat) werden in Kamerun im Straßenbau, Bergbau, in Steinbrüchen, der Forstwirtschaft, in Häfen (Douala, Kribi) und zur Stromerzeugung breit eingesetzt: Hydraulikbagger (**320, 323, 330, 336**), Radlader (**950, 966, 980**), Planierraupen (**D6, D7, D8**), Motorgrader (**120, 140, 160, Serien 12/14**), Baggerlader (**416, 420, 428, 432, 444**), Walzen (**Serien CS/CP**), knickgelenkte und starre Muldenkipper, Teleskoplader sowie **Stromerzeuger** (Generatoren – z. B. C9, C15, C18, 3412, 3512) und Schiffsmotoren. Das Händlernetz (in Zentralafrika historisch Tractafric Equipment) liefert Teile, S·O·S-Ölanalysen und Cat-ET-Leistungen.
+
+## Identifikation
+- **PIN (Product Identification Number – Produktidentifikationsnummer)**, 17 Zeichen bei neueren Maschinen (z. B. CAT0320DCKGF01234): sie enthält das Modell und ein 3-Buchstaben-Seriennummernpräfix, das die genaue Bauversion festlegt (z. B. „KGF“). Ältere Maschinen haben eine 8-stellige Seriennummer (Präfix + Nummer).
+- Das **Seriennummernpräfix** ist entscheidend: Teile und Serviceinformationen unterscheiden sich zwischen Präfixen desselben Modells.
+- Der Motor hat eine eigene Seriennummer und eine **Arrangement-Nummer** (Ausführungsnummer).
+## Cat-Motoren
+| Motor | Bauart | Typische Einsätze | Hinweise |
+|---|---|---|---|
+| **3304 / 3306** | Mechanische Reiheneinspritzpumpe, 4/6 Zyl. | Ältere D6/D7, frühe 950/966, Grader, Stromerzeuger | Sehr langlebig; Einspritzpumpe/Förderbeginn, Kühlung |
+| **3116 / 3126** | Mechanisch (3116) / HEUI (3126) | Lkw, ältere Maschinen | HEUI betätigt die Injektoren mit Motoröldruck – Ölqualität entscheidend |
+| **3406 / 3408 / 3412** | Schwere Motoren | Große Maschinen, Stromerzeuger | Mechanisch/elektronisch |
+| **C4.4 / C6.4 / C6.6 / C7.1** | ACERT elektronisch (kleine Motoren auf Perkins-Basis) | Bagger 312–323, Baggerlader, Teleskoplader | Common Rail bei späteren Versionen; DPF/SCR bei Tier 4 (in Afrika-Ausführungen oft nicht vorhanden) |
+| **C7 / C9 / C11 / C13 / C15 / C18** | ACERT elektronisch (MEUI) / später Common Rail | Bagger 330–390, Lader, Raupen, Stromerzeuger | Mechanisch betätigte, elektronisch geregelte Pumpe-Düse-Einheiten (MEUI); Injektorhülsen/-schächte |
+| **Serie 3500** | Große V-Motoren | Große Stromerzeuger, Bergbau-Muldenkipper | Spezialisten |
+
+## Wartung nach Betriebsstunden
+Cat-Intervalle verwenden **SMU (service meter units = Betriebsstunden)**: alle **10 h / täglich** (Rundgang, Füllstände, bei vielen Maschinen Bolzen abschmieren), **50 h / wöchentlich**, **250 h** (bei vielen Maschinen Motoröl und -filter, S·O·S-Proben), **500 h** (Kraftstofffilter, bei manchen Hydraulikfilter), **1 000 h**, **2 000 h** (Hydrauliköl, Endantriebe, Kühlmittelzusätze), **6 000 h** (Langzeitkühlmittel). Immer dem OMM der Maschine folgen; auf sehr staubigen oder schweren Baustellen verkürzen.
+## S·O·S (Scheduled Oil Sampling – planmäßige Ölprobenahme)
+Die Laboranalyse von Motor-, Hydraulik-, Getriebe- und Endantriebsöl in regelmäßigen Abständen zeigt Verschleißmetalle, Staub (Silizium), Kühlmittel (Natrium, Kalium, Glykol), Kraftstoffverdünnung und Ölzustand – Ausfälle werden früh erkannt.
+
+?? Cat-Wartungsintervalle beruhen auf:
++ SMU-Stunden (service meter units)
+- Kilometern
+- Nur Kalenderwochen
+- Kraftstofflitern
+= Z. B. 250 h, 500 h, 2 000 h.
+?? Warum ist das Seriennummernpräfix wichtig?
++ Es legt die genaue Bauversion fest; Teile und Verfahren unterscheiden sich zwischen Präfixen desselben Modells
+- Es ist der Farbcode
+- Es ist der Radiocode
+- Es spielt keine Rolle
+= Immer die vollständige PIN/Seriennummer angeben.
+?? HEUI-Injektoren am Cat 3126 werden betätigt durch:
++ Motoröl unter Hochdruck
+- Kühlmittel
+- Druckluftbremsen
+- Hydrauliköl der Arbeitsausrüstung
+= Ölqualität und Ölstand sind entscheidend.
+?? Die S·O·S-Ölanalyse kann erkennen:
++ Verschleißmetalle, Staub, Verunreinigung durch Kühlmittel und Kraftstoff
+- Reifendruck
+- Lackdicke
+- Radiofehler
+= Werkzeug der vorausschauenden Instandhaltung.
+?? MEUI bei C9/C13/C15-Motoren bedeutet:
++ Mechanisch betätigte, elektronisch geregelte Pumpe-Düse-Einheiten
+- Manuelle Motorzündung
+- Mehrmotorenschnittstelle
+- Keine Injektoren
+= Von der Nockenwelle angetriebene Injektoren mit elektronischer Regelung.
+?? Ein typisches Cat-Motorölwechselintervall bei vielen Maschinen ist:
++ Etwa 250 h (OMM prüfen; je nach Öl und Bedingungen verschieden)
+- 5 000 h
+- Alle 10 h
+- Nie
+= S·O·S kann Intervalle verlängern oder verkürzen.
+?? Die tägliche Wartung (10 h) umfasst üblicherweise:
++ Rundgang, Füllstände und Abschmieren der Bolzen
+- Motorüberholung
+- Kettenwechsel
+- Lackieren
+= Dem Schmierplan folgen.
+?? Verbreitete Cat-Stromerzeugermotoren sind:
++ C9, C15, C18, 3412, 3512
+- 1KD-FTV
+- M54
+- 4D56
+= Stromerzeuger sind in Kamerun wichtige Cat-Produkte.
+
+# CAT-02 | Caterpillar | Cat-Maschinensysteme: Hydraulik, Antriebsstrang, Fahrwerk und Elektronik
+@practical An einem Bagger aktive und gespeicherte Codes mit Cat ET lesen; einen Hydraulik-Taktzeittest durchführen; den Kettendurchhang prüfen; Löffelbolzen und Buchsen prüfen; die S·O·S-Historie der Maschine durchsehen.
+## Hydraulik
+- Bagger: vom Motor angetriebene **Axialkolbenpumpen** mit Verstellung, **Hauptsteuerventil**, vorgesteuerte Joysticks, Schwenkmotor und -getriebe, Fahrmotoren und **Endantriebe**. Elektronische Pumpenregelung (mit Cat ET einstellbar).
+- Lader/Raupen: Arbeitspumpen, Lenkpumpen und bei Radladern **Load-Sensing**-Systeme (Lastfühlung).
+- **Taktzeittest**: Ausleger heben/senken, Stiel ein/aus, Löffel, Schwenken und Fahren bei Öl auf Betriebstemperatur stoppen; mit Sollwert vergleichen – langsame Zeiten deuten auf Pumpe, Druckbegrenzungsventile oder Motorleistung.
+- **Verschmutzungskontrolle**: Cat betont sauberes Öl; Cat- oder gleichwertige Filter verwenden, Öl verschlossen lagern, Filterwagen einsetzen.
+- **Sicherheit**: Arbeitsausrüstung absenken, Motor abstellen, Druck abbauen (Joysticks bei eingeschalteter Zündung betätigen), Lecks nie mit der Hand suchen (Gefahr von Injektionsverletzungen).
+
+## Antriebsstrang
+- Radlader: Drehmomentwandler + **Lastschaltgetriebe** (Planetengetriebe mit Lamellenkupplungen), Differentiale und **Endantriebe** in jeder Radnabe.
+- Raupen: Drehmomentwandler oder **Differentiallenkung**, Endantriebe (Öl prüfen, Magnetstopfen auf Metall prüfen), Laufrollenrahmen.
+- Öllecks an Endantrieben an den **Duo-Cone-Dichtungen** (Gleitringdichtungen mit Metallflächen) – beschädigt durch Draht, Seile oder Steine, die sich darum verklemmen.
+
+## Fahrwerk
+Kettenglieder, Bolzen, Buchsen, Laufrollen, Leiträder, Turasse – bis zur Hälfte der gesamten Wartungskosten. Verschleiß mit den Cat-Methoden **CTS/Cat Inspect** messen (Buchsenaußendurchmesser, Gliedhöhe, Teilung) und **Bolzen- und Buchsenwenden** oder Austausch planen. Kettenspannung korrekt halten (Durchhang laut OMM), festgesetzten Schlamm entfernen, schnelles Rückwärtsfahren und Dauerkurven in eine Richtung vermeiden.
+
+## Elektronik und Diagnose
+- **Cat ET** (Electronic Technician) liest Codes als **CID/FMI** (Komponenten-ID / Fehlerart) bei älteren Modellen, **SPN/FMI** (J1939) bei neueren.
+- Telematik **Product Link / VisionLink** bei neueren Maschinen (Stunden, Standort, Fehlercodes, Verbrauch).
+- Häufige Elektrikfehler: durchgescheuerte Kabelbäume an Auslegern und Knickgelenken, Wasser in Steckern, Batterien und Lichtmaschinen (24-V-Anlagen).
+
+## Stromerzeuger (Generatoren)
+Motor + Generator (Generatorteil) + Bedienfeld (EMCP). Wichtige Prüfungen: Kühlmittel und Öl, Batterieladegerät, Wasser im Kraftstoff, Lastbanktest, AVR (automatischer Spannungsregler), wöchentlich unter Last laufen lassen, um „Wet Stacking“ zu vermeiden (unverbrannter Kraftstoff/Ruß im Auspuff, wenn er lange mit geringer Last läuft).
+
+?? Eine langsame Taktzeit bei allen Baggerfunktionen deutet auf:
++ Ein Problem mit Pumpe, Hauptdruckbegrenzung oder Motorleistung
+- Eine einzelne Zylinderdichtung
+- Reifendruck
+- Radiofehler
+= Eine Funktion langsam = dieser Kreis; alles langsam = gemeinsame Ursache.
+?? Duo-Cone-Dichtungen an Endantrieben werden hauptsächlich beschädigt durch:
++ Draht, Seile oder Steine, die sich darum verklemmen
+- Lack
+- Sauberes Öl
+- Nur Regen
+= Bereich sauber halten und täglich prüfen.
+?? Cat-ET-Fehlercodes bei neueren Maschinen verwenden:
++ SPN/FMI (J1939)
+- Nur OBD-Codes P0301
+- Morsecode
+- Keine Codes
+= Ältere Modelle nutzten CID/FMI.
+?? Etwa welchen Anteil der Wartungskosten kann das Fahrwerk bei Kettenmaschinen ausmachen?
++ Etwa die Hälfte
+- 1 %
+- 5 %
+- Nichts
+= Verschleiß messen und Bolzen-/Buchsenwenden planen.
+?? „Wet Stacking“ bei Diesel-Stromerzeugern wird verursacht durch:
++ Langen Betrieb bei sehr geringer Last
+- Betrieb unter Volllast
+- Überkühlung des Generators
+- Neue Batterien
+= Unter ausreichender Last laufen lassen.
+?? Vor Arbeiten an einer Hydraulikleitung eines Baggers muss man:
++ Arbeitsausrüstung absenken, Motor abstellen und den Druck über die Joysticks bei eingeschalteter Zündung abbauen
+- Den Ausleger hoch anheben
+- Den Motor laufen lassen
+- Lecks mit der Hand suchen
+= Gespeicherter Druck ist gefährlich.
+?? Was bedeutet ein Magnet-Ablassstopfen mit viel Metall an einem Raupen-Endantrieb?
++ Innerer Verschleiß von Zahnrädern/Lagern – untersuchen
+- Normal bei allen Maschinen
+- Kraftstoffleck
+- Kühlmittel
+= Mit den S·O·S-Daten vergleichen.
+?? Radladergetriebe sind typischerweise:
++ Lastschalt-Planetengetriebe mit Lamellenkupplungen und Drehmomentwandler
+- Pkw-Schaltgetriebe
+- CVT-Riemen
+- Druckluftgeschaltete Splitgruppen
+= Bei modernen Ladern elektronisch gesteuert.
