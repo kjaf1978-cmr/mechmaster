@@ -1,0 +1,436 @@
+%LEVEL L5 | Niveau 5 – Maître technicien (Meister) | Maîtrise : diagnostic avancé, révisions aux tolérances, analyse de défaillances, gestion de flotte et d'atelier, formation des apprentis, qualité et examen de Meister.
+
+# L5-01 | Diagnostic | Diagnostic avancé : pannes intermittentes et études de cas
+@practical Résoudre de bout en bout trois vraies pannes intermittentes en documentant chaque étape ; rédiger un rapport d'étude de cas qu'un autre technicien pourrait suivre.
+On juge un maître technicien à sa façon de traiter les pannes que personne d'autre n'a su réparer : intermittentes, touchant plusieurs systèmes, ou causées par de mauvaises réparations antérieures.
+
+## Tactiques pour les pannes intermittentes
+- **Reproduire les conditions** d'après les données figées : température, vitesse, charge, humidité (après la pluie ? un lavage ?), revêtement (vibrations).
+- **Test de secouage** : avec les données en direct ou un oscilloscope branché, bouger faisceaux et connecteurs tronçon par tronçon ; tapoter les composants.
+- **Test chaud/froid** : décapeur thermique sur un capteur ou un calculateur suspect (modérément), bombe réfrigérante sur les soudures.
+- **Enregistrement de données** : enregistrer de longs trajets avec une valise ou un enregistreur ; regarder ce qui change juste avant la panne.
+- **Chute de tension en charge** sur les alimentations et masses ; contrôler les masses au moteur, à la caisse, au calculateur.
+- Rechercher les **réparations antérieures** : les alarmes et radios ajoutées raccordées sur le câblage sont des causes fréquentes.
+- Vérifier les **notes techniques et mises à jour logicielles** : beaucoup de « pannes » se règlent par reprogrammation.
+
+## Étude de cas 1 – Hilux 2KD-FTV, perte de puissance et fumée noire en charge
+Plainte : manque de puissance et fumée noire en côte, aucun voyant. Données : suralimentation réelle 0,5 bar sous la consigne à pleine charge ; débitmètre bas. Visuel : durite d'échangeur huileuse, petite fente sur le dessous. Analyse de la cause première : pourquoi huileuse ? Gaz de carter élevés → le test de compression montre le cylindre 3 faible ; débit de retour de l'injecteur 3 élevé ; dépôts noirs autour de l'injecteur 3 : une **rondelle cuivre qui fuyait** avait provoqué de la calamine et abîmé les segments. Réparation : durite remplacée immédiatement (symptôme), réparation du siège d'injecteur et rondelle, injecteur remplacé et codé ; client informé que l'usure des segments du cylindre 3 impose de surveiller la consommation d'huile – la cause première était la fuite au siège d'injecteur non réparée à temps.
+
+## Étude de cas 2 – Corolla E120 1ZZ-FE, forte consommation d'huile
+1 L aux 1 000 km. Compression normale à sec, recyclage des gaz de carter correct, pas de fuites. Problème connu : sur les premiers 1ZZ-FE (environ 1998–2002), les segments racleurs se calaminent et collent → consommation d'huile. Réparation : remplacement des pistons et segments par des pièces modifiées (pas seulement les joints de queue de soupape). Leçon : connaître les points faibles propres à chaque modèle avant de faire un devis.
+
+## Étude de cas 3 – Mercedes Actros, perte de puissance intermittente et boîte au point mort
+Codes défaut dans plusieurs calculateurs (codes U). Résistance du bus CAN mesurée à 60 Ω, correcte, mais la tension chutait par intermittence. Faisceau usé par frottement découvert derrière la cabine sur le châssis, là où la cabine bascule : isolant usé, CAN-H touchant la masse. Réparation selon les règles de réparation du câblage, faisceau redirigé avec protection.
+
+## Étude de cas 4 – Land Cruiser 200 1VD-FTV, perte de liquide sans fuite visible
+Le test de pression est bon à froid ; des gaz de combustion sont détectés dans le liquide (le testeur vire au jaune) seulement après un long trajet sur route rapide. Connu : le 1VD a des problèmes possibles de chemise/joint de culasse et, sur certains marchés, d'injecteurs. L'endoscope montre un piston nettoyé à la vapeur sur un cylindre. Diagnostic : joint de culasse. Enseignement : certaines fuites ne s'ouvrent qu'à chaud sous suralimentation.
+
+## La règle du maître
+**Mesurer, ne pas deviner. Demander « pourquoi » jusqu'à ce que la cause première soit physique et réparable.** Puis communiquer clairement : ce qui a lâché, pourquoi, ce qui a été fait, ce qu'il faut surveiller.
+
+?? Meilleure première tactique pour une panne intermittente qui n'arrive qu'après la pluie :
++ Reproduire les conditions (p. ex. asperger d'eau faisceaux/connecteurs) en surveillant les données
+- Remplacer le calculateur
+- L'ignorer
+- Vidanger l'huile
+= L'entrée d'eau est une cause intermittente courante.
+?? Un test de secouage se fait :
++ En surveillant les données en direct ou un oscilloscope, en bougeant câblage et connecteurs tronçon par tronçon
+- En secouant violemment la voiture
+- Seulement sur les pneus
+- Moteur déposé
+= Il localise exactement une mauvaise connexion.
+?? Pourquoi rechercher les réparations antérieures sur une panne électrique intermittente ?
++ Les accessoires ajoutés et les mauvais raccords sont souvent à l'origine des pannes
+- Les réparations antérieures ne comptent jamais
+- Pour facturer plus
+- Pour trouver le propriétaire
+= Inspecter les installations d'alarme et de radio.
+?? Dans l'étude de cas 1, la cause première de la durite huileuse et de la perte de puissance était :
++ Une rondelle de siège d'injecteur qui fuyait, provoquant de la calamine et des dégâts aux segments
+- De mauvais pneus
+- Une mauvaise peinture
+- Un évanouissement des freins
+= La fente de la durite était un symptôme.
+?? La consommation d'huile connue des premiers Toyota 1ZZ-FE est en général due à :
++ Des segments racleurs collés par la calamine
+- Un mauvais liquide de refroidissement
+- Une pompe à carburant défaillante
+- L'huile de boîte
+= La réparation consiste en pistons/segments modifiés.
+?? Il faut vérifier les mises à jour logicielles et les notes techniques parce que :
++ Beaucoup de pannes récurrentes se règlent par une reprogrammation ou une solution connue du constructeur
+- Elles ne concernent que les voitures neuves
+- Elles changent la couleur de la peinture
+- Elles ne sont pas utiles
+= Toujours vérifier avant de diagnostiquer à partir de zéro.
+?? La règle du maître en diagnostic est :
++ Mesurer, ne pas deviner ; trouver la cause première physique
+- Remplacer la pièce la plus probable
+- Effacer les codes et espérer
+- Accuser le client
+= Des réparations fondées sur des preuves.
+?? Une fuite de gaz de combustion qui n'apparaît qu'après un long trajet à chaud fait penser à :
++ Une fuite de joint de culasse ou de chemise qui s'ouvre sous l'effet de la chaleur et de la suralimentation
+- Un moteur parfait
+- Une pression de pneus basse
+- Une batterie morte
+= Tester après avoir recréé les conditions.
+
+# L5-02 | Moteur | Révision moteur : mesure, usinage et montage aux tolérances
+@practical Réviser un moteur diesel sous supervision : démonter, nettoyer, faire un ressuage de la culasse, mesurer chaque cote prescrite et la noter sur une fiche de mesures, décider réparer/remplacer, remonter avec contrôles au Plastigage, procédures couple-angle, et rodage.
+## Démontage et inspection
+Repérer toutes les pièces (chapeaux de palier, bielles – elles sont appariées), garder les soupapes dans l'ordre, photographier le calage de la distribution. Rechercher la cause première de la panne : coussinets rayés (saleté, manque d'huile), pistons fissurés (surchauffe, injecteur), aspiration de poussière (fuite d'air), liquide dans l'huile (joint, joint de chemise, refroidisseur d'huile).
+
+## Mesures clés (toujours selon le manuel du moteur concerné)
+| Élément | Outil | Ce qu'on contrôle |
+|---|---|---|
+| Planéité de la culasse | Règle de précision + cales | Déformation (souvent max 0,05–0,10 mm) – surfacer si dans les limites |
+| Alésage du cylindre | Alésomètre | Diamètre, **conicité** (haut/bas), **ovalisation** |
+| Piston | Micromètre | Diamètre au point prescrit ; jeu piston-cylindre |
+| Segments | Cales | **Jeu à la coupe** (dans l'alésage), jeu latéral dans la gorge |
+| Tourillons de vilebrequin | Micromètre | Diamètre, conicité, ovalisation ; options de rectification à la cote réparation |
+| Jeu des coussinets | **Plastigage** ou alésomètre + micromètre | Jeu de lubrification (p. ex. 0,03–0,06 mm) |
+| Jeu axial du vilebrequin | Comparateur | Usure des cales de butée |
+| Bielles | Appareil de contrôle | Flexion/vrillage |
+| Soupapes | Micromètre, vés | Usure de la queue, voile, épaisseur de la tête |
+| Guides de soupape | Alésomètre / comparateur | Jeu queue-guide |
+| Ressorts de soupape | Équerre, testeur de ressorts | Longueur libre, équerrage, charge |
+| Dépassement des pistons (diesels) | Comparateur | Détermine la **classe d'épaisseur du joint de culasse** (p. ex. Toyota 1KD/2KD, 1HZ, Mercedes OM606 utilisent des joints à classes) |
+| Dépassement des chemises (chemises humides : camions, Cat) | Comparateur | Garantit le serrage du joint |
+
+## Décisions d'usinage
+Réaléser et monter des pistons à la cote réparation, ou honer (quadrillage ~45° pour le rodage des segments) ; rectifier le vilebrequin à la cote réparation avec les coussinets correspondants ; surfacer la culasse (vérifier la hauteur minimale !) ; remplacer ou rectifier les sièges de soupape ; roder les soupapes.
+
+## Remontage
+Propreté absolue, canalisations d'huile rincées et écouvillonnées ; **lubrifiant de montage** sur les coussinets et les cames ; coupes de segments décalées comme prescrit ; repères d'orientation des pistons (flèche/encoche vers l'avant) ; **vis à allongement (travaillant en zone plastique)** neuves pour la culasse et souvent les bielles – elles ne doivent pas être réutilisées – serrées dans l'**ordre** au **couple + angle** (p. ex. 40 N·m, puis 90°, puis 90°) ; distribution calée exactement avec les outils de blocage ; amorcer le circuit d'huile avant le premier démarrage (lancer au démarreur sans injection jusqu'à obtenir la pression d'huile).
+
+## Rodage
+Premier fonctionnement à régimes modérés variés, chercher les fuites, contrôler pression d'huile et température ; rouler avec des charges variées (éviter les longs ralentis et la pleine charge pendant les ~1 000 premiers km sur les diesels selon le constructeur) ; vidanger huile et filtre tôt (p. ex. à 1 000–1 500 km) ; resserrer seulement si c'est prescrit (la plupart des vis à allongement modernes ne se resserrent pas).
+
+?? Le Plastigage sert à mesurer :
++ Le jeu de lubrification des coussinets
+- La pression des pneus
+- La longueur des ressorts de soupape
+- La tension de la batterie
+= La largeur du fil écrasé indique le jeu.
+?? Pourquoi ne réutilise-t-on pas les vis de culasse à allongement ?
++ Elles sont allongées dans leur domaine plastique au serrage et perdent leur capacité de serrage
+- Elles changent de couleur
+- Elles sont trop courtes
+- Elles sont aimantées
+= Toujours monter des vis à allongement neuves.
+?? Mesurer le dépassement des pistons sur un diesel détermine :
++ La classe d'épaisseur du joint de culasse nécessaire
+- La taille de la pompe à carburant
+- La taille des pneus
+- Le code peinture
+= Une mauvaise classe risque un contact soupape/piston ou une compression faible.
+?? La conicité d'un cylindre est la différence entre :
++ Le diamètre de l'alésage en haut et en bas de la course des segments
+- Les couleurs de deux cylindres
+- Les tailles des soupapes
+- Les longueurs des bielles
+= L'usure est maximale en haut de la course des segments.
+?? Quel est l'angle typique du quadrillage de honage ?
++ Environ 45° (selon la spécification, souvent 40–60° d'angle inclus)
+- 0°
+- 90°
+- 180°
+= Il retient l'huile et permet aux segments de se roder.
+?? Avant le premier démarrage d'un moteur refait, il faut :
++ Amorcer le circuit d'huile en lançant au démarreur sans injection jusqu'à ce que la pression monte
+- Démarrer tout de suite pied au plancher
+- Retirer le filtre à huile
+- Faire tourner sans liquide de refroidissement
+= Les démarrages à sec abîment les coussinets neufs.
+?? Des coussinets rayés avec des particules incrustées indiquent :
++ Une contamination de l'huile par la saleté
+- Trop d'huile
+- Une lubrification parfaite
+- Une huile neuve
+= Trouver la source : dérivation du filtre, mauvais nettoyage, aspiration de poussière.
+?? La planéité de la culasse se contrôle avec :
++ Une règle de précision et des cales d'épaisseur
+- Un mètre ruban
+- Un multimètre
+- Un manomètre de pneus
+= Contrôler dans la longueur et en diagonale.
+
+# L5-03 | Transmission | Révision et réglage de boîte de vitesses et de différentiel
+@practical Refaire un différentiel : mesurer la hauteur de pignon, régler la précharge des roulements (couple de rotation ou entretoise déformable), régler le jeu entre dents, vérifier la portée de denture au produit de marquage ; refaire une boîte manuelle avec synchros et roulements neufs.
+## Ordre de réglage d'un différentiel
+1. **Hauteur de pignon** : bonne position du pignon par rapport au centre de la couronne, réglée par cales (mesurée avec un appareil de mesure de hauteur de pignon ou d'après la portée).
+2. **Précharge des roulements de pignon** : mesurée sous forme de couple de rotation (p. ex. 1–2 N·m pour des roulements neufs) avec une entretoise déformable ou une entretoise rigide et des cales. Trop serré = surchauffe ; trop lâche = bruit et usure.
+3. **Précharge des roulements de boîtier et jeu entre dents** : régler avec des écrous de réglage filetés ou des cales ; jeu mesuré au comparateur sur une dent de la couronne (p. ex. 0,13–0,18 mm).
+4. **Portée de denture** : enduire les dents de produit de marquage, faire tourner sous charge, lire la portée côté traction et côté retenue. Idéal : centrée sur la dent.
+   - Portée vers le sommet de la dent (face) = pignon trop reculé → ajouter une cale de pignon.
+   - Portée vers le pied (flanc) = pignon trop avancé → réduire la cale.
+   - La position talon/pointe se règle surtout avec le jeu entre dents.
+5. Couples finaux, écrou de pignon neuf (maté), joints neufs, bonne huile (avec additif LSD si nécessaire).
+
+## L'essentiel de la révision d'une boîte manuelle
+- Nettoyer, inspecter les engrenages (piqûres, dents ébréchées, crabots usés) ; contrôler le **jeu bague de synchro-cône** (p. ex. min 0,8 mm – cale entre la bague et le cône du pignon).
+- Contrôler l'usure des fourchettes contre la gorge du baladeur.
+- Roulements : les remplacer s'ils sont rugueux ou bruyants ; mesurer le jeu axial des arbres et le régler avec des circlips/cales sélectifs.
+- Remonter avec de l'huile de boîte ; vérifier que tous les rapports passent en douceur avant la repose.
+
+## Révision de boîte automatique (aperçu)
+Travail spécialisé : remplacer tous les disques garnis, les disques acier si besoin, les joints, le filtre ; contrôler les jeux des paquets d'embrayages ; nettoyer minutieusement le bloc hydraulique (plaques de séparation, position des billes) ; remplacer ou refaire le convertisseur ; appliquer les modifications connues (p. ex. mises à jour du bloc hydraulique) ; après la repose, faire la **réinitialisation/le réapprentissage des adaptations** à la valise.
+
+?? La précharge des roulements de pignon se contrôle couramment :
++ En mesurant le couple nécessaire pour faire tourner le pignon
+- En mesurant la couleur de l'huile
+- En pesant le pignon
+- En comptant les dents
+= Prescrite en N·m dans le manuel.
+?? Une portée concentrée près du pied de la dent (flanc) indique :
++ Un pignon trop avancé – réduire l'épaisseur de la cale de pignon
+- Un réglage parfait
+- Un pignon trop reculé
+- Un jeu nul
+= Corriger et recontrôler.
+?? Qu'est-ce qu'une entretoise déformable ?
++ Une entretoise qui se déforme quand on serre l'écrou de pignon, pour régler la précharge des roulements
+- Un silentbloc de suspension
+- Une pièce de frein
+- Un filtre à carburant
+= En général non réutilisable.
+?? Le jeu bague de synchro-cône permet de contrôler :
++ L'usure de la bague de synchro
+- L'épaisseur du disque d'embrayage
+- Les sculptures des pneus
+- La couleur de l'arbre
+= Jeu faible = bague usée.
+?? Après avoir posé une boîte automatique révisée, il faut :
++ Réinitialiser et réapprendre les adaptations à la valise et faire un essai routier
+- Rouler tout de suite à pleine charge
+- Ne jamais contrôler le niveau d'huile
+- Débrancher le TCM
+= Les valeurs d'adaptation doivent correspondre aux nouveaux embrayages.
+?? Une précharge trop forte des roulements de pignon provoque :
++ Une surchauffe et une usure prématurée des roulements
+- Un fonctionnement définitivement plus silencieux
+- Une meilleure consommation
+- Aucun effet
+= La précharge doit être dans la spécification.
+?? De quelle huile un LSD peut-il avoir besoin ?
++ D'une huile de pont avec modificateur de friction/additif LSD selon la spécification
+- D'huile moteur
+- De liquide de frein
+- D'ATF dans tous les cas
+= Sans elle, les embrayages broutent en virage.
+?? L'usure d'une fourchette se contrôle par rapport :
++ Au jeu dans la gorge du baladeur de synchro
+- À la largeur des pneus
+- À la batterie
+- Au radiateur
+= Un jeu excessif fait sauter les vitesses.
+
+# L5-04 | Gestion | Analyse de défaillances et gestion de la maintenance de flotte
+@practical Élaborer un plan de maintenance préventive pour une petite flotte (p. ex. 5 Hilux, 2 Hiace, 1 camion MAN, 1 tractopelle Caterpillar) avec des intervalles adaptés aux conditions locales, une liste de stock de pièces et un registre des pannes avec analyse de la cause première pour trois pannes.
+## Analyse de la cause première (RCA)
+Méthode des **5 pourquoi** : « Le moteur a serré. Pourquoi ? Pas de pression d'huile. Pourquoi ? Crépine de la pompe à huile bouchée. Pourquoi ? Des boues. Pourquoi ? Vidanges tous les 20 000 km avec une huile de mauvaise qualité. Pourquoi ? Pas de plan d'entretien et achat de l'huile la moins chère. » La solution est le **plan et la politique d'huile**, pas seulement un moteur neuf.
+Utiliser aussi les **diagrammes en arête de poisson (Ishikawa)** qui regroupent les causes : Main-d'œuvre (conducteur/mécanicien), Machine, Matière (pièces, huile, carburant), Méthode (procédures), Milieu (poussière, chaleur, routes), Mesure.
+## Modes de défaillance
+- **Usure** (progressive), **fatigue** (fissures dues à des charges répétées : ressorts, châssis), **surcharge** (rupture brutale), **corrosion**, **surchauffe**, **contamination**. Lire la pièce cassée : lignes d'arrêt sur une rupture par fatigue, bleuissement dû à la chaleur, rayures dues à la saleté.
+## Maintenance de flotte
+- **Maintenance préventive** : planifiée en km, heures ou temps, adaptée aux conditions sévères.
+- **Maintenance prédictive** : basée sur l'état : analyse d'huile (l'analyse en laboratoire de l'huile usagée révèle métaux d'usure, silicium de la poussière, liquide de refroidissement, dilution par le carburant – utilisée par le programme Caterpillar S·O·S et beaucoup de flottes), mesures des pneus, mesures des garnitures de frein, tests de batterie, données de télématique.
+- **Corrective** : réparation après panne – la plus coûteuse quand elle n'est pas prévue (immobilisation, remorquage, dégâts secondaires).
+- Indicateurs clés (KPI) : disponibilité (%), MTBF (temps moyen entre pannes), MTTR (temps moyen de réparation), coût au km, carburant aux 100 km, coût pneus au km.
+- Les **contrôles quotidiens par le conducteur** (listes de tour du véhicule) détectent tôt les problèmes ; former les conducteurs (voir le cours conducteur).
+- **Stratégie pièces** : d'origine, adaptable de qualité ou contrefaçon. Les filtres, plaquettes et roulements contrefaits sont répandus ; acheter chez des distributeurs agréés (p. ex. réseau CFAO/concessionnaire Toyota, concessionnaires de marque), vérifier emballage et marques de qualité ; garder en stock les pièces critiques (filtres, courroies, durites, pièces de frein) pour les sites éloignés.
+
+?? La méthode des 5 pourquoi vise à :
++ Trouver la cause première profonde d'une panne
+- Compter les pièces de rechange
+- Augmenter les prix
+- Peindre l'atelier
+= Ne corriger que le symptôme mène à des pannes répétées.
+?? Des lignes d'arrêt sur une surface de rupture indiquent :
++ Une rupture par fatigue due à des charges répétées
+- Une surcharge brutale
+- Seulement de la corrosion
+- La peinture de fabrication
+= La progression de la fissure laisse ces marques.
+?? Une analyse d'huile qui montre beaucoup de silicium indique :
++ Que de la poussière/saleté entre dans le moteur (fuite à l'admission ou problème de filtre)
+- Une dilution par le carburant
+- Une fuite de liquide de refroidissement
+- Une huile neuve normale
+= Le silicium vient du sable et de la poussière.
+?? MTBF signifie :
++ Temps moyen entre pannes (mean time between failures)
+- Couple maximal avant rupture
+- Réglage moteur par le carburant
+- Force minimale de rupture des pneus
+= Un indicateur de fiabilité.
+?? La maintenance prédictive se base sur :
++ La surveillance de l'état, comme l'analyse d'huile et les mesures
+- L'attente des pannes
+- Le remplacement au hasard
+- La peinture
+= Elle remplace les pièces quand les données montrent qu'il le faut.
+?? Quel type de maintenance est en général le plus coûteux pour une flotte ?
++ La réparation corrective imprévue après une panne
+- L'entretien préventif planifié
+- Les contrôles quotidiens
+- L'analyse d'huile
+= L'immobilisation et les dégâts secondaires ajoutent des coûts.
+?? Un diagramme en arête de poisson regroupe les causes en catégories comme :
++ Main-d'œuvre, Machine, Matière, Méthode, Milieu, Mesure
+- Rouge, bleu, vert
+- Avant, arrière
+- Matin, soir
+= Une analyse structurée des causes.
+?? Pourquoi garder un stock de pièces critiques pour les sites éloignés ?
++ Pour éviter de longues immobilisations en attendant des pièces simples
+- Pour augmenter le poids
+- Parce que les pièces ne cassent jamais
+- Pour la décoration
+= Filtres, courroies, durites et pièces de frein forment la liste habituelle.
+
+# L5-05 | Gestion | Gestion d'atelier, devis, éthique et communication client
+@practical Préparer un devis écrit complet pour un remplacement de courroie de distribution et un travail de freins, avec temps de main-d'œuvre, pièces et options ; l'expliquer à un client en langage simple ; gérer une réclamation en jeu de rôle.
+## Devis
+Un devis professionnel indique : plainte du client, constatations du diagnostic (avec preuves – photos, mesures), travaux nécessaires (sécurité d'abord), travaux conseillés (bientôt), travaux facultatifs, pièces (options d'origine/qualité d'origine/adaptable avec prix), heures de main-d'œuvre × taux (utiliser les barèmes de temps publiés quand ils existent), consommables, taxes, date de validité et conditions de garantie.
+## Prioriser pour le client
+1. **Sécurité, tout de suite** (freins, direction, pneus, fuites de carburant).
+2. **Évite des dégâts coûteux bientôt** (courroie de distribution à échéance, pompe à eau qui fuit, fuites d'huile sur l'embrayage).
+3. **Entretien dû** (fluides, filtres).
+4. **Confort/esthétique**.
+Expliquer en langage simple et montrer l'ancienne pièce ou une photo. Ne jamais faire pression sur le client ; ne jamais conseiller de travaux inutiles.
+## Éthique et honneur professionnel
+- Honnêteté : monter les pièces annoncées, rendre les anciennes pièces sur demande.
+- Compétence : travailler dans les limites de sa formation (p. ex. hybrides, airbags).
+- Sécurité et environnement : éliminer huile usagée, liquide de refroidissement, batteries, pneus et fluide frigorigène par des filières agréées – jamais dans le sol ni dans les égouts. L'huile usagée peut être collectée par des recycleurs.
+- Garantie : assumer son travail ; analyser les retours sans chercher de coupable, améliorer le processus.
+## Organisation de l'atelier
+Postes propres, 5S (trier, ranger, nettoyer, standardiser, maintenir), contrôle des outils, étalonnage des clés dynamométriques et instruments de mesure, circuit de l'ordre de réparation (réception → diagnostic → accord sur le devis → réparation → contrôle qualité → restitution), accès à l'information (manuels, abonnements aux logiciels de diagnostic) et formation continue.
+
+?? Quels travaux faut-il mettre en premier sur un devis ?
++ Les points de sécurité comme les freins, la direction et les pneus
+- Les points esthétiques
+- Les accessoires facultatifs
+- Les désodorisants
+= Le client doit comprendre ce qui est dangereux.
+?? Quelle est la bonne façon d'éliminer l'huile moteur usagée ?
++ Par un collecteur/recycleur agréé – jamais dans le sol ni dans les égouts
+- La verser sur la route contre la poussière
+- La brûler à l'air libre
+- La jeter dans les rivières
+= L'huile usagée contamine les nappes phréatiques.
+?? Le 5S dans l'organisation de l'atelier signifie :
++ Trier, ranger, nettoyer, standardiser, maintenir
+- Cinq clés
+- Vitesse, force, sécurité, style, son
+- Cinq fournisseurs
+= Une méthode japonaise d'organisation « lean ».
+?? Pourquoi étalonner régulièrement les clés dynamométriques ?
++ Elles dérivent avec l'usage et donnent de mauvaises valeurs de couple
+- Pour changer leur couleur
+- Ce n'est pas nécessaire
+- Pour les rendre plus légères
+= En général chaque année ou selon le nombre de cycles.
+?? Un client demande ses anciennes pièces. Vous devez :
++ Les rendre – cela crée la confiance et prouve que le travail a été fait
+- Refuser
+- Les jeter
+- Facturer un supplément
+= La transparence est une pratique professionnelle.
+?? Un devis professionnel doit comprendre :
++ Les constatations avec preuves, les travaux par priorité, les options de pièces, la main-d'œuvre, le total et la validité
+- Seulement un prix total
+- Seulement le nom du mécanicien
+- Rien d'écrit
+= Une documentation claire évite les litiges.
+?? On demande à un technicien sans formation hybride de remplacer une batterie HT. La réponse professionnelle :
++ Refuser ou orienter vers des collègues formés ; travailler dans les limites de sa compétence
+- Le faire vite
+- Demander au client de le faire
+- Utiliser des gants mouillés
+= Les limites de compétence font partie de l'éthique professionnelle.
+?? Un retour (réparation à refaire) doit être traité :
++ En analysant la cause sans chercher de coupable et en améliorant le processus
+- En accusant le client
+- En l'ignorant
+- En facturant le double
+= Tirer une leçon de chaque retour.
+
+# L5-06 | Maîtrise | Formation des apprentis, assurance qualité et examen de Meister
+@practical Préparer et donner à un apprenti une formation pratique d'1 heure sur un thème des niveaux 1 ou 2 ; l'évaluer avec une liste de contrôle. Compléter le portfolio de compétences Meister et réussir l'examen final dans cette application.
+## Le rôle du Meister
+Dans la tradition allemande du « Meister », le maître artisan : (1) maîtrise le métier technique, (2) dirige une entreprise ou un atelier, (3) est légalement habilité à former des apprentis, (4) garantit la qualité et la sécurité. La certification Meister de cette application documente ces compétences.
+## Méthode d'enseignement : la méthode en 4 étapes (Vier-Stufen-Methode)
+1. **Préparer** : expliquer le but, vérifier les connaissances préalables, préparer outils et sécurité.
+2. **Montrer et expliquer** : montrer la tâche lentement en expliquant *quoi*, *comment* et *pourquoi*.
+3. **L'apprenti imite** : l'apprenti fait la tâche en l'expliquant ; corriger avec bienveillance.
+4. **S'exercer et conclure** : répéter jusqu'à l'autonomie ; donner un retour ; évaluer.
+Règles du retour : précis, immédiat, équilibré, centré sur la tâche et non sur la personne.
+## Assurance qualité
+Liste de contrôle final sur chaque travail (couples marqués, bons fluides, pas de fuites, pas de voyants, véhicule propre, essai routier), double contrôle par une deuxième personne sur les travaux de sécurité (freins, direction, roues), archivage, explications au client à la restitution.
+## Portfolio de compétences Meister (capacités documentées)
+Pour être certifié, l'apprenant documente (avec photos, ordres de réparation, signatures d'un maître ou d'un formateur superviseur si possible) :
+- 20 révisions complètes sur voitures et utilitaires légers ; 5 sur poids lourds ou engins.
+- 10 travaux de freins (disques et tambours) y compris la purge ; 2 inspections de freinage pneumatique.
+- 5 réparations de suspension/direction avec géométrie.
+- 10 diagnostics électriques, dont charge/démarrage et un défaut de bus CAN.
+- 10 diagnostics de gestion moteur avec valise et données en direct, avec rapports écrits.
+- 3 diagnostics d'injection diesel (débit de retour, pression rail, codage d'injecteurs).
+- 1 révision moteur complète avec fiche de mesures.
+- 1 révision de différentiel ou de boîte de vitesses.
+- 2 diagnostics de climatisation et recharges au poids.
+- 2 réparations de carrosserie avec préparation peinture.
+- 1 plan de maintenance de flotte et 3 analyses de cause première.
+- 1 séance de formation donnée à un apprenti.
+L'application enregistre ces éléments dans l'écran **Portfolio** et imprime le relevé avec votre certificat.
+
+?? Dans la méthode de formation en 4 étapes, l'étape 3 est :
++ L'apprenti imite la tâche en l'expliquant
+- Le formateur s'en va
+- L'examen
+- Seulement de la paperasse
+= Préparer, montrer, imiter, s'exercer.
+?? Un bon retour est :
++ Précis, immédiat, équilibré et centré sur la tâche
+- Vague et tardif
+- Seulement négatif
+- Seulement sur la personnalité
+= Il améliore la performance sans décourager.
+?? Un double contrôle par une deuxième personne est particulièrement important pour :
++ Les travaux de sécurité comme les freins, la direction et le montage des roues
+- Le lavage de la voiture
+- Les stations de radio mémorisées
+- Les désodorisants
+= Les erreurs à ces endroits peuvent tuer.
+?? Le Meister est traditionnellement habilité à :
++ Former des apprentis et diriger un atelier, en garantissant la qualité
+- Seulement conduire des camions
+- Seulement vendre des pièces
+- Seulement peindre des voitures
+= Une combinaison de maîtrise technique, de gestion et de pédagogie.
+?? Quel point fait partie du contrôle final de chaque travail ?
++ Vérifier couples, fluides, fuites, voyants, et faire un essai routier
+- Changer de station de radio
+- Régler seulement les rétroviseurs
+- Rien
+= La qualité se vérifie, elle ne se suppose pas.
+?? Pourquoi documenter ses compétences dans un portfolio ?
++ Pour prouver la maîtrise pratique avec des preuves, pas seulement la théorie
+- Pour augmenter la paperasse pour elle-même
+- Ce n'est pas utile
+- Seulement pour les impôts
+= Employeurs et clients font confiance aux preuves.
+?? Quel est le but principal de l'étape 2 (montrer et expliquer) ?
++ Montrer la tâche lentement en expliquant quoi, comment et pourquoi
+- Laisser l'apprenti échouer seul
+- Tester l'apprenti
+- Nettoyer les outils
+= Comprendre le « pourquoi » forme la pensée diagnostique.
+?? Le but d'un maître technicien est de :
++ Réparer correctement du premier coup, trouver les causes premières et faire progresser les autres
+- Remplacer le plus de pièces possible
+- Travailler le plus vite possible sans contrôles
+- Éviter de former les autres
+= Qualité, savoir et leadership.

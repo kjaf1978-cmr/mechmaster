@@ -1,0 +1,436 @@
+%LEVEL L5 | Stufe 5 – Kfz-Meister | Meisterschaft: fortgeschrittene Diagnose, Überholung nach Toleranz, Schadensanalyse, Flotten- und Werkstattmanagement, Ausbildung von Lehrlingen, Qualität und die Meisterprüfung.
+
+# L5-01 | Diagnose | Fortgeschrittene Diagnose: sporadische Fehler und Fallstudien
+@practical Drei echte sporadische Fehler von Anfang bis Ende lösen und jeden Schritt dokumentieren; einen Fallstudienbericht schreiben, dem ein anderer Techniker folgen kann.
+Meistertechniker werden daran gemessen, wie sie die Fehler lösen, die sonst niemand beheben konnte: sporadische, systemübergreifende oder durch frühere schlechte Reparaturen verursachte.
+
+## Vorgehen bei sporadischen Fehlern
+- **Die Bedingungen nachstellen** anhand der Freeze-Frame-Daten: Temperatur, Geschwindigkeit, Last, Feuchtigkeit (nach Regen? nach der Wäsche?), Fahrbahn (Vibration).
+- **Wackeltest**: mit angeschlossenen Live-Daten oder Oszilloskop Kabelbäume und Stecker abschnittsweise bewegen; auf Bauteile klopfen.
+- **Wärme-/Kältetest**: Heißluftfön auf einen verdächtigen Sensor oder ein Steuergerät (mäßig), Kältespray auf Lötstellen.
+- **Datenaufzeichnung**: lange Fahrten mit Diagnosegerät oder Logger aufzeichnen; ansehen, was sich kurz vor dem Fehler ändert.
+- **Spannungsfall unter Last** an Versorgungen und Masseverbindungen; Masse an Motor, Karosserie, Steuergerät prüfen.
+- Nach **früheren Reparaturen** suchen: nachgerüstete Alarmanlagen und Radios, die in die Verkabelung eingespleißt sind, sind häufige Ursachen.
+- **Technische Mitteilungen und Softwareupdates** prüfen: viele „Fehler“ werden durch Umprogrammieren behoben.
+
+## Fallstudie 1 – Hilux 2KD-FTV, Leistungsverlust und schwarzer Rauch unter Last
+Beanstandung: wenig Leistung und schwarzer Rauch bergauf, keine Warnleuchte. Daten: Ladedruck-Ist bei Volllast 0,5 bar unter Soll; LMM-Wert niedrig. Sichtprüfung: Ladeluftschlauch ölig, kleiner Riss an der Unterseite. Ursachenanalyse: warum ölig? Viel Blow-by → Kompressionsprüfung zeigt Zylinder 3 niedrig; Rücklauf von Injektor 3 hoch; schwarze Ablagerungen um Injektor 3: eine **undichte Kupferscheibe** hatte Verkokung und Ringschäden verursacht. Reparatur: Schlauch sofort ersetzt (Symptom), Injektorsitz instand gesetzt und Scheibe erneuert, Injektor ersetzt und codiert; Kunde informiert, dass wegen des Ringverschleißes an Zylinder 3 der Ölverbrauch beobachtet werden muss – die eigentliche Ursache war das nicht früh reparierte Leck am Injektorsitz.
+
+## Fallstudie 2 – Corolla E120 1ZZ-FE, hoher Ölverbrauch
+1 L / 1 000 km. Kompression trocken normal, Kurbelgehäuseentlüftung in Ordnung, keine Lecks. Bekanntes Problem: beim frühen 1ZZ-FE (etwa 1998–2002) verkoken und verkleben die Ölabstreifringe → Ölverbrauch. Abhilfe: Austausch von Kolben und Ringen gegen geänderte Teile (nicht nur Ventilschaftdichtungen). Lehre: modellspezifische Schwachstellen kennen, bevor man einen Kostenvoranschlag macht.
+
+## Fallstudie 3 – Mercedes Actros, sporadischer Leistungsverlust und Getriebe in Neutral
+Fehlercodes in mehreren Steuergeräten (U-Codes). CAN-Bus-Widerstand mit 60 Ω gemessen, in Ordnung, aber die Spannung brach sporadisch ein. Gefunden: durchgescheuerter Kabelbaum hinter dem Fahrerhaus am Rahmen, wo das Fahrerhaus kippt: Isolierung abgenutzt, CAN-H berührte Masse. Reparatur nach den Regeln für Kabelreparaturen, Kabelbaum mit Schutz neu verlegt.
+
+## Fallstudie 4 – Land Cruiser 200 1VD-FTV, Kühlmittelverlust ohne sichtbares Leck
+Die Druckprüfung ist kalt in Ordnung; Verbrennungsgas im Kühlmittel (CO₂-Tester wird gelb) erst nach langer Autobahnfahrt nachweisbar. Bekannt: der 1VD hat mögliche Probleme mit Zylinderlaufbuchsen/Kopfdichtung und auf manchen Märkten mit Injektoren. Die Endoskopie zeigte einen von Dampf blank gereinigten Kolben in einem Zylinder. Diagnose: Kopfdichtung. Erkenntnis: manche Lecks öffnen sich nur heiß unter Ladedruck.
+
+## Die Regel des Meisters
+**Messen, nicht raten. „Warum“ fragen, bis die eigentliche Ursache physisch und behebbar ist.** Dann klar kommunizieren: was ausgefallen ist, warum, was getan wurde, worauf zu achten ist.
+
+?? Beste erste Maßnahme bei einem sporadischen Fehler, der nur nach Regen auftritt:
++ Die Bedingungen nachstellen (z. B. Kabelbäume/Stecker mit Wasser besprühen) und dabei die Daten beobachten
+- Das Steuergerät ersetzen
+- Ihn ignorieren
+- Das Öl wechseln
+= Wassereintritt ist eine häufige sporadische Ursache.
+?? Ein Wackeltest wird durchgeführt:
++ Während Live-Daten oder ein Oszilloskop beobachtet werden, indem Verkabelung und Stecker abschnittsweise bewegt werden
+- Indem man das Auto heftig schüttelt
+- Nur an den Reifen
+- Mit ausgebautem Motor
+= Er findet die genaue Stelle einer schlechten Verbindung.
+?? Warum bei einem sporadischen Elektrikfehler frühere Reparaturen untersuchen?
++ Nachgerüstetes Zubehör und schlechte Spleißstellen verursachen oft Fehler
+- Frühere Reparaturen spielen nie eine Rolle
+- Um mehr zu berechnen
+- Um den Besitzer zu finden
+= Alarm- und Radioeinbauten prüfen.
+?? In Fallstudie 1 war die eigentliche Ursache des öligen Schlauchs und des Leistungsverlusts:
++ Eine undichte Dichtscheibe am Injektorsitz, die Verkokung und Ringschäden verursachte
+- Schlechte Reifen
+- Falscher Lack
+- Bremsfading
+= Der Schlauchriss war ein Symptom.
+?? Der bekannte Ölverbrauch früher Toyota 1ZZ-FE liegt typischerweise an:
++ Durch Ölkohle verklebten Ölabstreifringen
+- Schlechtem Kühlmittel
+- Ausfall der Kraftstoffpumpe
+- Getriebeöl
+= Die Abhilfe sind geänderte Kolben/Ringe.
+?? Softwareupdates und technische Mitteilungen sollte man prüfen, weil:
++ Viele wiederkehrende Fehler durch Umprogrammierung oder bekannte Lösungen des Herstellers behoben werden
+- Sie nur für Neuwagen gelten
+- Sie die Lackfarbe ändern
+- Sie nicht relevant sind
+= Immer prüfen, bevor man bei null mit der Diagnose beginnt.
+?? Die Regel des Meisters bei der Diagnose lautet:
++ Messen, nicht raten; die physische eigentliche Ursache finden
+- Das wahrscheinlichste Teil ersetzen
+- Codes löschen und hoffen
+- Dem Kunden die Schuld geben
+= Reparaturen auf Grundlage von Nachweisen.
+?? Ein Verbrennungsgasleck, das sich nur nach langer heißer Fahrt zeigt, deutet auf:
++ Ein Leck an Kopfdichtung oder Laufbuchse, das sich bei Hitze und Ladedruck öffnet
+- Einen perfekten Motor
+- Niedrigen Reifendruck
+- Eine leere Batterie
+= Nach dem Nachstellen der Bedingungen prüfen.
+
+# L5-02 | Motor | Motorüberholung: Messen, Bearbeiten und Montieren nach Toleranz
+@practical Einen Dieselmotor unter Aufsicht überholen: zerlegen, reinigen, den Kopf auf Risse prüfen, jedes vorgeschriebene Maß messen und in ein Messprotokoll eintragen, über Instandsetzen/Ersetzen entscheiden, mit Plastigage-Prüfungen und Drehmoment-Drehwinkel-Verfahren montieren und einfahren.
+## Zerlegen und Prüfen
+Alle Teile kennzeichnen (Lagerdeckel, Pleuel – sie sind gepaart), Ventile in Reihenfolge halten, die Stellung des Steuertriebs fotografieren. Nach der eigentlichen Schadensursache suchen: riefige Lager (Schmutz, Ölmangel), gerissene Kolben (Überhitzung, Injektor), Staubverschleiß (Luftleck), Kühlmittel im Öl (Dichtung, Laufbuchsendichtung, Ölkühler).
+
+## Wichtige Messungen (immer nach dem Handbuch des jeweiligen Motors)
+| Teil | Werkzeug | Was geprüft wird |
+|---|---|---|
+| Ebenheit des Zylinderkopfs | Haarlineal + Fühlerlehre | Verzug (oft max. 0,05–0,10 mm) – planen, wenn innerhalb der Grenzen |
+| Zylinderbohrung | Innenmessgerät | Durchmesser, **Konizität** (oben/unten), **Unrundheit** |
+| Kolben | Bügelmessschraube | Durchmesser an der vorgeschriebenen Stelle; Kolbeneinbauspiel |
+| Kolbenringe | Fühlerlehre | **Stoßspiel** (in der Bohrung), Höhenspiel in der Nut |
+| Kurbelwellenzapfen | Bügelmessschraube | Durchmesser, Konizität, Unrundheit; Untermaß-Schleifstufen |
+| Lagerspiel | **Plastigage** oder Innenmessgerät + Bügelmessschraube | Ölspiel (z. B. 0,03–0,06 mm) |
+| Axialspiel der Kurbelwelle | Messuhr | Verschleiß der Anlaufscheiben |
+| Pleuel | Pleuelrichtgerät | Biegung/Verdrehung |
+| Ventile | Bügelmessschraube, Prismen | Schaftverschleiß, Schlag, Tellerrandstärke |
+| Ventilführungen | Innenmessgerät / Messuhr | Spiel Schaft–Führung |
+| Ventilfedern | Winkel, Federprüfgerät | Länge entspannt, Rechtwinkligkeit, Kraft |
+| Kolbenüberstand (Diesel) | Messuhr | Bestimmt die **Dickenklasse der Kopfdichtung** (z. B. verwenden Toyota 1KD/2KD, 1HZ, Mercedes OM606 Dichtungen in Klassen) |
+| Laufbuchsenüberstand (nasse Laufbuchsen: Lkw, Cat) | Messuhr | Sichert die Pressung der Dichtung |
+
+## Entscheidungen zur Bearbeitung
+Aufbohren und Übermaßkolben, oder honen (Kreuzschliff ~45° zum Einlaufen der Ringe); Kurbelwelle auf Untermaß schleifen mit passenden Lagern; Kopf planen (Mindesthöhe prüfen!); Ventilsitze ersetzen oder nachfräsen; Ventile einschleifen.
+
+## Montage
+Absolute Sauberkeit, Ölkanäle gespült und ausgebürstet; **Montagepaste** auf Lager und Nocken; Ringstöße wie vorgeschrieben versetzt; Einbaukennzeichen der Kolben (Pfeil/Kerbe nach vorne); neue **Dehnschrauben** für den Kopf und oft für die Pleuel – sie dürfen nicht wiederverwendet werden – in **Reihenfolge** mit **Drehmoment + Drehwinkel** angezogen (z. B. 40 N·m, dann 90°, dann 90°); Steuerzeiten exakt mit Arretierwerkzeugen eingestellt; vor dem ersten Start das Ölsystem befüllen (ohne Einspritzung durchdrehen, bis Öldruck ansteht).
+
+## Einfahren
+Erster Lauf bei wechselnden mäßigen Drehzahlen, auf Lecks prüfen, Öldruck und Temperatur kontrollieren; mit wechselnder Last fahren (langen Leerlauf und Volllast auf den ersten ~1 000 km bei Dieseln nach Herstellerempfehlung vermeiden); Öl und Filter früh wechseln (z. B. bei 1 000–1 500 km); nur nachziehen, wenn vorgeschrieben (die meisten modernen Dehnschrauben werden nicht nachgezogen).
+
+?? Plastigage dient zum Messen:
++ Des Lagerölspiels
+- Des Reifendrucks
+- Der Länge der Ventilfedern
+- Der Batteriespannung
+= Die Breite des gequetschten Fadens zeigt das Spiel.
+?? Warum werden Zylinderkopf-Dehnschrauben nicht wiederverwendet?
++ Sie werden beim Anziehen in ihren plastischen Bereich gedehnt und verlieren ihre Klemmkraft
+- Sie ändern ihre Farbe
+- Sie sind zu kurz
+- Sie sind magnetisch
+= Immer neue Dehnschrauben einbauen.
+?? Die Messung des Kolbenüberstands beim Diesel bestimmt:
++ Die erforderliche Dickenklasse der Kopfdichtung
+- Die Größe der Kraftstoffpumpe
+- Die Reifengröße
+- Den Farbcode
+= Eine falsche Klasse riskiert Ventil-/Kolbenkontakt oder niedrige Kompression.
+?? Die Konizität eines Zylinders ist der Unterschied zwischen:
++ Dem Bohrungsdurchmesser oben und unten im Bereich des Ringwegs
+- Den Farben zweier Zylinder
+- Den Ventilgrößen
+- Den Pleuellängen
+= Der Verschleiß ist oben am Ringweg am größten.
+?? Was ist der typische Kreuzschliffwinkel beim Honen?
++ Etwa 45° (nach Vorgabe, oft 40–60° eingeschlossen)
+- 0°
+- 90°
+- 180°
+= Er hält Öl und lässt die Ringe einlaufen.
+?? Vor dem ersten Start eines überholten Motors sollte man:
++ Das Ölsystem befüllen, indem man ohne Einspritzung durchdreht, bis Öldruck aufgebaut ist
+- Sofort mit Vollgas starten
+- Den Ölfilter ausbauen
+- Ohne Kühlmittel laufen lassen
+= Trockenstarts beschädigen neue Lager.
+?? Riefige Lager mit eingebetteten Partikeln zeigen:
++ Verunreinigung des Öls durch Schmutz
+- Zu viel Öl
+- Perfekte Schmierung
+- Neues Öl
+= Die Quelle finden: Filterumgehung, schlechte Reinigung, Staubverschleiß.
+?? Die Ebenheit des Zylinderkopfs wird geprüft mit:
++ Einem Präzisionshaarlineal und Fühlerlehren
+- Einem Maßband
+- Einem Multimeter
+- Einem Reifendruckprüfer
+= In Längsrichtung und diagonal prüfen.
+
+# L5-03 | Getriebe | Überholung und Einstellung von Getriebe und Differenzial
+@practical Ein Differenzial überholen: Ritzeleinbautiefe messen, Lagervorspannung einstellen (Drehmoment oder Quetschhülse), Flankenspiel einstellen, Tragbild mit Tuschierfarbe prüfen; ein Schaltgetriebe mit neuen Synchronringen und Lagern überholen.
+## Einstellreihenfolge beim Differenzial
+1. **Ritzeleinbautiefe**: richtige Lage des Ritzels zur Tellerradmitte, mit Scheiben eingestellt (mit einer Ritzelmesslehre oder anhand des Tragbilds gemessen).
+2. **Vorspannung der Ritzellager**: als Drehmoment gemessen (z. B. 1–2 N·m bei neuen Lagern) mit einer Quetschhülse oder einer festen Distanzhülse mit Scheiben. Zu fest = Überhitzung; zu locker = Geräusch und Verschleiß.
+3. **Vorspannung der Ausgleichsgehäuselager und Flankenspiel**: mit Gewinderingen oder Scheiben einstellen; Flankenspiel mit der Messuhr an einem Tellerradzahn messen (z. B. 0,13–0,18 mm).
+4. **Tragbild**: Zähne mit Tuschierfarbe bestreichen, unter Last drehen, Tragbild auf Zug- und Schubseite ablesen. Ideal: mittig auf dem Zahn.
+   - Tragbild zum Zahnkopf hin = Ritzel zu weit außen → Ritzelscheibe dicker.
+   - Tragbild zum Zahnfuß hin = Ritzel zu tief → Scheibe dünner.
+   - Die Lage zwischen Zehe und Ferse wird hauptsächlich über das Flankenspiel eingestellt.
+5. Enddrehmomente, neue Ritzelmutter (verstemmt), neue Dichtringe, richtiges Öl (mit LSD-Additiv, falls erforderlich).
+
+## Das Wichtigste bei der Überholung eines Schaltgetriebes
+- Reinigen, Zahnräder auf Grübchen, ausgebrochene Zähne, verschlissene Schaltklauen prüfen; **Abstand Synchronring–Konus** prüfen (z. B. min. 0,8 mm – Fühlerlehre zwischen Ring und Zahnradkonus).
+- Schaltgabeln auf Verschleiß an der Schiebemuffennut prüfen.
+- Lager: bei Rauheit oder Geräuschen ersetzen; Axialspiel der Wellen messen und mit Sicherungsringen/Scheiben passender Stärke einstellen.
+- Mit Getriebeöl montieren; prüfen, dass alle Gänge leicht einlegbar sind, bevor eingebaut wird.
+
+## Überholung eines Automatikgetriebes (Überblick)
+Spezialarbeit: alle Reiblamellen ersetzen, Stahllamellen nach Bedarf, Dichtungen, Filter; Lüftspiele der Lamellenpakete prüfen; das hydraulische Steuergerät peinlich genau reinigen (Zwischenplatten, Lage der Kugelventile); Wandler ersetzen oder überholen; bekannte Verbesserungen einbauen (z. B. Updates des Schieberkastens); nach dem Einbau mit dem Diagnosegerät die **Adaptionswerte zurücksetzen/neu anlernen**.
+
+?? Die Vorspannung der Ritzellager wird meist geprüft durch:
++ Messen des Drehmoments, das zum Drehen des Ritzels nötig ist
+- Messen der Ölfarbe
+- Wiegen des Ritzels
+- Zählen der Zähne
+= Im Handbuch in N·m angegeben.
+?? Ein Tragbild, das nahe am Zahnfuß liegt, zeigt:
++ Das Ritzel sitzt zu tief – Ritzelscheibe dünner wählen
+- Perfekte Einstellung
+- Ritzel zu weit außen
+- Flankenspiel null
+= Einstellen und erneut prüfen.
+?? Was ist eine Quetschhülse?
++ Eine Hülse, die sich beim Anziehen der Ritzelmutter verformt, um die Lagervorspannung einzustellen
+- Eine Fahrwerksbuchse
+- Ein Bremsteil
+- Ein Kraftstofffilter
+= Meist nicht wiederverwendbar.
+?? Der Abstand Synchronring–Konus prüft:
++ Den Verschleiß des Synchronrings
+- Die Dicke der Kupplungsscheibe
+- Das Reifenprofil
+- Die Wellenfarbe
+= Kleiner Abstand = verschlissener Ring.
+?? Nach dem Einbau eines überholten Automatikgetriebes sollte man:
++ Die Adaptionen mit dem Diagnosegerät zurücksetzen und neu anlernen und eine Probefahrt machen
+- Sofort unter Volllast fahren
+- Nie den Ölstand prüfen
+- Das TCM abklemmen
+= Die Adaptionswerte müssen zu den neuen Kupplungen passen.
+?? Zu hohe Vorspannung der Ritzellager verursacht:
++ Überhitzung und frühen Lagerausfall
+- Dauerhaft leiseren Lauf
+- Besseren Verbrauch
+- Keine Wirkung
+= Die Vorspannung muss innerhalb des Sollwerts liegen.
+?? Welches Öl braucht ein Sperrdifferenzial (LSD) eventuell?
++ Getriebeöl mit Reibwertveränderer/LSD-Additiv nach Vorgabe
+- Motoröl
+- Bremsflüssigkeit
+- In jedem Fall ATF
+= Ohne es rattern die Lamellen in Kurven.
+?? Der Verschleiß einer Schaltgabel wird geprüft anhand:
++ Des Spiels in der Nut der Synchron-Schiebemuffe
+- Der Reifenbreite
+- Der Batterie
+- Des Kühlers
+= Zu viel Spiel lässt Gänge herausspringen.
+
+# L5-04 | Management | Schadensanalyse und Flotteninstandhaltungsmanagement
+@practical Einen vorbeugenden Wartungsplan für eine kleine Flotte erstellen (z. B. 5 Hilux, 2 Hiace, 1 MAN-Lkw, 1 Caterpillar-Baggerlader) mit an die örtlichen Bedingungen angepassten Intervallen, einer Ersatzteil-Lagerliste und einem Schadensprotokoll mit Ursachenanalyse für drei Ausfälle.
+## Ursachenanalyse (RCA)
+Methode der **5 Warum**: „Der Motor hat gefressen. Warum? Kein Öldruck. Warum? Ansaugsieb der Ölpumpe verstopft. Warum? Ölschlamm. Warum? Ölwechsel nur alle 20 000 km mit minderwertigem Öl. Warum? Kein Wartungsplan und das billigste Öl gekauft.“ Die Abhilfe ist der **Plan und die Ölpolitik**, nicht nur ein neuer Motor.
+Auch **Fischgrätdiagramme (Ishikawa)** verwenden, die Ursachen gruppieren: Mensch (Fahrer/Mechaniker), Maschine, Material (Teile, Öl, Kraftstoff), Methode (Verfahren), Mitwelt (Staub, Hitze, Straßen), Messung.
+## Schadensarten
+- **Verschleiß** (allmählich), **Ermüdung** (Risse durch wiederholte Belastung: Federn, Rahmen), **Überlast** (plötzlicher Bruch), **Korrosion**, **Überhitzung**, **Verunreinigung**. Das ausgefallene Teil lesen: Rastlinien auf einem Dauerbruch, Anlauffarben durch Hitze, Riefen durch Schmutz.
+## Flotteninstandhaltung
+- **Vorbeugende Instandhaltung**: nach km, Stunden oder Zeit geplant, an erschwerte Bedingungen angepasst.
+- **Zustandsorientierte (vorausschauende) Instandhaltung**: beruht auf dem Zustand: Ölanalyse (die Laboranalyse von Altöl zeigt Verschleißmetalle, Silizium aus Staub, Kühlmittel, Kraftstoffverdünnung – genutzt vom Caterpillar-Programm S·O·S und vielen Flotten), Profilmessungen an Reifen, Messung der Bremsbeläge, Batterietests, Telematikdaten.
+- **Korrektiv**: Reparatur nach Ausfall – am teuersten, wenn ungeplant (Standzeit, Abschleppen, Folgeschäden).
+- Kennzahlen (KPI): Verfügbarkeit (%), MTBF (mittlere Zeit zwischen Ausfällen), MTTR (mittlere Reparaturzeit), Kosten pro km, Kraftstoff pro 100 km, Reifenkosten pro km.
+- **Tägliche Fahrerkontrollen** (Rundgang-Checklisten) erkennen Probleme früh; Fahrer schulen (siehe Fahrerkurs).
+- **Teilestrategie**: Original, hochwertiger Nachbau oder Fälschung. Gefälschte Filter, Bremsbeläge und Lager sind weit verbreitet; bei autorisierten Händlern kaufen (z. B. CFAO/Toyota-Händlernetz, Markenhändler), Verpackung und Qualitätszeichen prüfen; kritische Ersatzteile (Filter, Riemen, Schläuche, Bremsteile) für abgelegene Standorte auf Lager halten.
+
+?? Die 5-Warum-Methode zielt darauf ab:
++ Die tiefere eigentliche Ursache eines Ausfalls zu finden
+- Ersatzteile zu zählen
+- Preise zu erhöhen
+- Die Werkstatt zu streichen
+= Wer nur das Symptom behebt, bekommt wiederkehrende Ausfälle.
+?? Rastlinien auf einer Bruchfläche zeigen:
++ Einen Dauerbruch durch wiederholte Belastung
+- Plötzliche Überlast
+- Nur Korrosion
+- Werkslack
+= Das schrittweise Risswachstum hinterlässt diese Spuren.
+?? Eine Ölanalyse mit hohem Siliziumgehalt zeigt:
++ Staub/Schmutz gelangt in den Motor (Leck in der Ansaugung oder Filterproblem)
+- Kraftstoffverdünnung
+- Kühlmittelleck
+- Normales neues Öl
+= Silizium stammt aus Sand und Staub.
+?? MTBF bedeutet:
++ Mittlere Zeit zwischen Ausfällen (mean time between failures)
+- Maximales Drehmoment vor dem Ausfall
+- Motorabstimmung über den Kraftstoff
+- Minimale Reifenbruchkraft
+= Eine Zuverlässigkeitskennzahl.
+?? Vorausschauende Instandhaltung beruht auf:
++ Zustandsüberwachung wie Ölanalyse und Messungen
+- Dem Warten auf Ausfälle
+- Zufälligem Austausch
+- Lackieren
+= Sie ersetzt Teile, wenn die Daten zeigen, dass es nötig ist.
+?? Welche Instandhaltungsart ist für eine Flotte meist am teuersten?
++ Ungeplante korrektive Reparatur nach einem Ausfall
+- Geplante vorbeugende Wartung
+- Tägliche Kontrollen
+- Ölanalyse
+= Standzeit und Folgeschäden erhöhen die Kosten.
+?? Ein Fischgrätdiagramm gruppiert Ursachen in Kategorien wie:
++ Mensch, Maschine, Material, Methode, Mitwelt, Messung
+- Rot, blau, grün
+- Vorne, hinten
+- Morgens, abends
+= Eine strukturierte Ursachenanalyse.
+?? Warum kritische Ersatzteile für abgelegene Standorte auf Lager halten?
++ Um lange Standzeiten durch Warten auf einfache Teile zu vermeiden
+- Um das Gewicht zu erhöhen
+- Weil Teile nie ausfallen
+- Zur Dekoration
+= Filter, Riemen, Schläuche und Bremsteile sind die übliche Liste.
+
+# L5-05 | Management | Werkstattmanagement, Kostenvoranschläge, Ethik und Kundenkommunikation
+@practical Einen vollständigen schriftlichen Kostenvoranschlag für einen Zahnriemenwechsel und eine Bremsenarbeit mit Arbeitszeiten, Teilen und Optionen erstellen; ihn einem Kunden in einfacher Sprache erklären; eine Reklamation im Rollenspiel bearbeiten.
+## Kostenvoranschläge
+Ein professioneller Kostenvoranschlag enthält: Kundenbeanstandung, Diagnosebefunde (mit Nachweisen – Fotos, Messungen), notwendige Arbeiten (Sicherheit zuerst), empfohlene Arbeiten (bald), optionale Arbeiten, Teile (Original-/Erstausrüsterqualität-/Nachbauoptionen mit Preisen), Arbeitsstunden × Stundensatz (veröffentlichte Arbeitswerte nutzen, wo vorhanden), Verbrauchsmaterial, Steuern, Gültigkeitsdatum und Garantiebedingungen.
+## Prioritäten für den Kunden
+1. **Sicherheitskritisch, sofort** (Bremsen, Lenkung, Reifen, Kraftstofflecks).
+2. **Verhindert bald teure Schäden** (fälliger Zahnriemen, undichte Wasserpumpe, Öllecks auf die Kupplung).
+3. **Fällige Wartung** (Flüssigkeiten, Filter).
+4. **Komfort/Optik**.
+In einfacher Sprache erklären und das Altteil oder ein Foto zeigen. Kunden nie unter Druck setzen; nie unnötige Arbeiten empfehlen.
+## Ethik und Berufsehre
+- Ehrlichkeit: die angegebenen Teile einbauen, Altteile auf Wunsch zurückgeben.
+- Kompetenz: innerhalb des eigenen Ausbildungsstands arbeiten (z. B. Hybride, Airbags).
+- Sicherheit und Umwelt: Altöl, Kühlmittel, Batterien, Reifen und Kältemittel über zugelassene Wege entsorgen – nie in den Boden oder die Kanalisation. Altöl kann von Recyclern abgeholt werden.
+- Gewährleistung: zur eigenen Arbeit stehen; Nacharbeiten ohne Schuldzuweisung analysieren, den Ablauf verbessern.
+## Werkstattorganisation
+Saubere Arbeitsplätze, 5S (Sortieren, Systematisieren, Säubern, Standardisieren, Selbstdisziplin), Werkzeugkontrolle, Kalibrierung von Drehmomentschlüsseln und Messgeräten, Ablauf des Arbeitsauftrags (Annahme → Diagnose → Freigabe des Kostenvoranschlags → Reparatur → Qualitätskontrolle → Übergabe), Zugang zu Informationen (Handbücher, Abonnements für Diagnosesoftware) und laufende Weiterbildung.
+
+?? Welche Arbeiten gehören zuerst auf einen Kostenvoranschlag?
++ Sicherheitskritische Punkte wie Bremsen, Lenkung und Reifen
+- Optische Punkte
+- Optionales Zubehör
+- Lufterfrischer
+= Kunden müssen verstehen, was unsicher ist.
+?? Wie entsorgt man Altöl richtig?
++ Über einen zugelassenen Sammler/Recycler – nie in den Boden oder die Kanalisation
+- Gegen Staub auf die Straße kippen
+- Im Freien verbrennen
+- In Flüsse schütten
+= Altöl verunreinigt das Grundwasser.
+?? 5S in der Werkstattorganisation steht für:
++ Sortieren, Systematisieren, Säubern, Standardisieren, Selbstdisziplin
+- Fünf Schraubenschlüssel
+- Schnelligkeit, Stärke, Sicherheit, Stil, Sound
+- Fünf Lieferanten
+= Eine japanische Lean-Methode.
+?? Warum Drehmomentschlüssel regelmäßig kalibrieren?
++ Sie weichen mit der Nutzung ab und liefern falsche Drehmomentwerte
+- Um ihre Farbe zu ändern
+- Es ist nicht nötig
+- Um sie leichter zu machen
+= Typischerweise jährlich oder nach Anzahl der Zyklen.
+?? Ein Kunde möchte die Altteile. Sie sollten:
++ Sie zurückgeben – das schafft Vertrauen und beweist, dass die Arbeit gemacht wurde
+- Ablehnen
+- Sie wegwerfen
+- Extra berechnen
+= Transparenz ist professionelle Praxis.
+?? Ein professioneller Kostenvoranschlag sollte enthalten:
++ Befunde mit Nachweisen, priorisierte Arbeiten, Teileoptionen, Arbeitszeit, Gesamtbetrag und Gültigkeit
+- Nur einen Gesamtpreis
+- Nur den Namen des Mechanikers
+- Nichts Schriftliches
+= Klare Dokumentation vermeidet Streit.
+?? Ein Techniker ohne Hybridschulung soll eine HV-Batterie ersetzen. Die professionelle Antwort:
++ Ablehnen oder an geschulte Kollegen verweisen; innerhalb der eigenen Kompetenz arbeiten
+- Es schnell erledigen
+- Den Kunden bitten, es zu tun
+- Nasse Handschuhe verwenden
+= Kompetenzgrenzen gehören zur Berufsethik.
+?? Eine Nacharbeit (Wiederholungsreparatur) sollte behandelt werden durch:
++ Analyse der Ursache ohne Schuldzuweisung und Verbesserung des Ablaufs
+- Schuldzuweisung an den Kunden
+- Ignorieren
+- Doppelte Berechnung
+= Aus jeder Nacharbeit lernen.
+
+# L5-06 | Meisterschaft | Ausbildung von Lehrlingen, Qualitätssicherung und die Meisterprüfung
+@practical Eine einstündige praktische Unterweisung zu einem Thema der Stufe 1 oder 2 für einen Lehrling planen und durchführen; mit einer Checkliste bewerten. Das Meister-Kompetenzportfolio vervollständigen und die Abschlussprüfung in dieser App bestehen.
+## Die Rolle des Meisters
+In der deutschen Meistertradition gilt für den Handwerksmeister: (1) er beherrscht das technische Handwerk, (2) er führt einen Betrieb oder eine Werkstatt, (3) er ist rechtlich zur Ausbildung von Lehrlingen berechtigt, (4) er garantiert Qualität und Sicherheit. Der Meisterabschluss dieser App dokumentiert diese Kompetenzen.
+## Unterrichtsmethode: die Vier-Stufen-Methode
+1. **Vorbereiten**: den Zweck erklären, Vorkenntnisse prüfen, Werkzeuge und Sicherheit vorbereiten.
+2. **Vormachen und erklären**: die Aufgabe langsam vorführen und dabei *was*, *wie* und *warum* erklären.
+3. **Nachmachen lassen**: der Lehrling führt die Aufgabe aus und erklärt dabei; behutsam korrigieren.
+4. **Üben und abschließen**: wiederholen bis zur Selbständigkeit; Rückmeldung geben; bewerten.
+Regeln für Rückmeldungen: konkret, sofort, ausgewogen, auf die Aufgabe und nicht auf die Person bezogen.
+## Qualitätssicherung
+Endkontrolle mit Checkliste bei jedem Auftrag (Drehmomente markiert, richtige Flüssigkeiten, keine Lecks, keine Warnleuchten, sauberes Fahrzeug, Probefahrt), Vier-Augen-Prinzip bei sicherheitskritischen Arbeiten (Bremsen, Lenkung, Räder), Aufzeichnungen aufbewahren, Erklärung bei der Übergabe an den Kunden.
+## Meister-Kompetenzportfolio (dokumentierte Fähigkeiten)
+Für den Abschluss dokumentiert der Lernende (mit Fotos, Arbeitsaufträgen, Unterschriften eines betreuenden Meisters oder Ausbilders, wo möglich):
+- 20 vollständige Inspektionen an Pkw und leichten Nutzfahrzeugen; 5 an schweren Lkw oder Maschinen.
+- 10 Bremsenarbeiten (Scheibe und Trommel) einschließlich Entlüften; 2 Prüfungen von Druckluftbremsen.
+- 5 Fahrwerks-/Lenkungsreparaturen mit Achsvermessung.
+- 10 Elektrikdiagnosen einschließlich Laden/Starten und eines CAN-Bus-Fehlers.
+- 10 Motormanagement-Diagnosen mit Diagnosegerät und Live-Daten, mit schriftlichen Berichten.
+- 3 Diagnosen der Dieseleinspritzung (Rücklauf, Raildruck, Injektorcodierung).
+- 1 vollständige Motorüberholung mit Messprotokoll.
+- 1 Überholung eines Differenzials oder Getriebes.
+- 2 Klimadiagnosen und Befüllungen nach Gewicht.
+- 2 Karosseriereparaturen mit Lackvorbereitung.
+- 1 Flottenwartungsplan und 3 Ursachenanalysen.
+- 1 durchgeführte Unterweisung eines Lehrlings.
+Die App erfasst diese Einträge im Bildschirm **Portfolio** und druckt den Nachweis mit Ihrem Zertifikat.
+
+?? In der Vier-Stufen-Methode ist Stufe 3:
++ Der Lehrling macht die Aufgabe nach und erklärt sie dabei
+- Der Ausbilder geht
+- Die Prüfung
+- Nur Papierkram
+= Vorbereiten, vormachen, nachmachen, üben.
+?? Eine gute Rückmeldung ist:
++ Konkret, sofort, ausgewogen und auf die Aufgabe bezogen
+- Vage und verspätet
+- Nur negativ
+- Nur über die Persönlichkeit
+= Sie verbessert die Leistung, ohne zu entmutigen.
+?? Das Vier-Augen-Prinzip ist besonders wichtig bei:
++ Sicherheitskritischen Arbeiten wie Bremsen, Lenkung und Radmontage
+- Der Autowäsche
+- Den gespeicherten Radiosendern
+- Lufterfrischern
+= Fehler dort können tödlich sein.
+?? Der Meister ist traditionell berechtigt:
++ Lehrlinge auszubilden und einen Werkstattbetrieb zu führen und dabei die Qualität zu garantieren
+- Nur Lkw zu fahren
+- Nur Teile zu verkaufen
+- Nur Autos zu lackieren
+= Eine Verbindung aus technischer, betrieblicher und pädagogischer Meisterschaft.
+?? Welcher Punkt gehört zur Endkontrolle jedes Auftrags?
++ Drehmomente, Flüssigkeiten, Lecks, Warnleuchten prüfen und eine Probefahrt machen
+- Den Radiosender wechseln
+- Nur die Spiegel einstellen
+- Nichts
+= Qualität wird geprüft, nicht vorausgesetzt.
+?? Warum Kompetenzen in einem Portfolio dokumentieren?
++ Um praktische Meisterschaft mit Nachweisen zu belegen, nicht nur Theorie
+- Um Papierkram als Selbstzweck zu vermehren
+- Es ist nicht nützlich
+- Nur für die Steuer
+= Arbeitgeber und Kunden vertrauen Nachweisen.
+?? Was ist der Hauptzweck von Stufe 2 (vormachen und erklären)?
++ Die Aufgabe langsam vorführen und erklären, was, wie und warum
+- Den Lehrling allein scheitern lassen
+- Den Lehrling prüfen
+- Die Werkzeuge reinigen
+= Das „Warum“ zu verstehen bildet diagnostisches Denken.
+?? Das Ziel eines Meistertechnikers ist:
++ Beim ersten Mal richtig reparieren, eigentliche Ursachen finden und andere weiterentwickeln
+- So viele Teile wie möglich ersetzen
+- So schnell wie möglich ohne Kontrollen arbeiten
+- Es vermeiden, andere auszubilden
+= Qualität, Wissen und Führung.
