@@ -1,0 +1,672 @@
+%LEVEL L3 | Stufe 3 – Techniker | Antriebssysteme im Detail: Kupplung, Getriebe, Antriebsstrang, Allrad, Benzineinspritzung und Zündung, Dieseleinspritzung und Motorprüfung.
+
+# L3-01 | Getriebe | Kupplung und Schaltgetriebe
+@practical Eine rutschende Kupplung durch Probefahrt diagnostizieren; ein Getriebe ausbauen, Schwungrad, Kupplungsscheibe, Druckplatte und Ausrücklager prüfen, Scheibenverschleiß und Schwungradschlag messen, mit Zentrierdorn zusammenbauen, die hydraulische Kupplung entlüften.
+## Kupplung
+Die Kupplung verbindet und trennt Motor und Getriebe. Teile: **Schwungrad** (an der Kurbelwelle), **Kupplungsscheibe** (Reibscheibe auf der Verzahnung der Getriebeeingangswelle, mit Torsionsdämpferfedern), **Druckplatte** (Deckel mit Tellerfeder, die die Scheibe klemmt), **Ausrücklager**, von einer Gabel gedrückt, betätigt über **Seilzug** oder **Hydraulik** (Geberzylinder am Pedal und Nehmerzylinder/Zentralausrücker am Getriebe). Lkw haben druckluftunterstützte Kupplungsverstärker; viele moderne Lkw (MAN TipMatic, Mercedes PowerShift) automatisieren die Kupplung.
+### Kupplungsfehler
+| Symptom | Ursache |
+|---|---|
+| Rutschen: Drehzahl steigt, Geschwindigkeit nicht (am schlimmsten im hohen Gang bergauf) | Verschlissene Scheibe, verölte Scheibe (undichter hinterer Kurbelwellendichtring), schwache Druckplatte, kein Spiel |
+| Rupfen beim Anfahren | Öl auf der Scheibe, verschlissene Motor-/Getriebelager, verzogenes Schwungrad, verglaste Scheibe |
+| Trennt nicht: Gänge schwer einzulegen, Kratzen beim Rückwärtsgang | Luft in der Hydraulik, undichter Geber-/Nehmerzylinder, Scheibe auf der Verzahnung festgesetzt, zu viel Spiel |
+| Geräusch bei getretenem Pedal | Ausrücklager |
+| Geräusch bei losgelassenem Pedal, verschwindet beim Treten | Lager der Getriebeeingangswelle |
+| Klappern im Leerlauf bei Dieseln | Verschlissenes Zweimassenschwungrad (ZMS) |
+Scheibe, Druckplatte und Lager immer gemeinsam erneuern, das Schwungrad prüfen (überdrehen oder ersetzen; ZMS lassen sich nicht überdrehen), den hinteren Kurbelwellendichtring bei Undichtigkeit ersetzen und die Scheibe mit einem **Zentrierdorn** zentrieren.
+Fahrgewohnheiten, die Kupplungen zerstören: Fuß auf dem Pedal ruhen lassen, das Auto am Berg mit der Kupplung halten, Überladung, schleifen lassen, um schwere Lasten zu bewegen – häufig bei überladenen Hilux und Hiace.
+
+## Schaltgetriebe
+Zahnräder unterschiedlicher Größe ergeben unterschiedliche Übersetzungen: kleiner Gang = große Drehmomentvervielfachung zum Anfahren und Steigen; großer Gang = niedrige Motordrehzahl bei hoher Geschwindigkeit. **Synchronisierungen (Synchronringe)** gleichen die Wellendrehzahlen an, bevor ein Gang einrastet; verschlissene Synchronringe lassen beim schnellen Schalten kratzen. Getriebeöl (z. B. API GL-4 75W-90 oder 75W-85 für viele Toyota-Getriebe; GL-5 für Differenziale – **GL-5 kann in manchen Getrieben Messing-Synchronringe angreifen**, das vorgeschriebene Öl verwenden).
+Lkw-Getriebe (ZF, Eaton, Mercedes G-Serie) haben 9–16 Gänge mit **Bereichsgruppe** (schnell/langsam) und **Splitgruppe**, pneumatisch geschaltet.
+### Getriebefehler
+- Gang springt heraus: verschlissene Klauen, Schaltgabeln, Rastfedern oder verschlissene Motor-/Getriebelager.
+- Heulen in einem bestimmten Gang: verschlissenes Zahnrad oder Lager.
+- Geräusch in allen Gängen und im Leerlauf (Kupplung losgelassen): Lager der Eingangs- oder Vorgelegewelle.
+- Schwergängiges Schalten: Kupplung trennt nicht, verschlissene Gestängebuchsen, falsches Öl.
+
+?? Die Drehzahl steigt beim Beschleunigen im hohen Gang, die Geschwindigkeit aber nicht. Das zeigt:
++ Eine rutschende Kupplung
+- Bremsfading
+- Niedrigen Reifendruck
+- Eine gute Kupplung
+= Die Scheibe kann nicht das volle Motordrehmoment übertragen.
+?? Öl auf der Kupplungsscheibe kommt meist von:
++ Einem undichten hinteren Kurbelwellendichtring oder Dichtring der Getriebeeingangswelle
+- Bremsflüssigkeit im Tank
+- Dem Kühler
+- Der Scheibenwaschanlage
+= Den Dichtring beim Kupplungswechsel mit ersetzen.
+?? Ein Geräusch nur bei getretenem Kupplungspedal deutet auf:
++ Ein verschlissenes Ausrücklager
+- Das Lager der Getriebeeingangswelle
+- Ein Radlager
+- Ein Abgasleck
+= Das Ausrücklager dreht nur bei getretenem Pedal unter Last.
+?? Kratzen beim schnellen Schalten in den 2. Gang deutet auf:
++ Verschlissene Synchronringe
+- Gerissenes Kupplungsseil
+- Zu wenig Motoröl
+- Defekten Anlasser
+= Synchronringe gleichen Drehzahlen an; verschlissene schaffen das nicht schnell genug.
+?? Warum beim Zusammenbau einen Zentrierdorn verwenden?
++ Um die Scheibe zu zentrieren, damit die Eingangswelle in Verzahnung und Führungslager passt
+- Um das Drehmoment zu messen
+- Um die Bremsen zu entlüften
+- Um die Lichtmaschinenleistung zu prüfen
+= Ohne ihn passt das Getriebe nicht oder kann beschädigt werden.
+?? Was ist eine häufige Ursache für Klappern im Leerlauf bei einem modernen Schaltgetriebe-Diesel, das beim Treten der Kupplung verschwindet?
++ Ein verschlissenes Zweimassenschwungrad oder das Lager der Eingangswelle
+- Eine neue Kupplung
+- Niedriger Reifendruck
+- Verstopfter Luftfilter
+= Freiwinkel und Kippspiel des ZMS nach Herstellergrenzen prüfen.
+?? Warum kann GL-5-Getriebeöl für manche Schaltgetriebe falsch sein?
++ Seine Zusätze können Messing-/Bronze-Synchronringe in Getrieben angreifen, die für GL-4 vorgesehen sind
+- Es ist zu billig
+- Es ist Motoröl
+- Es enthält Kühlmittel
+= Immer die vorgeschriebene Sorte verwenden.
+?? Welche Fahrgewohnheit verschleißt Kupplungen schnell?
++ Das Fahrzeug am Berg mit der Kupplung statt mit der Bremse halten
+- Die Handbremse benutzen
+- Bei mäßiger Drehzahl schalten
+- Das Pedal ganz durchtreten
+= Schleifen erzeugt Wärme und Verschleiß.
+
+# L3-02 | Getriebe | Automatikgetriebe und CVT
+@practical Den ATF-Stand nach Herstellermethode prüfen (Peilstab, heiß; oder Überlaufschraube bei vorgeschriebener Temperatur mit Diagnosegerät), das Öl begutachten, Getriebecodes lesen, einen Stall-Test nur durchführen, wenn das Handbuch ihn erlaubt.
+## Klassisches Automatikgetriebe (Planetengetriebe)
+- **Drehmomentwandler**: eine hydraulische Kupplung zwischen Motor und Getriebe. Das vom Motor angetriebene Pumpenrad schleudert Öl auf ein Turbinenrad; ein Leitrad vervielfacht bei niedriger Drehzahl das Drehmoment. Eine **Wandlerüberbrückungskupplung** sperrt ihn bei Reisegeschwindigkeit für besseren Wirkungsgrad.
+- **Planetenradsätze** (Sonnenrad, Planetenräder mit Planetenträger, Hohlrad) ergeben verschiedene Übersetzungen, wenn Teile von **Kupplungen** und **Bremsen/Bändern** festgehalten oder angetrieben werden.
+- **Hydraulisches Steuergerät (Schieberkasten)**: Labyrinth aus Kanälen mit Schiebern und **Magnetventilen**, gesteuert vom **TCM** (Getriebesteuergerät), die Drucköl zu den Kupplungen leiten.
+- **ATF (Automatikgetriebeöl)**: Hydraulikmedium, Schmierstoff, Kühlmittel und Reibwertveränderer. Genau den vorgeschriebenen Typ verwenden (Toyota ATF Type T-IV für ältere, WS – World Standard – für viele Modelle ab 2004; Mercedes 236.14/236.15; Hyundai SP-III/SP-IV). Falsches Öl verursacht Rutschen und harte Schaltvorgänge.
+- Toyota-Getriebe in kamerunischen Fahrzeugen: A340/A343 (ältere Hilux/Land Cruiser/4Runner), A750 (Prado 120, spätere Land Cruiser 100, Hilux Vigo Benziner 4×4 Automatik), AB60 (LC200), AC60 (Hilux Revo, neuer Fortuner), U-Serie (Fronttriebler: U341E Corolla, U660 Camry) und Aisin-Varianten.
+
+## CVT (stufenloses Getriebe)
+Zwei Kegelscheibenpaare mit veränderlichem Durchmesser, verbunden durch ein Stahlschubgliederband oder eine Kette, ergeben unendlich viele Übersetzungen. Verwendet bei Nissan (X-Trail T31/T32, Qashqai, Sentra, Note), Honda (Fit/Jazz, Civic 10. Generation, HR-V), Toyota (Corolla ab 2019 Direct Shift CVT, Yaris). CVTs brauchen ein bestimmtes Öl (z. B. Nissan NS-2/NS-3, Toyota CVT FE, Honda HCF-2) und sind empfindlich gegen Überhitzung (Anhängerbetrieb, Sand). Typischer Ausfall: Rupfen, Heulen, Rutschen, „Notlauf“ – oft durch gealtertes Öl.
+
+## DKG / AMT
+Doppelkupplungsgetriebe (manche Hyundai, Ford) und automatisierte Schaltgetriebe (Toyota „Multimode“ MMT, Lkw: MAN TipMatic, Mercedes PowerShift) haben computergesteuerte Kupplungen und Schaltaktoren.
+
+## Diagnose von Automatikgetrieben
+1. **Zuerst das Öl**: Stand, Farbe, Geruch. Zu wenig Öl verursacht Rutschen und verzögertes Einlegen. Verbranntes braunes/schwarzes Öl mit Partikeln zeigt inneren Verschleiß.
+2. **Codes auslesen** (P07xx-Codes sind Getriebecodes, z. B. P0700 Fehler im Getriebesystem, P0741 Funktion der Wandlerüberbrückung).
+3. **Probefahrt**: Schaltpunkte, Hochdrehen (Drehzahl steigt zwischen den Gängen), hartes Einlegen, Rutschen, fehlende Überbrückung notieren.
+4. **Druckprüfung** mit Manometer am Prüfanschluss laut Handbuch.
+5. **Elektrik**: Widerstand der Magnetventile, Verkabelung, Versorgung und Masse des TCM, Wählhebelschalter (Anlasssperre).
+6. **Stall-Test** (Bremsen fest, Vollgas in D für höchstens 5 Sekunden – nur wenn das Handbuch es erlaubt) vergleicht die Höchstdrehzahl mit dem Sollwert: zu hoch = rutschende Kupplungen; zu niedrig = schwacher Motor oder rutschender Leitradfreilauf.
+**Ölwechsel bei Getrieben mit hoher Laufleistung**: eine Komplettspülung eines vernachlässigten Getriebes kann manchmal Ablagerungen lösen; viele Profis bevorzugen wiederholte Teilwechsel.
+
+?? Der Drehmomentwandler:
++ Überträgt das Motordrehmoment über Öl und vervielfacht es bei niedriger Drehzahl
+- Wandelt Benzin in Diesel um
+- Kühlt den Motor
+- Lenkt das Fahrzeug
+= Das Leitrad lenkt das Öl um und vervielfacht so das Drehmoment.
+?? Warum ist der vorgeschriebene ATF-Typ entscheidend?
++ Reibverhalten und Viskosität sind auf die Kupplungen und das Steuergerät des Getriebes abgestimmt
+- Jedes rote Öl ist gleich
+- Nur die Farbe zählt
+- ATF wird nie gewechselt
+= Falsches Öl verursacht Rutschen, Rupfen und harte Schaltvorgänge.
+?? Was ist der erste Schritt bei der Diagnose einer Automatikgetriebe-Beanstandung?
++ Ölstand und -zustand prüfen
+- Das Getriebe ersetzen
+- Die Reifen wechseln
+- Die Batterie eine Woche abklemmen
+= Viele Fehler beruhen auf zu wenig oder gealtertem Öl.
+?? Ein CVT verwendet:
++ Zwei Kegelscheibenpaare mit veränderlichem Durchmesser, verbunden durch ein Band oder eine Kette
+- Fünf feste Gänge
+- Nur einen Drehmomentwandler
+- Nur Druckluft
+= Die Übersetzung ändert sich stufenlos.
+?? Hochdrehen der Motordrehzahl zwischen den Gängen eines Automatikgetriebes zeigt:
++ Eine beim Schalten rutschende Kupplung oder ein Band, oder zu niedrigen Druck
+- Richtige Funktion
+- Bremsausfall
+- Neue Reifen
+= Die Überschneidung zwischen öffnendem und schließendem Element ist schlecht.
+?? P0700 bedeutet:
++ Ein Fehler des Getriebesteuersystems ist im TCM gespeichert
+- Zündaussetzer
+- Niedriger Reifendruck
+- Airbagfehler
+= Das TCM direkt auslesen, um den genauen Code zu erhalten.
+?? Ein Stall-Test mit Drehzahl über dem Sollwert deutet auf:
++ Rutschende Kupplungen oder Bänder im Getriebe
+- Starken Motor
+- Perfektes Getriebe
+- Gute Batterie
+= Die Elemente können das Turbinenrad nicht halten.
+?? Das Toyota-Automatikgetriebe AB60 findet man im:
++ Land Cruiser 200
+- Yaris
+- MAN TGS
+- Honda Civic
+= Ein 6-Gang-Getriebe für den V8-LC200.
+
+# L3-03 | Antriebsstrang | Kardanwellen, Gleichlaufgelenke, Differenziale und Achsen
+@practical Gelenkmanschetten und Kreuzgelenke prüfen; Differenzialöl prüfen; ein Differenzialgeräusch per Probefahrt diagnostizieren (Zug, Schub, Rollen); eine Gelenkmanschette ersetzen.
+## Kardanwelle (Gelenkwelle)
+Überträgt das Drehmoment vom Getriebe/Verteilergetriebe zum Differenzial. Hat **Kreuzgelenke (Kardangelenke)** an den Enden und ein **Schiebestück** für Längenänderungen. Lange Wellen haben ein **Mittellager** (Hiace, manche Hilux Doppelkabine, Lkw). Fehler: Klonk beim Wechsel von Vorwärts auf Rückwärts (verschlissenes Kreuzgelenk), mit der Geschwindigkeit zunehmende Vibration (verschlissenes Gelenk, verbogene Welle, fehlendes Auswuchtgewicht, falsche Winkellage nach dem Zusammenbau – vor dem Ausbau immer markieren).
+
+## Gleichlaufgelenke
+Bei Fronttrieblern und Allradfahrzeugen mit Einzelradaufhängung vorne haben die Antriebswellen **Gleichlaufgelenke**, die die Kraft auch bei großen Lenkwinkeln gleichmäßig übertragen. Sie sind durch Gummi**manschetten** mit Spezialfett geschützt. Eine gerissene Manschette lässt Staub und Wasser herein → das Gelenk verschleißt innerhalb von Wochen. Symptom: **Klicken bei engen Kurven unter Gas** (äußeres Gelenk), Vibration beim Beschleunigen (inneres Gelenk). Manschetten bei jeder Inspektion prüfen.
+
+## Differenzial
+In der Kurve legt das äußere Rad mehr Weg zurück als das innere und muss schneller drehen. Das **Differenzial** ermöglicht das und verteilt dabei das Drehmoment. Es untersetzt außerdem die Drehzahl und lenkt den Antrieb um 90° um (bei Heckantrieb): das **Antriebskegelrad (Ritzel)** treibt das **Tellerrad**; die Übersetzung (z. B. 4,10:1) ist die Achsübersetzung.
+- **Offenes Differenzial**: schickt das Drehmoment zum Rad mit der geringsten Haftung – ein im Schlamm durchdrehendes Rad hält das Fahrzeug auf.
+- **Sperrdifferenzial mit Schlupfbegrenzung (LSD)**: wirkt Drehzahlunterschieden entgegen (braucht spezielles LSD-Öl/-Additiv).
+- **Differenzialsperre**: verbindet beide Räder starr – Land Cruiser 70/LC100/LC200, Hilux (elektrische Hinterachssperre bei vielen 4×4), Lkw (Längs- und Quersperren). **Nur im Gelände, bei niedriger Geschwindigkeit und geradeaus verwenden; auf festem Untergrund ausschalten.**
+### Differenzialgeräusche
+- Heulen beim Beschleunigen („Zug“): verschlissenes Tragbild Ritzel/Tellerrad oder Lagervorspannung.
+- Heulen beim Verzögern („Schub“): Verschleiß auf der Schubseite oder lockeres Ritzellager.
+- Brummen, das sich beim Lenken ändert: oft ein **Radlager** statt des Differenzials.
+- Klonks: zu großes Flankenspiel, verschlissene Ausgleichsräder.
+Das Einstellen eines Differenzials (Ritzeleinbautiefe, Lagervorspannung, Flankenspiel typisch 0,13–0,18 mm, Tragbild) ist Präzisionsarbeit, die auf der Stufe Erfahrener Techniker behandelt wird.
+
+## Achsen und Radlager
+- **Halbtragende Achse**: die Achswelle trägt das Fahrzeuggewicht und treibt das Rad (Hilux hinten, Hiace).
+- **Volltragende (vollfliegende) Achse**: die Nabenlager tragen das Gewicht; die Welle treibt nur (Land Cruiser 70 hinten bei den meisten schweren Versionen, Lkw). Eine gebrochene Welle führt nicht zum Radverlust.
+- Radlager: Kegelrollenlager (einstellbare Vorspannung) oder abgedichtete Radlagereinheiten. Verschlissene Lager: Brummen, das mit der Geschwindigkeit zunimmt und sich bei Schlangenlinien ändert; Spiel beim Rütteln am Rad.
+
+?? Klicken bei engen Kurven unter Gas an einem Fronttriebler deutet auf:
++ Verschlissenes äußeres Gleichlaufgelenk
+- Defektes Differenzial
+- Zu wenig Bremsflüssigkeit
+- Defektes Radio
+= Manschetten prüfen; Gelenk oder Welle müssen ersetzt werden.
+?? Ein offenes Differenzial schickt das Drehmoment hauptsächlich zu:
++ Dem Rad mit der geringsten Haftung
+- Dem Rad mit der größten Haftung
+- Nur zur Vorderachse
+- Zum Ersatzrad
+= Deshalb hält ein durchdrehendes Rad ein Fahrzeug auf; Sperren lösen das.
+?? Wann sollte eine Differenzialsperre verwendet werden?
++ Im Gelände bei niedriger Geschwindigkeit auf rutschigem Grund, dann auf festem Untergrund ausschalten
+- Auf der Autobahn bei hoher Geschwindigkeit
+- Immer beim Abbiegen in der Stadt
+- Nie
+= Gesperrte Differenziale auf griffigem Untergrund verursachen Reifenradieren, schlechte Lenkung und Antriebsschäden.
+?? Eine volltragende Hinterachse:
++ Trägt das Fahrzeuggewicht über die Nabenlager; die Welle überträgt nur Drehmoment
+- Hat keine Lager
+- Schwimmt im Wasser
+- Gibt es nur an Fahrrädern
+= Typisch für schwere Allradfahrzeuge und Lkw.
+?? Ein Brummen, das sich bei konstanter Geschwindigkeit in Schlangenlinien ändert, kommt meist von:
++ Einem Radlager
+- Dem Radio
+- Der Kraftstoffpumpe
+- Dem Luftfilter
+= Die Belastung einer Seite verändert das Lagergeräusch.
+?? Vor dem Ausbau einer Kardanwelle sollte man:
++ Flansche und Gabel markieren, damit sie in derselben Winkellage wieder eingebaut wird
+- Sie rot lackieren
+- Den Motor ausbauen
+- Sie mit Fett füllen
+= Falsche Winkellage verursacht Vibrationen.
+?? Eine gerissene Gelenkmanschette muss schnell ersetzt werden, weil:
++ Schmutz und Wasser eindringen und das Gelenk zerstören
+- Es nur optisch ist
+- Es die Motorleistung erhöht
+- Es die Bremswirkung verbessert
+= Das Fett ist der einzige Schutz des Gelenks.
+?? Das typische Flankenspiel Tellerrad/Ritzel bei leichten Fahrzeugen beträgt etwa:
++ 0,13–0,18 mm
+- 5 mm
+- Genau 0 mm
+- 2 cm
+= Immer im Handbuch bestätigen.
+
+# L3-04 | Antriebsstrang | Allradsysteme und Verteilergetriebe
+@practical 2H-4H-4L bei einem zuschaltbaren Allrad richtig einlegen; Freilaufnaben prüfen; Verteilergetriebeöl prüfen; Schaltfehler des Verteilergetriebes bei elektronischen Systemen mit dem Diagnosegerät diagnostizieren.
+## Zuschaltbarer Allrad
+Normales Fahren in **2H** (Heckantrieb). Der Fahrer legt **4H** (Vorderachse zugeschaltet, gleiche Übersetzung) auf losem Untergrund ein und **4L** (Geländeuntersetzung, etwa 2:1 bis 2,7:1) für steile Anstiege, Felsen, tiefen Schlamm oder Bergungen. **Kein Mitteldifferenzial**: vordere und hintere Welle sind starr verbunden, daher **nie in 4H auf trockenem Asphalt fahren** – der Antriebsstrang „verspannt“ (Reifen radieren, Lenkung klemmt, Teile brechen). Beispiele: Hilux, Land Cruiser 70, Nissan Navara/Patrol (manche), Mitsubishi L200 (Easy Select).
+- **Freilaufnaben** (Handdrehknöpfe an den Vorderrädern älterer Hilux, LC70) oder **ADD** (automatisch abkoppelndes Differenzial, Unterdruck- oder Elektrosteller – Hilux Vigo/Revo) trennen die Vorderachse im 2WD ab. Fehler: Vorderachse greift nicht (Unterdruckleck, Steller), Kratzen.
+- Von 4H auf 4L schalten: Fahrzeug anhalten (oder laut Handbuch langsam rollen), Automatik in N, Schaltgetriebe mit getretener Kupplung.
+
+## Permanenter Allrad
+Ein **Mitteldifferenzial** erlaubt vorne und hinten unterschiedliche Drehzahlen, daher wird Allrad auf allen Untergründen genutzt. Eine **Mittendifferenzialsperre** sperrt es für schwieriges Gelände. Beispiele: Land Cruiser 80/100/200/300, Prado 90/120/150, Super Select (spätere Pajero/L200), Mercedes G-Klasse.
+Toyotas Torsen-Mitteldifferenziale (LC200, Prado 150) verteilen das Drehmoment automatisch.
+
+## Bedarfsgesteuerter Allrad (AWD)
+Normalerweise Frontantrieb; eine Lamellenkupplung oder Kupplungseinheit schickt Drehmoment nach hinten, wenn Schlupf erkannt wird. Beispiele: RAV4, Honda CR-V, Hyundai Tucson/Santa Fe, Nissan X-Trail. Sie sind nicht für schweres Gelände gebaut; Überhitzung der Kupplung löst Warnungen aus. Die Reifen müssen in Größe und Verschleiß identisch sein, sonst arbeitet die Kupplung ständig und fällt aus.
+
+## Pflege des Verteilergetriebes
+Öl nach Plan prüfen und wechseln (oft alle 40 000 km, nach Wasserdurchfahrten häufiger). Undichte Dichtringe an den Abtriebswellen sind häufig. Elektronische Verteilergetriebe (Hilux Revo, Prado 150) verwenden Motoren und Positionssensoren: blinkende Anzeigen im Armaturenbrett zeigen einen nicht abgeschlossenen Schaltvorgang (oft genügt es, ein wenig zu rollen, damit sich die Verzahnung ausrichtet).
+
+?? Warum darf ein zuschaltbarer Allrad nicht in 4H auf trockenem Asphalt gefahren werden?
++ Ohne Mitteldifferenzial verspannt der Antriebsstrang und beschädigt Bauteile und Reifen
+- Es verbraucht nur zu viel Kraftstoff
+- Es macht das Radio laut
+- Es ist überall verboten
+= Vorder- und Hinterachse legen in Kurven unterschiedliche Wege zurück.
+?? 4L (Geländeuntersetzung) verwendet man für:
++ Steile Anstiege, Felsen, tiefen Schlamm, Bergung bei niedriger Geschwindigkeit
+- Autobahnfahrt mit 120 km/h
+- Nur zum Einparken in der Stadt
+- Zum Laden der Batterie
+= Sie vervielfacht das Drehmoment etwa um das Zwei- bis Dreifache.
+?? Ein permanenter Allradantrieb hat:
++ Ein Mitteldifferenzial, das Drehzahlunterschiede vorne/hinten zulässt
+- Keine vordere Antriebswelle
+- Nur ein angetriebenes Rad
+- Kein Getriebe
+= Er kann auf allen Untergründen genutzt werden.
+?? Fahrzeuge mit bedarfsgesteuertem Allrad brauchen identische Reifen, weil:
++ Unterschiedliche Abrollumfänge die Kupplung ständig arbeiten und überhitzen lassen
+- Es besser aussieht
+- Nur wegen des Verbrauchs
+- Nur für die Hauptuntersuchung
+= Gleiche Marke, Größe und gleicher Verschleiß an allen vier Rädern.
+?? ADD beim Toyota Hilux bedeutet:
++ Automatic Disconnecting Differential – trennt im 2WD den Vorderantrieb ab
+- Luftkanalklappe
+- Automatische Dieseldosierung
+- Staubschutzeinrichtung
+= Ein Unterdruck- oder Elektrosteller schaltet die Vorderachse zu.
+?? Eine blinkende Allradanzeige nach Wahl von 4L bedeutet meist:
++ Der Schaltvorgang ist nicht abgeschlossen; laut Handbuch etwas rollen, damit sich die Verzahnung ausrichtet
+- Der Motor ist ausgefallen
+- Die Airbags sind aus
+- Ein normaler Dauerzustand
+= Elektronische Verteilergetriebe warten auf die Bestätigung der Positionssensoren.
+?? Welches Fahrzeug hat permanenten Allrad?
++ Toyota Land Cruiser 200
+- Toyota Hilux 4×4 (serienmäßig zuschaltbar)
+- Toyota Corolla
+- MAN TGS 4×2
+= LC100/200/300 haben permanenten Allrad mit Mitteldifferenzial.
+?? Nach einer tiefen Wasserdurchfahrt sollte man prüfen:
++ Verteilergetriebe-, Getriebe- und Differenzialöl auf Wasser (milchig)
+- Nur den Lack
+- Die Radioeinstellungen
+- Nichts
+= Entlüftungen können beim Abkühlen der Gehäuse Wasser ansaugen.
+
+# L3-05 | Kraftstoff und Zündung | Benzineinspritzung und Motorsensoren
+@practical Den Kraftstoffdruck mit einem Manometer messen; Live-Daten der Sensoren (Kühlmitteltemperatur, LMM/MAP, Drosselklappenstellung, Lambdasonde, Gemischadaption) mit dem Diagnosegerät lesen und mit den Sollwerten vergleichen; Widerstand und Strahlbild eines Einspritzventils prüfen.
+## Elektronische Kraftstoffeinspritzung (EFI)
+Das **Motorsteuergerät (ECM/ECU)** berechnet aus den Sensorinformationen, wie viel Kraftstoff eingespritzt wird, und öffnet die **Einspritzventile** (Magnetventile) für einige Millisekunden (die **Einspritzzeit**). Kraftstoff kommt von einer elektrischen Pumpe im Tank mit etwa 3–4 bar (Saugrohreinspritzung). **Direkteinspritzung (D-4, D-4S bei Toyota; GDI bei Hyundai/Kia)** spritzt mit einer Hochdruckpumpe mit 40–200 bar in den Zylinder.
+
+## Wichtige Sensoren (Eingänge)
+| Sensor | Was er misst | Fehlerfolge |
+|---|---|---|
+| **MAF / LMM** (Luftmassenmesser) | Einströmende Luftmasse | Ruckeln, mager/fett, schwarzer Rauch beim Diesel |
+| **MAP** (Saugrohrdruck) | Ansaugdruck/Ladedruck | Fett/mager, wenig Leistung |
+| **IAT** (Ansauglufttemperatur) | Lufttemperatur | Kleine Gemischfehler |
+| **ECT** (Kühlmitteltemperatur) | Motortemperatur | Schlechtes Anspringen, fettes Gemisch, Lüfter arbeitet nicht |
+| **TPS** (Drosselklappenstellung) / **APP** (Fahrpedalstellung) | Stellung von Drosselklappe/Pedal | Ruckeln, Notlauf |
+| **CKP** (Kurbelwellensensor) | Motordrehzahl und -stellung | **Springt nicht an**, wenn defekt; Absterben |
+| **CMP** (Nockenwellensensor) | Welcher Zylinder im Verdichtungstakt ist | Langes Anlassen, bei manchen kein Start |
+| **O2/Lambdasonde, A/F-Sonde** | Sauerstoff im Abgas | Fehler der Gemischadaption, Mehrverbrauch |
+| **Klopfsensor** | Vibration durch Klopfen | Zündung nach spät, weniger Leistung |
+| **VSS** | Fahrzeuggeschwindigkeit | Tacho, Schaltvorgänge |
+
+## Aktoren (Ausgänge)
+Einspritzventile, Zündspulen, elektronische Drosselklappe (Drive-by-Wire), Leerlaufregelung, VVT-i-Ölsteuerventile (variable Ventilsteuerung von Toyota: das Steuergerät verstellt die Nockenwelle mit Öldruck nach früh/spät; Ölschlamm durch verspätete Ölwechsel verursacht VVT-Codes P0011, P0014), EVAP-Tankentlüftungsventil, Kraftstoffpumpenrelais, Kühlerlüfter, AGR-Ventil.
+
+## Regelkreis und Gemischadaption
+Im warmen Zustand nutzt das Steuergerät die Lambdasonde, um das Gemisch zu korrigieren (geschlossener Regelkreis). Die Korrekturen werden als **Gemischadaption (Fuel Trims)** angezeigt: kurzfristig (STFT) und langfristig (LTFT) in %. Positive Werte (+10 % oder mehr) bedeuten, dass das Steuergerät Kraftstoff hinzufügt → Motor läuft mager (Falschluft, schwache Pumpe, verschmutzter LMM, verstopfte Einspritzventile). Negative Werte (–10 % oder schlechter) bedeuten, dass es Kraftstoff wegnimmt → fett (undichtes Einspritzventil, zu hoher Kraftstoffdruck, defekter Sensor). Eine Gesamtkorrektur über etwa ±20–25 % setzt die Codes P0171 (mager) / P0172 (fett).
+
+## Drosselklappe reinigen
+Elektronische Drosselklappen setzen Ölkohle an, was den Leerlauf unruhig macht. Mit Drosselklappenreiniger reinigen (Zündung aus, bei manchen die Klappe nicht von Hand verstellen), dann das **Leerlauf-Anlernverfahren** durchführen.
+
+?? Was verändert das Steuergerät, um die eingespritzte Kraftstoffmenge zu ändern?
++ Die Öffnungszeit der Einspritzventile (Einspritzzeit)
+- Die Tankgröße
+- Die Zündkerzenfarbe
+- Die Reifengröße
+= Längerer Impuls = mehr Kraftstoff.
+?? Ein defekter Kurbelwellensensor (CKP) verursacht häufig:
++ Kein Anspringen oder Absterben, weil das Steuergerät Drehzahl/Stellung des Motors verliert
+- Besseren Verbrauch
+- Lautes Radio
+- Bremsfading
+= Ohne CKP kann das Steuergerät Zündung und Einspritzung nicht zeitlich steuern.
+?? Eine Langzeit-Gemischadaption von +18 % im Leerlauf, die bei 2 500/min gegen 0 % geht, deutet auf:
++ Falschluft (Unterdruckleck) – ihre Wirkung ist im Leerlauf am größten
+- Ein undichtes Einspritzventil
+- Fettes Gemisch
+- Einen perfekten Motor
+= Bei höherem Luftdurchsatz ist das Leck ein kleinerer Anteil.
+?? Toyota-VVT-i-Codes P0011/P0014 werden oft verursacht durch:
++ Ölschlamm, der das Sieb des Ölsteuerventils verstopft, oder schlechte Ölpflege
+- Niedrigen Reifendruck
+- Klimagas
+- Bremsflüssigkeit
+= VVT wird mit Öl betätigt; der Ölzustand ist entscheidend.
+?? Eine negative Gemischadaption von –20 % bedeutet:
++ Der Motor läuft fett und das Steuergerät nimmt Kraftstoff weg
+- Der Motor läuft mager
+- Das Steuergerät fügt Kraftstoff hinzu
+- Die Batterie ist leer
+= Nach undichten Einspritzventilen, zu hohem Kraftstoffdruck, gesättigtem Aktivkohlefilter, defektem Sensor suchen.
+?? Der Kraftstoffdruck bei Saugrohreinspritzung vieler Benziner beträgt etwa:
++ 3–4 bar
+- 200 bar
+- 1 800 bar
+- 0,1 bar
+= Direkteinspritzung arbeitet mit viel höherem Druck.
+?? Der Klopfsensor ermöglicht dem Steuergerät:
++ Den Zündzeitpunkt nach spät zu verstellen, wenn Klopfen erkannt wird
+- Immer den Ladedruck zu erhöhen
+- Die Türen zu verriegeln
+- Das Öl zu messen
+= Er schützt den Motor vor Klopfschäden.
+?? Nach dem Reinigen einer elektronischen Drosselklappe muss man eventuell:
++ Ein Leerlauf-Anlernverfahren durchführen
+- Das Getriebe ersetzen
+- Die Bremsen entlüften
+- Die Batterie ersetzen
+= Das Steuergerät muss den neuen Luftdurchsatz bei geschlossener Klappe neu lernen.
+
+# L3-06 | Kraftstoff und Zündung | Zündsysteme und Zündkerzen
+@practical Zündkerzen ausbauen, beurteilen und den Elektrodenabstand einstellen; eine Zündspule mit einem Funkentester prüfen; die Zündaussetzerzähler des Diagnosegeräts nutzen; Spulen tauschen, um zu bestätigen, dass ein Aussetzer der Spule folgt.
+## Wie der Funke entsteht
+Eine **Zündspule** ist ein Transformator: eine Primärwicklung mit niedriger Spannung (12 V) und eine Sekundärwicklung mit hoher Spannung. Schaltet das Steuergerät den Primärstrom ab, induziert das zusammenbrechende Magnetfeld 20 000–40 000 V in der Sekundärwicklung, die über den **Elektrodenabstand der Zündkerze** springen.
+- Älter: Zündverteiler mit Verteilerläufer, Zündkabel (z. B. Toyota 4A-FE, 5A, 22R, 1RZ).
+- **DIS** (verteilerlos, ruhende Verteilung mit „Wasted Spark“, eine Spule für zwei Zylinder).
+- **COP** (Einzelfunkenspule auf der Kerze): eine Spule pro Zylinder – Toyota 1NZ, 1ZZ, 2ZR, 2AZ, 2TR, 1GR; die meisten modernen Benziner.
+Der **Zündzeitpunkt** ist der Moment, in dem der Funke überspringt, gemessen in Grad vor OT. Er wird bei hoher Drehzahl und Teillast nach früh verstellt und bei Klopfen nach spät.
+
+## Zündkerzen
+- Typen: Kupfer (kurze Lebensdauer), Platin, **Iridium** (lange Lebensdauer, typisch 100 000 km bei Toyota/Honda – bei schlechtem Kraftstoff aber kürzer).
+- **Elektrodenabstand**: z. B. 1,0–1,1 mm – mit einer Drahtlehre prüfen (nicht an empfindlichen Iridiumspitzen – dem Handbuch folgen).
+- Drehmoment: z. B. 18–25 N·m bei Aluminiumköpfen; zu festes Anziehen reißt das Gewinde aus.
+### Kerzenbild lesen
+| Aussehen | Bedeutung |
+|---|---|
+| Hellbraun/grau | Normal |
+| Schwarzer, trockener Ruß | Fettes Gemisch, schwacher Funke, zu kalte Kerze |
+| Nass, schwarz, ölig | Öl dringt ein (Ringe, Ventilschaftdichtungen) |
+| Weiß mit Blasen | Überhitzung, mager, zu heiße Kerze, falscher Zündzeitpunkt |
+| Nass von Kraftstoff | Kein Funke an diesem Zylinder |
+
+## Diagnose von Zündaussetzern
+Ein Zündaussetzer ist ein Zylinder, der nicht richtig verbrennt: unrunder Lauf, Schütteln, blinkende Motorkontrollleuchte (**blinkende MIL = schwerer Aussetzer: Katalysatorschaden – Last sofort verringern**). Codes P0300 (zufällig), P0301–P0306 (Zylindernummer).
+Vorgehen: (1) Live-Aussetzerzähler lesen; (2) die Spule mit einem Nachbarzylinder **tauschen**; wandert der Aussetzer mit, ist die Spule defekt; (3) Kerzen ebenso tauschen; (4) bleibt er, das Einspritzventil prüfen (tauschen oder Noid-Lampe); (5) bleibt er immer noch, die Kompression dieses Zylinders prüfen (mechanisch: Ventil, Ring, Dichtung).
+
+?? Eine Zündspule erzeugt Hochspannung, wenn:
++ Der Primärstrom abgeschaltet wird und das Magnetfeld zusammenbricht
+- Die Batterie abgeklemmt wird
+- Die Kraftstoffpumpe läuft
+- Das Auto parkt
+= Induktion in der Sekundärwicklung erzeugt 20–40 kV.
+?? Eine blinkende Motorkontrollleuchte während der Fahrt zeigt:
++ Einen schweren Aussetzer, der den Katalysator schädigen kann – Last verringern und prüfen lassen
+- Normalen Betrieb
+- Der Tank ist voll
+- Ölwechselerinnerung
+= Unverbrannter Kraftstoff überhitzt den Katalysator.
+?? Der Aussetzercode P0303 bedeutet:
++ Aussetzer an Zylinder 3 erkannt
+- Zufällige Aussetzer
+- Kraftstoffdruck niedrig
+- Lambdasonde 3
+= P030x: x = Zylindernummer.
+?? Nach dem Tausch der Spulen 2 und 3 ist der Aussetzer von Zylinder 2 nach Zylinder 3 gewandert. Schlussfolgerung:
++ Die ursprünglich an Zylinder 2 montierte Spule ist defekt
+- Das Einspritzventil ist defekt
+- Die Kompression ist niedrig
+- Das Steuergerät ist defekt
+= Der Fehler ist dem getauschten Bauteil gefolgt.
+?? Eine nasse, ölig-schwarze Zündkerze zeigt:
++ Öl dringt in den Brennraum ein
+- Perfekte Verbrennung
+- Mageres Gemisch
+- Überhitzung
+= Ringe, Ventilschaftdichtungen und Kurbelgehäuseentlüftung prüfen.
+?? Ein weißer Kerzenisolator mit Blasen deutet auf:
++ Überhitzung, mageres Gemisch oder zu frühen Zündzeitpunkt
+- Fettes Gemisch
+- Ölverschmutzung
+- Normal
+= Gefahr von Glühzündung und Kolbenschaden.
+?? COP-Zündung bedeutet:
++ Coil-on-Plug: eine Spule direkt auf jeder Zündkerze
+- Kohle-Öl-Benzin
+- Zylinderöldruck
+- Kühlmittel-Überhitzungsschutz
+= Sie macht Zündkabel überflüssig.
+?? Warum ist zu festes Anziehen von Zündkerzen bei Aluminiumköpfen gefährlich?
++ Es kann das Gewinde im Zylinderkopf ausreißen
+- Es erhöht die Leistung
+- Es verbessert den Elektrodenabstand
+- Es kühlt den Motor
+= Mit vorgeschriebenem Drehmoment und Drehmomentschlüssel anziehen.
+
+# L3-07 | Diesel | Mechanische und elektronische Verteiler-/Reiheneinspritzpumpen
+@practical Ein mechanisches Dieselsystem entlüften; den Förderbeginn der Einspritzpumpe mit der Messuhr prüfen (Kolbenhubmethode) an einem Toyota 1HZ/2L/3L/5L oder ähnlich; eine Einspritzdüse am Düsenprüfgerät abdrücken.
+Viele Fahrzeuge in Kamerun fahren noch mit Dieseleinspritzung aus der Zeit vor Common Rail: Toyota 1HZ, 1PZ, 2L, 3L, 5L, 2L-T, 1KZ-T(E), 1HD-T/FT/FTE, 15B; Nissan TD27, QD32, TD42; Mitsubishi 4D56; Isuzu 4JB1; Hyundai D4BB/D4BH; Mercedes OM602/OM603; ältere MAN- und Mercedes-Lkw; Caterpillar 3116/3126 (mechanisch/HEUI).
+
+## Verteilereinspritzpumpe – z. B. Bosch VE / Denso VE
+Ein einziger Hochdruckkolben dreht sich und bewegt sich hin und her und verteilt den Kraftstoff nacheinander an jede Düse. Interne **Förderpumpe**, **Regler** (regelt die Drehzahl), **Abstellmagnet** (stellt den Motor beim Ausschalten der Zündung ab – fällt er aus, springt der Motor nicht an oder geht nicht aus), **Kaltstartbeschleuniger**. Elektronische Versionen (1KZ-TE, 1HD-FTE, 2L-TE) haben ein Steuergerät mit Mengenstellventil und Spritzverstellerventil. Druck an den Düsen etwa 300–800 bar.
+**Schmierung**: VE-Pumpen werden vom Diesel geschmiert – Wasser oder Benzin zerstören sie.
+
+## Reiheneinspritzpumpe
+Ein eigener Kolben für jeden Zylinder in einer Reihe, angetrieben von einer Nockenwelle; sehr robust. Zu finden an älteren Lkw und schweren Motoren: Toyota 2H/12H-T, Mercedes OM352 und OM366, ältere MAN-Reihen D08/D28, Caterpillar 3306. (Der Toyota 1HZ hat eine VE-Verteilerpumpe, keine Reihenpumpe.)
+
+## Pumpe-Düse / Pumpe-Leitung-Düse
+Jeder Zylinder hat seine eigene, von der Nockenwelle angetriebene Pumpe-Düse-Einheit (Mercedes OM457, frühe MAN D2066, Caterpillar C-Serie MEUI, VW PD).
+
+## Mechanische Einspritzdüsen
+Federbelastete Düsen öffnen bei einem festgelegten **Öffnungsdruck** (z. B. 120–200 bar je nach Motor) und zerstäuben den Kraftstoff. Verschlissene Düsen tropfen nach und zerstäuben schlecht → Klopfen, schwarzer Rauch, schlechtes Anspringen, Kolbenschäden (Abwaschen der Zylinderwände). Auf einem **Düsenprüfgerät (Abdrückgerät)** prüfen: Öffnungsdruck, Strahlbild, kein Nachtropfen. Mit Scheiben einstellen.
+
+## Förderbeginn (Einspritzzeitpunkt)
+Kraftstoff muss beim richtigen Kurbelwinkel eingespritzt werden. Später Förderbeginn: schlechtes Anspringen, weißer Rauch, wenig Leistung, Überhitzung. Früher Förderbeginn: hartes Nageln, hohe Verbrennungstemperatur. Statische Einstellung bei VE-Pumpen: **Kolbenhubmethode** – Kurbelwelle auf eine bestimmte Stellung vor OT, eine Messuhr in der hinteren Verschlussschraube der Pumpe zeigt den Kolbenhub (z. B. 1HZ ~1,0 mm etwa bei OT laut Handbuch). Zum Einstellen das Pumpengehäuse verdrehen.
+
+## Glühkerzen
+Sie heizen den Brennraum für den Kaltstart. Widerstand (typisch unter 1–2 Ω) oder Stromaufnahme prüfen. Defekte Kerzen: schlechter Kaltstart, weißer Rauch, unrunde erste Minuten.
+
+## Häufige Fehler
+- Schlechtes Anspringen nach dem Stehen: Lufteintritt (undichte Kraftstoffleitungen/Dichtungen, Handpumpe), schwache Glühkerzen, verschlissene Pumpe (zu wenig Druck beim Anlassen).
+- Motor geht nicht aus: Abstellmagnet hängt offen (mit Gang und Bremse abwürgen oder vorsichtig die Luftansaugung verschließen).
+- Kraftstofflecks an der Pumpe: Wellendichtring, Dichtungen des Verteilerkopfs – es gibt Reparatursätze.
+- Pendelnder Leerlauf: Regler, Luft im Kraftstoff, verschlissene Pumpe.
+
+?? Was stellt einen Dieselmotor mit VE-Pumpe beim Ausschalten der Zündung ab?
++ Der Abstellmagnet sperrt die Kraftstoffzufuhr
+- Die Zündkerzen hören auf zu zünden
+- Die Lichtmaschine hält an
+- Der Kühlerdeckel
+= Diesel haben keine Zündung, die man abschalten könnte.
+?? Warum schädigt Benzin im Kraftstoff VE-Einspritzpumpen?
++ Die Pumpe wird vom Diesel geschmiert; Benzin hat keine Schmierfähigkeit
+- Benzin macht sie zu kalt
+- Benzin ist zu dickflüssig
+- Es schädigt sie nicht
+= Festfressen und Verschleiß folgen schnell.
+?? Eine nachtropfende mechanische Einspritzdüse verursacht:
++ Klopfen, schwarzen Rauch und mögliche Kolbenschäden
+- Besseren Verbrauch
+- Keine Wirkung
+- Bremsgeräusch
+= Schlechte Zerstäubung und Kraftstoff, der den Zylinder abwäscht.
+?? Ein zu später Förderbeginn beim Diesel verursacht typischerweise:
++ Schlechtes Anspringen, weißen Rauch, wenig Leistung und Überhitzung
+- Nur hartes, lautes Nageln
+- Mehr Leistung
+- Besseren Verbrauch
+= Der Kraftstoff verbrennt zu spät im Takt.
+?? Welches Einspritzsystem hat der Toyota-Motor 1HZ?
++ Mechanische Verteilereinspritzpumpe (VE-Typ) mit mechanischen Düsen
+- Common Rail
+- Pumpe-Düse
+- Benzineinspritzventile
+= Der 1HZ ist bekannt für Einfachheit und Haltbarkeit.
+?? Wie prüft man mechanische Einspritzdüsen?
++ Auf einem Düsenprüfgerät: Öffnungsdruck, Strahlbild, Nachtropfen/Leckage
+- Nur mit dem Multimeter
+- Am Geruch
+- Mit einem Reifendruckprüfer
+= Öffnungsdruck mit Scheiben einstellen.
+?? Schlechtes Anspringen, nachdem das Fahrzeug über Nacht stand, danach aber normaler Lauf, ist oft:
++ Luft, die ins Kraftstoffsystem gelangt (Kraftstoff läuft zurück), oder schwache Glühkerzen
+- Ein perfektes Kraftstoffsystem
+- Bremsausfall
+- Ein platter Reifen
+= Mit einem durchsichtigen Schlauchstück nach Blasen sehen.
+?? Ein typischer guter Glühkerzenwiderstand ist:
++ Unter etwa 1–2 Ω (Sollwert prüfen)
+- 10 000 Ω
+- Unendlich
+- 230 V
+= Unterbrechung (OL) bedeutet eine defekte Glühkerze.
+
+# L3-08 | Diesel | Common-Rail-Dieseleinspritzung
+@practical Den Raildruck (Soll und Ist) mit dem Diagnosegerät lesen; einen Rücklaufmengentest der Injektoren durchführen; Korrekturcodes der Injektoren prüfen; einen Injektor mit neuer Kupferscheibe ersetzen und im Steuergerät codieren.
+Common Rail wird seit Anfang der 2000er-Jahre bei fast allen Dieseln verwendet: Toyota 1KD-FTV, 2KD-FTV, 1GD-FTV, 2GD-FTV, 1VD-FTV, 1CD-FTV; Nissan YD25DDTi, ZD30 (spätere); Hyundai D4CB, D4EA, D4HB; Mercedes OM611/612/646/651/642, Lkw OM904/906/926/936; MAN D0836/D2066/D2676 Common Rail; Caterpillar C4.4/C7.1 ACERT (spätere mit CR); Mitsubishi 4D56 CRDi, 4N15; Isuzu 4JJ1.
+
+## Funktionsweise
+1. **Niederdruckversorgung**: Tank → (Vorförderpumpe oder Ansaugung durch die Hochdruckpumpe) → **Kraftstofffilter mit Wasserabscheider**.
+2. Die **Hochdruckpumpe** (Denso HP3/HP4 bei Toyota, Bosch CP1/CP3/CP4) baut im **Rail** (ein dickes Rohr als Druckspeicher) einen Druck von 250–2 500 bar auf.
+3. Das **Saugdrosselventil (SCV)** oder der **Druckregler** regelt den Druck nach dem Sollwert des Steuergeräts.
+4. Der **Raildrucksensor** meldet den Istdruck.
+5. Die **Injektoren** (Magnet- oder Piezo-Injektoren) werden vom Steuergerät elektrisch geöffnet, mehrmals pro Arbeitsspiel (Voreinspritzung für leisere Verbrennung, Haupteinspritzung, Nacheinspritzung für Abgasreinigung/DPF).
+6. Überschüssiger Kraftstoff fließt über die **Rücklauf-(Leck-)leitung** zum Tank zurück.
+
+## Präzision und Sauberkeit
+Toleranzen von wenigen Mikrometern. **Absolute Sauberkeit**: jede geöffnete Leitung verschließen; Hochdruckleitungen bei vielen Motoren nie wiederverwenden; neue Kupferdichtscheiben an den Injektoren verwenden. Ein einziges Schmutzkorn kann einen Injektor blockieren.
+
+## Typische Fehler und Prüfungen
+- **Springt nicht an**: Raildruck beim Anlassen prüfen (zum Zünden meist > 200–300 bar nötig). Zu niedrig → Luft im Kraftstoff, verstopfter Filter, schwache Hochdruckpumpe, SCV-Fehler oder zu viel Injektor-Rücklauf.
+- **Rücklaufmengentest**: Flaschen/Schläuche an den Rücklauf jedes Injektors anschließen; eine bestimmte Zeit im Leerlauf laufen lassen (oder anlassen); ein Injektor, der viel mehr zurückgibt als die anderen, ist verschlissen.
+- **Codes für Raildruckabweichung** (z. B. P0087 Raildruck zu niedrig, P0093 großes Leck, P0088 zu hoch; Toyota P1229 Kraftstoffpumpensystem/SCV).
+- **Injektor-Korrekturcodes (Mengenabgleich)**: jeder Injektor hat einen aufgedruckten Code (QR oder alphanumerisch – Toyota nennt ihn „injector compensation code“). Beim Ersatz eines Injektors muss dieser Code mit dem Diagnosegerät ins Steuergerät programmiert werden, sonst läuft der Motor unrund und raucht.
+- **Undichte Injektorsitze („Chuffing“) – Toyota 1KD/2KD**: leckt die Kupferscheibe, entweicht Verbrennungsgas und verkokt den Injektor in seinem Schacht; schwarze, teerartige Ablagerungen erscheinen um die Injektoren. Ohne Reparatur kann der Injektor überhitzen und der Kolben beschädigt werden. Reparatur: Injektoren ausbauen, Schächte und Sitze reinigen, neue Scheiben und Spannpratzen, richtiges Drehmoment.
+- **Kolbenrisse** bei frühen 1KD-FTV (etwa 2005–2008), verbunden mit Injektorproblemen und schlechtem Kraftstoff: Toyota hat Injektoren, Kolben und Steuergerätesoftware geändert.
+- **Klemmendes SCV** bei Toyota 2KD/1KD: Absterben, Drehzahlpendeln, P1229 – reinigen oder ersetzen, Kraftstoffqualität prüfen.
+
+## Schutz des Common Rail vor schlechtem Kraftstoff
+Nur hochwertige Filter einbauen, Wasser regelmäßig ablassen, einen zusätzlichen Vorfilter erwägen, seriöse Tankstellen nutzen. Die meisten „Injektor“-Ausfälle in Afrika beginnen mit verunreinigtem Kraftstoff.
+
+?? Was speichert in einem Common-Rail-System den Kraftstoff unter hohem Druck?
++ Das Rail (der Druckspeicher)
+- Der Kraftstofftank
+- Der Kühler
+- Der Turbo
+= Die Injektoren entnehmen auf Befehl des Steuergeräts aus dem Rail.
+?? Warum muss nach dem Ersatz eines Injektors ein Korrekturcode programmiert werden?
++ Jeder Injektor hat kleine Mengenabweichungen; das Steuergerät korrigiert die Einspritzzeit einzeln
+- Um das Radio zu entsperren
+- Es ist eine freiwillige Zierde
+- Um die Reifengröße zu ändern
+= Ohne Codierung: unrunder Leerlauf, Rauch, Nageln.
+?? Ein Rücklaufmengentest erkennt:
++ Verschlissene Injektoren, die zu viel Kraftstoff zurückgeben statt ihn einzuspritzen
+- Bremsflüssigkeitslecks
+- Kühlmittellecks
+- Reifenpannen
+= Zu viel Rücklauf senkt den Raildruck, besonders beim Anlassen.
+?? Schwarze, teerartige Ablagerungen um die Injektoren eines Toyota 2KD-FTV zeigen meist:
++ Undichte Kupferdichtscheiben der Injektoren (Verbrennungsgas entweicht)
+- Normalen Zustand
+- Neue Injektoren
+- Zu viel Kühlmittel
+= Muss umgehend repariert werden, um Injektor- und Kolbenschäden zu vermeiden.
+?? P0087 bedeutet:
++ Rail-/Systemdruck des Kraftstoffs zu niedrig
+- Lambdasondenfehler
+- Getriebefehler
+- Niedriger Reifendruck
+= Versorgung, Filter, SCV, Hochdruckpumpe und Rücklauf prüfen.
+?? Warum muss jeder geöffnete Hochdruckanschluss sofort verschlossen werden?
++ Mikroskopischer Schmutz kann Pumpen und Injektoren mit Toleranzen von Mikrometern beschädigen
+- Um ihn warm zu halten
+- Um Geräusche zu vermeiden
+- Es ist nicht nötig
+= Sauberkeit ist die erste Regel bei Arbeiten am Common Rail.
+?? Common-Rail-Drücke reichen bis etwa:
++ 1 600–2 500 bar
+- 3 bar
+- 50 bar
+- 10 bar
+= Sehr hoher Druck: nie eine Leitung bei laufendem Motor lösen – Kraftstoffstrahlen können die Haut durchdringen.
+?? Was ist die häufigste eigentliche Ursache für Common-Rail-Injektorschäden in Regionen mit schwankender Kraftstoffqualität?
++ Verunreinigung des Kraftstoffs mit Wasser und Schmutz
+- Zu viel Motoröl
+- Schlechte Reifen
+- Zu hoher Reifendruck
+= Filterung und Wasserablassen sind die wichtigsten Schutzmaßnahmen.
+
+# L3-09 | Motor | Motorprüfung: Kompression, Druckverlust, Unterdruck und Zylinderabgleich
+@practical Eine trockene und eine nasse Kompressionsprüfung an einem Benziner, eine Kompressionsprüfung an einem Diesel (mit passendem Adapter) und einen Druckverlusttest an einem schwachen Zylinder durchführen; Ergebnisse auswerten und berichten.
+Bevor man einen Motor aufgibt oder teure Teile ersetzt, misst man seinen mechanischen Zustand.
+
+## Kompressionsprüfung
+1. Motor warm, Batterie voll geladen, Kraftstoff/Einspritzung deaktiviert (Sicherung oder Stecker), alle Zündkerzen (Benziner) oder die betreffenden Glühkerzen/Injektoren (Diesel) laut Handbuch ausgebaut.
+2. Das Messgerät einschrauben, Drosselklappe ganz offen (Benziner), 5–8 Verdichtungstakte durchdrehen, bis der Wert nicht mehr steigt.
+3. Typische Werte: Benziner **10–14 bar** (Minimum oft 9–10 bar); Diesel **25–35 bar** (Minimum oft um 20–24 bar; z. B. Toyota 1KD Sollwert ~ 25 bar min – Handbuch prüfen). Wichtiger als die absoluten Werte: der **Unterschied zwischen den Zylindern** sollte innerhalb von etwa 10 % liegen (viele Handbücher nennen höchstens 1 bar oder 2 bar Differenz).
+4. **Nasstest** (Benziner): einen Löffel Öl in den schwachen Zylinder geben und erneut prüfen. Steigt die Kompression deutlich → verschlissene Kolbenringe. Wenn nicht → Ventile oder Kopfdichtung.
+| Ergebnis | Auswertung |
+|---|---|
+| Alle Zylinder gleich, normal | Mechanisch gesund |
+| Ein Zylinder niedrig, steigt mit Öl | Ringe/Kolben dieses Zylinders |
+| Einer niedrig, kein Anstieg mit Öl | Undichtes Ventil (verbrannt, verbogen, zu wenig Spiel) oder Dichtung |
+| Zwei benachbarte Zylinder niedrig | Kopfdichtung zwischen ihnen durchgebrannt |
+| Alle niedrig | Zahnriemen übergesprungen, allgemeiner Verschleiß oder Prüffehler (schwache Batterie) |
+
+## Druckverlusttest
+Druckluft (z. B. 6 bar) wird im OT des Verdichtungstakts in den Zylinder geleitet; das Gerät zeigt den Verlust in % (unter ~10–15 % gut, über 25–30 % schlecht). **Hören**, wo die Luft entweicht: Ansaugung/Drosselklappe → Einlassventil; Auspuff → Auslassventil; Öleinfüllstutzen/Peilstab → Kolbenringe; Blasen im Kühler → Kopfdichtung/Riss; benachbartes Kerzenloch → Dichtung zwischen den Zylindern.
+
+## Unterdruckprüfung (Benziner)
+Ein Unterdruckmanometer am Saugrohr im Leerlauf: stabil 50–70 kPa (15–21 inHg) = gesund. Regelmäßiger Abfall = verbranntes Ventil; niedrig und stabil = später Zündzeitpunkt/Falschluft; schwankend = Gemisch; Abfall bei hoher Drehzahl → verengte Abgasanlage (verstopfter Katalysator).
+
+## Zylinderabgleich / Laufruhe
+Diagnosegeräte können den Drehzahlbeitrag jedes Zylinders oder die Injektorkorrekturen anzeigen (Diesel: „Injektor-Rückmeldewerte“ – Toyota zeigt sie in Techstream oder kompatiblen Geräten). Ein Zylinder, der eine große Korrektur braucht, ist schwach (Injektor oder Kompression). Klassische Methode: jedes Einspritzventil/jede Spule nacheinander abziehen und den Drehzahlabfall beobachten: ein Zylinder ohne Drehzahlabfall arbeitet nicht.
+
+## Relative Kompression (Oszilloskop)
+Die Messung des Anlasserstroms beim Durchdrehen zeigt für jede Verdichtung eine Spitze: eine kleinere Spitze = schwächerer Zylinder, ohne etwas auszubauen.
+
+?? Typische Kompressionswerte beim Diesel liegen im Bereich:
++ 25–35 bar
+- 3–5 bar
+- 100–150 bar
+- 1 bar
+= Genaue Mindest-/Höchstwerte und die maximale Differenz im Handbuch prüfen.
+?? Ein schwacher Zylinder steigt beim Nasstest deutlich an. Ursache:
++ Verschlissene Kolbenringe / Zylinder
+- Verbranntes Ventil
+- Nur durchgebrannte Kopfdichtung
+- Schlechte Zündkerze
+= Das Öl dichtet die Ringe vorübergehend ab.
+?? Zwei benachbarte Zylinder, beide zu niedrig, deuten meist auf:
++ Durchgebrannte Kopfdichtung zwischen diesen Zylindern
+- Schlechte Zündkerzen
+- Guten Motor
+- Falsche Ölsorte
+= Gas strömt von einem Zylinder in den nächsten.
+?? Entweicht beim Druckverlusttest Luft aus dem Auspuff, zeigt das:
++ Ein undichtes Auslassventil
+- Einlassventil
+- Kolbenringe
+- Kopfdichtung
+= Die Luft folgt dem Leckweg.
+?? Alle Zylinder gleich niedrig bei der Kompression kann bedeuten:
++ Zahnriemen übergesprungen, allgemeiner Verschleiß oder zu niedrige Anlassdrehzahl
+- Ein defekter Injektor
+- Eine defekte Spule
+- Niedriger Reifendruck
+= Zuerst die Steuermarken prüfen.
+?? Ein Unterdruckwert, der bei hoher Drehzahl abfällt, deutet auf:
++ Eine Abgasverengung wie einen verstopften Katalysator
+- Perfekten Motor
+- Zu viel Öl
+- Neue Zündkerzen
+= Das Abgas kann nicht entweichen, Gegendruck baut sich auf.
+?? Das wichtigste Ergebnis einer Kompressionsprüfung ist oft:
++ Der Unterschied zwischen den Zylindern
+- Die Farbe des Messgeräts
+- Die Umgebungstemperatur
+- Die Tageszeit
+= Gleiche Werte zeigen gleichmäßigen Verschleiß; ein schwacher Zylinder weist auf einen örtlichen Fehler hin.
+?? Vor einer Kompressionsprüfung müssen Einspritzung/Zündung:
++ Aus Sicherheits- und Genauigkeitsgründen deaktiviert sein
+- Voll aktiv sein
+- Aus dem Auto ausgebaut sein
+- Aufgerüstet sein
+= Verhindert Überfluten mit Kraftstoff sowie Brand- und Stromschlaggefahr.

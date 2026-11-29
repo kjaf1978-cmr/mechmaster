@@ -1,0 +1,672 @@
+%LEVEL L3 | Niveau 3 – Technicien | Les systèmes de transmission en profondeur : embrayage, boîtes de vitesses, transmission, 4×4, injection et allumage essence, injection diesel et tests moteur.
+
+# L3-01 | Transmission | Embrayage et boîte manuelle
+@practical Diagnostiquer un embrayage qui patine par essai routier ; déposer une boîte de vitesses, inspecter volant moteur, disque, mécanisme et butée, mesurer l'usure du disque et le voile du volant, remonter avec un outil de centrage, purger l'embrayage hydraulique.
+## Embrayage
+L'embrayage relie et sépare le moteur de la boîte de vitesses. Pièces : **volant moteur** (sur le vilebrequin), **disque d'embrayage** (disque de friction cannelé sur l'arbre primaire de la boîte, avec ressorts amortisseurs), **mécanisme** (couvercle avec un diaphragme qui serre le disque), **butée de débrayage** poussée par une fourchette, commandée par **câble** ou **hydraulique** (émetteur à la pédale et récepteur/butée hydraulique concentrique à la boîte). Les camions ont des servos d'embrayage pneumatiques ; beaucoup de camions modernes (MAN TipMatic, Mercedes PowerShift) automatisent l'embrayage.
+### Pannes d'embrayage
+| Symptôme | Cause |
+|---|---|
+| Patinage : le régime monte, pas la vitesse (pire en rapport haut en côte) | Disque usé, disque souillé d'huile (fuite du joint arrière de vilebrequin), mécanisme faible, pas de garde |
+| Broutement au démarrage | Huile sur le disque, supports moteur/boîte usés, volant voilé, disque glacé |
+| Embrayage qui ne débraye pas : vitesses dures à passer, craquement en marche arrière | Air dans le circuit hydraulique, émetteur/récepteur qui fuit, disque grippé sur les cannelures, trop de garde |
+| Bruit pédale enfoncée | Butée de débrayage |
+| Bruit pédale relâchée, disparaît pédale enfoncée | Roulement d'arbre primaire dans la boîte |
+| Cliquetis au ralenti sur les diesels | Volant moteur bimasse usé |
+Toujours remplacer ensemble disque, mécanisme et butée, contrôler le volant moteur (le rectifier ou le remplacer ; un bimasse ne se rectifie pas), remplacer le joint arrière de vilebrequin s'il fuit, et utiliser un **outil de centrage** pour centrer le disque.
+Habitudes de conduite qui tuent l'embrayage : garder le pied sur la pédale, tenir la voiture en côte avec l'embrayage, surcharger, faire patiner pour déplacer de lourdes charges – fréquent sur les Hilux et Hiace surchargés.
+
+## Boîte de vitesses manuelle
+Des engrenages de tailles différentes donnent des rapports différents : petit rapport = forte multiplication du couple pour démarrer et monter ; grand rapport = régime moteur bas à vitesse élevée. Les **synchroniseurs (bagues de synchro)** égalisent les vitesses des arbres avant d'engager un rapport ; des synchros usés font craquer les vitesses passées vite. Huile de boîte (p. ex. API GL-4 75W-90 ou 75W-85 pour beaucoup de boîtes Toyota ; GL-5 pour les ponts – **la GL-5 peut abîmer les synchros en laiton de certaines boîtes**, utiliser l'huile prescrite).
+Les boîtes de camion (ZF, Eaton, Mercedes série G) ont 9–16 rapports avec des groupes **relais** (gamme haute/basse) et **demi-rapports** commandés par air.
+### Pannes de boîte
+- Vitesse qui saute : crabots, fourchettes ou ressorts de verrouillage usés, ou supports moteur/boîte usés.
+- Sifflement sur un rapport : engrenage ou roulement usé.
+- Bruit sur tous les rapports et au point mort (embrayage relâché) : roulement d'arbre primaire ou d'arbre intermédiaire.
+- Passages durs : embrayage qui ne débraye pas, bagues de tringlerie usées, mauvaise huile.
+
+?? Le régime monte à l'accélération en rapport haut mais la vitesse ne suit pas. Cela indique :
++ Un embrayage qui patine
+- Un évanouissement des freins
+- Une pression de pneus basse
+- Un bon embrayage
+= Le disque ne peut pas transmettre tout le couple du moteur.
+?? L'huile sur le disque d'embrayage vient en général :
++ D'un joint arrière de vilebrequin ou d'un joint d'arbre primaire qui fuit
+- De liquide de frein dans le réservoir
+- Du radiateur
+- Du lave-glace
+= Remplacer le joint en même temps que l'embrayage.
+?? Un bruit qu'on entend seulement pédale d'embrayage enfoncée indique :
++ Une butée de débrayage usée
+- Le roulement d'arbre primaire de la boîte
+- Un roulement de roue
+- Une fuite d'échappement
+= La butée ne tourne en charge que lorsque la pédale est enfoncée.
+?? Un craquement en passant vite la 2e fait penser à :
++ Des bagues de synchroniseur usées
+- Un câble d'embrayage cassé
+- Un manque d'huile moteur
+- Un mauvais démarreur
+= Les synchros égalisent les vitesses ; usés, ils n'y arrivent pas assez vite.
+?? Pourquoi utiliser un outil de centrage d'embrayage au remontage ?
++ Pour centrer le disque afin que l'arbre primaire puisse entrer dans les cannelures et le roulement pilote
+- Pour mesurer le couple
+- Pour purger les freins
+- Pour contrôler le débit de l'alternateur
+= Sans lui, la boîte ne s'emboîte pas ou peut être endommagée.
+?? Quelle est une cause courante de cliquetis au ralenti sur un diesel moderne à boîte manuelle, qui disparaît pédale enfoncée ?
++ Un volant moteur bimasse usé ou le roulement d'arbre primaire
+- Un embrayage neuf
+- Une pression de pneus basse
+- Un filtre à air bouché
+= Contrôler le jeu et le basculement du bimasse selon les limites constructeur.
+?? Pourquoi une huile GL-5 peut-elle être mauvaise pour certaines boîtes manuelles ?
++ Ses additifs peuvent attaquer les bagues de synchro en laiton/bronze des boîtes prévues pour la GL-4
+- Elle est trop bon marché
+- C'est de l'huile moteur
+- Elle contient du liquide de refroidissement
+= Toujours utiliser l'huile prescrite.
+?? Quelle habitude de conduite use vite l'embrayage ?
++ Tenir le véhicule en côte avec l'embrayage au lieu du frein
+- Utiliser le frein à main
+- Changer de vitesse à régime modéré
+- Enfoncer complètement la pédale
+= Le patinage génère chaleur et usure.
+
+# L3-02 | Transmission | Boîtes automatiques et CVT
+@practical Contrôler le niveau d'ATF selon la méthode du constructeur (jauge, à chaud ; ou bouchon de trop-plein à la température prescrite lue à la valise), examiner l'huile, lire les codes de boîte, faire un test de calage seulement si le manuel l'autorise.
+## Boîte automatique classique (à trains épicycloïdaux)
+- **Convertisseur de couple** : un coupleur hydraulique entre moteur et boîte. La pompe entraînée par le moteur projette l'huile sur une turbine ; un réacteur multiplie le couple à basse vitesse. Un **embrayage de pontage** le verrouille en croisière pour le rendement.
+- Les **trains épicycloïdaux** (planétaire, satellites avec porte-satellites, couronne) donnent différents rapports quand des éléments sont bloqués ou entraînés par des **embrayages** et des **freins/bandes**.
+- **Bloc hydraulique** : labyrinthe de canaux avec tiroirs et **électrovannes** commandés par le **TCM** (calculateur de boîte) qui dirigent l'huile sous pression pour engager les embrayages.
+- **ATF (huile de boîte automatique)** : fluide hydraulique, lubrifiant, liquide de refroidissement et modificateur de friction. Utiliser exactement le type prescrit (Toyota ATF Type T-IV pour les anciennes, WS – World Standard – pour beaucoup de modèles depuis 2004 ; Mercedes 236.14/236.15 ; Hyundai SP-III/SP-IV). Une mauvaise huile provoque patinage et passages brutaux.
+- Boîtes Toyota des véhicules au Cameroun : A340/A343 (anciens Hilux/Land Cruiser/4Runner), A750 (Prado 120, Land Cruiser 100 récents, Hilux Vigo essence 4×4 auto), AB60 (LC200), AC60 (Hilux Revo, nouveau Fortuner), série U (tractions : U341E Corolla, U660 Camry), et variantes Aisin.
+
+## CVT (transmission à variation continue)
+Deux poulies à diamètre variable reliées par une courroie à poussée en acier ou une chaîne donnent une infinité de rapports. Utilisée chez Nissan (X-Trail T31/T32, Qashqai, Sentra, Note), Honda (Fit/Jazz, Civic 10e génération, HR-V), Toyota (Corolla depuis 2019 Direct Shift CVT, Yaris). Les CVT exigent une huile spécifique (p. ex. Nissan NS-2/NS-3, Toyota CVT FE, Honda HCF-2) et sont sensibles à la surchauffe (remorquage, sable). Panne typique : broutement, sifflement, patinage, « mode dégradé » – souvent dû à une huile dégradée.
+
+## DCT / AMT
+Les boîtes à double embrayage (certaines Hyundai, Ford) et les boîtes manuelles robotisées (Toyota « Multimode » MMT, camions : MAN TipMatic, Mercedes PowerShift) utilisent des embrayages et sélecteurs commandés par ordinateur.
+
+## Diagnostic des boîtes automatiques
+1. **D'abord l'huile** : niveau, couleur, odeur. Un manque d'huile provoque patinage et engagement retardé. Une huile brûlée brune/noire avec des particules indique une usure interne.
+2. **Lire les codes** (les codes P07xx sont des codes de boîte, p. ex. P0700 défaut du système de boîte, P0741 performance du pontage).
+3. **Essai routier** : noter les points de passage, l'emballement (le régime monte entre deux rapports), l'engagement brutal, le patinage, l'absence de pontage.
+4. **Test de pression** avec un manomètre sur la prise de test selon le manuel.
+5. **Électrique** : résistance des électrovannes, câblage, alimentation et masse du TCM, contacteur de position (sécurité de point mort).
+6. **Test de calage** (freins serrés, pied au plancher en D pendant 5 secondes maximum – seulement si le manuel l'autorise) : compare le régime maximal à la spécification : trop haut = embrayages qui patinent ; trop bas = moteur faible ou réacteur du convertisseur qui patine.
+**Vidanges sur boîtes à fort kilométrage** : un rinçage complet sur une boîte négligée peut parfois décoller des dépôts ; beaucoup de professionnels préfèrent des vidanges partielles répétées.
+
+?? Le convertisseur de couple :
++ Transmet le couple du moteur par l'huile et multiplie le couple à basse vitesse
+- Transforme l'essence en gasoil
+- Refroidit le moteur
+- Dirige le véhicule
+= Le réacteur réoriente l'huile pour multiplier le couple.
+?? Pourquoi le type d'ATF prescrit est-il essentiel ?
++ Ses caractéristiques de friction et sa viscosité sont adaptées aux embrayages et au bloc hydraulique de la boîte
+- Toute huile rouge est identique
+- Seule la couleur compte
+- L'ATF ne se change jamais
+= Une mauvaise huile provoque patinage, broutement et passages brutaux.
+?? Quelle est la première étape du diagnostic d'une plainte sur une boîte automatique ?
++ Contrôler le niveau et l'état de l'huile
+- Remplacer la boîte
+- Changer les pneus
+- Débrancher la batterie pendant une semaine
+= Beaucoup de pannes viennent d'une huile en manque ou dégradée.
+?? Une CVT utilise :
++ Deux poulies à diamètre variable reliées par une courroie ou une chaîne
+- Cinq rapports fixes
+- Seulement un convertisseur de couple
+- Seulement de l'air comprimé
+= Les rapports varient en continu.
+?? Un emballement du régime entre deux rapports sur une boîte automatique indique :
++ Un embrayage ou une bande qui patine pendant le passage, ou une pression faible
+- Un fonctionnement correct
+- Une panne de freins
+- Des pneus neufs
+= Le recouvrement entre l'élément qui se libère et celui qui s'engage est mauvais.
+?? P0700 indique :
++ Qu'un défaut du système de commande de boîte est mémorisé dans le TCM
+- Des ratés moteur
+- Une pression de pneus basse
+- Un défaut d'airbag
+= Lire directement le TCM pour obtenir le code détaillé.
+?? Un test de calage qui donne un régime supérieur à la spécification fait penser à :
++ Des embrayages ou des bandes qui patinent dans la boîte
+- Un moteur puissant
+- Une transmission parfaite
+- Une bonne batterie
+= Les éléments ne parviennent pas à retenir la turbine.
+?? La boîte automatique Toyota AB60 équipe :
++ Le Land Cruiser 200
+- La Yaris
+- Le MAN TGS
+- La Honda Civic
+= Une boîte à 6 rapports pour le LC200 V8.
+
+# L3-03 | Transmission aux roues | Arbres de transmission, cardans, différentiels et ponts
+@practical Inspecter les soufflets de cardan et les croisillons ; contrôler l'huile de pont ; diagnostiquer un bruit de différentiel par essai routier (en traction, en retenue, en roue libre) ; remplacer un soufflet de cardan.
+## Arbre de transmission
+Transmet le couple de la boîte/boîte de transfert au différentiel. Il utilise des **joints de cardan (croisillons)** aux extrémités et un **coulisseau** pour permettre les variations de longueur. Les arbres longs ont un **palier central** (Hiace, certaines versions de Hilux double cabine, camions). Pannes : claquement en passant de marche avant à marche arrière (croisillon usé), vibration qui augmente avec la vitesse (joint usé, arbre tordu, masse d'équilibrage manquante, mauvais calage angulaire après remontage – toujours repérer avant de démonter).
+
+## Cardans (joints homocinétiques)
+Sur les tractions et les 4×4 à suspension avant indépendante, les arbres de roue ont des **joints homocinétiques** qui transmettent la puissance sans à-coups sous de grands angles en braquant. Ils sont protégés par des **soufflets** en caoutchouc remplis d'une graisse spéciale. Un soufflet déchiré laisse entrer poussière et eau → le joint s'use en quelques semaines. Symptôme : **clics en tournant serré en accélérant** (joint extérieur), vibration à l'accélération (joint intérieur). Inspecter les soufflets à chaque révision.
+
+## Différentiel
+En virage, la roue extérieure parcourt plus de distance que l'intérieure et doit tourner plus vite. Le **différentiel** le permet tout en partageant le couple. Il réduit aussi la vitesse et renvoie l'entraînement à 90° (en propulsion) : le **pignon d'attaque** entraîne la **couronne** ; le rapport (p. ex. 4,10:1) est le rapport de pont.
+- **Différentiel ouvert** : envoie le couple à la roue qui a le moins d'adhérence – une roue qui patine dans la boue immobilise le véhicule.
+- **Différentiel à glissement limité (LSD)** : s'oppose à la différence de vitesse des roues (demande une huile/un additif spécial LSD).
+- **Blocage de différentiel** : solidarise les deux roues – Land Cruiser 70/LC100/LC200, Hilux (blocage arrière électrique sur beaucoup de 4×4), camions (blocage interpont et blocages de roues). **À utiliser seulement en tout-terrain, à basse vitesse et en ligne droite ; désengager sur sol dur.**
+### Bruits de différentiel
+- Sifflement à l'accélération (« en traction ») : contact pignon/couronne usé ou précharge des roulements.
+- Sifflement à la décélération (« en retenue ») : usure côté retenue ou roulement de pignon desserré.
+- Grondement qui change en virage : souvent un **roulement de roue** plutôt que le différentiel.
+- Claquements : jeu excessif, satellites usés.
+Le réglage d'un différentiel (hauteur de pignon, précharge des roulements, jeu entre dents typiquement 0,13–0,18 mm, portée de denture) est un travail de précision traité au niveau confirmé.
+
+## Ponts et roulements de roue
+- **Pont semi-flottant** : l'arbre de roue porte le poids du véhicule et entraîne la roue (arrière du Hilux, Hiace).
+- **Pont flottant** : les roulements de moyeu portent le poids ; l'arbre ne fait qu'entraîner (arrière du Land Cruiser 70 sur la plupart des versions lourdes, camions). Un arbre cassé ne fait pas perdre la roue.
+- Roulements de roue : à rouleaux coniques (précharge réglable) ou moyeux scellés. Roulements usés : bourdonnement qui augmente avec la vitesse et change en zigzaguant ; jeu en secouant la roue.
+
+?? Des clics en tournant serré en accélérant sur une traction indiquent :
++ Un cardan extérieur usé
+- Un mauvais différentiel
+- Un manque de liquide de frein
+- Une radio défectueuse
+= Inspecter les soufflets ; il faut remplacer le joint ou la transmission.
+?? Un différentiel ouvert envoie surtout le couple :
++ À la roue qui a le moins d'adhérence
+- À la roue qui a le plus d'adhérence
+- Seulement à l'essieu avant
+- À la roue de secours
+= C'est pourquoi une roue qui patine immobilise un véhicule ; les blocages résolvent ce problème.
+?? Quand faut-il utiliser un blocage de différentiel ?
++ En tout-terrain, à basse vitesse sur terrain glissant, puis le désengager sur sol dur
+- Sur autoroute à grande vitesse
+- Toujours en tournant en ville
+- Jamais
+= Un différentiel bloqué sur sol adhérent fait frotter les pneus, gêne la direction et abîme la transmission.
+?? Un pont arrière flottant :
++ Porte le poids du véhicule sur les roulements de moyeu ; l'arbre ne transmet que le couple
+- N'a pas de roulements
+- Flotte sur l'eau
+- N'existe que sur les vélos
+= Typique des 4×4 robustes et des camions.
+?? Un bourdonnement qui change en zigzaguant à vitesse constante vient en général :
++ D'un roulement de roue
+- De la radio
+- De la pompe à carburant
+- Du filtre à air
+= Charger un côté modifie le bruit du roulement.
+?? Avant de déposer un arbre de transmission, il faut :
++ Repérer les brides et la fourche pour le remonter dans la même position angulaire
+- Le peindre en rouge
+- Déposer le moteur
+- Le remplir de graisse
+= Un mauvais calage provoque des vibrations.
+?? Un soufflet de cardan déchiré doit être remplacé vite parce que :
++ La saleté et l'eau entrent et détruisent le joint
+- C'est seulement esthétique
+- Cela augmente la puissance du moteur
+- Cela améliore le freinage
+= La graisse est la seule protection du joint.
+?? Le jeu typique couronne/pignon sur les véhicules légers est d'environ :
++ 0,13–0,18 mm
+- 5 mm
+- Exactement 0 mm
+- 2 cm
+= Toujours confirmer dans le manuel.
+
+# L3-04 | Transmission aux roues | Systèmes 4×4 et boîtes de transfert
+@practical Engager correctement 2H-4H-4L sur un 4×4 non permanent ; inspecter les moyeux débrayables ; contrôler l'huile de boîte de transfert ; diagnostiquer à la valise les défauts de passage de boîte de transfert sur les systèmes électroniques.
+## 4×4 non permanent
+Conduite normale en **2H** (propulsion). Le conducteur engage le **4H** (essieu avant connecté, même rapport) sur sol meuble et le **4L** (gamme courte, réduction d'environ 2:1 à 2,7:1) pour les montées raides, les rochers, la boue profonde ou le dépannage. **Pas de différentiel central** : les arbres avant et arrière sont solidaires, donc **ne jamais rouler en 4H sur goudron sec** – la transmission « se contraint » (pneus qui frottent, direction qui force, pièces qui cassent). Exemples : Hilux, Land Cruiser 70, Nissan Navara/Patrol (certains), Mitsubishi L200 (Easy Select).
+- Les **moyeux débrayables** (molettes manuelles sur les roues avant des anciens Hilux, LC70) ou l'**ADD** (différentiel à débrayage automatique, actionneur à dépression ou électrique – Hilux Vigo/Revo) désaccouplent l'essieu avant en 2 roues motrices. Pannes : l'avant ne s'engage pas (prise d'air, actionneur), craquements.
+- Passer de 4H à 4L : arrêter le véhicule (ou rouler lentement selon le manuel), automatique en N, manuelle embrayage enfoncé.
+
+## 4×4 permanent
+Un **différentiel central** permet à l'avant et à l'arrière de tourner à des vitesses différentes, donc le 4×4 s'utilise sur tous les sols. Un **blocage de différentiel central** le verrouille en terrain difficile. Exemples : Land Cruiser 80/100/200/300, Prado 90/120/150, Super Select (Pajero/L200 récents), Mercedes Classe G.
+Les différentiels centraux Torsen de Toyota (LC200, Prado 150) répartissent le couple automatiquement.
+
+## Transmission intégrale à la demande
+Traction en temps normal ; un embrayage multidisque ou un coupleur envoie du couple à l'arrière quand un patinage est détecté. Exemples : RAV4, Honda CR-V, Hyundai Tucson/Santa Fe, Nissan X-Trail. Ils ne sont pas conçus pour le tout-terrain dur ; la surchauffe du coupleur allume des alertes. Les pneus doivent être identiques en taille et en usure, sinon le coupleur travaille en permanence et lâche.
+
+## Entretien de la boîte de transfert
+Contrôler et vidanger l'huile selon le plan (souvent tous les 40 000 km, plus souvent après des passages à gué). Les fuites aux joints des arbres de sortie sont courantes. Les boîtes de transfert électroniques (Hilux Revo, Prado 150) utilisent des moteurs et des capteurs de position : des voyants qui clignotent au tableau de bord indiquent un passage non terminé (il suffit souvent de rouler un peu pour aligner les cannelures).
+
+?? Pourquoi ne faut-il pas utiliser le 4H d'un 4×4 non permanent sur goudron sec ?
++ Sans différentiel central, la transmission se contraint, ce qui abîme les pièces et les pneus
+- Cela consomme seulement trop de carburant
+- Cela rend la radio bruyante
+- C'est interdit partout
+= Les essieux avant et arrière parcourent des distances différentes en virage.
+?? Le 4L (gamme courte) sert pour :
++ Les montées raides, les rochers, la boue profonde, le dépannage à basse vitesse
+- La conduite sur autoroute à 120 km/h
+- Seulement le stationnement en ville
+- Charger la batterie
+= Il multiplie le couple environ par deux ou trois.
+?? Un système 4×4 permanent comporte :
++ Un différentiel central qui permet une différence de vitesse avant/arrière
+- Aucun arbre de transmission avant
+- Une seule roue motrice
+- Aucune boîte de vitesses
+= On peut l'utiliser sur tous les sols.
+?? Les véhicules à transmission intégrale à la demande ont besoin de pneus identiques parce que :
++ Des circonférences de roulement différentes font travailler le coupleur en permanence et le font surchauffer
+- C'est plus joli
+- Seulement pour la consommation
+- Seulement pour passer le contrôle
+= Même marque, même taille et même usure sur les quatre roues.
+?? ADD sur le Toyota Hilux signifie :
++ Automatic Disconnecting Differential – désaccouple l'entraînement avant en 2 roues motrices
+- Clapet de conduit d'air
+- Dosage automatique de gasoil
+- Dispositif antipoussière
+= Un actionneur à dépression ou électrique engage l'essieu avant.
+?? Un témoin 4×4 qui clignote après avoir sélectionné 4L signifie en général :
++ Que le passage n'est pas terminé ; rouler légèrement pour aligner les cannelures selon le manuel
+- Que le moteur est en panne
+- Que les airbags sont désactivés
+- Un état permanent normal
+= Les boîtes de transfert électroniques attendent la confirmation des capteurs de position.
+?? Quel véhicule a un 4×4 permanent ?
++ Le Toyota Land Cruiser 200
+- Le Toyota Hilux 4×4 (non permanent de série)
+- La Toyota Corolla
+- Le MAN TGS 4×2
+= Les LC100/200/300 ont un 4×4 permanent avec différentiel central.
+?? Après un passage à gué profond, il faut contrôler :
++ Les huiles de boîte de transfert, de boîte et de pont, à la recherche d'eau (aspect laiteux)
+- Seulement la peinture
+- Les réglages de la radio
+- Rien
+= Les reniflards peuvent aspirer de l'eau quand les carters refroidissent.
+
+# L3-05 | Carburant et allumage | Injection essence et capteurs moteur
+@practical Mesurer la pression de carburant au manomètre ; lire à la valise les données des capteurs en direct (température d'eau, débitmètre/MAP, position papillon, sonde lambda, corrections de richesse) et les comparer aux valeurs prescrites ; tester la résistance et le jet d'un injecteur.
+## Injection électronique (EFI)
+Le **calculateur moteur (ECM/ECU)** calcule la quantité de carburant à injecter à partir des informations des capteurs et ouvre les **injecteurs** (électrovannes) pendant quelques millisecondes (le **temps d'injection**). Le carburant est fourni par une pompe électrique dans le réservoir à environ 3–4 bar (injection indirecte). L'**injection directe (D-4, D-4S chez Toyota ; GDI chez Hyundai/Kia)** injecte dans le cylindre à 40–200 bar avec une pompe haute pression.
+
+## Capteurs principaux (entrées)
+| Capteur | Ce qu'il mesure | Effet d'un défaut |
+|---|---|---|
+| **MAF** (débitmètre massique d'air) | Masse d'air entrante | À-coups, mélange pauvre/riche, fumée noire sur diesel |
+| **MAP** (pression absolue collecteur) | Pression d'admission/suralimentation | Mélange riche/pauvre, manque de puissance |
+| **IAT** (température d'air d'admission) | Température de l'air | Petites erreurs de mélange |
+| **ECT** (température du liquide de refroidissement) | Température moteur | Démarrage difficile, mélange riche, ventilateur qui ne marche pas |
+| **TPS** (position papillon) / **APP** (position pédale d'accélérateur) | Position papillon/pédale | À-coups, mode dégradé |
+| **CKP** (position vilebrequin) | Régime et position moteur | **Pas de démarrage** s'il lâche, calages |
+| **CMP** (position arbre à cames) | Quel cylindre est en compression | Démarrage long, pas de démarrage sur certains |
+| **Sonde O2/lambda, sonde A/F** | Oxygène dans l'échappement | Erreurs de correction de richesse, surconsommation |
+| **Capteur de cliquetis** | Vibration due au cliquetis | Allumage retardé, puissance réduite |
+| **VSS** | Vitesse du véhicule | Compteur, passages de vitesses |
+
+## Actionneurs (sorties)
+Injecteurs, bobines d'allumage, boîtier papillon électronique (accélérateur électronique), régulation de ralenti, électrovannes de VVT-i (distribution variable Toyota : le calculateur avance/retarde l'arbre à cames grâce à la pression d'huile ; les boues dues aux vidanges tardives causent les codes VVT P0011, P0014), électrovanne de purge EVAP, relais de pompe à carburant, ventilateurs, vanne EGR.
+
+## Boucle fermée et corrections de richesse
+À chaud, le calculateur utilise la sonde lambda pour corriger le mélange (boucle fermée). Les corrections s'affichent sous forme de **corrections de richesse (fuel trims)** : court terme (STFT) et long terme (LTFT) en %. Des valeurs positives (+10 % ou plus) signifient que le calculateur ajoute du carburant → moteur pauvre (prise d'air, pompe faible, débitmètre sale, injecteurs bouchés). Des valeurs négatives (–10 % ou pire) signifient qu'il en retire → riche (injecteur qui fuit, pression de carburant trop haute, capteur défectueux). Une correction totale au-delà d'environ ±20–25 % enregistre les codes P0171 (pauvre) / P0172 (riche).
+
+## Nettoyage du boîtier papillon
+Les papillons électroniques s'encrassent de calamine, ce qui rend le ralenti instable. Nettoyer avec un produit pour papillon (contact coupé, ne pas forcer le volet à la main sur certains), puis faire la procédure d'**apprentissage du ralenti**.
+
+?? Qu'est-ce que le calculateur fait varier pour changer la quantité de carburant injectée ?
++ Le temps d'ouverture des injecteurs (temps d'injection)
+- La taille du réservoir
+- La couleur des bougies
+- La taille des pneus
+= Une impulsion plus longue = plus de carburant.
+?? Un capteur de position vilebrequin (CKP) défaillant provoque couramment :
++ Un non-démarrage ou des calages, car le calculateur perd le régime/la position du moteur
+- Une meilleure consommation
+- Une radio plus forte
+- Un évanouissement des freins
+= Sans CKP, le calculateur ne peut pas caler l'étincelle ni l'injection.
+?? Une correction long terme à +18 % au ralenti qui tombe vers 0 % à 2 500 tr/min fait penser à :
++ Une prise d'air (dépression) – son effet est maximal au ralenti
+- Un injecteur qui fuit
+- Un mélange riche
+- Un moteur parfait
+= À plus fort débit d'air, la fuite représente une plus petite proportion.
+?? Les codes VVT-i Toyota P0011/P0014 sont souvent causés par :
++ De l'huile boueuse qui bouche le filtre de l'électrovanne ou un mauvais entretien de l'huile
+- Une pression de pneus basse
+- Le gaz de climatisation
+- Le liquide de frein
+= La VVT est actionnée par l'huile ; l'état de l'huile est essentiel.
+?? Des corrections de richesse à –20 % signifient :
++ Le moteur est riche et le calculateur retire du carburant
+- Le moteur est pauvre
+- Le calculateur ajoute du carburant
+- La batterie est à plat
+= Chercher injecteurs qui fuient, pression de carburant trop haute, canister EVAP saturé, capteur défectueux.
+?? La pression d'injection indirecte sur beaucoup de voitures à essence est d'environ :
++ 3–4 bar
+- 200 bar
+- 1 800 bar
+- 0,1 bar
+= L'injection directe utilise une pression beaucoup plus élevée.
+?? Le capteur de cliquetis permet au calculateur :
++ De retarder l'allumage quand un cliquetis est détecté
+- D'augmenter toujours la suralimentation
+- De verrouiller les portes
+- De mesurer l'huile
+= Il protège le moteur contre les dégâts de détonation.
+?? Après avoir nettoyé un boîtier papillon électronique, il peut falloir :
++ Faire une procédure d'apprentissage du ralenti
+- Remplacer la boîte de vitesses
+- Purger les freins
+- Remplacer la batterie
+= Le calculateur doit réapprendre le nouveau débit d'air papillon fermé.
+
+# L3-06 | Carburant et allumage | Systèmes d'allumage et bougies
+@practical Déposer, lire et régler l'écartement des bougies ; tester une bobine d'allumage avec un testeur d'étincelle ; utiliser les compteurs de ratés de la valise ; permuter les bobines pour confirmer qu'un raté suit la bobine.
+## Comment l'étincelle est produite
+Une **bobine** est un transformateur : un enroulement primaire basse tension (12 V) et un enroulement secondaire haute tension. Quand le calculateur coupe le courant primaire, l'effondrement du champ magnétique induit 20 000–40 000 V dans le secondaire, qui saute l'**écartement de la bougie**.
+- Ancien : allumeur avec rotor, fils haute tension (p. ex. Toyota 4A-FE, 5A, 22R, 1RZ).
+- **DIS** (sans allumeur, étincelle perdue, une bobine pour deux cylindres).
+- **COP** (bobine sur bougie) : une bobine par cylindre – Toyota 1NZ, 1ZZ, 2ZR, 2AZ, 2TR, 1GR ; la plupart des moteurs essence modernes.
+L'**avance à l'allumage** est le moment où l'étincelle jaillit, mesurée en degrés avant le PMH. Elle augmente à haut régime et faible charge ; elle est réduite en cas de cliquetis.
+
+## Bougies d'allumage
+- Types : cuivre (courte durée de vie), platine, **iridium** (longue durée, 100 000 km typiques chez Toyota/Honda – mais moins avec un carburant médiocre).
+- **Écartement** : p. ex. 1,0–1,1 mm – contrôler avec une jauge à fil (pas sur les pointes iridium fragiles – suivre le manuel).
+- Couple : p. ex. 18–25 N·m pour les culasses aluminium ; trop serrer arrache le filetage.
+### Lire les bougies
+| Aspect | Signification |
+|---|---|
+| Beige clair/gris | Normal |
+| Suie noire sèche | Mélange riche, étincelle faible, bougie trop froide |
+| Noire, humide, huileuse | Entrée d'huile (segments, joints de soupape) |
+| Blanche, cloquée | Surchauffe, mélange pauvre, bougie trop chaude, mauvaise avance |
+| Mouillée de carburant | Pas d'étincelle sur ce cylindre |
+
+## Diagnostic des ratés
+Un raté est un cylindre qui ne brûle pas correctement : moteur qui tourne mal, tremblements, voyant moteur clignotant (**voyant MIL clignotant = raté grave : dégâts au catalyseur – réduire la charge immédiatement**). Codes P0300 (aléatoire), P0301–P0306 (numéro du cylindre).
+Méthode : (1) lire les compteurs de ratés en direct ; (2) **permuter** la bobine avec celle d'un cylindre voisin ; si le raté se déplace, la bobine est défectueuse ; (3) permuter les bougies de la même façon ; (4) s'il reste, tester l'injecteur (permutation ou lampe témoin d'injecteur) ; (5) s'il reste encore, tester la compression de ce cylindre (mécanique : soupape, segment, joint).
+
+?? Une bobine produit la haute tension quand :
++ Le courant primaire est coupé et le champ magnétique s'effondre
+- La batterie est débranchée
+- La pompe à carburant tourne
+- La voiture est garée
+= L'induction dans l'enroulement secondaire crée 20–40 kV.
+?? Un voyant moteur qui clignote en roulant indique :
++ Un raté grave qui peut abîmer le catalyseur – réduire la charge et faire contrôler
+- Un fonctionnement normal
+- Que le réservoir est plein
+- Un rappel de vidange
+= Le carburant imbrûlé surchauffe le catalyseur.
+?? Le code de raté P0303 concerne :
++ Un raté détecté sur le cylindre 3
+- Des ratés aléatoires
+- Une pression de carburant basse
+- La sonde lambda 3
+= P030x : x = numéro du cylindre.
+?? Le raté est passé du cylindre 2 au cylindre 3 après avoir permuté les bobines 2 et 3. Conclusion :
++ La bobine d'origine du cylindre 2 est défectueuse
+- L'injecteur est défectueux
+- La compression est faible
+- Le calculateur est défectueux
+= La panne a suivi la pièce permutée.
+?? Une bougie noire, humide et huileuse indique :
++ De l'huile qui entre dans la chambre de combustion
+- Une combustion parfaite
+- Un mélange pauvre
+- Une surchauffe
+= Contrôler segments, joints de soupape, recyclage des gaz de carter.
+?? Un isolant de bougie blanc et cloqué fait penser à :
++ Une surchauffe, un mélange pauvre ou une avance trop forte
+- Un mélange riche
+- Un encrassement par l'huile
+- Un état normal
+= Risque d'auto-allumage et de dégâts au piston.
+?? L'allumage COP signifie :
++ Coil-on-plug : une bobine montée directement sur chaque bougie
+- Carbone-huile-essence
+- Pression d'huile du cylindre
+- Protection contre la surchauffe du liquide
+= Il supprime les fils haute tension.
+?? Pourquoi trop serrer les bougies est-il dangereux sur une culasse en aluminium ?
++ Cela peut arracher le filetage de la culasse
+- Cela augmente la puissance
+- Cela améliore l'écartement
+- Cela refroidit le moteur
+= Utiliser le couple prescrit avec une clé dynamométrique.
+
+# L3-07 | Diesel | Pompes d'injection rotatives et en ligne, mécaniques et électroniques
+@practical Purger un circuit diesel mécanique ; contrôler le calage de la pompe d'injection au comparateur (méthode de levée du piston) sur un Toyota 1HZ/2L/3L/5L ou similaire ; tarer un injecteur sur un appareil d'essai.
+Beaucoup de véhicules en circulation au Cameroun ont encore une injection diesel d'avant le common rail : Toyota 1HZ, 1PZ, 2L, 3L, 5L, 2L-T, 1KZ-T(E), 1HD-T/FT/FTE, 15B ; Nissan TD27, QD32, TD42 ; Mitsubishi 4D56 ; Isuzu 4JB1 ; Hyundai D4BB/D4BH ; Mercedes OM602/OM603 ; anciens camions MAN et Mercedes ; Caterpillar 3116/3126 (mécanique/HEUI).
+
+## Pompe rotative (distributrice) – p. ex. Bosch VE / Denso VE
+Un seul piston haute pression tourne et va-et-vient, distribuant le carburant à chaque injecteur à tour de rôle. **Pompe d'alimentation** interne, **régulateur** (contrôle le régime), **électrovanne d'arrêt** (arrête le moteur quand on coupe le contact – si elle lâche, le moteur ne démarre pas ou ne s'arrête plus), **avance de démarrage à froid**. Les versions électroniques (1KZ-TE, 1HD-FTE, 2L-TE) utilisent un calculateur avec électrovanne de débit et électrovanne d'avance. Pression d'environ 300–800 bar aux injecteurs.
+**Lubrification** : les pompes VE sont lubrifiées par le gasoil – l'eau ou l'essence les détruisent.
+
+## Pompe en ligne
+Un piston séparé pour chaque cylindre, en rangée, entraîné par un arbre à cames ; très robuste. On la trouve sur les anciens camions et gros moteurs : Toyota 2H/12H-T, Mercedes OM352 et OM366, anciennes séries MAN D08/D28, Caterpillar 3306. (Le Toyota 1HZ a une pompe rotative VE, pas une pompe en ligne.)
+
+## Injecteurs-pompes / pompes unitaires
+Chaque cylindre a son propre injecteur-pompe entraîné par l'arbre à cames (Mercedes OM457, premiers MAN D2066, Caterpillar série C MEUI, VW PD).
+
+## Injecteurs mécaniques
+Des injecteurs à ressort s'ouvrent à une **pression de tarage** donnée (p. ex. 120–200 bar selon le moteur) et pulvérisent le carburant. Des injecteurs usés gouttent et pulvérisent mal → cognements, fumée noire, démarrage difficile, dégâts aux pistons (lessivage des parois). Tester sur un **appareil de tarage** : pression d'ouverture, forme du jet, absence de gouttes. Régler avec des cales.
+
+## Calage de l'injection
+Le carburant doit être injecté au bon angle de vilebrequin. Calage retardé : démarrage difficile, fumée blanche, manque de puissance, surchauffe. Calage avancé : cognement dur, température de combustion élevée. Calage statique des pompes VE : **méthode de levée du piston** – vilebrequin à une position donnée avant le PMH, un comparateur sur le bouchon arrière de la pompe indique la levée du piston (p. ex. 1HZ ~1,0 mm vers le PMH selon le manuel). Tourner le corps de pompe pour régler.
+
+## Bougies de préchauffage
+Elles chauffent la chambre de combustion pour les démarrages à froid. Tester la résistance (typiquement moins de 1–2 Ω) ou le courant consommé. Bougies défaillantes : démarrages à froid difficiles, fumée blanche, premières minutes irrégulières.
+
+## Pannes courantes
+- Démarrage difficile après un arrêt : entrée d'air (conduites/joints de carburant qui fuient, pompe d'amorçage), bougies de préchauffage faibles, pompe usée (pression faible au démarreur).
+- Le moteur ne s'arrête pas : électrovanne d'arrêt bloquée ouverte (le caler avec un rapport et le frein, ou obturer prudemment l'admission d'air).
+- Fuites de carburant à la pompe : joint d'arbre, joints de la tête hydraulique – des kits de réparation existent.
+- Ralenti qui pompe : régulateur, air dans le carburant, pompe usée.
+
+?? Qu'est-ce qui arrête un moteur diesel à pompe VE quand on coupe le contact ?
++ L'électrovanne d'arrêt ferme l'arrivée de carburant
+- Les bougies arrêtent de produire des étincelles
+- L'alternateur s'arrête
+- Le bouchon du radiateur
+= Les diesels n'ont pas d'allumage à couper.
+?? Pourquoi une contamination par l'essence abîme-t-elle les pompes d'injection VE ?
++ La pompe est lubrifiée par le gasoil ; l'essence n'a pas de pouvoir lubrifiant
+- L'essence les refroidit trop
+- L'essence est trop épaisse
+- Elle ne les abîme pas
+= Grippage et usure suivent rapidement.
+?? Un injecteur mécanique qui goutte provoque :
++ Des cognements, de la fumée noire et des dégâts possibles au piston
+- Une meilleure consommation
+- Aucun effet
+- Un bruit de frein
+= Mauvaise pulvérisation et carburant qui lessive le cylindre.
+?? Un calage d'injection diesel retardé provoque typiquement :
++ Démarrage difficile, fumée blanche, manque de puissance et surchauffe
+- Seulement un cognement fort et dur
+- Plus de puissance
+- Une meilleure consommation
+= Le carburant brûle trop tard dans la course.
+?? Quel système d'injection utilise le moteur Toyota 1HZ ?
++ Une pompe d'injection rotative mécanique (type VE) avec injecteurs mécaniques
+- Le common rail
+- Des injecteurs-pompes
+- Des injecteurs essence
+= Le 1HZ est réputé pour sa simplicité et sa robustesse.
+?? Comment teste-t-on des injecteurs mécaniques ?
++ Sur un appareil de tarage : pression d'ouverture, forme du jet, fuite/gouttes
+- Uniquement au multimètre
+- À l'odeur
+- Avec un manomètre de pneus
+= Régler la pression d'ouverture avec des cales.
+?? Un démarrage difficile après un arrêt d'une nuit, mais un fonctionnement normal ensuite, vient souvent :
++ D'une prise d'air dans le circuit de carburant (le carburant redescend) ou de bougies de préchauffage faibles
+- D'un circuit de carburant parfait
+- D'une panne de freins
+- D'un pneu à plat
+= Utiliser un tronçon de tuyau transparent pour voir les bulles.
+?? Une bonne résistance typique de bougie de préchauffage est :
++ Inférieure à environ 1–2 Ω (vérifier la spécification)
+- 10 000 Ω
+- Infinie
+- 230 V
+= Un circuit ouvert (OL) signifie une bougie défaillante.
+
+# L3-08 | Diesel | Injection diesel common rail
+@practical Lire à la valise la pression rail (consigne et réelle) ; faire un test de débit de retour des injecteurs ; contrôler les codes de correction des injecteurs ; remplacer un injecteur avec une rondelle cuivre neuve et le coder dans le calculateur.
+Le common rail équipe presque tous les diesels depuis le début des années 2000 : Toyota 1KD-FTV, 2KD-FTV, 1GD-FTV, 2GD-FTV, 1VD-FTV, 1CD-FTV ; Nissan YD25DDTi, ZD30 (récents) ; Hyundai D4CB, D4EA, D4HB ; Mercedes OM611/612/646/651/642, camions OM904/906/926/936 ; MAN D0836/D2066/D2676 Common Rail ; Caterpillar C4.4/C7.1 ACERT (CR sur les récents) ; Mitsubishi 4D56 CRDi, 4N15 ; Isuzu 4JJ1.
+
+## Fonctionnement
+1. **Alimentation basse pression** : réservoir → (pompe de gavage ou aspiration par la pompe HP) → **filtre à carburant avec séparateur d'eau**.
+2. La **pompe haute pression** (Denso HP3/HP4 chez Toyota, Bosch CP1/CP3/CP4) crée la pression dans le **rail** (un tube épais qui sert d'accumulateur de pression) jusqu'à 250–2 500 bar.
+3. La **vanne de régulation d'aspiration (SCV)** ou le **régulateur de pression** règle la pression selon la consigne du calculateur.
+4. Le **capteur de pression rail** indique la pression réelle.
+5. Les **injecteurs** (à électrovanne ou piézo) sont ouverts électriquement par le calculateur, plusieurs fois par cycle (pré-injection pour une combustion plus silencieuse, injection principale, post-injection pour la dépollution/le FAP).
+6. Le carburant en excès retourne au réservoir par la **conduite de retour (fuite)**.
+
+## Précision et propreté
+Des tolérances de quelques micromètres. **Propreté absolue** : boucher chaque conduite ouverte ; ne jamais réutiliser les tubes haute pression sur beaucoup de moteurs ; mettre des rondelles d'étanchéité en cuivre neuves aux injecteurs. Un seul grain de saleté peut bloquer un injecteur.
+
+## Pannes et tests typiques
+- **Pas de démarrage** : contrôler la pression rail au démarreur (il faut en général > 200–300 bar pour démarrer). Basse → air dans le carburant, filtre bouché, pompe HP faible, défaut de SCV, ou retour injecteur excessif.
+- **Test de débit de retour** : brancher des flacons/tubes sur le retour de chaque injecteur ; faire tourner au ralenti (ou au démarreur) pendant un temps donné ; un injecteur qui renvoie beaucoup plus que les autres est usé.
+- **Codes d'écart de pression rail** (p. ex. P0087 pression rail basse, P0093 fuite importante, P0088 trop haute ; Toyota P1229 système de pompe à carburant/SCV).
+- **Codes de compensation (correction) des injecteurs** : chaque injecteur porte un code imprimé (QR ou alphanumérique – Toyota parle de « injector compensation code »). Au remplacement d'un injecteur, ce code doit être programmé dans le calculateur avec une valise, sinon le moteur tourne mal et fume.
+- **Fuites au siège d'injecteur (« chuffing ») – Toyota 1KD/2KD** : si la rondelle cuivre fuit, les gaz de combustion s'échappent et calaminent l'injecteur dans son puits ; des dépôts noirs goudronneux apparaissent autour des injecteurs. Sans réparation, cela peut faire surchauffer l'injecteur et abîmer le piston. Réparation : déposer les injecteurs, nettoyer puits et sièges, rondelles et brides neuves, bon couple.
+- **Pistons fissurés** sur les premiers 1KD-FTV (vers 2005–2008), liés à des problèmes d'injecteurs et à un carburant médiocre : Toyota a modifié injecteurs, pistons et logiciel du calculateur.
+- **SCV qui colle** sur Toyota 2KD/1KD : calages, ralenti qui pompe, P1229 – nettoyer ou remplacer, contrôler la qualité du carburant.
+
+## Protéger le common rail de la mauvaise qualité du carburant
+Monter uniquement des filtres de bonne qualité, purger l'eau régulièrement, envisager un préfiltre supplémentaire, utiliser des stations réputées. La plupart des pannes « d'injecteurs » en Afrique commencent par une contamination du carburant.
+
+?? Dans un système common rail, qu'est-ce qui stocke le carburant à haute pression ?
++ Le rail (accumulateur)
+- Le réservoir
+- Le radiateur
+- Le turbo
+= Les injecteurs puisent dans le rail sur ordre du calculateur.
+?? Pourquoi faut-il programmer un code de compensation après avoir remplacé un injecteur ?
++ Chaque injecteur a de petits écarts de débit ; le calculateur corrige le temps d'injection individuellement
+- Pour débloquer la radio
+- C'est une décoration facultative
+- Pour changer la taille des pneus
+= Sans codage : ralenti irrégulier, fumée, cognements.
+?? Un test de débit de retour identifie :
++ Les injecteurs usés qui renvoient trop de carburant au lieu de l'injecter
+- Les fuites de liquide de frein
+- Les fuites de liquide de refroidissement
+- Les crevaisons
+= Un retour excessif fait baisser la pression rail, surtout au démarreur.
+?? Des dépôts noirs goudronneux autour des injecteurs d'un Toyota 2KD-FTV indiquent en général :
++ Des rondelles d'étanchéité cuivre d'injecteurs qui fuient (gaz de combustion qui s'échappent)
+- Un état normal
+- Des injecteurs neufs
+- Trop de liquide de refroidissement
+= À réparer rapidement pour éviter des dégâts aux injecteurs et aux pistons.
+?? P0087 indique :
++ Une pression du rail/du système de carburant trop basse
+- Un défaut de sonde lambda
+- Un défaut de boîte
+- Une pression de pneus basse
+= Contrôler alimentation, filtres, SCV, pompe HP, débit de retour.
+?? Pourquoi faut-il boucher immédiatement chaque raccord haute pression ouvert ?
++ Une saleté microscopique peut abîmer pompes et injecteurs aux tolérances de quelques micromètres
+- Pour le garder au chaud
+- Pour éviter le bruit
+- Ce n'est pas nécessaire
+= La propreté est la première règle du travail sur common rail.
+?? Les pressions common rail montent jusqu'à environ :
++ 1 600–2 500 bar
+- 3 bar
+- 50 bar
+- 10 bar
+= Pression très élevée : ne jamais desserrer une conduite moteur tournant – les jets de carburant peuvent pénétrer la peau.
+?? Quelle est la cause première la plus courante des pannes d'injecteurs common rail dans les régions où la qualité du carburant varie ?
++ La contamination du carburant par l'eau et la saleté
+- Trop d'huile moteur
+- De mauvais pneus
+- Un surgonflage
+= La filtration et la purge de l'eau sont les premières défenses.
+
+# L3-09 | Moteur | Tests moteur : compression, étanchéité, dépression et équilibrage des cylindres
+@practical Faire un test de compression à sec et humide sur un moteur essence, un test de compression sur un diesel (avec l'adaptateur adéquat) et un test d'étanchéité sur un cylindre faible ; interpréter les résultats et faire un compte rendu.
+Avant de condamner un moteur ou de remplacer des pièces coûteuses, mesurez son état mécanique.
+
+## Test de compression
+1. Moteur chaud, batterie bien chargée, carburant/injection neutralisés (fusible ou connecteur), toutes les bougies (essence) ou les bougies de préchauffage/injecteurs concernés (diesel) déposés selon le manuel.
+2. Visser le compressiomètre, papillon grand ouvert (essence), faire tourner 5–8 temps de compression jusqu'à ce que la valeur ne monte plus.
+3. Valeurs typiques : essence **10–14 bar** (minimum souvent 9–10 bar) ; diesel **25–35 bar** (minimum souvent vers 20–24 bar ; p. ex. Toyota 1KD ~ 25 bar minimum – vérifier le manuel). Plus important que les valeurs absolues : l'**écart entre cylindres** doit rester dans environ 10 % (beaucoup de manuels donnent 1 bar ou 2 bar d'écart maximum).
+4. **Test humide** (essence) : verser une cuillerée d'huile dans le cylindre faible et refaire le test. Si la compression monte nettement → segments usés. Sinon → soupapes ou joint de culasse.
+| Résultat | Interprétation |
+|---|---|
+| Tous les cylindres égaux, normaux | Mécaniquement sain |
+| Un cylindre faible, remonte avec l'huile | Segments/piston de ce cylindre |
+| Un faible, ne remonte pas avec l'huile | Soupape qui fuit (brûlée, tordue, jeu trop faible) ou joint |
+| Deux cylindres voisins faibles | Joint de culasse claqué entre les deux |
+| Tous faibles | Courroie de distribution qui a sauté des dents, usure générale, ou erreur de test (batterie faible) |
+
+## Test d'étanchéité (fuite de cylindre)
+De l'air comprimé (p. ex. 6 bar) est envoyé dans le cylindre au PMH compression ; l'appareil indique le % de fuite (moins de ~10–15 % bon, plus de 25–30 % mauvais). **Écouter** par où l'air s'échappe : admission/papillon → soupape d'admission ; tuyau d'échappement → soupape d'échappement ; bouchon de remplissage d'huile/jauge → segments ; bulles dans le radiateur → joint de culasse/fissure ; trou de bougie voisin → joint entre cylindres.
+
+## Test de dépression (essence)
+Un dépressiomètre sur le collecteur d'admission au ralenti : stable à 50–70 kPa (15–21 inHg) = sain. Chute régulière = soupape brûlée ; bas et stable = calage retardé/prise d'air ; aiguille flottante = mélange ; chute à haut régime → échappement obstrué (catalyseur bouché).
+
+## Équilibrage / contribution des cylindres
+Les valises peuvent afficher la contribution de chaque cylindre au régime ou les corrections d'injecteurs (diesel : « valeurs de rétroaction des injecteurs » – Toyota les affiche dans Techstream ou des outils compatibles). Un cylindre qui demande une grosse correction est faible (injecteur ou compression). Méthode à l'ancienne : débrancher chaque injecteur/bobine à tour de rôle et observer la chute de régime : un cylindre qui ne provoque aucune chute ne travaille pas.
+
+## Compression relative (oscilloscope)
+Mesurer le courant du démarreur pendant qu'il fait tourner le moteur montre un pic pour chaque compression : un pic plus petit = cylindre plus faible, sans rien démonter.
+
+?? Les valeurs typiques de compression d'un diesel sont de :
++ 25–35 bar
+- 3–5 bar
+- 100–150 bar
+- 1 bar
+= Vérifier dans le manuel le minimum/maximum exact et l'écart maximal.
+?? Un cylindre faible remonte nettement quand on ajoute de l'huile (test humide). Cause :
++ Segments de piston / cylindre usés
+- Soupape brûlée
+- Seulement un joint de culasse claqué
+- Mauvaise bougie
+= L'huile rend temporairement les segments étanches.
+?? Deux cylindres voisins tous deux faibles indiquent en général :
++ Un joint de culasse défectueux entre ces cylindres
+- De mauvaises bougies
+- Un bon moteur
+- Une mauvaise viscosité d'huile
+= Les gaz passent d'un cylindre à l'autre.
+?? Pendant un test d'étanchéité, de l'air qui sort par le tuyau d'échappement indique :
++ Une soupape d'échappement qui fuit
+- La soupape d'admission
+- Les segments
+- Le joint de culasse
+= L'air suit le chemin de la fuite.
+?? Tous les cylindres également faibles à la compression peuvent indiquer :
++ Une courroie de distribution qui a sauté des dents, une usure générale ou un démarreur trop lent
+- Un seul mauvais injecteur
+- Une seule mauvaise bobine
+- Une pression de pneus basse
+= Contrôler d'abord les repères de calage de la distribution.
+?? Une dépression qui chute à haut régime fait penser à :
++ Un échappement obstrué, comme un catalyseur bouché
+- Un moteur parfait
+- Trop d'huile
+- Des bougies neuves
+= Les gaz ne peuvent pas sortir, la contre-pression monte.
+?? Le résultat le plus important d'un test de compression est souvent :
++ L'écart entre les cylindres
+- La couleur du manomètre
+- La température ambiante
+- L'heure de la journée
+= Des valeurs égales montrent une usure égale ; un cylindre faible indique un défaut local.
+?? Avant un test de compression, l'injection/l'allumage doivent être :
++ Neutralisés pour la sécurité et la précision
+- Entièrement actifs
+- Déposés de la voiture
+- Améliorés
+= Cela évite de noyer les cylindres et les risques d'incendie/de décharge.

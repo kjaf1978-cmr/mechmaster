@@ -89,3 +89,4 @@ window | fensterheber defekt
 wear | abgefahren, abgenutzt, verschlissen, nutzt sich ab, nutzen sich ab, abnutzung, verschleiß, einseitig abgefahren
 wear inside | innen abgefahren, innen ab, innenseite abgefahren, innen abgenutzt
 wear outside | außen abgefahren, außen ab, außenseite abgefahren
+bouncy | wippt, wippen, wippt nach, schaukelt, schaukelt nach, schaukeln, schwingt nach, federt nach, nachschwingen, schwimmt, schwammig federt
